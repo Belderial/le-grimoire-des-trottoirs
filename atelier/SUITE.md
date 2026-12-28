@@ -4,8 +4,8 @@ Notes de travail pour Claude, à lire avant d'ajouter des cartes.
 
 ## Où on en est
 
-- Première vague : 262 plantes communes, sans les arbres. 161 cartes sont faites : les 73 très communes et 88 communes.
-- Restent 100 plantes communes, à lister avec `python3 atelier/outils/reste.py C`. D'abord les 73 qui ne sont pas des herbes, ensuite les 27 herbes, laîches et joncs.
+- Première vague : 262 plantes communes, sans les arbres. 201 cartes sont faites : les 73 très communes et 128 communes.
+- Restent 60 plantes communes, à lister avec `python3 atelier/outils/reste.py C`. D'abord les 33 qui ne sont pas des herbes, ensuite les 27 herbes, laîches et joncs.
 - Après : les peu communes (`PC`), les rares (`R`, `RR`), puis les champignons, puis les arbres.
 - Prévu plus tard : des cartes d'avertissement pour les sosies dangereux.
 
@@ -51,7 +51,7 @@ Deux recueils, choisis en haut de la page : `partie: livre` (Le petit livre des 
 1. Choisir une quarantaine de plantes avec `reste.py`.
 2. `python3 atelier/outils/releves.py liste.txt 4 80 photos` donne les relevés et range les photos du Muséum.
 3. Chercher la comestibilité, la toxicité et les sosies dangereux.
-4. Dessiner dans un nouveau fichier `atelier/plantes10.py`, qui commence par `from plantes9 import *` et remplace `RECETTES`. Le lancer, puis regarder `python3 atelier/outils/planche.py id1 id2`.
+4. Dessiner dans un nouveau fichier `atelier/plantes11.py`, qui commence par `from plantes10 import *` et remplace `RECETTES`. Le lancer, puis regarder `python3 atelier/outils/planche.py id1 id2`.
 5. Ajouter les textes dans `contenu.json`, les nouvelles familles à leur place dans l'arbre, puis changer `version` et `nouveautes`.
 6. `python3 atelier/construire.py`.
 7. Essais : `essai_complet.py`, `essai_photo.py`, et des captures avec `vues.py`.
@@ -63,6 +63,7 @@ Les outils demandent `cairocffi`, `opencv-python-headless`, `pillow`, `numpy` et
 
 - PFAF en base de données : `git clone --depth 1 https://github.com/saulshanabrook/pfaf-data`, table `plants` de `data.sqlite` (colonnes `edible_uses`, `known_hazards`).
 - Deuxième source : études sur la Sicile (PMC5813353 et PMC1858679), l'Italie (J. Ethnobiol. Ethnomed. 3:22) et la Pologne (3:17).
+- Pages de Wikipédia : l'adresse `https://fr.wikipedia.org/w/api.php?action=query&redirects=1&titles=A|B|C` dit d'un coup lesquelles manquent (à ouvrir dans un navigateur).
 - Toxiques : listes de l'Université de Californie, des centres antipoison de Lille et d'Angers.
 
 ## Navigation
