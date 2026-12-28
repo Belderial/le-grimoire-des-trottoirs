@@ -7,6 +7,7 @@ Adresse : https://belderial.github.io/le-grimoire-des-trottoirs/ (à ne jamais c
 - `contenu.json` : les textes des cartes. L'`id` d'une plante est son nom latin et ne change jamais.
 - `atelier/plantes.py` à `atelier/plantes5.py` : une recette de dessin par plante, avec les pièces de `atelier/theatre.py`.
 - `atelier/construire.py` : à lancer après chaque changement, avant de déposer.
+- `atelier/SUITE.md` : où en est le projet et comment ajouter un lot de cartes. `atelier/outils` : les essais et les relevés du Muséum.
 - La progression (photos, dates, notes) reste sur le téléphone, dans la base `grimoire-trottoirs`. Rien n'est envoyé ici.
 
 Ajouter une plante : une recette dans `plantes.py`, une entrée dans `contenu.json`, une photo dans `img/photos`, puis `construire.py`. Une plante est dite comestible seulement si deux sources fiables sont d'accord.
