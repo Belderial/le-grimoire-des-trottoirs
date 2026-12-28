@@ -27,7 +27,9 @@ const pl=(n,s,p=s+'s')=>`${n} ${n>1?p:s}`;
 const attend=(l)=>{if(!l.length)return 99;for(let k=0;k<12;k++)if(l.includes((ce-1+k)%12+1))return k};
 /* --- la carte --- */
 /* Loin de l'écran, une carte rend son image : la mémoire utilisée ne dépend pas du nombre de cartes. */
-const veilleur=new IntersectionObserver(l=>{for(const{target:a,isIntersecting:v}of l)for(const i of a.querySelectorAll('img'))if(!v)i.removeAttribute('src');else if(!i.hasAttribute('src'))i.src=i.dataset.src},{rootMargin:'800px 0px'});
+const attente=new Map();let vite=0;
+const charger=()=>{for(const[a,v]of attente)for(const i of a.querySelectorAll('img'))if(!v)i.removeAttribute('src');else if(!i.hasAttribute('src'))i.src=i.dataset.src;attente.clear()};
+const veilleur=new IntersectionObserver(l=>{for(const x of l)attente.set(x.target,x.isIntersecting);if(!vite)charger()},{rootMargin:'800px 0px'});
 function carte(p,{lien=true,cl}={}){
   const t=cl??(D.has(p.id)?'trouvee':'avant'),T=lien?'a':'span',src=lien?'data-src':'src';
   return `<${T} class="carte ${t}" ${lien?`href="#/carte/${p.id}" aria-label="${esc(p.nom)}, ${t==='trouvee'?'trouvée':'pas encore trouvée'}"`:''}><img ${src}="img/${lien?'vignettes':'cartes'}/${p.id}.webp" alt="">${!lien||t==='trouvee'?`<img class="feux" ${src}="img/feux/${p.id}.webp" alt="">`:''}<svg class="ic g ${p.statut==='toxique'?'mal':''}"><use href="#i-${STAT[p.statut][0]}"/></svg>${p.sosie==='danger'?'<svg class="ic d mal"><use href="#i-masque"/></svg>':''}<span class="nom ${p.nom.length>22?'tres':p.nom.length>14?'long':''}">${esc(p.nom)}</span><span class="lat">${esc(p.latin)}, ${RARE[p.rarete].toLowerCase()}</span></${T}>`;
@@ -55,10 +57,10 @@ function chercher(q){
 function liste(){
   if(F.q.trim()){const[l,f]=chercher(F.q),d=plat(F.q),au=l.map(p=>[p,(p.alias||[]).find(a=>plat(a).includes(d))]).filter(([p,a])=>a&&!plat(p.nom).includes(d)).slice(0,3);
     return `<h2 class="groupe">${l.length?pl(l.length,'carte'):'Aucune carte'} <button class="puce" data-efface>Effacer</button></h2>${f.length?`<div class="choix">${f.slice(0,4).map(x=>`<a class="puce" href="#/famille/${encodeURIComponent(x.nom)}">${SVG(x.dessin)}Les ${esc(x.nom)}</a>`).join('')}</div>`:''}${au.map(([p,a])=>`<p class="intro">${typo(`« ${a} » est un autre nom : ${p.nom}.`)}</p>`).join('')}${l.length?`<div class="grille">${l.map(p=>carte(p)).join('')}</div>`:'<p class="intro">Essaie un autre nom, un nom latin ou une famille. La plante n\'a peut-être pas encore sa carte.</p>'}`}
-  const l=C.plantes.filter(p=>(F.filtre==='toutes'||(F.filtre==='trouvees')===D.has(p.id))&&(!F.now||p.visible.includes(ce)));
+  const l=C.plantes.filter(p=>(F.filtre==='toutes'||(F.filtre==='trouvees')===D.has(p.id))&&(!F.now||p.visible.includes(ce))),R=ranger(l);
   return `<div class="bascule" role="group" aria-label="Cartes à montrer">${[['toutes','Toutes'],['trouvees','Trouvées'],['avant','À trouver']].map(([k,t])=>`<button data-filtre="${k}" aria-pressed="${F.filtre===k}">${t}</button>`).join('')}</div>
     <div class="tri"><button class="champ" data-tri aria-haspopup="dialog"><span>Trier par</span> <b>${TRI[F.tri][0]}</b>${I('bas')}</button><button class="puce" data-now aria-pressed="${F.now}">Visibles en ${MOIS[ce-1]}</button></div>
-    ${ranger(l).map(g=>`<h2 class="groupe">${typo(g.t)} <small>${g.l.filter(p=>D.has(p.id)).length} sur ${g.l.length}</small></h2><div class="grille">${g.l.map(p=>carte(p)).join('')}</div>`).join('')||`<p class="intro" style="margin-top:28px">${F.filtre==='trouvees'?'Aucune carte pour l\'instant. Trouve une plante dehors, ouvre sa carte et ajoute ta photo.':'Aucune carte à montrer avec ces réglages.'}</p>`}`;
+    ${R.map(g=>{const t=`${typo(g.t)} <small>${g.l.filter(p=>D.has(p.id)).length} sur ${g.l.length}</small>`;return `<section class="rang" data-t="${esc(g.t)}" data-n="${g.l.filter(p=>D.has(p.id)).length} sur ${g.l.length}"><h2 class="groupe colle">${R.length>1||F.tri==='nom'?`<button data-aller aria-haspopup="dialog" title="Aller à une autre catégorie"><span>${t}</span>${I('bas')}</button>`:t}</h2><div class="grille">${g.l.map(p=>carte(p)).join('')}</div></section>`}).join('')||`<p class="intro" style="margin-top:28px">${F.filtre==='trouvees'?'Aucune carte pour l\'instant. Trouve une plante dehors, ouvre sa carte et ajoute ta photo.':'Aucune carte à montrer avec ces réglages.'}</p>`}`;
 }
 /* Un bloc de guide : texte, titre, liste, figures, sosie, cartes, numero d'urgence ou note. */
 const lien=t=>typo(t).replace(/\[([^\]]+)\]\((#\/[^)]+)\)/g,'<a href="$2">$1</a>');
@@ -90,7 +92,7 @@ const V={
     <div class="actions"><button class="bouton ${e?'doux':''}" data-trouver="${id}">${I('photo')}${e?'Modifier ma trouvaille':'Je l\'ai trouvée !'}</button></div>
     ${e&&(e.lieu||e.note)?`<section class="feuille">${e.lieu?`<p><b>Lieu :</b> ${esc(e.lieu)}</p>`:''}${e.note?`<p>${esc(e.note)}</p>`:''}</section>`:''}
     <div class="statut ${p.statut}">${I(ic)}<span>${st}<small>${typo(sc)}</small></span></div>
-    <section class="feuille"><h2>La reconnaître</h2><ol>${p.signes.map(s=>`<li>${typo(s)}</li>`).join('')}</ol>${p.sansphoto?'<p class="petit">Pas encore de photo de référence pour cette plante.</p>':`<figure class="reel"><img src="img/photos/${id}.webp" alt="${esc(p.nom)} à Toulouse" loading="lazy"><figcaption>${p.photo?typo(p.photo)+' ':''}Photo Boris Presseq, Muséum de Toulouse</figcaption></figure>`}${p.alias?`<p class="petit">Autres noms : ${p.alias.map(typo).join(', ')}.</p>`:''}</section>
+    <section class="feuille"><h2>La reconnaître</h2><ol>${p.signes.map(s=>`<li>${typo(s)}</li>`).join('')}</ol>${p.sansphoto?'<p class="petit">Pas encore de photo de référence pour cette plante.</p>':`<figure class="reel"><img src="img/photos/${id}.webp" alt="${esc(p.nom)} à Toulouse" loading="lazy" ${p.cadre?`width="${p.cadre[0]}" height="${p.cadre[1]}"`:''}><figcaption>${p.photo?typo(p.photo)+' ':''}Photo Boris Presseq, Muséum de Toulouse</figcaption></figure>`}${p.alias?`<p class="petit">Autres noms : ${p.alias.map(typo).join(', ')}.</p>`:''}</section>
     <section class="feuille"><h2>Ses sosies</h2>${p.sosies.length?p.sosies.map(x=>sosie(x.nom,x.toxique,x.texte)).join(''):'<p>Pas de sosie courant à Toulouse.</p>'}${gu?`<p class="petit">À lire : <a href="#/guide/${gu.id}">${typo(gu.titre)}</a></p>`:''}</section>
     <section class="feuille"><h2>${p.statut==='comestible'?'Au chaudron':p.statut==='toxique'?'Pourquoi l\'éviter':'Se mange-t-elle ?'}</h2><ul>${p.usage.map(s=>`<li>${typo(s)}</li>`).join('')}</ul>${p.statut==='comestible'?'<p class="petit">Un seul signe qui manque, et on ne la mange pas. Ne cueille jamais au bord d\'une route ou là où passent les chiens. <a href="#/guide/cueillir">Cueillir en ville</a></p>':''}</section>
     <section class="feuille"><h2>Son calendrier</h2><div class="mois" role="img" aria-label="${fl?`En fleur : ${p.fleur.map(m=>MOIS[m-1]).join(', ')}.`:''}${fr?` ${fou?'Spores':'En fruits'} : ${p.fruit.map(m=>MOIS[m-1]).join(', ')}.`:''}${p.recolte.length?` Récolte : ${p.recolte.map(m=>MOIS[m-1]).join(', ')}.`:''}">${MOIS.map((m,i)=>`<b class="${i+1===ce?'ici':''}">${m[0].toUpperCase()}</b>`).join('')}${fl?bande(p.fleur,'o1'):''}${fr?bande(p.fruit,'o2'):''}${p.recolte.length?bande(p.recolte,'o3'):''}</div><p class="cle">${fl?'<span style="--k:#b2579b">Fleurs</span>':''}${fr?`<span style="--k:#d9772f">${fou?'Spores':'Fruits ou graines'}</span>`:''}${p.recolte.length?'<span style="--k:#2a7a72">Récolte</span>':''}</p></section>
@@ -172,22 +174,65 @@ const V={
   },
   sauvegarde(){
     const n=D.size,ph=[...D.values()].reduce((s,e)=>s+(e.photo?.size||0),0),der=reglage('sauvegarde');
-    return `<div class="barre"><a class="rond" href="#/" aria-label="Retour">${I('retour')}</a></div><section class="feuille"><h2>Ta sauvegarde</h2><p>${n?`${pl(n,'carte trouvée','cartes trouvées')}, ${(ph/1048576).toFixed(1).replace('.',',')} Mo de photos.`:'Rien à sauvegarder pour l\'instant.'} ${der?`Dernière sauvegarde le ${jour(der.slice(0,10))}.`:n?'Aucune sauvegarde pour l\'instant.':''}</p><p>Un seul fichier contient ton deck et tes photos. Range-le ailleurs que sur ce téléphone, dans tes e-mails ou sur un ordinateur.</p><div class="deux"><button class="bouton" data-sauver ${n?'':'disabled'}>Sauvegarder</button><button class="bouton doux" data-restaurer>Restaurer</button></div><p class="petit">Restaurer ajoute les cartes du fichier à celles que tu as déjà. Rien n'est effacé.</p></section>
+    return `<div class="barre"><a class="rond" href="#/" data-retour aria-label="Retour">${I('retour')}</a></div><section class="feuille"><h2>Ta sauvegarde</h2><p>${n?`${pl(n,'carte trouvée','cartes trouvées')}, ${(ph/1048576).toFixed(1).replace('.',',')} Mo de photos.`:'Rien à sauvegarder pour l\'instant.'} ${der?`Dernière sauvegarde le ${jour(der.slice(0,10))}.`:n?'Aucune sauvegarde pour l\'instant.':''}</p><p>Un seul fichier contient ton deck et tes photos. Range-le ailleurs que sur ce téléphone, dans tes e-mails ou sur un ordinateur.</p><div class="deux"><button class="bouton" data-sauver ${n?'':'disabled'}>Sauvegarder</button><button class="bouton doux" data-restaurer>Restaurer</button></div><p class="petit">Restaurer ajoute les cartes du fichier à celles que tu as déjà. Rien n'est effacé.</p></section>
     <section class="feuille"><h2>Mises à jour</h2><p id="etat">Version ${esc(C.version)}, du ${jour(C.date)}. ${typo(C.nouveautes)}</p><div><button class="bouton doux" data-verifier>Chercher une mise à jour</button></div><p class="petit" id="stock"></p></section>
     <section class="feuille"><h2>Crédits</h2><p class="petit">Illustrations, textes et code : Claude. Photos et relevés : Boris Presseq, Muséum de Toulouse, inventaire de la flore sauvage de Toulouse Métropole, Licence Ouverte 2.0. Polices Macondo et Spectral, licence OFL.</p></section>`;
   }
 };
 const MENU=[['','livre','Grimoire'],['indices','indice','Indices'],['familles','arbre','Familles'],['quetes','etoile','Quêtes'],['guides','lanterne','Guides']];
-const hauts={};let avant='';
+/* Chaque page de l'historique garde sa place : la flèche retour ramène exactement où l'on était.
+   Un onglet du menu garde aussi la sienne. */
+const hauts={},ONGLETS=['grimoire','indices','familles','quetes','guides'];let avant='',ici=null,places={};
+try{places=JSON.parse(sessionStorage.getItem('grimoire-places')||'{}')}catch{}
+const noter=()=>{if(!ici)return;delete places[ici.k];places[ici.k]={y:Math.round(scrollY),v:!!$('.tourne.verso')};const k=Object.keys(places);if(k.length>150)delete places[k[0]];try{sessionStorage.setItem('grimoire-places',JSON.stringify(places))}catch{}};
 const regarder=()=>{veilleur.disconnect();document.querySelectorAll('a.carte').forEach(x=>veilleur.observe(x))};
 function montrer(garde){
   const [,r='',a='']=location.hash.split('/'),n=V[r]?r:'grimoire',y=scrollY;
-  if(avant&&n!==avant)hauts[avant]=y;
+  if(!garde){noter();if(avant)hauts[avant]=y}
+  const la=!garde&&history.state?.k?places[history.state.k]:null;
+  if(!history.state?.k)history.replaceState({k:Date.now().toString(36)+Math.random().toString(36).slice(2,5),p:ici?ici.p+1:0},'');
+  ici=history.state;
   $('#vue').innerHTML=V[n](decodeURIComponent(a));regarder();
   const actif={grimoire:'',carte:'',sauvegarde:'',guide:'guides',famille:'familles',groupe:'familles'}[n]??n;
   $('#menu').innerHTML=MENU.map(([k,i,t])=>`<a href="#/${k}" ${k===actif?'aria-current="page"':''}>${I(i)}${t}</a>`).join('');
-  scrollTo(0,garde?y:['grimoire','indices','familles','quetes','guides'].includes(n)?hauts[n]||0:0);avant=n;
+  if(la?.v)$('.tourne')?.classList.add('verso');
+  scrollTo(0,garde?y:la?la.y:ONGLETS.includes(n)?hauts[n]||0:0);avant=n;placer();
   if(n==='sauvegarde')navigator.storage?.persisted?.().then(ok=>{const s=$('#stock');if(s)s.textContent=ok?'Ton téléphone protège les données de l\'appli.':'Installe l\'appli sur l\'écran d\'accueil pour que le téléphone protège tes données.'});
+}
+/* --- se repérer dans les longues pages : un onglet doré à faire glisser, et le nom de la catégorie --- */
+const defile=$('#defile'),curseur=$('.curseur'),rail=$('.rail'),bulle=$('.bulle');let prise=null,cible=0,rq=0,repos=0,sect='';
+const fond=()=>document.documentElement.scrollHeight-innerHeight,course=()=>defile.clientHeight-curseur.offsetHeight,borne=(v,a,b)=>Math.max(a,Math.min(b,v));
+function placer(){const H=fond();defile.hidden=H<innerHeight*.8;if(!defile.hidden&&!prise)curseur.style.transform=`translateY(${borne(scrollY/H,0,1)*course()}px)`}
+function reperes(){
+  const h=e=>Math.round(e.getBoundingClientRect().top+scrollY),R=[...document.querySelectorAll('#liste .rang')],A=[...document.querySelectorAll('#arbre a[href^="#/famille/"]')];
+  const l=R.length?R.map(s=>({t:s.dataset.t,y:h(s),s})):A.length?A.map(a=>({t:a.getAttribute('aria-label').replace('Fiche des ',''),y:h(a)-innerHeight*.55})).sort((a,b)=>a.y-b.y):[...document.querySelectorAll('#vue h2')].map(x=>({t:[...x.childNodes].filter(n=>n.nodeType===3).map(n=>n.data).join('').trim(),y:h(x)-90})).filter(x=>x.t);
+  return[{t:'Tout en haut',y:0},...l.filter(x=>x.y>0)];
+}
+function saisir(e){
+  e.preventDefault();curseur.setPointerCapture(e.pointerId);const H=fond(),K=course(),l=reperes(),S=l.filter(x=>x.s||!x.y),q=l.some(x=>x.s);
+  prise={d:e.clientY-curseur.getBoundingClientRect().top,l,H,K,a:q?S.map((x,i)=>({y:x.y,p:x.y/H*K,r:borne(Math.min(i?(x.y-S[i-1].y):1e9,S[i+1]?S[i+1].y-x.y:1e9)/H*K*.3,0,9)})):[]};
+  rail.innerHTML=q&&S.length<15?S.slice(1).map(x=>`<i style="top:${x.y/H*K+curseur.offsetHeight/2}px"></i>`).join(''):'';
+  sect='';defile.classList.add('tenu');glisser(e);
+}
+function glisser(e){
+  if(!prise)return;const{H,K,a,d}=prise,k=borne(e.clientY-d-defile.getBoundingClientRect().top,0,K),m=a.find(x=>Math.abs(x.p-k)<x.r);
+  curseur.style.transform=`translateY(${k}px)`;cible=m?m.y:k/K*H;if(!vite)vite=setTimeout(()=>{vite=0;charger()},140);
+  if(!rq)rq=requestAnimationFrame(()=>{rq=0;scrollTo(0,cible);if(prise)dire()});
+}
+/* La bulle dit la catégorie, avec l'initiale des cartes quand la catégorie est longue. */
+function dire(){
+  const x=prise.l.findLast(r=>r.y<=cible+6)||prise.l[0],c=x.s&&x.s.querySelectorAll('.carte').length>12?[110,170].map(y=>document.elementFromPoint(innerWidth/4,y)?.closest?.('.carte')).find(Boolean):null,i=c?plat($('.nom',c).textContent)[0].toUpperCase():'';
+  bulle.innerHTML=F.tri==='nom'&&i?`<b>${i}</b>`:`<b>${typo(x.t)}</b>${i?`<small>${i}</small>`:''}`;if(sect&&sect!==x.t)navigator.vibrate?.(9);sect=x.t;
+}
+const lacher=()=>{prise=null;defile.classList.remove('tenu')};
+curseur.addEventListener('pointerdown',saisir);curseur.addEventListener('pointermove',glisser);for(const k of['pointerup','pointercancel','lostpointercapture'])curseur.addEventListener(k,lacher);
+addEventListener('scroll',()=>{placer();defile.classList.add('vu');clearTimeout(repos);repos=setTimeout(()=>defile.classList.remove('vu'),1200)},{passive:true});addEventListener('resize',placer);
+/* Toucher le titre d'une catégorie ouvre la liste des autres. */
+function filer(e,marge=0){scrollTo(0,e.getBoundingClientRect().top+scrollY-marge);const h=e.matches('.rang')?$('.colle',e):e;h.classList.remove('vise');void h.offsetWidth;h.classList.add('vise')}
+function aller(){
+  const R=[...document.querySelectorAll('#liste .rang')];
+  if(F.tri==='nom'){const L=new Map();for(const a of document.querySelectorAll('.rang .carte')){const l=plat($('.nom',a).textContent)[0].toUpperCase();if(!L.has(l))L.set(l,a)}const la=[...L].findLast(([,a])=>a.getBoundingClientRect().top<140);return choisir('Quelle lettre ?',[...L.keys()].map(l=>[l,l]),la?.[0],l=>filer(L.get(l),76),'lettres')}
+  const la=R.findLastIndex(s=>s.getBoundingClientRect().top<=60);choisir('Aller à',R.map((s,i)=>[String(i),s.dataset.t,s.dataset.n]),String(la),i=>filer(R[i]),R.length>9?'duo':'');
 }
 /* --- fenêtres de choix, aux couleurs du grimoire --- */
 function choisir(titre,options,actuel,fait,cl=''){
@@ -246,14 +291,16 @@ async function dezip(f){const v=async(a,n)=>new DataView(await f.slice(a,a+n).ar
 async function sauver(){const l=[...D.values()],j={appli:'grimoire-trottoirs',format:1,version:C.version,quand:new Date().toISOString(),cartes:l.map(({photo,...e})=>({...e,photo:photo?`photos/${e.id}.jpg`:null}))},z=await zip([['grimoire.json',new Blob([JSON.stringify(j,null,1)])],...l.filter(e=>e.photo).map(e=>[`photos/${e.id}.jpg`,e.photo])]),a=document.createElement('a');a.href=URL.createObjectURL(z);a.download=`grimoire-${aujourdhui()}.zip`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);reglage('sauvegarde',new Date().toISOString());reglage('compte',D.size);montrer(true);mot('Sauvegarde rangée dans tes téléchargements')}
 function restaurer(){const i=document.createElement('input');i.type='file';i.accept='.zip,application/zip';i.onchange=async()=>{try{const z=await dezip(i.files[0]),j=JSON.parse(await z.get('grimoire.json').text());if(j.appli!=='grimoire-trottoirs')throw 0;let n=0;for(const e of j.cartes){const d=D.get(e.id);if(d&&d.maj>=e.maj)continue;const x={...e,photo:e.photo?new Blob([await z.get(e.photo).arrayBuffer()],{type:'image/jpeg'}):null};await tx('trouvailles','readwrite',s=>s.put(x));oublier(x.id);D.set(x.id,x);n++}montrer(true);mot(n?`${pl(n,'carte restaurée','cartes restaurées')}`:'Ton deck avait déjà tout')}catch{mot('Ce fichier n\'est pas une sauvegarde du grimoire.')}};i.click()}
 /* --- gestes --- */
-document.addEventListener('click',e=>{const t=e.target.closest('button,[data-retour]');if(!t)return;const d=t.dataset;
+document.addEventListener('click',e=>{const o=e.target.closest('#menu a');if(o&&o.getAttribute('href')===(location.hash||'#/')){e.preventDefault();return scrollTo({top:0,behavior:scrollY<4000?'smooth':'auto'})}
+  const t=e.target.closest('button,[data-retour]');if(!t)return;const d=t.dataset;
   if(d.filtre){F.filtre=d.filtre;montrer(true)}else if(d.partie){G=d.partie;reglage('partie',G);montrer(true)}else if('now' in d){F.now=!F.now;montrer(true)}
   else if('efface' in d){F.q='';montrer(true);$('#q').focus()}else if(d.indice){Q[d.indice]=Q[d.indice]===d.v?null:d.v;montrer(true)}else if('vider' in d){Object.keys(Q).forEach(k=>Q[k]=null);montrer(true)}
-  else if('tri' in d)choisir('Trier par',Object.entries(TRI).map(([k,[t,s]])=>[k,t,s]),F.tri,v=>{F.tri=v;montrer(true)});else if('mois' in d)choisir('Quel mois ?',[['','N\'importe quand'],...MOIS.map((m,i)=>[String(i+1),maj(m)])],Q.mois||'',v=>{Q.mois=v||null;montrer(true)},'mois3')
+  else if('tri' in d)choisir('Trier par',Object.entries(TRI).map(([k,[t,s]])=>[k,t,s]),F.tri,v=>{F.tri=v;montrer(true)});else if('aller' in d)aller();else if('mois' in d)choisir('Quel mois ?',[['','N\'importe quand'],...MOIS.map((m,i)=>[String(i+1),maj(m)])],Q.mois||'',v=>{Q.mois=v||null;montrer(true)},'mois3')
   else if('tourne' in d)$('.tourne').classList.toggle('verso');else if(d.trouver)trouver(d.trouver);else if('sauver' in d)sauver();else if('restaurer' in d)restaurer();
   else if('verifier' in d){mot('Je cherche…');reg?reg.update().then(()=>setTimeout(()=>{if(!reg.waiting&&!reg.installing)mot('Tu as déjà la dernière version')},900)).catch(()=>mot('Pas de réseau pour l\'instant')):mot('Indisponible ici')}
-  else if('retour' in d&&history.length>1&&['carte','famille','groupe','guide'].includes(avant)){e.preventDefault();history.back()}});
-document.addEventListener('input',e=>{if(e.target.id==='q'){F.q=e.target.value;$('#liste').innerHTML=liste();regarder()}});document.addEventListener('keydown',e=>{if(e.target.id==='q'&&e.key==='Enter')e.target.blur()});
+  else if('retour' in d&&ici?.p>0){e.preventDefault();history.back()}});
+document.addEventListener('input',e=>{if(e.target.id==='q'){F.q=e.target.value;$('#liste').innerHTML=liste();regarder();placer()}});document.addEventListener('keydown',e=>{if(e.target.id==='q'&&e.key==='Enter')e.target.blur()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)noter()});addEventListener('pagehide',noter);
 let deja=false;addEventListener('hashchange',()=>{if(!C)return;if(deja)for(const k of['#boite','#choix'])if($(k).open)$(k).close();deja=true;montrer()});setTimeout(()=>deja=true,1500);
 /* --- demarrage --- */
 (async()=>{

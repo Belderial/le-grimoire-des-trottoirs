@@ -1,7 +1,7 @@
 {
- "version": "essai-7",
+ "version": "essai-8",
  "date": "2026-12-28",
- "nouveautes": "Quarante-trois nouvelles cartes et le petit livre des plantes, avec quinze chapitres illustrés.",
+ "nouveautes": "La flèche retour te ramène là où tu étais, un onglet doré fait défiler les longues pages, et les catégories restent en haut.",
  "familles": [
   {
    "nom": "Aspléniacées",
@@ -873,6 +873,10 @@
    "sources": [
     "RTBF, livre d'Isabelle Hunault sur les plantes comestibles",
     "consoGlobe, 14 plantes sauvages comestibles"
+   ],
+   "cadre": [
+    800,
+    527
    ]
   },
   {
@@ -957,6 +961,10 @@
    "sources": [
     "consoGlobe, 14 plantes sauvages comestibles",
     "Cuisiner les plantes sauvages du jardin (extrait, Unithèque)"
+   ],
+   "cadre": [
+    800,
+    596
    ]
   },
   {
@@ -1048,6 +1056,10 @@
    "sources": [
     "EERV Lavaux, recettes de plantes sauvages (2023)",
     "Cuisiner les plantes sauvages du jardin (extrait, Unithèque)"
+   ],
+   "cadre": [
+    800,
+    527
    ]
   },
   {
@@ -1222,6 +1234,10 @@
    "sources": [
     "IFCE, RESPE et CNITV, plantes toxiques pour le foie (2022)",
     "Guide des mauvaises herbes de l'Ontario"
+   ],
+   "cadre": [
+    800,
+    527
    ]
   },
   {
@@ -1299,6 +1315,10 @@
    "sources": [
     "Jardin botanique de Meise, les plantes toxiques",
     "Caisse d'allocations familiales, végétaux dangereux pour les enfants"
+   ],
+   "cadre": [
+    800,
+    596
    ]
   },
   {
@@ -1371,6 +1391,10 @@
    "sources": [
     "Centre antipoison de l'Ontario, plantes et sécurité",
     "MyHealth Alberta, plantes toxiques"
+   ],
+   "cadre": [
+    800,
+    596
    ]
   },
   {
@@ -1445,6 +1469,10 @@
    "sources": [
     "Centre antipoisons belge, brochure plantes toxiques",
     "Centre antipoison de Lille, plantes et baies"
+   ],
+   "cadre": [
+    800,
+    596
    ]
   },
   {
@@ -1514,6 +1542,10 @@
    "sources": [
     "Reporterre, à la découverte des salades sauvages",
     "LaNutrition.fr, 7 plantes sauvages que nous devrions manger"
+   ],
+   "cadre": [
+    800,
+    596
    ]
   },
   {
@@ -1595,6 +1627,10 @@
    ],
    "sources": [
     "Parc national des Calanques, fiche du laurier-tin"
+   ],
+   "cadre": [
+    800,
+    596
    ]
   },
   {
@@ -1667,6 +1703,10 @@
    "sources": [
     "EERV Lavaux, recettes de plantes sauvages (2023)",
     "Cuisiner les plantes sauvages du jardin (extrait, Unithèque)"
+   ],
+   "cadre": [
+    800,
+    527
    ]
   },
   {
@@ -1731,7 +1771,11 @@
     "Trottoir de l'avenue du Lauragais (février 2009)",
     "Partout, terre-pleins et pelouses (février 2007)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    800,
+    527
+   ]
   },
   {
    "id": "ranunculus-ficaria",
@@ -1803,6 +1847,10 @@
    "sources": [
     "Cuisine sauvage, fiche de la ficaire",
     "Jardin botanique de Potsdam, plante du mois"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -2054,7 +2102,11 @@
     "Écluse du pont Saint-Michel (mai 2010)",
     "Partout en ville (avril 2005)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    900,
+    598
+   ]
   },
   {
    "id": "plantago-lanceolata",
@@ -2139,6 +2191,10 @@
    "sources": [
     "Cuisine sauvage, fiche du plantain lancéolé",
     "consoGlobe, 14 plantes sauvages comestibles"
+   ],
+   "cadre": [
+    599,
+    900
    ]
   },
   {
@@ -2303,6 +2359,10 @@
    ],
    "sources": [
     "Le Potager de mes rêves, fiche de la cymbalaire"
+   ],
+   "cadre": [
+    900,
+    602
    ]
   },
   {
@@ -2385,6 +2445,10 @@
    "sources": [
     "Cuisine sauvage, fiche de la pariétaire diffuse",
     "PFAF, Parietaria judaica"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -2468,6 +2532,10 @@
    "sources": [
     "Cuisiner les plantes sauvages du jardin (extrait, Unithèque)",
     "Livre sur les plantes sauvages comestibles numérisé par BAnQ"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -2529,7 +2597,11 @@
     "Canal de Brienne, près de l'écluse (février 2008)",
     "Écluse du pont Saint-Michel (mars 2009)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    900,
+    598
+   ]
   },
   {
    "id": "valerianella-locusta",
@@ -2695,7 +2767,11 @@
     "Université Purdue, Famine Foods",
     "Livre sur les plantes sauvages comestibles numérisé par BAnQ"
    ],
-   "seve": true
+   "seve": true,
+   "cadre": [
+    599,
+    900
+   ]
   },
   {
    "id": "chelidonium-majus",
@@ -2874,6 +2950,10 @@
    "sources": [
     "Gentiana, société botanique dauphinoise",
     "consoGlobe, 14 plantes sauvages comestibles"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -2956,6 +3036,10 @@
    "sources": [
     "PFAF, Allium ampeloprasum",
     "Anses, confusions entre colchique, ail des ours et poireau sauvage"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -3098,7 +3182,11 @@
     "Port Saint-Sauveur, rive droite (octobre 2007)",
     "Trottoir de la rue Saule (septembre 2019)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    900,
+    598
+   ]
   },
   {
    "id": "beta-vulgaris",
@@ -3184,6 +3272,10 @@
    "sources": [
     "PFAF, Beta vulgaris maritima",
     "The Wildlife Trusts, Sea beet"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -3581,6 +3673,10 @@
    ],
    "sources": [
     "PFAF, Convolvulus"
+   ],
+   "cadre": [
+    598,
+    900
    ]
   },
   {
@@ -3731,6 +3827,10 @@
    "sources": [
     "Anses, confusions entre plantes toxiques et comestibles",
     "PFAF, Datura stramonium"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -3827,6 +3927,10 @@
     "Cuisine sauvage, fiche de la carotte sauvage",
     "PFAF, Daucus carota",
     "Anses, confusions entre plantes toxiques et comestibles"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -3910,6 +4014,10 @@
    ],
    "sources": [
     "Cuisine sauvage, fraisier des bois et fraisier des Indes"
+   ],
+   "cadre": [
+    900,
+    505
    ]
   },
   {
@@ -3979,7 +4087,11 @@
     "Trottoir de la rue Henri-IV (août 2019)",
     "Angle de la rue Rameau et du boulevard de Suisse (juillet 2006)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    598,
+    900
+   ]
   },
   {
    "id": "erodium-cicutarium",
@@ -4073,6 +4185,10 @@
    "sources": [
     "PFAF, Erodium cicutarium",
     "Le Potager de mes rêves, fiche du bec-de-grue"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -4154,6 +4270,10 @@
    ],
    "sources": [
     "PFAF, Erodium moschatum"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -4386,7 +4506,11 @@
     "PFAF, Hypochaeris radicata",
     "Livre sur les plantes sauvages comestibles numérisé par BAnQ"
    ],
-   "seve": true
+   "seve": true,
+   "cadre": [
+    900,
+    675
+   ]
   },
   {
    "id": "lactuca-serriola",
@@ -4477,7 +4601,11 @@
     "Livre sur les plantes sauvages comestibles numérisé par BAnQ"
    ],
    "seve": true,
-   "pique": true
+   "pique": true,
+   "cadre": [
+    598,
+    900
+   ]
   },
   {
    "id": "lotus-corniculatus",
@@ -4559,6 +4687,10 @@
    ],
    "sources": [
     "PFAF, Lotus corniculatus"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -4741,6 +4873,10 @@
    "sources": [
     "PFAF, Oxalis corniculata",
     "Université Purdue, Famine Foods"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -4812,6 +4948,10 @@
    ],
    "sources": [
     "PFAF, Parthenocissus quinquefolia"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -4894,6 +5034,10 @@
     "BfR, Phytolacca",
     "MedlinePlus, Pokeweed poisoning",
     "A. Rampnoux, Intoxications par Phytolacca americana dans le Sud-Ouest, 2015"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -4964,7 +5108,11 @@
     "Trottoirs de la rue Délicieux (juin 2011)",
     "Trottoir de la rue Saint-René (octobre 2020)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    900,
+    675
+   ]
   },
   {
    "id": "polygonum-aviculare",
@@ -5044,6 +5192,10 @@
    "sources": [
     "PFAF, Useful Weeds",
     "Université Purdue, Famine Foods"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -5255,7 +5407,11 @@
     "Bord de la Garonne, sous le pont Garigliano (mai 2007)",
     "Friche de la rue de la Chaussée (mai 2005)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    900,
+    586
+   ]
   },
   {
    "id": "ranunculus-bulbosus",
@@ -5412,6 +5568,10 @@
    "sources": [
     "Cuisine sauvage, fiche de la petite pimprenelle",
     "Livre sur les plantes sauvages comestibles numérisé par BAnQ"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -5474,7 +5634,11 @@
     "Trottoir du 21 avenue Jean-Chaubet (mars 2012)",
     "Écluse Roland-Garros (mars 2007)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    900,
+    598
+   ]
   },
   {
    "id": "senecio-inaequidens",
@@ -5551,6 +5715,10 @@
    "sources": [
     "Canton de Vaud, fiche du séneçon du Cap",
     "Agence canadienne d'inspection des aliments, séneçon du Cap"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -5633,6 +5801,10 @@
    "sources": [
     "Anses, plantes à surveiller en été",
     "MedlinePlus, Black nightshade poisoning"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -5719,6 +5891,10 @@
    "sources": [
     "Cuisine sauvage, fiche du trèfle des prés",
     "PFAF, Trifolium pratense"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -5809,6 +5985,10 @@
    "sources": [
     "PFAF, Trifolium repens",
     "Université Purdue, Legume Species as Leaf Vegetables"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -5872,7 +6052,11 @@
     "Canal du Midi au pont des Demoiselles (mai 2017)"
    ],
    "sources": [],
-   "seve": true
+   "seve": true,
+   "cadre": [
+    900,
+    675
+   ]
   },
   {
    "id": "vicia-hirsuta",
@@ -5944,6 +6128,10 @@
    ],
    "sources": [
     "PFAF, Vicia hirsuta"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -6020,6 +6208,10 @@
    ],
    "sources": [
     "PFAF, Vicia sativa"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -6151,7 +6343,11 @@
     "Pech-David (mai 2007)",
     "Falaises de Pech-David, en graines un 25 juin (2013)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    900,
+    602
+   ]
   },
   {
    "id": "bromus-erectus",
@@ -6356,7 +6552,11 @@
    "lieux": [
     "Partout sur les trottoirs (août 2020)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    900,
+    598
+   ]
   },
   {
    "id": "dactylis-glomerata",
@@ -6433,7 +6633,11 @@
     "Friche de la Maourine (mars 2007)",
     "Talus du périphérique, en fleur un 13 janvier (2007)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    598,
+    900
+   ]
   },
   {
    "id": "digitaria-sanguinalis",
@@ -6504,7 +6708,11 @@
     "Allées Jules-Guesde, au pied des platanes (août 2011)",
     "Trottoir de l'avenue de Lavaur (octobre 2020)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    900,
+    675
+   ]
   },
   {
    "id": "hordeum-murinum",
@@ -6579,7 +6787,11 @@
     "Quai de l'écluse de Brienne, sous le Bazacle (mars 2007)",
     "Talus de la rue de la Caravelle (octobre 2020)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    900,
+    598
+   ]
   },
   {
    "id": "poa-annua",
@@ -6657,7 +6869,11 @@
     "Partout sur les trottoirs, en fleur un 13 janvier (2007)",
     "Boulevard Escande (mars 2008)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    900,
+    598
+   ]
   },
   {
    "id": "sorghum-halepense",
@@ -6731,6 +6947,10 @@
    ],
    "sources": [
     "classée toxique par prudence, source à confirmer"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -6809,7 +7029,11 @@
     "Écluse du pont Saint-Michel (août 2007)",
     "Bord de la Garonne, après le pont des Catalans (août 2012)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    900,
+    675
+   ]
   },
   {
    "id": "urtica-dioica",
@@ -6897,7 +7121,11 @@
     "PFAF, Urtica dioica",
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
-   "pique": true
+   "pique": true,
+   "cadre": [
+    900,
+    675
+   ]
   },
   {
    "id": "rubus-fruticosus",
@@ -6986,7 +7214,11 @@
     "PFAF, plantes comestibles pour la cour",
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
-   "pique": true
+   "pique": true,
+   "cadre": [
+    900,
+    598
+   ]
   },
   {
    "id": "papaver-rhoeas",
@@ -7072,7 +7304,11 @@
     "PFAF, Papaver rhoeas",
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
-   "seve": true
+   "seve": true,
+   "cadre": [
+    900,
+    675
+   ]
   },
   {
    "id": "plantago-major",
@@ -7155,6 +7391,10 @@
    "sources": [
     "Cuisine sauvage, fiche du plantain à larges feuilles",
     "PFAF, Plantago major"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -7237,6 +7477,10 @@
    "sources": [
     "Cuisine sauvage, les épis de plantain",
     "PFAF, Plantago coronopus"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -7323,6 +7567,10 @@
    "sources": [
     "PFAF, Foeniculum vulgare",
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -7406,6 +7654,10 @@
    "sources": [
     "Cuisine sauvage, fiche de l'alliaire",
     "PFAF, Alliaria petiolata"
+   ],
+   "cadre": [
+    598,
+    900
    ]
   },
   {
@@ -7493,6 +7745,10 @@
    "sources": [
     "Cuisine sauvage, fiche de l'achillée millefeuille",
     "PFAF, Achillea millefolium"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -7579,6 +7835,10 @@
    "sources": [
     "Cuisine sauvage, fiche de la grande bardane",
     "PFAF, Arctium lappa"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -7745,6 +8005,10 @@
    "sources": [
     "Cuisine sauvage, fiche de la lampsane",
     "PFAF, Lapsana communis"
+   ],
+   "cadre": [
+    598,
+    900
    ]
   },
   {
@@ -7824,7 +8088,11 @@
     "PFAF, Tragopogon pratensis",
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
-   "seve": true
+   "seve": true,
+   "cadre": [
+    598,
+    900
+   ]
   },
   {
    "id": "mentha-suaveolens",
@@ -7983,6 +8251,10 @@
     "Cuisine sauvage, liste des plantes",
     "PFAF, Origanum vulgare",
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -8060,6 +8332,10 @@
    "sources": [
     "PFAF, Prunella vulgaris",
     "Eat The Weeds, Prunella vulgaris"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -8126,6 +8402,10 @@
    ],
    "sources": [
     "PFAF, Lamium amplexicaule"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -8210,6 +8490,10 @@
     "Cuisine sauvage, fiche du sureau noir",
     "PFAF, Sambucus nigra",
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -8291,7 +8575,11 @@
     "PFAF, Prunus spinosa",
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
-   "pique": true
+   "pique": true,
+   "cadre": [
+    900,
+    598
+   ]
   },
   {
    "id": "humulus-lupulus",
@@ -8369,6 +8657,10 @@
     "Cuisine sauvage, fiche du houblon",
     "PFAF, Humulus lupulus",
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -8520,6 +8812,10 @@
    ],
    "sources": [
     "PFAF, Allium neapolitanum"
+   ],
+   "cadre": [
+    599,
+    900
    ]
   },
   {
@@ -8594,6 +8890,10 @@
    ],
    "sources": [
     "Cuisine sauvage, plante du mois : sureau hièble"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -8667,6 +8967,10 @@
    ],
    "sources": [
     "Centre antipoison de Lille, plantes et baies"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -8905,6 +9209,10 @@
    ],
    "sources": [
     "Fondation botanique Klorane, brochure Plantes toxiques"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -8987,7 +9295,11 @@
     "Fondation botanique Klorane, brochure Plantes toxiques",
     "Case Reports in Ophthalmology, 2024, sève d'épurge dans les yeux"
    ],
-   "seve": true
+   "seve": true,
+   "cadre": [
+    900,
+    675
+   ]
   },
   {
    "id": "euphorbia-maculata",
@@ -9129,6 +9441,10 @@
    ],
    "sources": [
     "Centre antipoison d'Angers, cas de l'été 2022"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -9420,6 +9736,10 @@
    ],
    "sources": [
     "Université de Californie, plantes toxiques"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -9487,6 +9807,10 @@
    "sources": [
     "Université de Californie, plantes toxiques",
     "Royal Horticultural Society, plantes à risque"
+   ],
+   "cadre": [
+    900,
+    598
    ]
   },
   {
@@ -9559,6 +9883,10 @@
    ],
    "sources": [
     "classée toxique par prudence, source à confirmer"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -9630,7 +9958,11 @@
     "Entre les briques du pont, canal de Brienne (septembre 2009)",
     "Gouttière de la rue des Sept-Troubadours (octobre 2020)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    900,
+    675
+   ]
   },
   {
    "id": "polypodium-interjectum",
@@ -9776,7 +10108,11 @@
     "Canal du Midi, pont de la Colombette (mai 2007)",
     "Île du Ramier, pointe nord-ouest (juin 2007)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    900,
+    675
+   ]
   },
   {
    "id": "dipsacus-fullonum",
@@ -9854,7 +10190,11 @@
     "Ancien aérodrome de Montaudran (août 2010)"
    ],
    "sources": [],
-   "pique": true
+   "pique": true,
+   "cadre": [
+    598,
+    900
+   ]
   },
   {
    "id": "anacamptis-pyramidalis",
@@ -9906,7 +10246,11 @@
     "Canal du Midi, cale du pont des Demoiselles (mai 2017)",
     "Piste cyclable à Montaudran (mai 2011)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    900,
+    675
+   ]
   },
   {
    "id": "hypericum-perforatum",
@@ -9975,6 +10319,10 @@
    "sources": [
     "Fondation botanique Klorane, brochure Plantes toxiques",
     "Université de Californie, plantes toxiques"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -10048,6 +10396,10 @@
    ],
    "sources": [
     "Université de Californie, plantes toxiques"
+   ],
+   "cadre": [
+    900,
+    675
    ]
   },
   {
@@ -10130,7 +10482,11 @@
     "Canal du Midi, avant le pont-canal (mars 2008)",
     "Voie ferrée de la rue Frédeau (avril 2005)"
    ],
-   "sources": []
+   "sources": [],
+   "cadre": [
+    900,
+    675
+   ]
   }
  ],
  "guides": [

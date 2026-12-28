@@ -1,6 +1,17 @@
 """A lancer apres chaque changement : calcule l'empreinte de chaque fichier et la version du service hors-ligne."""
 import hashlib,json,os,re
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
+import struct
+def cadre(p): # largeur et hauteur d'une image webp, lues dans son en-tete
+    b=open(p,'rb').read(40); k=b[12:16]
+    if k==b'VP8X': return [1+int.from_bytes(b[24:27],'little'),1+int.from_bytes(b[27:30],'little')]
+    if k==b'VP8L': n=struct.unpack('<I',b[21:25])[0]; return [(n&0x3FFF)+1,(n>>14&0x3FFF)+1]
+    return [struct.unpack('<H',b[26:28])[0]&0x3FFF,struct.unpack('<H',b[28:30])[0]&0x3FFF]
+c=json.load(open('contenu.json')) # la page reserve la place de la photo : le retour arriere retombe juste
+for x in c['plantes']:
+    f=f"img/photos/{x['id']}.webp"; x.pop('cadre',None)
+    if os.path.exists(f): x['cadre']=cadre(f)
+json.dump(c,open('contenu.json','w'),ensure_ascii=False,indent=1)
 L=['index.html','style.css','app.js','dessins.js','contenu.json','manifest.webmanifest']+sorted(os.path.join(d,f) for r in('img','polices') for d,_,fs in os.walk(r) for f in fs)
 F={p:hashlib.sha1(open(p,'rb').read()).hexdigest()[:10] for p in L}; v=hashlib.sha1(json.dumps(F,sort_keys=True).encode()).hexdigest()[:10]
 json.dump({'version':v,'fichiers':F},open('fichiers.json','w'),indent=0)
