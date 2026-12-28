@@ -94,7 +94,7 @@ const V={
   },
   quetes(){
     const T=C.plantes.filter(p=>D.has(p.id)),hiver=T.filter(p=>[12,1,2].includes(+D.get(p.id).date.slice(5,7))).length,n=f=>T.filter(f).length,as=C.plantes.filter(p=>p.famille==='Astéracées').length;
-    const l=[['Premier sortilège','Trouve ta première plante.',T.length,1],['Main verte d\'hiver','Trouve cinq plantes entre décembre et février.',hiver,5],['Œil averti','Trouve trois plantes toxiques, sans les toucher.',n(p=>p.statut==='toxique'),3],['Passe-muraille','Trouve deux plantes qui poussent sur les murs.',n(p=>p.milieux.includes('mur')),2],['Démasquée','Trouve une plante qui a un sosie dangereux.',n(p=>p.sosie==='danger'),1],['Arc-en-ciel','Réunis cinq couleurs de fleurs ou de fruits.',new Set(T.flatMap(p=>p.couleurs)).size,5],['Réunion de famille','Trouve toutes les Astéracées.',n(p=>p.famille==='Astéracées'),as],['Grimoire d\'hiver','Trouve les douze plantes de la version d\'essai.',T.length,C.plantes.length]];
+    const l=[['Premier sortilège','Trouve ta première plante.',T.length,1],['Main verte d\'hiver','Trouve cinq plantes entre décembre et février.',hiver,5],['Œil averti','Trouve trois plantes toxiques, sans les toucher.',n(p=>p.statut==='toxique'),3],['Passe-muraille','Trouve deux plantes qui poussent sur les murs.',n(p=>p.milieux.includes('mur')),2],['Démasquée','Trouve une plante qui a un sosie dangereux.',n(p=>p.sosie==='danger'),1],['Arc-en-ciel','Réunis cinq couleurs de fleurs ou de fruits.',new Set(T.flatMap(p=>p.couleurs)).size,5],['Réunion de famille','Trouve toutes les Astéracées.',n(p=>p.famille==='Astéracées'),as],['Grimoire d\'hiver','Trouve les douze premières plantes du grimoire.',n(p=>p.n<=12),12]];
     const f=l.filter(x=>x[2]>=x[3]).length;
     return `<h1 class="titre">Quêtes</h1><p class="intro">${f?pl(f,'médaille gagnée','médailles gagnées')+` sur ${l.length}.`:'Chaque quête réussie rapporte une médaille.'}</p>${l.map(([t,d,a,b])=>`<div class="quete ${a>=b?'faite':''}"><svg class="med" viewBox="0 0 58 58" aria-hidden="true"><path d="${Array.from({length:24},(_,i)=>{const r=i%2?23:27,q=i*Math.PI/12;return(i?'L':'M')+(29+r*Math.sin(q)).toFixed(1)+' '+(29-r*Math.cos(q)).toFixed(1)}).join('')}z" fill="currentColor"/><circle cx="29" cy="29" r="18" fill="#33234f"/><path d="m29 16 3.9 8.2 9 1.1-6.7 6.1 1.8 8.9-8-4.5-8 4.5 1.8-8.9-6.7-6.1 9-1.1z" fill="currentColor"/></svg><div><b>${typo(t)}</b>${typo(d)}<div class="jauge" role="img" aria-label="${Math.min(a,b)} sur ${b}"><i style="width:${Math.min(100,100*a/b)}%"></i></div></div></div>`).join('')}`;
   },
@@ -123,20 +123,35 @@ function montrer(garde){
   if(n==='sauvegarde')navigator.storage?.persisted?.().then(ok=>{const s=$('#stock');if(s)s.textContent=ok?'Ton téléphone protège les données de l\'appli.':'Installe l\'appli sur l\'écran d\'accueil pour que le téléphone protège tes données.'});
 }
 /* --- ajouter une trouvaille --- */
-async function reduire(f){const b=await createImageBitmap(f,{imageOrientation:'from-image'}),k=Math.min(1,1600/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=Math.round(b.width*k);c.height=Math.round(b.height*k);c.getContext('2d').drawImage(b,0,0,c.width,c.height);b.close();return new Promise(r=>c.toBlob(r,'image/jpeg',.84))}
-function trouver(id){
-  const p=P[id],e=D.get(id)||{},b=$('#boite');let photo=e.photo||null,vue=photo?url(e):'';
-  b.innerHTML=`<form method="dialog"><h2>${esc(p.nom)}</h2><img class="apercu" alt="Aperçu de ta photo" ${vue?`src="${vue}"`:'hidden'}><div class="deux"><button type="button" class="bouton" data-src="environment">Prendre une photo</button><button type="button" class="bouton doux" data-src="">Galerie</button></div><input type="file" accept="image/*" hidden>
+const poser=(src,w,h)=>{const k=Math.min(1,1600/Math.max(w,h)),c=document.createElement('canvas');c.width=Math.round(w*k);c.height=Math.round(h*k);c.getContext('2d').drawImage(src,0,0,c.width,c.height);return new Promise((ok,ko)=>c.toBlob(b=>{c.width=c.height=0;b?ok(b):ko(Error('image'))},'image/jpeg',.85))};
+async function reduire(f){const u=URL.createObjectURL(f),i=new Image();try{await new Promise((ok,ko)=>{i.onload=ok;i.onerror=ko;i.src=u});return await poser(i,i.naturalWidth,i.naturalHeight)}finally{i.src='';URL.revokeObjectURL(u)}}
+/* L'appareil photo s'ouvre dans l'appli. Passer par celui du telephone ferme l'appli quand la memoire manque, et la photo est perdue. */
+async function viser(){
+  let f;try{f=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:'environment'},width:{ideal:1920},height:{ideal:1440}}})}
+  catch(e){mot(e.name==='NotAllowedError'?'Autorise l\'appareil photo pour cette appli, ou passe par la galerie.':'L\'appareil photo ne répond pas. Passe par la galerie.');return null}
+  const v=$('#viseur'),p=f.getVideoTracks()[0],z=p.getCapabilities?.().zoom;
+  v.innerHTML=`<video autoplay playsinline muted></video>${z&&z.max>z.min?`<label class="zoom">Zoom <input type="range" min="${z.min}" max="${Math.min(z.max,z.min*6)}" step="${z.step||.1}" value="${p.getSettings().zoom||z.min}"></label>`:'<span></span>'}<div class="prise"><button class="bouton doux" data-non>Annuler</button><button class="declic" aria-label="Prendre la photo"></button><span></span></div>`;
+  const i=$('video',v);i.srcObject=f;
+  return new Promise(ok=>{const fin=r=>{v.onclose=null;p.stop();i.srcObject=null;if(v.open)v.close();v.innerHTML='';ok(r)};
+    v.onclose=()=>fin(null);$('[data-non]',v).onclick=()=>fin(null);
+    if($('.zoom input',v))$('.zoom input',v).oninput=e=>p.applyConstraints({advanced:[{zoom:+e.target.value}]}).catch(()=>{});
+    $('.declic',v).onclick=async e=>{if(!i.videoWidth)return;e.target.disabled=true;try{fin(await poser(i,i.videoWidth,i.videoHeight))}catch{fin(null);mot('La photo n\'est pas passée. Réessaie.')}};v.showModal()});
+}
+function trouver(id,br){
+  const p=P[id],e={...D.get(id),...br},b=$('#boite');let photo=e.photo||null,vue=photo?url(e):'';
+  b.innerHTML=`<form method="dialog"><h2>${esc(p.nom)}</h2><img class="apercu" alt="Aperçu de ta photo" ${vue?`src="${vue}"`:'hidden'}><div class="deux"><button type="button" class="bouton" data-photo>Prendre une photo</button><button type="button" class="bouton doux" data-galerie>Galerie</button></div><input type="file" accept="image/*" hidden>
   <label>Date <input type="date" name="date" value="${e.date||aujourdhui()}" max="${aujourdhui()}" required></label><label>Lieu <input name="lieu" value="${esc(e.lieu)}" placeholder="Rue, parc, quartier" maxlength="120"></label><label>Note <textarea name="note" rows="2" maxlength="600">${esc(e.note)}</textarea></label>
   <div class="deux"><button type="button" class="bouton doux" data-fermer>Annuler</button><button class="bouton" value="ok" ${photo?'':'disabled'}>Garder</button></div>${e.id?'<button type="button" class="bouton mal" data-retirer>Retirer du deck</button>':''}</form>`;
   const f=$('input[type=file]',b),im=$('.apercu',b),ok=$('[value=ok]',b);
   b.onclick=async ev=>{const t=ev.target.closest('button');if(!t)return;
-    if('src' in t.dataset){t.dataset.src?f.setAttribute('capture',t.dataset.src):f.removeAttribute('capture');f.value='';f.click()}
+    if('photo' in t.dataset){t.disabled=true;const r=await viser();t.disabled=false;if(r)montre(r)}
+    if('galerie' in t.dataset){const d=new FormData($('form',b));reglage('encours',JSON.stringify({id,quand:Date.now(),date:d.get('date'),lieu:d.get('lieu'),note:d.get('note')}));f.value='';f.click()}
     if('fermer' in t.dataset)b.close();
     if('retirer' in t.dataset&&confirm(`Retirer « ${p.nom} » du deck ? Ta photo sera effacée de l'appli.`)){await tx('trouvailles','readwrite',s=>s.delete(id));D.delete(id);oublier(id);b.close();montrer(true)}};
-  f.onchange=async()=>{if(!f.files[0])return;try{photo=await reduire(f.files[0]);if(vue&&vue!==U.get(id))URL.revokeObjectURL(vue);vue=URL.createObjectURL(photo);im.src=vue;im.hidden=false;ok.disabled=false}catch{mot('Cette image ne s\'ouvre pas. Essaie une autre photo.')}};
+  const montre=x=>{photo=x;if(vue&&vue!==U.get(id))URL.revokeObjectURL(vue);vue=URL.createObjectURL(x);im.src=vue;im.hidden=false;ok.disabled=false};b.onclose=()=>reglage('encours','');
+  f.onchange=async()=>{if(!f.files[0])return;try{montre(await reduire(f.files[0]))}catch{mot('Cette image ne s\'ouvre pas. Essaie une autre photo.')}};
   $('form',b).onsubmit=async ev=>{ev.preventDefault();if(!photo)return;ok.disabled=true;const d=new FormData(ev.target),x={id,date:d.get('date'),lieu:d.get('lieu').trim(),note:d.get('note').trim(),photo,maj:Date.now()},neuf=!D.has(id);
-    try{await tx('trouvailles','readwrite',s=>s.put(x))}catch{ok.disabled=false;return mot('Enregistrement impossible. Libère un peu de place sur le téléphone.')}
+    try{await tx('trouvailles','readwrite',s=>s.put(x))}catch(x){ok.disabled=false;return mot(x?.name==='QuotaExceededError'?'Le stockage du téléphone est plein. Libère un peu de place, puis réessaie.':'Enregistrement impossible. Réessaie, ou ferme les autres applis.')}
     if(neuf)navigator.storage?.persist?.();oublier(id);b.close();
     if(neuf){const s=$('.scene .carte');D.set(id,x);scrollTo({top:0,behavior:'smooth'});s?.classList.replace('avant','trouvee');mot('Carte ajoutée à ton deck');setTimeout(()=>{if(location.hash.endsWith(id))montrer(true);rappel()},2300)}else{D.set(id,x);montrer(true);mot('Trouvaille modifiée')}};
   b.showModal();
@@ -158,14 +173,15 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-ret
   else if('verifier' in d){mot('Je cherche…');reg?reg.update().then(()=>setTimeout(()=>{if(!reg.waiting&&!reg.installing)mot('Tu as déjà la dernière version')},900)).catch(()=>mot('Pas de réseau pour l\'instant')):mot('Indisponible ici')}
   else if('retour' in d&&history.length>1&&avant==='carte'){e.preventDefault();history.back()}});
 document.addEventListener('change',e=>{if(e.target.id==='tri'){F.tri=e.target.value;montrer(true)}if(e.target.id==='qmois'){Q.mois=e.target.value||null;montrer(true)}});
-addEventListener('hashchange',()=>{if($('#boite').open)$('#boite').close();montrer()});
+let deja=false;addEventListener('hashchange',()=>{if(!C)return;if($('#boite').open&&deja)$('#boite').close();deja=true;montrer()});setTimeout(()=>deja=true,1500);
 /* --- demarrage --- */
 (async()=>{
   C=await (await fetch('contenu.json')).json();C.plantes.forEach(p=>P[p.id]=p);
   for(const e of await tx('trouvailles','readonly',s=>s.getAll()))D.set(e.id,e);
   const v=reglage('version');
   if(v&&v!==C.version){await tx('copies','readwrite',s=>s.put({quand:new Date().toISOString(),version:v,cartes:[...D.values()].map(({photo,...e})=>e)}));setTimeout(()=>mot(C.nouveautes),700)}
-  reglage('version',C.version);history.scrollRestoration='manual';montrer();
+  reglage('version',C.version);history.scrollRestoration='manual';
+  let br=null;try{br=JSON.parse(reglage('encours')||'null')}catch{}if(br&&P[br.id]&&Date.now()-br.quand<9e5){location.hash='#/carte/'+br.id;montrer();trouver(br.id,{date:br.date,lieu:br.lieu,note:br.note});mot('Le téléphone a fermé l\'appli pendant le choix de la photo. Réessaie, ou utilise « Prendre une photo ».')}else montrer();reglage('encours','');
   if('serviceWorker' in navigator){let neuf=!!navigator.serviceWorker.controller;
     navigator.serviceWorker.addEventListener('controllerchange',()=>{if(neuf)location.reload();neuf=true});
     reg=await navigator.serviceWorker.register('sw.js');
