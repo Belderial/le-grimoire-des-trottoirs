@@ -1,8 +1,27 @@
 {
- "version": "essai-8",
+ "version": "essai-9",
  "date": "2026-12-28",
- "nouveautes": "La flèche retour te ramène là où tu étais, un onglet doré fait défiler les longues pages, et les catégories restent en haut.",
+ "nouveautes": "Quarante et une nouvelles cartes et six familles. Les photos ne sont plus étirées.",
  "familles": [
+  {
+   "nom": "Équisétacées",
+   "latin": "Equisetaceae",
+   "groupe": "fougeres",
+   "signe": "Des tiges à étages, sans fleur ni vraie feuille.",
+   "surnom": "Les prêles",
+   "dessin": "prele",
+   "nombre": "environ 18",
+   "texte": "Une très vieille famille, cousine des fougères. Il n'en reste qu'une poignée d'espèces, toutes bâties pareil : un empilement de tuyaux.",
+   "signes": [
+    "Une tige creuse et rayée, à étages",
+    "Une collerette de dents à chaque étage",
+    "Un petit cône à spores au sommet"
+   ],
+   "celebres": "Prêle des champs, prêle des marais",
+   "prudence": "On ne les mange pas. Plusieurs empoisonnent le bétail.",
+   "anecdote": "Leurs spores ont quatre bras. Quand l'air sèche ou s'humidifie, ils s'ouvrent et se referment : au microscope, les spores marchent et sautent.",
+   "guide": "generations"
+  },
   {
    "nom": "Aspléniacées",
    "latin": "Aspleniaceae",
@@ -445,6 +464,24 @@
    "anecdote": "Les « géraniums » des balcons sont en fait des pélargoniums, venus d'Afrique du Sud."
   },
   {
+   "nom": "Onagracées",
+   "latin": "Onagraceae",
+   "groupe": "eudi",
+   "signe": "Quatre pétales, posés au bout d'un long tube.",
+   "surnom": "Les onagres et les épilobes",
+   "dessin": "quatre",
+   "nombre": "environ 650",
+   "texte": "Chez elles, l'ovaire est caché sous la fleur. On le prend souvent pour la queue.",
+   "signes": [
+    "Quatre pétales et huit étamines",
+    "Un ovaire allongé, sous la fleur",
+    "Des capsules pleines de petites graines"
+   ],
+   "celebres": "Fuchsia, onagre, épilobe",
+   "prudence": "Peu d'usages sûrs chez nous.",
+   "anecdote": "Leur pollen est tenu par de longs fils collants. Un papillon de nuit qui passe repart avec toute une guirlande."
+  },
+  {
    "nom": "Malvacées",
    "latin": "Malvaceae",
    "groupe": "eudi",
@@ -591,6 +628,24 @@
    "anecdote": "Thoreau, l'ermite de Walden, raconte qu'il en a fait tout un dîner, bouilli et salé."
   },
   {
+   "nom": "Cornacées",
+   "latin": "Cornaceae",
+   "groupe": "eudi",
+   "signe": "Quatre petits pétales, et des nervures en arc.",
+   "surnom": "Les cornouillers",
+   "dessin": "quatre",
+   "nombre": "environ 85",
+   "texte": "Des arbustes au bois très dur. Leurs nervures se courbent toutes vers la pointe de la feuille.",
+   "signes": [
+    "Des feuilles par deux, à nervures en arc",
+    "Quatre petits pétales",
+    "Des fruits à noyau"
+   ],
+   "celebres": "Cornouiller mâle, cornouiller à fleurs",
+   "prudence": "Les cornouilles rouges du cornouiller mâle se mangent. Les baies noires du sanguin, non.",
+   "anecdote": "Leur bois est si dur qu'on en faisait des flèches et des dents d'engrenage pour les moulins."
+  },
+  {
    "nom": "Rubiacées",
    "latin": "Rubiaceae",
    "groupe": "eudi",
@@ -607,6 +662,25 @@
    "celebres": "Café, quinquina, gardénia, garance",
    "prudence": "Pas de toxique courante chez nous. Le gratteron se mange cuit.",
    "anecdote": "La garance, une cousine, donnait le rouge des pantalons de l'armée française."
+  },
+  {
+   "nom": "Boraginacées",
+   "latin": "Boraginaceae",
+   "groupe": "eudi",
+   "signe": "Des fleurs en queue de scorpion, sur une plante poilue.",
+   "surnom": "La bourrache et les myosotis",
+   "dessin": "scorpion",
+   "nombre": "environ 2 000",
+   "texte": "Leurs bouquets se déroulent peu à peu, comme une crosse. Presque toutes sont couvertes de poils, doux ou piquants.",
+   "signes": [
+    "Un bouquet enroulé, qui se déroule",
+    "Des poils partout, souvent rêches",
+    "Quatre petites graines par fleur"
+   ],
+   "celebres": "Bourrache, consoude, myosotis, héliotrope",
+   "prudence": "Beaucoup contiennent des poisons du foie, même la consoude des tisanes d'autrefois.",
+   "anecdote": "Beaucoup changent de couleur : le bouton est rose, la fleur bleue. L'insecte apprend vite laquelle a encore du nectar.",
+   "guide": "couleurs"
   },
   {
    "nom": "Solanacées",
@@ -662,6 +736,43 @@
    "prudence": "Le plantain se mange. La digitale peut arrêter le cœur.",
    "anecdote": "En Amérique du Nord, on appelait le plantain « l'empreinte de l'homme blanc » : il poussait partout où passaient les colons.",
    "ancien": "Scrofulariacées"
+  },
+  {
+   "nom": "Scrophulariacées",
+   "latin": "Scrophulariaceae",
+   "groupe": "eudi",
+   "signe": "Cinq pétales soudés, en longs épis.",
+   "surnom": "Les molènes et le buddleia",
+   "dessin": "cinq",
+   "nombre": "environ 1 800",
+   "texte": "Une famille que l'ADN a vidée de moitié. Les véroniques, les linaires et la digitale sont parties chez les plantains.",
+   "signes": [
+    "Des fleurs à cinq pétales soudés",
+    "Souvent de grands épis",
+    "Une capsule qui s'ouvre en deux"
+   ],
+   "celebres": "Bouillon-blanc, arbre aux papillons, scrofulaire",
+   "prudence": "Pas de plante à manger ici.",
+   "anecdote": "Leur nom vient des écrouelles, de gros ganglions au cou. On croyait que les rois de France les guérissaient en les touchant.",
+   "guide": "especes"
+  },
+  {
+   "nom": "Verbénacées",
+   "latin": "Verbenaceae",
+   "groupe": "eudi",
+   "signe": "De petites fleurs en épis, sur une tige carrée.",
+   "surnom": "Les verveines",
+   "dessin": "epi",
+   "nombre": "environ 800",
+   "texte": "Des cousines des menthes, surtout tropicales. Elles ont souvent la tige carrée, mais des fleurs presque régulières.",
+   "signes": [
+    "Une tige souvent carrée",
+    "Des feuilles par deux",
+    "De petites fleurs à cinq lobes presque égaux"
+   ],
+   "celebres": "Verveine, verveine citronnelle, lantana",
+   "prudence": "La verveine citronnelle se boit en tisane. Le lantana est toxique.",
+   "anecdote": "À Rome, les envoyés chargés de faire la paix portaient de la verveine sur eux."
   },
   {
    "nom": "Lamiacées",
@@ -10487,6 +10598,3238 @@
     900,
     675
    ]
+  },
+  {
+   "id": "amaranthus-retroflexus",
+   "n": 121,
+   "nom": "Grande amarante",
+   "alias": [
+    "Amarante réfléchie",
+    "Amarante à racine rouge"
+   ],
+   "latin": "Amaranthus retroflexus",
+   "famille": "Amaranthacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "possible",
+   "scene": "ville",
+   "signes": [
+    "Épis verts, serrés et rêches au toucher.",
+    "Tige épaisse et poilue, souvent rougeâtre.",
+    "Feuilles ovales à longue queue, aux nervures bien marquées."
+   ],
+   "sosies": [
+    {
+     "nom": "Morelle noire",
+     "toxique": true,
+     "texte": "Fleurs blanches en étoile, puis baies noires."
+    },
+    {
+     "nom": "Chénopode blanc",
+     "toxique": false,
+     "texte": "Une poudre blanche sur les jeunes feuilles."
+    }
+   ],
+   "usage": [
+    "Jeunes feuilles cuites, comme des épinards.",
+    "Elle stocke les nitrates des terres trop riches : évite les bords de champs."
+   ],
+   "anecdote": "Un seul pied peut donner plus de cent mille graines. Les Aztèques mêlaient les graines de ses cousines à du miel pour modeler des statues de dieux.",
+   "guide": "carbone",
+   "fleur": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    9,
+    10,
+    11
+   ],
+   "recolte": [
+    5,
+    6,
+    7
+   ],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "trottoir"
+   ],
+   "lieux": [
+    "Trottoir de l'avenue de Lavaur (octobre 2020)",
+    "Trottoirs entre le port Saint-Sauveur et la voie ferrée (août 2007)"
+   ],
+   "sources": [
+    "PFAF, Amaranthus retroflexus",
+    "Étude sur les plantes sauvages de la cuisine sicilienne (2007)",
+    "Étude sur les légumes sauvages de Sicile (2018)"
+   ],
+   "cadre": [
+    598,
+    900
+   ]
+  },
+  {
+   "id": "eryngium-campestre",
+   "n": 122,
+   "nom": "Panicaut champêtre",
+   "alias": [
+    "Chardon Roland",
+    "Chardon roulant",
+    "Chardon à cent têtes"
+   ],
+   "latin": "Eryngium campestre",
+   "famille": "Apiacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Plante vert-bleu, raide, toute en épines.",
+    "Petites boules de fleurs pâles, sur un collier de piquants.",
+    "Feuilles découpées et dures comme du carton."
+   ],
+   "sosies": [
+    {
+     "nom": "Cirse commun",
+     "toxique": false,
+     "texte": "Un vrai chardon : têtes violettes et tige ailée."
+    }
+   ],
+   "usage": [
+    "Très jeunes feuilles en salade, avant qu'elles piquent.",
+    "Jeunes pousses et racine, cuites."
+   ],
+   "anecdote": "Ce n'est pas un chardon, mais une cousine de la carotte. En hiver, la tige casse et la boule sèche roule au vent en semant ses graines. Le chardon roulant est devenu, à force, chardon Roland.",
+   "guide": "voyages",
+   "fleur": [
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    9,
+    10,
+    11
+   ],
+   "recolte": [
+    3,
+    4
+   ],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "blanc",
+    "vert"
+   ],
+   "feuille": "decoupee",
+   "milieux": [
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Berge droite de la Garonne, près du pont des Catalans (août 2005)",
+    "Au pied d'un magnolia, chemin du Raisin (novembre 2020)",
+    "Friche entre le périphérique sud et la voie ferrée (mai 2019)"
+   ],
+   "sources": [
+    "PFAF, Eryngium campestre",
+    "Étude sur les plantes sauvages de la cuisine sicilienne (2007)",
+    "Étude sur les légumes sauvages de Sicile (2018)"
+   ],
+   "pique": true,
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "chondrilla-juncea",
+   "n": 123,
+   "nom": "Chondrille effilée",
+   "alias": [
+    "Chondrille à tige de jonc"
+   ],
+   "latin": "Chondrilla juncea",
+   "famille": "Astéracées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Tiges vertes presque sans feuilles, comme des joncs.",
+    "Petites fleurs jaunes, posées le long des tiges.",
+    "Bas de la tige hérissé de poils raides, tournés vers le sol."
+   ],
+   "sosies": [
+    {
+     "nom": "Laitue scariole",
+     "toxique": false,
+     "texte": "De vraies feuilles, avec des épines dessous."
+    }
+   ],
+   "usage": [
+    "Rosettes d'hiver et jeunes pousses, crues ou cuites.",
+    "On laisse les graines : une source les dit toxiques."
+   ],
+   "anecdote": "Arrivée par accident en Australie, elle a envahi les champs de blé. On l'a freinée en lâchant une rouille venue d'Europe, un champignon qui ne touche qu'elle.",
+   "guide": "lait",
+   "fleur": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [],
+   "recolte": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "aucune",
+   "milieux": [
+    "trottoir"
+   ],
+   "lieux": [
+    "Rue Bourrassol, devant le théâtre Garonne (octobre 2020)",
+    "Terre-plein entre le boulevard de Suisse et la rue Rameau (octobre 2020)",
+    "Friche du 72, rue Fenouillet (août 2006)"
+   ],
+   "sources": [
+    "PFAF, Chondrilla juncea",
+    "Étude sur les plantes sauvages de la cuisine sicilienne (2007)",
+    "Étude sur les légumes sauvages de Sicile (2018)"
+   ],
+   "sansphoto": true,
+   "seve": true
+  },
+  {
+   "id": "crepis-vesicaria",
+   "n": 124,
+   "nom": "Crépide à vésicules",
+   "alias": [
+    "Crépide à feuilles de pissenlit"
+   ],
+   "latin": "Crepis vesicaria",
+   "famille": "Astéracées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Têtes jaunes, au dessous rayé de rouge.",
+    "Tige ramifiée, avec de petites feuilles qui l'embrassent.",
+    "Rosette de feuilles découpées, au bout arrondi."
+   ],
+   "sosies": [
+    {
+     "nom": "Pissenlit",
+     "toxique": false,
+     "texte": "Une seule tête par tige creuse, et pas de feuilles dessus."
+    },
+    {
+     "nom": "Crépide de Nîmes",
+     "toxique": false,
+     "texte": "Plus petite, très précoce, à tige nue."
+    }
+   ],
+   "usage": [
+    "Jeunes feuilles d'hiver, crues ou cuites, un peu amères.",
+    "Bouillies puis arrosées d'huile d'olive, comme en Sicile."
+   ],
+   "anecdote": "« Crepis » veut dire « sandale » en grec. Personne ne sait vraiment pourquoi : peut-être pour la forme de ses feuilles.",
+   "guide": "capitule",
+   "fleur": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "fruit": [
+    5,
+    6,
+    7
+   ],
+   "recolte": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "decoupee",
+   "milieux": [
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Avenue Lespinet à Montaudran, au bord du périphérique (mars 2019)",
+    "Prairies et friches de Ginestous (mai 2009)",
+    "Friches de Borderouge (mars 2014)"
+   ],
+   "sources": [
+    "PFAF, Crepis vesicaria",
+    "Étude sur les plantes sauvages de la cuisine sicilienne (2007)",
+    "Étude sur les légumes sauvages de Sicile (2018)"
+   ],
+   "sansphoto": true,
+   "seve": true
+  },
+  {
+   "id": "galactites-tomentosa",
+   "n": 125,
+   "nom": "Galactite cotonneuse",
+   "alias": [
+    "Chardon laiteux"
+   ],
+   "latin": "Galactites tomentosa",
+   "famille": "Astéracées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Feuilles vertes veinées de blanc, très épineuses.",
+    "Tiges et dessous des feuilles couverts de coton blanc.",
+    "Têtes lilas, avec de grandes fleurs en étoile tout autour."
+   ],
+   "sosies": [
+    {
+     "nom": "Chardon-Marie",
+     "toxique": false,
+     "texte": "Bien plus grand, avec de longues épines sous la tête."
+    }
+   ],
+   "usage": [
+    "Jeunes tiges pelées et cuites, comme en Sicile et en Sardaigne.",
+    "Avec des gants : tout pique."
+   ],
+   "anecdote": "Son nom vient du grec « gala », le lait, comme notre galaxie, la Voie lactée. Il parle de ses nervures blanches, car sa tige ne contient pas de lait.",
+   "guide": "capitule",
+   "fleur": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "fruit": [
+    6,
+    7,
+    8
+   ],
+   "recolte": [
+    3,
+    4
+   ],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "couleurs": [
+    "violet",
+    "rose"
+   ],
+   "feuille": "decoupee",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Montaudran, près de la piste des Géants (juin 2020)",
+    "Voie ferrée de la rue Vittet (avril 2007)",
+    "Talus du périphérique (mai 2007)"
+   ],
+   "sources": [
+    "PFAF, Galactites tomentosa",
+    "Étude sur les légumes sauvages de Sicile (2018)",
+    "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
+   ],
+   "sansphoto": true,
+   "pique": true
+  },
+  {
+   "id": "picris-echioides",
+   "n": 126,
+   "nom": "Picride vipérine",
+   "alias": [
+    "Picride fausse vipérine",
+    "Helminthie"
+   ],
+   "latin": "Picris echioides",
+   "famille": "Astéracées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Feuilles râpeuses, semées de boutons blancs à poil raide.",
+    "Grosses bractées vertes en cœur sous chaque tête jaune.",
+    "Plante rêche, qui accroche les doigts."
+   ],
+   "sosies": [
+    {
+     "nom": "Picride épervière",
+     "toxique": false,
+     "texte": "Ni boutons blancs, ni bractées en cœur."
+    }
+   ],
+   "usage": [
+    "Jeunes feuilles, plutôt cuites : les poils ramollissent.",
+    "Goût un peu amer."
+   ],
+   "anecdote": "Son vieux nom, helminthie, vient du mot grec qui veut dire « ver ». Ses graines brunes et ridées en ont la forme.",
+   "guide": "defenses",
+   "fleur": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [
+    2,
+    3,
+    4
+   ],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "trottoir",
+    "eau"
+   ],
+   "lieux": [
+    "Trottoir de l'avenue de Lavaur (octobre 2020)",
+    "Canal du Midi, au pont-canal (août 2006)",
+    "Boulevard des Minimes (juin 2005)"
+   ],
+   "sources": [
+    "PFAF, Picris echioides",
+    "Étude sur les plantes sauvages de la cuisine sicilienne (2007)",
+    "Étude sur les légumes sauvages de Sicile (2018)"
+   ],
+   "sansphoto": true,
+   "seve": true
+  },
+  {
+   "id": "artemisia-vulgaris",
+   "n": 127,
+   "nom": "Armoise commune",
+   "alias": [
+    "Herbe de la Saint-Jean",
+    "Couronne de saint Jean",
+    "Artémise"
+   ],
+   "latin": "Artemisia vulgaris",
+   "famille": "Astéracées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "possible",
+   "scene": "canal",
+   "signes": [
+    "Feuilles découpées, vertes dessus, blanches dessous.",
+    "Grande plante à tige rougeâtre, jusqu'à deux mètres.",
+    "Odeur aromatique quand on la froisse."
+   ],
+   "sosies": [
+    {
+     "nom": "Ambroisie à feuilles d'armoise",
+     "toxique": true,
+     "texte": "Feuilles vertes des deux côtés. Son pollen donne de fortes allergies."
+    }
+   ],
+   "usage": [
+    "Quelques jeunes feuilles, comme un aromate, avec un plat gras.",
+    "Jamais pendant une grossesse, ni en cas d'allergie au pollen d'armoise."
+   ],
+   "anecdote": "À la Saint-Jean, on s'en faisait une couronne avant de danser autour du feu. On disait aussi qu'une feuille glissée dans la chaussure empêchait d'être fatigué.",
+   "lien": "https://cuisinesauvage.org/les-plantes/voir/armoise-commune/",
+   "guide": "messagers",
+   "fleur": [
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    9,
+    10
+   ],
+   "recolte": [
+    4,
+    5,
+    6
+   ],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "decoupee",
+   "milieux": [
+    "eau",
+    "trottoir"
+   ],
+   "lieux": [
+    "Friches du parc de Borderouge (octobre 2020)",
+    "Pont du boulevard de la Méditerranée (août 2006)",
+    "Voie ferrée vers l'Hers, à Montaudran (avril 2012)"
+   ],
+   "sources": [
+    "PFAF, Artemisia vulgaris",
+    "Cuisine sauvage, fiche de l'armoise commune"
+   ],
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "sinapis-alba",
+   "n": 128,
+   "nom": "Moutarde blanche",
+   "alias": [
+    "Sanve",
+    "Sénevé"
+   ],
+   "latin": "Sinapis alba",
+   "famille": "Brassicacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Fleurs jaunes, à quatre pétales en croix.",
+    "Fruits poilus, terminés par un long bec plat.",
+    "Feuilles découpées jusqu'à la nervure."
+   ],
+   "sosies": [
+    {
+     "nom": "Moutarde des champs",
+     "toxique": false,
+     "texte": "Fruits à bec court, et feuilles du haut entières."
+    }
+   ],
+   "usage": [
+    "Jeunes feuilles et boutons, crus ou cuits : ils piquent.",
+    "On arrête dès que les fruits se forment : elle devient irritante.",
+    "Avec une allergie à la moutarde, on n'y touche pas."
+   ],
+   "anecdote": "Le mot moutarde vient de « moût ardent » : autrefois, on écrasait les graines dans du jus de raisin.",
+   "guide": "defenses",
+   "fleur": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    5,
+    6,
+    7
+   ],
+   "recolte": [
+    2,
+    3,
+    4
+   ],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "decoupee",
+   "milieux": [
+    "eau",
+    "trottoir"
+   ],
+   "lieux": [
+    "Bas de la digue, rive gauche, au pont Saint-Michel (avril 2008)",
+    "Pelouses du quai Viguerie (mars 2007)",
+    "Quai Saint-Pierre (avril 2005)"
+   ],
+   "sources": [
+    "PFAF, Sinapis alba",
+    "Étude sur les plantes sauvages de la cuisine sicilienne (2007)",
+    "Étude sur les légumes sauvages de Sicile (2018)"
+   ],
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "raphanus-raphanistrum",
+   "n": 129,
+   "nom": "Ravenelle",
+   "alias": [
+    "Radis sauvage",
+    "Radis ravenelle"
+   ],
+   "latin": "Raphanus raphanistrum",
+   "famille": "Brassicacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Fleurs blanches ou jaune pâle, veinées de violet.",
+    "Fruits étranglés entre les graines, comme un collier.",
+    "Grandes feuilles rêches, à gros lobe au bout."
+   ],
+   "sosies": [
+    {
+     "nom": "Moutarde blanche",
+     "toxique": false,
+     "texte": "Fleurs jaune vif sans veines, et fruits poilus."
+    }
+   ],
+   "usage": [
+    "Jeunes feuilles, crues ou cuites, au goût de radis.",
+    "Fleurs en salade, et jeunes fruits encore verts et croquants."
+   ],
+   "anecdote": "C'est la cousine sauvage du radis. Au potager, les deux se croisent sans demander la permission.",
+   "guide": "ancetres",
+   "fleur": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "recolte": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "couleurs": [
+    "blanc",
+    "jaune",
+    "violet"
+   ],
+   "feuille": "decoupee",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Pied d'un platane, allées Jules-Guesde (avril 2016)",
+    "Terre-pleins des allées Jules-Guesde (septembre 2011)",
+    "La Maourine (mars 2007)"
+   ],
+   "sources": [
+    "PFAF, Raphanus raphanistrum",
+    "Étude sur les plantes sauvages de la cuisine sicilienne (2007)",
+    "Étude sur les légumes sauvages de Sicile (2018)"
+   ],
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "sisymbrium-irio",
+   "n": 130,
+   "nom": "Vélaret",
+   "alias": [
+    "Tortelle",
+    "Roquette jaune"
+   ],
+   "latin": "Sisymbrium irio",
+   "famille": "Brassicacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "mur",
+   "signes": [
+    "Minuscules fleurs jaunes, dépassées par les jeunes fruits.",
+    "Longs fruits fins, dressés en fagot.",
+    "Feuilles découpées, à pointe en fer de lance."
+   ],
+   "sosies": [
+    {
+     "nom": "Moutarde blanche",
+     "toxique": false,
+     "texte": "Grandes fleurs, et fruits poilus à long bec."
+    }
+   ],
+   "usage": [
+    "Jeunes feuilles, crues ou cuites."
+   ],
+   "anecdote": "Après le grand incendie de Londres, en 1666, elle a couvert les ruines. Les Anglais l'appellent encore « roquette de Londres ».",
+   "guide": "trottoir",
+   "fleur": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "recolte": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    12
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "decoupee",
+   "milieux": [
+    "mur",
+    "trottoir"
+   ],
+   "lieux": [
+    "Le long d'une gouttière, rue Mage (mars 2018)",
+    "Écluse du canal de Brienne, côté Garonne (mars 2019)",
+    "Pied du rempart, rue Armand-Duportal (avril 2007)"
+   ],
+   "sources": [
+    "PFAF, Sisymbrium irio",
+    "Étude sur les plantes sauvages de la cuisine sicilienne (2007)",
+    "Étude sur les légumes sauvages de Sicile (2018)"
+   ],
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "mentha-aquatica",
+   "n": 131,
+   "nom": "Menthe aquatique",
+   "alias": [
+    "Menthe d'eau"
+   ],
+   "latin": "Mentha aquatica",
+   "famille": "Lamiacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Une boule de fleurs mauves au bout de la tige.",
+    "Forte odeur de menthe dès qu'on la froisse.",
+    "Feuilles ovales et dentées, par deux, souvent rougies."
+   ],
+   "sosies": [
+    {
+     "nom": "Menthe à feuilles rondes",
+     "toxique": false,
+     "texte": "Épis blancs et pointus, feuilles rondes et gaufrées."
+    }
+   ],
+   "usage": [
+    "Quelques feuilles, en tisane ou en salade : elle est très forte.",
+    "Pas au bord du canal ni de la Garonne : l'eau y est sale.",
+    "À éviter pendant une grossesse."
+   ],
+   "anecdote": "La menthe poivrée des bonbons est sa fille. Elle est née d'un croisement avec la menthe verte, repéré en Angleterre au 17e siècle.",
+   "guide": "genomes",
+   "fleur": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [],
+   "recolte": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "violet",
+    "rose"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "eau"
+   ],
+   "lieux": [
+    "Pièce d'eau du Jardin des plantes, près des jeux (août 2009)",
+    "Écluse du pont Saint-Michel, entre les pierres (mars 2019)",
+    "Garonne, après le pont des Catalans (août 2005)"
+   ],
+   "sources": [
+    "PFAF, Mentha aquatica",
+    "Étude sur les plantes sauvages de la cuisine sicilienne (2007)"
+   ],
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "clinopodium-nepeta",
+   "n": 132,
+   "nom": "Calament népéta",
+   "alias": [
+    "Sarriette népéta",
+    "Petit calament"
+   ],
+   "latin": "Clinopodium nepeta",
+   "famille": "Lamiacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "mur",
+   "signes": [
+    "Petites fleurs lilas pâle, à deux lèvres, étagées sur la tige.",
+    "Odeur puissante, entre menthe et origan.",
+    "Petites feuilles ovales, un peu grises, par deux."
+   ],
+   "sosies": [
+    {
+     "nom": "Origan",
+     "toxique": false,
+     "texte": "Fleurs roses serrées en bouquets au sommet."
+    }
+   ],
+   "usage": [
+    "Quelques feuilles pour parfumer des champignons ou des courgettes.",
+    "C'est un aromate, pas un légume : à petite dose, et pas pendant une grossesse."
+   ],
+   "anecdote": "En Italie, on l'appelle « nepitella ». Elle accompagne les champignons depuis toujours. À Toulouse, elle fleurit encore en décembre.",
+   "guide": "messagers",
+   "fleur": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fruit": [],
+   "recolte": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "violet",
+    "blanc"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "mur",
+    "eau",
+    "trottoir"
+   ],
+   "lieux": [
+    "Quais du port de l'Embouchure, partout (septembre 2009)",
+    "Pont des Minimes, sur le canal du Midi (septembre 2020)",
+    "Rempart, rue Armand-Duportal (décembre 2007)"
+   ],
+   "sources": [
+    "PFAF, Calamintha nepeta",
+    "Étude sur les plantes sauvages de la cuisine sicilienne (2007)",
+    "Étude sur les légumes sauvages de Sicile (2018)"
+   ],
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "rumex-crispus",
+   "n": 133,
+   "nom": "Oseille crépue",
+   "alias": [
+    "Patience crépue",
+    "Rumex crépu",
+    "Parelle"
+   ],
+   "latin": "Rumex crispus",
+   "famille": "Polygonacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "possible",
+   "scene": "colline",
+   "signes": [
+    "Longues feuilles étroites, aux bords tout frisés.",
+    "Grands épis de fruits, verts puis rouille.",
+    "Fruits en petits cœurs lisses, sans dents."
+   ],
+   "sosies": [
+    {
+     "nom": "Arum d'Italie",
+     "toxique": true,
+     "texte": "Feuilles en flèche, luisantes, aux nervures en filet."
+    }
+   ],
+   "usage": [
+    "Très jeunes feuilles, cuites dans beaucoup d'eau.",
+    "Un peu seulement : son acide oxalique fatigue les reins."
+   ],
+   "anecdote": "Ses graines savent attendre. Dans une expérience commencée en 1879 aux États-Unis, quelques-unes germaient encore après quatre-vingts ans sous la terre.",
+   "guide": "dormance",
+   "fleur": [
+    5,
+    6,
+    7
+   ],
+   "fruit": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "recolte": [
+    2,
+    3,
+    4
+   ],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert",
+    "rouge"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "eau",
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Canal du Midi, au pont des Demoiselles (mai 2009)",
+    "Pied des arbres, place du Marché-aux-Cochons (novembre 2020)",
+    "Passerelle de la rue de la Marine (mai 2011)"
+   ],
+   "sources": [
+    "PFAF, Rumex crispus",
+    "Étude sur les plantes sauvages de la cuisine sicilienne (2007)",
+    "Étude sur les légumes sauvages de Sicile (2018)"
+   ],
+   "sansphoto": true
+  },
+  {
+   "id": "rumex-acetosella",
+   "n": 134,
+   "nom": "Petite oseille",
+   "alias": [
+    "Oseille de brebis",
+    "Vinette"
+   ],
+   "latin": "Rumex acetosella",
+   "famille": "Polygonacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "possible",
+   "scene": "colline",
+   "signes": [
+    "Petites feuilles en fer de lance, à deux oreilles écartées.",
+    "Épis fins et lâches, rouges en été.",
+    "Petite plante des terres maigres, moins de 40 cm."
+   ],
+   "sosies": [
+    {
+     "nom": "Arum d'Italie",
+     "toxique": true,
+     "texte": "Feuilles bien plus grandes et luisantes, aux nervures en filet."
+    },
+    {
+     "nom": "Liseron des champs",
+     "toxique": false,
+     "texte": "Tige qui s'enroule, et fleurs en entonnoir."
+    }
+   ],
+   "usage": [
+    "Quelques feuilles, acides comme du citron, en salade ou en soupe.",
+    "Un peu seulement : son acide oxalique fatigue les reins."
+   ],
+   "anecdote": "Là où elle rougit le sol, la terre est pauvre et acide. Les jardiniers la lisent comme un papier indicateur.",
+   "guide": "sol",
+   "fleur": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "fruit": [
+    6,
+    7,
+    8
+   ],
+   "recolte": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "rouge"
+   ],
+   "feuille": "fleche",
+   "milieux": [
+    "pelouse"
+   ],
+   "lieux": [
+    "Terres hautes du domaine de Candie (mai 2020)",
+    "Ancien aérodrome de Montaudran (avril 2007)",
+    "Friche du boulevard Escande (mars 2008)"
+   ],
+   "sources": [
+    "PFAF, Rumex acetosella",
+    "Étude sur les plantes sauvages mangées en Pologne (2007)"
+   ],
+   "sansphoto": true
+  },
+  {
+   "id": "fallopia-japonica",
+   "n": 135,
+   "nom": "Renouée du Japon",
+   "alias": [
+    "Renouée à feuilles pointues"
+   ],
+   "latin": "Fallopia japonica",
+   "wiki": "Reynoutria japonica",
+   "famille": "Polygonacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Tiges creuses comme un bambou, tachées de rouge.",
+    "Grandes feuilles plates à la base, pointues au bout.",
+    "Nuages de petites fleurs blanches à la fin de l'été."
+   ],
+   "sosies": [],
+   "usage": [
+    "Jeunes pousses de printemps, cuites, acides comme de la rhubarbe.",
+    "Un peu seulement : son acide oxalique fatigue les reins.",
+    "Souvent traitée, ou sur un sol pollué : on ne la cueille que si l'on connaît le terrain."
+   ],
+   "anecdote": "Un bout de racine d'un gramme suffit à refaire une plante : n'en jette jamais dehors. En Europe, la plupart des pieds sont un seul et même clone, une femelle arrivée au 19e siècle.",
+   "guide": "clones",
+   "fleur": [
+    8,
+    9,
+    10
+   ],
+   "fruit": [],
+   "recolte": [
+    3,
+    4
+   ],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "blanc"
+   ],
+   "feuille": "coeur",
+   "milieux": [
+    "eau",
+    "trottoir"
+   ],
+   "lieux": [
+    "Canal de Brienne, près du pont Leclerc (novembre 2006)",
+    "Promenade des Amidonniers (septembre 2009)",
+    "Talus du boulevard des Crêtes (octobre 2020)"
+   ],
+   "sources": [
+    "PFAF, Polygonum japonicum",
+    "Éditions Quae, les plantes invasives comestibles"
+   ],
+   "cadre": [
+    675,
+    900
+   ]
+  },
+  {
+   "id": "malva-neglecta",
+   "n": 136,
+   "nom": "Petite mauve",
+   "alias": [
+    "Mauve négligée",
+    "Mauve à feuilles rondes"
+   ],
+   "latin": "Malva neglecta",
+   "famille": "Malvacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Feuilles rondes et plissées, à lobes peu marqués.",
+    "Petites fleurs blanc rosé, veinées de lilas.",
+    "Fruits ronds et plats, comme de petits fromages."
+   ],
+   "sosies": [
+    {
+     "nom": "Grande mauve",
+     "toxique": false,
+     "texte": "Fleurs bien plus grandes, roses à rayures foncées."
+    }
+   ],
+   "usage": [
+    "Jeunes feuilles, crues ou cuites : elles épaississent la soupe.",
+    "Fruits encore verts, à croquer.",
+    "On évite les sols trop riches : elle y stocke des nitrates."
+   ],
+   "anecdote": "Ses fruits s'appellent des fromageons. Les enfants jouaient à la dînette avec, puis les croquaient.",
+   "guide": "fruit",
+   "fleur": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "blanc",
+    "rose"
+   ],
+   "feuille": "ronde",
+   "milieux": [
+    "trottoir",
+    "pelouse",
+    "eau"
+   ],
+   "lieux": [
+    "Prairie des Filtres, près du pont Saint-Michel (août 2006)",
+    "Rive droite, en bas du pont Saint-Pierre (août 2006)",
+    "Trottoir de la rue des Cinq-Clous (août 2011)"
+   ],
+   "sources": [
+    "PFAF, Malva neglecta",
+    "Étude sur les plantes sauvages mangées en Pologne (2007)"
+   ],
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "rubus-caesius",
+   "n": 137,
+   "nom": "Ronce bleuâtre",
+   "alias": [
+    "Ronce bleue",
+    "Mûre bleue"
+   ],
+   "latin": "Rubus caesius",
+   "famille": "Rosacées",
+   "rarete": "C",
+   "type": "arbuste",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Mûres à gros grains peu nombreux, poudrés de bleu.",
+    "Tiges fines et couchées, à petits aiguillons faibles.",
+    "Feuilles à trois folioles seulement."
+   ],
+   "sosies": [
+    {
+     "nom": "Ronce",
+     "toxique": false,
+     "texte": "Mûres noires et brillantes, tiges épaisses très piquantes."
+    }
+   ],
+   "usage": [
+    "Fruits bien mûrs, crus ou en confiture, un peu acides."
+   ],
+   "anecdote": "Sa poudre bleue est une cire. Elle protège le fruit du soleil et de la pluie, comme celle des prunes et du raisin.",
+   "guide": "defenses",
+   "fleur": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    7,
+    8,
+    9
+   ],
+   "recolte": [
+    7,
+    8,
+    9
+   ],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "blanc",
+    "bleu"
+   ],
+   "feuille": "main",
+   "milieux": [
+    "eau",
+    "haie"
+   ],
+   "lieux": [
+    "Berges du canal du Midi, au pont-canal (août 2006)",
+    "Berge gauche de la Garonne, aux Amidonniers (avril 2011)"
+   ],
+   "sources": [
+    "PFAF, Rubus caesius",
+    "Étude sur les plantes sauvages mangées en Pologne (2007)"
+   ],
+   "pique": true,
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "lycopersicum-esculentum",
+   "n": 138,
+   "nom": "Tomate",
+   "alias": [
+    "Pomme d'or"
+   ],
+   "latin": "Solanum lycopersicum",
+   "famille": "Solanacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "possible",
+   "scene": "ville",
+   "signes": [
+    "Forte odeur de tomate quand on frotte les feuilles.",
+    "Feuilles découpées, molles et poilues.",
+    "Fleurs jaunes en étoile, puis tomates."
+   ],
+   "sosies": [
+    {
+     "nom": "Pommier d'amour",
+     "toxique": true,
+     "texte": "Feuilles lisses et entières, fruits orange sans odeur."
+    },
+    {
+     "nom": "Douce-amère",
+     "toxique": true,
+     "texte": "Liane à fleurs violettes et petites baies ovales."
+    }
+   ],
+   "usage": [
+    "Le fruit bien mûr, et lavé.",
+    "Feuilles, tiges et fruits verts sont toxiques."
+   ],
+   "anecdote": "Elle pousse au pied des murs grâce à un sandwich tombé, ou à une crotte : ses graines traversent un ventre sans dommage.",
+   "guide": "voyages",
+   "fleur": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "recolte": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "visible": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "jaune",
+    "rouge"
+   ],
+   "feuille": "plume",
+   "milieux": [
+    "trottoir"
+   ],
+   "lieux": [
+    "Trottoir de la rue de Fleurance (septembre 2020)",
+    "Trottoir du boulevard Matabiau (octobre 2019)"
+   ],
+   "sources": [
+    "PFAF, Solanum lycopersicum",
+    "Légume cultivé partout"
+   ],
+   "sansphoto": true
+  },
+  {
+   "id": "lycium-barbarum",
+   "n": 139,
+   "nom": "Lyciet",
+   "alias": [
+    "Goji",
+    "Lyciet commun",
+    "Lyciet de Barbarie"
+   ],
+   "latin": "Lycium barbarum",
+   "famille": "Solanacées",
+   "rarete": "C",
+   "type": "arbuste",
+   "statut": "comestible",
+   "sosie": "danger",
+   "scene": "mur",
+   "signes": [
+    "Longs rameaux arqués, souvent épineux.",
+    "Fleurs violettes en étoile, aux étamines qui dépassent.",
+    "Baies ovales rouge orangé, pendues une par une."
+   ],
+   "sosies": [
+    {
+     "nom": "Douce-amère",
+     "toxique": true,
+     "texte": "Liane sans épines, cœur jaune en cône, baies en grappes. Ses baies empoisonnent."
+    }
+   ],
+   "usage": [
+    "Baies bien rouges et mûres, séchées ou cuites : ce sont les baies de goji.",
+    "Jamais avec un médicament anticoagulant : des saignements ont été signalés.",
+    "Sans épines, on ne cueille pas."
+   ],
+   "anecdote": "Vendu très cher en « superfruit », il pousse tout seul le long des voies ferrées de Toulouse.",
+   "guide": "ailleurs",
+   "fleur": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [
+    8,
+    9,
+    10
+   ],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "violet",
+    "rouge"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "haie",
+    "eau"
+   ],
+   "lieux": [
+    "Canal du Midi, près du pont des Demoiselles (avril 2010)",
+    "Talus de voie ferrée, rue Louis-Vittet (mai 2005)",
+    "Voie ferrée, rue de l'Aqueduc (mars 2007)"
+   ],
+   "sources": [
+    "PFAF, Lycium barbarum",
+    "Memorial Sloan Kettering, fiche Lycium"
+   ],
+   "pique": true,
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "ranunculus-acris",
+   "n": 140,
+   "nom": "Renoncule âcre",
+   "alias": [
+    "Bouton d'or"
+   ],
+   "latin": "Ranunculus acris",
+   "famille": "Renonculacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "possible",
+   "scene": "colline",
+   "signes": [
+    "Fleurs jaunes qui brillent comme du vernis.",
+    "Haute tige dressée, sans rameaux couchés.",
+    "Feuilles très découpées, comme une patte."
+   ],
+   "sosies": [
+    {
+     "nom": "Renoncule rampante",
+     "toxique": true,
+     "texte": "Longues tiges couchées, qui s'enracinent."
+    },
+    {
+     "nom": "Renoncule bulbeuse",
+     "toxique": true,
+     "texte": "Sépales rabattus vers la tige."
+    }
+   ],
+   "usage": [
+    "Toxique fraîche : elle brûle la bouche et peut faire des cloques sur la peau.",
+    "Séchée dans le foin, elle perd son poison."
+   ],
+   "anecdote": "« Ranunculus » veut dire petite grenouille en latin. Beaucoup de ses cousines vivent les pieds dans l'eau.",
+   "guide": "defenses",
+   "fleur": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "main",
+   "milieux": [
+    "pelouse",
+    "eau"
+   ],
+   "lieux": [
+    "Canal du Midi, après le pont des Demoiselles (mai 2009)",
+    "Berge de la Garonne, à Empalot (mai 2010)",
+    "Domaine de Candie (mai 2014)"
+   ],
+   "sources": [
+    "Université de Californie, plantes toxiques",
+    "PFAF, Ranunculus acris"
+   ],
+   "sansphoto": true
+  },
+  {
+   "id": "spartium-junceum",
+   "n": 141,
+   "nom": "Genêt d'Espagne",
+   "alias": [
+    "Spartier à tiges de jonc"
+   ],
+   "latin": "Spartium junceum",
+   "famille": "Fabacées",
+   "rarete": "C",
+   "type": "arbuste",
+   "statut": "toxique",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Grandes fleurs jaunes de pois, très parfumées.",
+    "Rameaux verts et ronds, comme des joncs.",
+    "Presque pas de feuilles."
+   ],
+   "sosies": [
+    {
+     "nom": "Genêt à balais",
+     "toxique": true,
+     "texte": "Rameaux à arêtes, et fleurs presque sans parfum."
+    }
+   ],
+   "usage": [
+    "Toute la plante est toxique, surtout les graines.",
+    "Ses gousses ressemblent à de petits haricots : attention aux enfants."
+   ],
+   "anecdote": "Ses tiges cachent une fibre solide. Près de Lodève, dans l'Hérault, on en a longtemps tissé des draps et des sacs.",
+   "guide": "tiges",
+   "fleur": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "fruit": [
+    7,
+    8,
+    9
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "aucune",
+   "milieux": [
+    "haie",
+    "trottoir"
+   ],
+   "lieux": [
+    "Parking près du métro Jolimont (octobre 2020)",
+    "Talus du périphérique, avenue de Saouzelong (mai 2016)",
+    "Friche à Montaudran (mai 2008)"
+   ],
+   "sources": [
+    "Centre antipoison d'Angers, végétaux à éviter près des enfants"
+   ],
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "parthenocissus-tricuspidata",
+   "n": 142,
+   "nom": "Vigne vierge japonaise",
+   "alias": [
+    "Vigne vierge à trois pointes",
+    "Lierre japonais",
+    "Vigne vierge de Veitch"
+   ],
+   "latin": "Parthenocissus tricuspidata",
+   "famille": "Vitacées",
+   "rarete": "C",
+   "type": "liane",
+   "statut": "toxique",
+   "sosie": "aucun",
+   "scene": "mur",
+   "signes": [
+    "Feuilles luisantes à trois pointes, écarlates en automne.",
+    "Vrilles à petites ventouses, collées au mur.",
+    "Baies bleu nuit, en petites grappes."
+   ],
+   "sosies": [
+    {
+     "nom": "Vigne vierge",
+     "toxique": true,
+     "texte": "Cinq folioles séparées, comme une main."
+    },
+    {
+     "nom": "Lierre",
+     "toxique": true,
+     "texte": "Feuilles sombres, vertes toute l'année."
+    }
+   ],
+   "usage": [
+    "Ses cristaux d'oxalate brûlent la bouche et la gorge.",
+    "Ce n'est pas du raisin, malgré les apparences."
+   ],
+   "anecdote": "Darwin a pendu des poids aux vrilles de sa cousine américaine. Une seule petite branche, vieille de dix ans, portait encore près d'un kilo.",
+   "guide": "bouger",
+   "fleur": [
+    6,
+    7
+   ],
+   "fruit": [
+    9,
+    10,
+    11
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert",
+    "bleu"
+   ],
+   "feuille": "lobee",
+   "milieux": [
+    "mur"
+   ],
+   "lieux": [
+    "Le long d'une gouttière, rue d'Alsace-Lorraine (octobre 2020)",
+    "Terre-plein de l'avenue de l'Observatoire (octobre 2020)"
+   ],
+   "sources": [
+    "Université de Californie, plantes toxiques",
+    "Centre antipoison d'Angers, végétaux à éviter près des enfants"
+   ],
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "pyracantha-coccinea",
+   "n": 143,
+   "nom": "Buisson ardent",
+   "alias": [
+    "Pyracantha",
+    "Arbre de Moïse"
+   ],
+   "latin": "Pyracantha coccinea",
+   "famille": "Rosacées",
+   "rarete": "C",
+   "type": "arbuste",
+   "statut": "toxique",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Masses de petites baies orange ou rouges, jusqu'en hiver.",
+    "Longues épines sur les rameaux.",
+    "Petites feuilles luisantes, vertes toute l'année."
+   ],
+   "sosies": [
+    {
+     "nom": "Aubépine",
+     "toxique": false,
+     "texte": "Feuilles très découpées, qui tombent en automne."
+    }
+   ],
+   "usage": [
+    "Ses baies crues peuvent donner des vomissements et mal au ventre.",
+    "Le danger est faible, mais on les laisse aux oiseaux."
+   ],
+   "anecdote": "Les merles et les grives en raffolent. Quand les baies ont fermenté sur la branche, il arrive qu'on en voie tituber.",
+   "guide": "voyages",
+   "fleur": [
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    1,
+    2,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "orange",
+    "rouge",
+    "blanc"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "haie",
+    "trottoir"
+   ],
+   "lieux": [
+    "Talus du rond-point de la Cépière (septembre 2020)",
+    "Rue Bernard-Délicieux, allée du Muséum (avril 2011)",
+    "Rue Lizop (octobre 2020)"
+   ],
+   "sources": [
+    "Centre antipoison de Lille, buisson ardent"
+   ],
+   "pique": true,
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "sedum-acre",
+   "n": 144,
+   "nom": "Poivre des murailles",
+   "alias": [
+    "Orpin âcre",
+    "Vermiculaire"
+   ],
+   "latin": "Sedum acre",
+   "famille": "Crassulacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "mur",
+   "signes": [
+    "Feuilles minuscules et grasses, serrées comme des écailles.",
+    "Étoiles jaune vif en mai et juin.",
+    "Tapis bas, sur les murs et les toits."
+   ],
+   "sosies": [
+    {
+     "nom": "Orpin blanc",
+     "toxique": false,
+     "texte": "Feuilles plus longues, et fleurs blanches."
+    }
+   ],
+   "usage": [
+    "Elle brûle la bouche, d'où son nom, et peut donner mal au ventre.",
+    "Sa sève irrite certaines peaux. On la laisse au mur."
+   ],
+   "anecdote": "Quand il fait sec, elle vit à l'envers : elle ferme ses portes le jour et les ouvre la nuit, à la fraîche.",
+   "guide": "carbone",
+   "fleur": [
+    5,
+    6,
+    7
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "mur"
+   ],
+   "lieux": [
+    "Bord du pont Matabiau (décembre 2016)",
+    "Gouttière d'une maison, rue Benjamin-Constant (mars 2018)",
+    "Rue Pargaminières, au-dessus d'une enseigne (décembre 2007)"
+   ],
+   "sources": [
+    "PFAF, Sedum acre"
+   ],
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "sedum-album",
+   "n": 145,
+   "nom": "Orpin blanc",
+   "alias": [
+    "Trique-madame"
+   ],
+   "latin": "Sedum album",
+   "famille": "Crassulacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "mur",
+   "signes": [
+    "Feuilles grasses en petits boudins, vertes puis rouges.",
+    "Bouquets plats de petites étoiles blanches.",
+    "Étamines aux pointes rouge sombre."
+   ],
+   "sosies": [
+    {
+     "nom": "Poivre des murailles",
+     "toxique": false,
+     "texte": "Feuilles plus courtes, et fleurs jaunes."
+    }
+   ],
+   "usage": [
+    "Une seule source la dit comestible. On attend une confirmation."
+   ],
+   "anecdote": "Une feuille tombée peut refaire une plante entière. C'est l'une des reines des toits végétalisés.",
+   "guide": "clones",
+   "fleur": [
+    6,
+    7,
+    8
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "blanc"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "mur"
+   ],
+   "lieux": [
+    "Bord du pont Saint-Michel (juin 2008)",
+    "Mur de jardin, rue Joseph-Thillet (juin 2008)",
+    "Pied d'une barrière, rue Georges-Picot (octobre 2020)"
+   ],
+   "sources": [
+    "PFAF, Sedum album"
+   ],
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "fumaria-officinalis",
+   "n": 146,
+   "nom": "Fumeterre",
+   "alias": [
+    "Fumeterre officinale",
+    "Fiel de terre"
+   ],
+   "latin": "Fumaria officinalis",
+   "famille": "Papavéracées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Petites fleurs roses en tube, au bout pourpre noir.",
+    "Feuillage gris-vert, fin comme de la dentelle.",
+    "Tiges molles et cassantes."
+   ],
+   "sosies": [
+    {
+     "nom": "Fumeterre grimpante",
+     "toxique": false,
+     "texte": "Fleurs plus grandes, blanc crème, et tiges qui s'accrochent."
+    }
+   ],
+   "usage": [
+    "Ce n'est pas un légume.",
+    "En tisane, elle a des contre-indications sérieuses : on demande à un pharmacien."
+   ],
+   "anecdote": "De loin, on croirait une fumée qui sort du sol. C'est ce que dit son nom latin : « fumus terrae », la fumée de la terre.",
+   "guide": "ruses",
+   "fleur": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "couleurs": [
+    "rose",
+    "violet"
+   ],
+   "feuille": "plume",
+   "milieux": [
+    "trottoir",
+    "eau"
+   ],
+   "lieux": [
+    "Digue sous le quai de la Daurade (février 2005)",
+    "Friche de la rue de la Chaussée (mai 2005)",
+    "Voie ferrée, rue Louis-Vittet (avril 2010)"
+   ],
+   "sources": [
+    "PFAF, Fumaria officinalis"
+   ],
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "buddleja-davidii",
+   "n": 147,
+   "nom": "Arbre aux papillons",
+   "alias": [
+    "Buddleia",
+    "Lilas d'été"
+   ],
+   "latin": "Buddleja davidii",
+   "famille": "Scrophulariacées",
+   "rarete": "C",
+   "type": "arbuste",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Longs épis violets et parfumés, au cœur orange.",
+    "Des papillons tout autour en été.",
+    "Longues feuilles, blanches et feutrées dessous."
+   ],
+   "sosies": [
+    {
+     "nom": "Lilas",
+     "toxique": false,
+     "texte": "Feuilles en cœur, et fleurs au printemps."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible.",
+    "Il nourrit les papillons, mais presque aucune chenille d'ici : laisse aussi pousser l'ortie."
+   ],
+   "anecdote": "Il porte le nom du père Armand David, un missionnaire naturaliste. C'est aussi lui qui a fait connaître le panda géant en Europe.",
+   "guide": "ailleurs",
+   "fleur": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "violet",
+    "blanc"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "mur"
+   ],
+   "lieux": [
+    "Sous le pont du métro, avenue Yves-Brunaud (octobre 2020)",
+    "Canal du Midi, aux Minimes (septembre 2006)",
+    "Friche du chemin Lapujade, à fleurs blanches (août 2009)"
+   ],
+   "sources": [],
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "cornus-sanguinea",
+   "n": 148,
+   "nom": "Cornouiller sanguin",
+   "alias": [
+    "Sanguine",
+    "Bois sanguin"
+   ],
+   "latin": "Cornus sanguinea",
+   "famille": "Cornacées",
+   "rarete": "C",
+   "type": "arbuste",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "canal",
+   "signes": [
+    "Rameaux rouge sang en hiver.",
+    "Nervures courbes, qui suivent le bord de la feuille.",
+    "Plateaux de fleurs blanches, puis baies noires."
+   ],
+   "sosies": [
+    {
+     "nom": "Troène",
+     "toxique": true,
+     "texte": "Feuilles étroites, et baies noires en grappes dressées."
+    }
+   ],
+   "usage": [
+    "Baies amères, qui peuvent faire vomir : on les laisse aux oiseaux.",
+    "Ses feuilles irritent certaines peaux."
+   ],
+   "anecdote": "Déchire doucement une feuille en travers : les deux moitiés restent reliées par des fils blancs, fins comme de la soie. Ce sont ses tuyaux qui se déroulent.",
+   "guide": "boire",
+   "fleur": [
+    5,
+    6
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "blanc",
+    "noir"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "eau",
+    "haie"
+   ],
+   "lieux": [
+    "Canal du Midi, au pont-canal (août 2006)",
+    "Île du Ramier (avril 2016)",
+    "Canal latéral, près de l'écluse de Lalande (mai 2013)"
+   ],
+   "sources": [
+    "PFAF, Cornus sanguinea"
+   ],
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "silene-latifolia",
+   "n": 149,
+   "nom": "Compagnon blanc",
+   "alias": [
+    "Silène à larges feuilles",
+    "Silène blanc"
+   ],
+   "latin": "Silene latifolia",
+   "famille": "Caryophyllacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Cinq pétales blancs, fendus en deux.",
+    "Calice gonflé et rayé, comme un petit ballon.",
+    "Feuilles douces et poilues, par deux."
+   ],
+   "sosies": [
+    {
+     "nom": "Silène enflé",
+     "toxique": false,
+     "texte": "Calice lisse, comme une lanterne de papier."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible.",
+    "Elle contient des saponines, qui moussent comme du savon."
+   ],
+   "anecdote": "Il y a des pieds mâles et des pieds femelles. Un champignon sait tricher : il force les femelles à fabriquer des étamines, et les remplit de ses spores.",
+   "guide": "soi",
+   "fleur": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "blanc"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "pelouse",
+    "eau",
+    "trottoir"
+   ],
+   "lieux": [
+    "Canal du Midi, boulevard des Minimes (mars 2007)",
+    "La Maourine (avril 2005)",
+    "Friche de l'avenue du Lauragais (mars 2007)"
+   ],
+   "sources": [
+    "PFAF, Silene latifolia"
+   ],
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "verbena-officinalis",
+   "n": 150,
+   "nom": "Verveine officinale",
+   "alias": [
+    "Herbe sacrée",
+    "Herbe aux sorciers"
+   ],
+   "latin": "Verbena officinalis",
+   "famille": "Verbénacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Minuscules fleurs lilas, en longs épis maigres.",
+    "Tige carrée et raide, ramifiée comme un chandelier.",
+    "Feuilles rêches, découpées en bas."
+   ],
+   "sosies": [
+    {
+     "nom": "Verveine citronnelle",
+     "toxique": false,
+     "texte": "Arbuste de jardin à forte odeur de citron. La tisane du soir, c'est elle."
+    }
+   ],
+   "usage": [
+    "Ce n'est pas la verveine des tisanes.",
+    "À forte dose, elle agit sur les nerfs. À éviter pendant une grossesse."
+   ],
+   "anecdote": "Les Romains la tenaient pour sacrée et s'en servaient pour balayer l'autel de Jupiter. Les sorcières aussi l'aimaient bien.",
+   "guide": "grimoires",
+   "fleur": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "violet"
+   ],
+   "feuille": "decoupee",
+   "milieux": [
+    "trottoir",
+    "eau",
+    "pelouse"
+   ],
+   "lieux": [
+    "Trottoir de la rue de la Balance (mai 2020)",
+    "Canal du Midi, près de l'hôtel de police (juillet 2006)",
+    "Sous le pont Saint-Michel (mai 2005)"
+   ],
+   "sources": [
+    "PFAF, Verbena officinalis"
+   ],
+   "sansphoto": true
+  },
+  {
+   "id": "valeriana-officinalis",
+   "n": 151,
+   "nom": "Valériane officinale",
+   "alias": [
+    "Herbe aux chats"
+   ],
+   "latin": "Valeriana officinalis",
+   "famille": "Caprifoliacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "canal",
+   "signes": [
+    "Bouquets de petites fleurs rose pâle, très parfumées.",
+    "Feuilles en plumes, face à face sur la tige.",
+    "Grande tige creuse et rayée, près de l'eau."
+   ],
+   "sosies": [
+    {
+     "nom": "Grande ciguë",
+     "toxique": true,
+     "texte": "Ombelles blanches à rayons, tige tachée de pourpre, feuilles posées une par une."
+    },
+    {
+     "nom": "Centranthe rouge",
+     "toxique": false,
+     "texte": "Feuilles entières et lisses, sur les murs."
+    }
+   ],
+   "usage": [
+    "Sa racine sert en pharmacie, pour le sommeil. On ne la récolte pas soi-même."
+   ],
+   "anecdote": "Sa racine séchée sent les vieilles chaussettes. Beaucoup de chats en sont fous et se roulent dessus.",
+   "guide": "chimie",
+   "fleur": [
+    5,
+    6,
+    7
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "couleurs": [
+    "rose",
+    "blanc"
+   ],
+   "feuille": "plume",
+   "milieux": [
+    "eau"
+   ],
+   "lieux": [
+    "Canal latéral, passerelle du stade des Sept-Deniers (mai 2018)",
+    "Fossés du chemin des Étroits (mai 2017)"
+   ],
+   "sources": [
+    "PFAF, Valeriana officinalis"
+   ],
+   "sansphoto": true
+  },
+  {
+   "id": "ajuga-reptans",
+   "n": 152,
+   "nom": "Bugle rampante",
+   "alias": [
+    "Petite consoude"
+   ],
+   "latin": "Ajuga reptans",
+   "famille": "Lamiacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Épis bleus, avec des feuilles pourprées entre les fleurs.",
+    "Fleurs sans lèvre du haut.",
+    "Tiges rampantes, qui tissent un tapis."
+   ],
+   "sosies": [
+    {
+     "nom": "Brunelle",
+     "toxique": false,
+     "texte": "Fleurs violettes à deux lèvres, serrées en tête."
+    }
+   ],
+   "usage": [
+    "Une seule source la dit comestible. On attend une confirmation."
+   ],
+   "anecdote": "Regarde la fleur de près : on dirait qu'on lui a coupé la lèvre du haut. C'est rare chez les Lamiacées, et c'est sa signature.",
+   "guide": "clones",
+   "fleur": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "bleu"
+   ],
+   "feuille": "spatule",
+   "milieux": [
+    "sous-bois",
+    "pelouse"
+   ],
+   "lieux": [
+    "Butte du monument de la Résistance, rond-point des Français-Libres (avril 2012)",
+    "Port de l'Embouchure (mars 2009)"
+   ],
+   "sources": [
+    "PFAF, Ajuga reptans"
+   ],
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "linaria-vulgaris",
+   "n": 153,
+   "nom": "Linaire commune",
+   "alias": [
+    "Gueule-de-lion",
+    "Lin sauvage"
+   ],
+   "latin": "Linaria vulgaris",
+   "famille": "Plantaginacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "ville",
+   "signes": [
+    "Gueules de dragon jaunes, au cœur orange.",
+    "Long éperon pointu sous chaque fleur.",
+    "Feuilles étroites, comme celles du lin."
+   ],
+   "sosies": [
+    {
+     "nom": "Épurge",
+     "toxique": true,
+     "texte": "Feuilles rangées en croix, et lait blanc quand on casse la tige."
+    }
+   ],
+   "usage": [
+    "Une source la soupçonne d'être un peu toxique : on ne la mange pas."
+   ],
+   "anecdote": "En 1742, un étudiant suédois en trouva une à cinq éperons. Linné, stupéfait, l'appela « peloria », le monstre. On sait depuis qu'un seul gène s'était endormi.",
+   "guide": "abc",
+   "fleur": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "jaune",
+    "orange"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Impasses de Saint-Simon, au pied des arbres (octobre 2020)",
+    "Terre-pleins des allées Jules-Guesde (juillet 2011)",
+    "Talus du périphérique, partout (octobre 2006)"
+   ],
+   "sources": [
+    "PFAF, Linaria vulgaris"
+   ],
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "verbascum-sinuatum",
+   "n": 154,
+   "nom": "Molène sinuée",
+   "alias": [
+    "Molène à feuilles sinuées"
+   ],
+   "latin": "Verbascum sinuatum",
+   "famille": "Scrophulariacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Grand chandelier de petites fleurs jaunes.",
+    "Étamines couvertes de poils violets.",
+    "Rosette de feuilles ondulées et duveteuses, au ras du sol."
+   ],
+   "sosies": [
+    {
+     "nom": "Bouillon-blanc",
+     "toxique": false,
+     "texte": "Un seul gros épi, et des feuilles très laineuses."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible."
+   ],
+   "anecdote": "La première année, elle n'est qu'une rosette plate. La deuxième, elle dépense tout dans son chandelier, puis elle meurt.",
+   "guide": "vies",
+   "fleur": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "jaune",
+    "violet"
+   ],
+   "feuille": "spatule",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Canal du Midi, après l'écluse Roland-Garros (juillet 2013)",
+    "Talus du cimetière, rue de la Colonne (mars 2012)",
+    "Friche des Ponts-Jumeaux (juillet 2010)"
+   ],
+   "sources": [],
+   "sansphoto": true
+  },
+  {
+   "id": "myosotis-arvensis",
+   "n": 155,
+   "nom": "Myosotis des champs",
+   "alias": [
+    "Ne-m'oubliez-pas",
+    "Oreille de souris"
+   ],
+   "latin": "Myosotis arvensis",
+   "famille": "Boraginacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Toutes petites fleurs bleu ciel, au cœur jaune.",
+    "Bouquets enroulés en queue de scorpion.",
+    "Feuilles allongées, couvertes de poils doux."
+   ],
+   "sosies": [
+    {
+     "nom": "Véronique de Perse",
+     "toxique": false,
+     "texte": "Quatre pétales, dont un plus petit et plus pâle."
+    }
+   ],
+   "usage": [
+    "Beaucoup de plantes de sa famille abîment le foie : on ne la mange pas."
+   ],
+   "anecdote": "Son nom grec veut dire « oreille de souris », à cause de ses petites feuilles douces. Ses boutons sont souvent roses, et ses fleurs deviennent bleues.",
+   "guide": "couleurs",
+   "fleur": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "couleurs": [
+    "bleu"
+   ],
+   "feuille": "spatule",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Talus du boulevard de la Méditerranée (avril 2007)",
+    "Berges de l'Hers, à Montaudran (mars 2007)"
+   ],
+   "sources": [],
+   "sansphoto": true
+  },
+  {
+   "id": "knautia-arvensis",
+   "n": 156,
+   "nom": "Knautie des champs",
+   "alias": [
+    "Scabieuse des champs"
+   ],
+   "latin": "Knautia arvensis",
+   "famille": "Caprifoliacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Têtes plates lilas, aux fleurs du bord plus grandes.",
+    "Quatre pétales par petite fleur.",
+    "Tige poilue, feuilles par deux."
+   ],
+   "sosies": [
+    {
+     "nom": "Scabieuse colombaire",
+     "toxique": false,
+     "texte": "Cinq pétales par petite fleur, et des soies noires au cœur."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible."
+   ],
+   "anecdote": "Ses cousines s'appellent scabieuses, de « scabies », la gale en latin : on en frottait les boutons qui démangent.",
+   "guide": "capitule",
+   "fleur": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "violet"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Prairies de Pech David (mai 2007)",
+    "Voie de bus, route de Narbonne (mai 2019)",
+    "Pied d'un platane, quai du canal du Midi (avril 2005)"
+   ],
+   "sources": [],
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "oenothera-glazioviana",
+   "n": 157,
+   "nom": "Onagre à grandes fleurs",
+   "alias": [
+    "Herbe aux ânes",
+    "Primevère du soir"
+   ],
+   "latin": "Oenothera glazioviana",
+   "famille": "Onagracées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Quatre grands pétales jaunes, ouverts au coucher du soleil.",
+    "Boutons et tige marqués de rouge.",
+    "Longues feuilles à nervure claire."
+   ],
+   "sosies": [
+    {
+     "nom": "Bouillon-blanc",
+     "toxique": false,
+     "texte": "Cinq petits pétales, et des feuilles laineuses."
+    }
+   ],
+   "usage": [
+    "Une seule source la dit comestible. On attend une confirmation."
+   ],
+   "anecdote": "Vers 1886, le botaniste Hugo de Vries remarqua que ses semis changeaient d'un coup, sans prévenir. Il en tira une idée devenue célèbre : la mutation.",
+   "guide": "horloges",
+   "fleur": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "eau",
+    "trottoir"
+   ],
+   "lieux": [
+    "Sous le pont des Catalans, rive gauche (juillet 2016)",
+    "Bout de l'avenue Didier-Daurat (juin 2017)",
+    "Pont du canal, avenue de Saouzelong (mai 2005)"
+   ],
+   "sources": [
+    "PFAF, Oenothera glazioviana"
+   ],
+   "sansphoto": true
+  },
+  {
+   "id": "serapias-vomeracea",
+   "n": 158,
+   "nom": "Sérapias en soc",
+   "alias": [
+    "Sérapias à labelle allongé"
+   ],
+   "latin": "Serapias vomeracea",
+   "famille": "Orchidacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Longue langue rouge brique, poilue à la base.",
+    "Casque mauve et veiné, qui cache la fleur.",
+    "Une orchidée des pelouses rases."
+   ],
+   "sosies": [
+    {
+     "nom": "Orchis pyramidal",
+     "toxique": false,
+     "texte": "Fleurs roses, serrées en pyramide."
+    }
+   ],
+   "usage": [
+    "On la regarde et on la laisse : arrachée, elle ne repousse pas ailleurs."
+   ],
+   "anecdote": "Ses fleurs n'offrent pas de nectar, mais un abri. De petites abeilles y passent la nuit et repartent avec du pollen.",
+   "guide": "ruses",
+   "fleur": [
+    4,
+    5,
+    6
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "couleurs": [
+    "rouge",
+    "violet"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "pelouse"
+   ],
+   "lieux": [
+    "Pelouses de Pech David (mai 2007)",
+    "Toit d'un parking, rue Bernard-Mulé (mai 2020)",
+    "Bord du périphérique, vers la Cité de l'espace (juin 2013)"
+   ],
+   "sources": [],
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "equisetum-ramosissimum",
+   "n": 159,
+   "nom": "Prêle rameuse",
+   "alias": [
+    "Prêle très rameuse"
+   ],
+   "latin": "Equisetum ramosissimum",
+   "famille": "Équisétacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "canal",
+   "signes": [
+    "Tiges creuses et rayées, qui se déboîtent comme des tuyaux.",
+    "Collerettes de petites dents à chaque étage.",
+    "Jamais de fleur : un petit cône au bout."
+   ],
+   "sosies": [
+    {
+     "nom": "Prêle des marais",
+     "toxique": true,
+     "texte": "Toxique pour le bétail. Elle vit les pieds dans l'eau."
+    }
+   ],
+   "usage": [
+    "On ne la mange pas : les prêles détruisent une vitamine, la B1.",
+    "Pleine de silice, elle récurait autrefois les casseroles."
+   ],
+   "anecdote": "Il y a 300 millions d'années, ses cousines étaient des arbres. On les brûle encore : elles sont dans le charbon.",
+   "guide": "generations",
+   "fleur": [],
+   "fruit": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "aucune",
+   "milieux": [
+    "eau",
+    "trottoir"
+   ],
+   "lieux": [
+    "Entre grillage et bitume, boulevard Richard-Wagner (octobre 2020)",
+    "Écluse du pont Saint-Michel (juin 2019)",
+    "Voie ferrée vers l'Hers, à Montaudran (avril 2012)"
+   ],
+   "sources": [],
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "erigeron-karvinskianus",
+   "n": 160,
+   "nom": "Vergerette de Karvinski",
+   "alias": [
+    "Pâquerette des murailles"
+   ],
+   "latin": "Erigeron karvinskianus",
+   "famille": "Astéracées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "mur",
+   "signes": [
+    "Petites pâquerettes blanches, qui rosissent en vieillissant.",
+    "Touffes retombantes, dans les murs et les quais.",
+    "Petites feuilles étroites, parfois à trois dents."
+   ],
+   "sosies": [
+    {
+     "nom": "Pâquerette",
+     "toxique": false,
+     "texte": "Une seule tête par tige nue, et une rosette au sol."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible."
+   ],
+   "anecdote": "Venue du Mexique, elle s'est échappée des jardins. Le Muséum en a trouvé une au port Saint-Sauveur, dans la trace d'une vieille amarre.",
+   "guide": "ailleurs",
+   "fleur": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "blanc",
+    "rose"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "mur",
+    "eau"
+   ],
+   "lieux": [
+    "Quai Viguerie, entre les pierres (novembre 2017)",
+    "Mur de la rive gauche, entre les Abattoirs et le quai Viguerie (août 2010)",
+    "Port Saint-Sauveur, rive droite (mai 2009)"
+   ],
+   "sources": [],
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "centaurea-jacea",
+   "n": 161,
+   "nom": "Centaurée jacée",
+   "alias": [
+    "Jacée",
+    "Tête de moineau"
+   ],
+   "latin": "Centaurea jacea",
+   "famille": "Astéracées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Têtes rose violacé, aux fleurs du bord plus grandes.",
+    "Écailles brunes et arrondies, comme du papier froissé.",
+    "Tige dure et rayée, sans aucune épine."
+   ],
+   "sosies": [
+    {
+     "nom": "Cirse des champs",
+     "toxique": false,
+     "texte": "Feuilles épineuses."
+    }
+   ],
+   "usage": [
+    "Une seule source la dit comestible. On attend une confirmation."
+   ],
+   "anecdote": "Ses grandes fleurs du bord n'ont ni étamines ni pistil. Elles ne servent qu'à faire de la publicité.",
+   "guide": "capitule",
+   "fleur": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "violet",
+    "rose"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Prairie de Pech David (novembre 2004)",
+    "Talus du boulevard des Crêtes (octobre 2020)",
+    "Piste cyclable du Cancéropôle (juin 2014)"
+   ],
+   "sources": [
+    "PFAF, Centaurea jacea"
+   ],
+   "sansphoto": true
   }
  ],
  "guides": [
