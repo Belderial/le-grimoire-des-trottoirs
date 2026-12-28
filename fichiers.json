@@ -1,11 +1,13 @@
 {
-"version": "82376c827d",
+"version": "e503229e7b",
 "fichiers": {
-"index.html": "857800ed41",
-"style.css": "61571a2f59",
-"app.js": "f56373f5d0",
+"index.html": "af965fd5fa",
+"style.css": "b98a4a08c1",
+"app.js": "04f257c234",
+"quiz.js": "d858e891a6",
 "dessins.js": "5e93f0da6b",
-"contenu.json": "924052ed55",
+"contenu.json": "0667f81e40",
+"questions.json": "65e886cec9",
 "manifest.webmanifest": "33f9888a51",
 "img/cartes/achillea-millefolium.webp": "b83c5bddb4",
 "img/cartes/ajuga-reptans.webp": "703284f456",

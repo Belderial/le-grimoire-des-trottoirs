@@ -1,7 +1,7 @@
 {
- "version": "essai-10",
+ "version": "essai-11",
  "date": "2026-12-28",
- "nouveautes": "Vingt-cinq nouveaux chapitres dans les guides, dont un niveau avancé : cellule, photosynthèse, gènes des fleurs.",
+ "nouveautes": "Les chapitres lus sont marqués, et l'onglet Quiz ouvre ses portes.",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -1073,6 +1073,7 @@
     "consoGlobe, 14 plantes sauvages comestibles",
     "Cuisiner les plantes sauvages du jardin (extrait, Unithèque)"
    ],
+   "repere": "Regarde les fleurs blanches.",
    "cadre": [
     800,
     596
@@ -1739,6 +1740,7 @@
    "sources": [
     "Parc national des Calanques, fiche du laurier-tin"
    ],
+   "repere": "Regarde l'arbuste fleuri.",
    "cadre": [
     800,
     596
@@ -3148,6 +3150,7 @@
     "PFAF, Allium ampeloprasum",
     "Anses, confusions entre colchique, ail des ours et poireau sauvage"
    ],
+   "repere": "Regarde les boules violettes.",
    "cadre": [
     900,
     675
@@ -5746,6 +5749,7 @@
     "Écluse Roland-Garros (mars 2007)"
    ],
    "sources": [],
+   "repere": "Regarde les minuscules fleurs blanches, près de la pièce.",
    "cadre": [
     900,
     598
@@ -6164,6 +6168,7 @@
    ],
    "sources": [],
    "seve": true,
+   "repere": "Regarde les grosses fleurs jaune pâle.",
    "cadre": [
     900,
     675
@@ -6240,6 +6245,7 @@
    "sources": [
     "PFAF, Vicia hirsuta"
    ],
+   "repere": "Regarde la tige fine aux fleurs minuscules.",
    "cadre": [
     900,
     598
@@ -6320,6 +6326,7 @@
    "sources": [
     "PFAF, Vicia sativa"
    ],
+   "repere": "Regarde la fleur rose vif.",
    "cadre": [
     900,
     598
@@ -7141,6 +7148,7 @@
     "Bord de la Garonne, après le pont des Catalans (août 2012)"
    ],
    "sources": [],
+   "repere": "Regarde les touffes au pied de la barrière.",
    "cadre": [
     900,
     675
@@ -8117,6 +8125,7 @@
     "Cuisine sauvage, fiche de la lampsane",
     "PFAF, Lapsana communis"
    ],
+   "repere": "Regarde les petites fleurs jaunes.",
    "cadre": [
     598,
     900
@@ -8200,6 +8209,7 @@
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
    "seve": true,
+   "repere": "Regarde les tiges à fleurs jaunes.",
    "cadre": [
     598,
     900
@@ -10358,6 +10368,7 @@
     "Piste cyclable à Montaudran (mai 2011)"
    ],
    "sources": [],
+   "repere": "Regarde les épis roses.",
    "cadre": [
     900,
     675
@@ -10508,6 +10519,7 @@
    "sources": [
     "Université de Californie, plantes toxiques"
    ],
+   "repere": "Regarde les massifs fleuris.",
    "cadre": [
     900,
     675
@@ -12023,6 +12035,7 @@
     "Étude sur les plantes sauvages mangées en Pologne (2007)"
    ],
    "pique": true,
+   "repere": "Regarde les feuilles du bord, au premier plan.",
    "cadre": [
     900,
     598
@@ -12348,6 +12361,7 @@
    "sources": [
     "Centre antipoison d'Angers, végétaux à éviter près des enfants"
    ],
+   "repere": "Regarde l'arbuste à fleurs jaunes.",
    "cadre": [
     900,
     598
@@ -12816,6 +12830,7 @@
     "Friche du chemin Lapujade, à fleurs blanches (août 2009)"
    ],
    "sources": [],
+   "repere": "Regarde la grappe violette, derrière la barrière.",
    "cadre": [
     900,
     675
@@ -12974,6 +12989,7 @@
    "sources": [
     "PFAF, Silene latifolia"
    ],
+   "repere": "Regarde les fleurs blanches.",
    "cadre": [
     900,
     598
@@ -13604,6 +13620,7 @@
     "Bord du périphérique, vers la Cité de l'espace (juin 2013)"
    ],
    "sources": [],
+   "repere": "Regarde l'épi rouge sombre.",
    "cadre": [
     900,
     675
