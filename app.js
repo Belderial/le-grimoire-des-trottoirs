@@ -26,7 +26,7 @@ const attend=(l)=>{if(!l.length)return 99;for(let k=0;k<12;k++)if(l.includes((ce
 /* --- la carte --- */
 function carte(p,{lien=true,cl}={}){
   const t=cl??(D.has(p.id)?'trouvee':'avant'),T=lien?'a':'span';
-  return `<${T} class="carte ${t}" ${lien?`href="#/carte/${p.id}" aria-label="${esc(p.nom)}, ${t==='trouvee'?'trouvée':'pas encore trouvée'}"`:''}><img src="img/${lien?'vignettes':'cartes'}/${p.id}.webp" alt="" ${lien?'loading="lazy"':''}><img class="feux" src="img/scenes/${p.scene}.webp" alt=""><svg class="ic g ${p.statut==='toxique'?'mal':''}"><use href="#i-${STAT[p.statut][0]}"/></svg>${p.sosie==='danger'?'<svg class="ic d mal"><use href="#i-masque"/></svg>':''}<span class="nom ${p.nom.length>14?'long':''}">${esc(p.nom)}</span><span class="lat">${esc(p.latin)}, ${RARE[p.rarete].toLowerCase()}</span></${T}>`;
+  return `<${T} class="carte ${t}" ${lien?`href="#/carte/${p.id}" aria-label="${esc(p.nom)}, ${t==='trouvee'?'trouvée':'pas encore trouvée'}"`:''}><img src="img/${lien?'vignettes':'cartes'}/${p.id}.webp" alt="" ${lien?'loading="lazy"':''}><img class="feux" src="img/feux/${p.id}.webp" alt=""><svg class="ic g ${p.statut==='toxique'?'mal':''}"><use href="#i-${STAT[p.statut][0]}"/></svg>${p.sosie==='danger'?'<svg class="ic d mal"><use href="#i-masque"/></svg>':''}<span class="nom ${p.nom.length>14?'long':''}">${esc(p.nom)}</span><span class="lat">${esc(p.latin)}, ${RARE[p.rarete].toLowerCase()}</span></${T}>`;
 }
 /* --- pages --- */
 const F={filtre:'toutes',tri:'rarete',now:false},Q={couleurs:null,feuille:null,milieux:null,mois:String(ce)};

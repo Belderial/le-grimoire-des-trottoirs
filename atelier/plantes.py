@@ -71,7 +71,7 @@ def aigrette(c,x,y,r):
 def pissenlit():
     b=(180,514)
     def l1(c):
-        for a,l in ((-174,132),(-6,132),(-152,140),(-28,140)): feuille(c,b,a,l,30,'pissenlit','#2a6a62','#3a8074',VR,k=5,veins=0,cv=.18 if a<-90 else -.18)
+        for a,l in ((-174,132),(-6,132),(-150,118),(-30,118)): feuille(c,b,a,l,30,'pissenlit','#2a6a62','#3a8074',VR,k=5,veins=0,cv=.18 if a<-90 else -.18)
     def l2(c):
         for a,l in ((-131,138),(-49,138),(-108,116),(-72,116)): feuille(c,b,a,l,28,'pissenlit',V1,V2,VR,k=5,veins=0)
     F=((190,180,46),(258,304,37))
@@ -219,10 +219,12 @@ RECETTES={'viola-odorata':violette,'bellis-perennis':paquerette,'stellaria-media
 def rendre(k):
     scene,amb,cal=RECETTES[k](); f=f'/tmp/decor_{scene}_{amb}.png'; im=cv2.imread(f) if os.path.exists(f) else None
     if im is None: im=decor(scene,amb); cv2.imwrite(f,im)
+    th.MASQUE[0]=np.zeros((H,W),np.uint8)
     for l in cal: im=put(im,l,5,8,.40)
-    im=cadre(im,amb); save(f'img/cartes/{k}.webp',im,78); save(f'img/vignettes/{k}.webp',cv2.resize(im,(396,682),interpolation=cv2.INTER_AREA),74); return k
+    im=cadre(im,amb); m=th.MASQUE[0]; th.MASQUE[0]=None; fx=allume(scene); fx[...,3]=(fx[...,3].astype(np.uint16)*(255-m)//255).astype(np.uint8); fx=cv2.resize(fx,(540,930),interpolation=cv2.INTER_AREA); __import__('PIL.Image',fromlist=['Image']).fromarray(fx[...,[2,1,0,3]]).save(f'img/feux/{k}.webp',quality=80,method=6)
+    save(f'img/cartes/{k}.webp',im,78); save(f'img/vignettes/{k}.webp',cv2.resize(im,(396,682),interpolation=cv2.INTER_AREA),74); return k
 if __name__=='__main__':
     from multiprocessing import Pool
     ks=sys.argv[1:] or list(RECETTES)
-    for s in ('colline','ville','mur'): cv2.imwrite(f'/tmp/a_{s}.png',cv2.resize(allume(s),(540,930),interpolation=cv2.INTER_AREA)); from PIL import Image; Image.open(f'/tmp/a_{s}.png').save(f'img/scenes/{s}.webp',quality=80,method=6)
+    os.makedirs('img/feux',exist_ok=True)
     with Pool(2) as p: print(p.map(rendre,ks))

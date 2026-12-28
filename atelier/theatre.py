@@ -5,8 +5,9 @@ W,H,S=1080,1860,3
 GR=noise(W,H,3.2,5,2)-.5; GR2=noise(W,H,70,6,3)-.5; T=np.linspace(0,1,40)
 def s3(P): return np.asarray(P,float)*S
 def h2b(h): h=h.lstrip('#'); return tuple(int(h[i:i+2],16) for i in (4,2,0))
+MASQUE=[None]  # zones couvertes par la plante, pour n'allumer que les fenetres visibles
 def put(im,f,dy=5,sg=9,op=.42,dx=2,col=(58,28,52)):
-    c=C(W,H); f(c); p=c.np(); a=p[...,3]; im=shadow(im,a,int(dx*S/2),int(dy*S/2),sg*S/2.2,op,col)
+    c=C(W,H); f(c); p=c.np(); a=p[...,3]; MASQUE[0]=None if MASQUE[0] is None else np.maximum(MASQUE[0],a); im=shadow(im,a,int(dx*S/2),int(dy*S/2),sg*S/2.2,op,col)
     q=p.astype(np.float32); q[...,:3]=np.clip(q[...,:3]*(1+.10*GR[...,None]+.10*GR2[...,None]),0,255)
     A=a.astype(np.float32)/255; hi=np.clip(A-np.roll(np.roll(A,3,0),2,1),0,1); lo=np.clip(A-np.roll(np.roll(A,-3,0),-2,1),0,1)
     q[...,:3]=np.clip(q[...,:3]+hi[...,None]*46-lo[...,None]*26*A[...,None],0,255); q[...,:3]=np.minimum(q[...,:3],a[...,None]); return over(im,q.astype(np.uint8))
@@ -21,7 +22,7 @@ def hill(y,amp,seed,per=2.2):
 def rect(x,y,w,h): return s3([(x,y),(x+w,y),(x+w,y+h),(x,y+h)])
 FEN={'colline':[(247.5,8),(260,8)],'ville':[],'mur':[]}
 def fenetres(scene):
-    if scene=='colline': y=np.interp(254,*hill(486,8,21,2.1)[1:])+3; return [(254+w-3.2,y-10.5,6.4,7.5) for w in (-6.5,6)]
+    if scene=='colline': y=np.interp(302,*hill(456,10,8,2.7)[1:])+4; return [(302+w-3.2,y-10.5,6.4,7.5) for w in (-6.5,6)]
     if scene=='ville': return [(39,447,6,9),(51,447,6,9),(296,452,6,9),(309,452,6,9),(321,470,6,9),(39,466,6,9)]
     return [(40,352,5,7),(52,352,5,7),(318,356,5,7)]
 def decor(scene,amb,mc=(180,186)):
@@ -38,8 +39,10 @@ def decor(scene,amb,mc=(180,186)):
                 c.fill(rect(x-1.5,y-h*.3,3,h*.3+2),plan[1])
         im=put(im,l2,4,9,.34); P3,x3,y3=hill(486,8,21,2.1)
         def l3(c):
-            c.fill(s3(P3),plan[2]); x=254; y=np.interp(x,x3,y3)+3; c.fill(rect(x-15,y-15,30,19),plan[2]); c.fill(s3([(x-20,y-13),(x+20,y-13),(x+4,y-36),(x-3,y-36)]),cadf); c.fill(rect(x+7,y-41,5,17),cadf)
-        im=put(im,l3,5,9,.40)
+            c.fill(s3(P3),plan[2])
+        def l25(c):
+            x=302; y=np.interp(x,x2,y2)+4; c.fill(rect(x-15,y-15,30,30),plan[2]); c.fill(s3([(x-20,y-13),(x+20,y-13),(x+4,y-36),(x-3,y-36)]),cadf); c.fill(rect(x+7,y-41,5,17),cadf)
+        im=put(im,l25,4,7,.36); im=put(im,l3,5,9,.40)
     else:
         dy=0 if scene=='ville' else -86
         def loin(c):  # clocher octogonal de Saint-Sernin et toits
