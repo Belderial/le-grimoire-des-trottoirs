@@ -15,6 +15,7 @@ def put(im,f,dy=5,sg=9,op=.42,dx=2,col=(58,28,52)):
 AMB={'crepuscule':(['#78689e','#be8eba','#ecb0ba','#fad6c0','#fad6be'],['#cda0c0','#dfb3c2','#f0cbc4','#fff1d8'],['#c596bf','#9470ac','#6b508f'],'#33234f','#4a3670','#ffe3a6'),
  'aube':(['#5f7fa6','#8fb0c4','#d9cdb4','#f6d9a8','#f8cf9c'],['#9dbccb','#c4d0c4','#ecdcb8','#fff4d6'],['#a9b9b4','#7f9a9c','#5b7a83'],'#23404f','#365a6b','#fff0b8'),
  'hiver':(['#5a6aa8','#8c9bd0','#b9c3e6','#dcdff2','#e6e2f0'],['#a3b0dd','#bcc8e9','#d7def3','#fbfaff'],['#a7b2da','#7d8bc0','#5b68a0'],'#26305e','#3b4884','#fff3c4'),
+ 'ete':(['#3f78b4','#7aa9d2','#bcd6de','#f3e8bc','#f9dc9a'],['#8bb5d8','#b3d0dc','#e8e0b6','#fff1b4'],['#a3c0b0','#74a198','#4f8088'],'#1c3d63','#2e5a86','#fff3b0'),
  'nuit':(['#16324a','#1f4c5c','#2f6e70','#5c9a86','#8dbd96'],['#28586a','#397a7c','#5fa08d','#d9ecbf'],['#3f7f7c','#2c5f68','#214a57'],'#12263a','#22425a','#e2f0a8'),
  'braise':(['#4a2348','#7c3350','#b95450','#e08a5c','#eeb070'],['#94405a','#bf5c56','#de8a62','#ffe0a4'],['#a9505c','#7c3a58','#5c2c50'],'#2b1533','#4a2550','#ffd98a')}
 def hill(y,amp,seed,per=2.2):
@@ -24,7 +25,12 @@ FEN={'colline':[(247.5,8),(260,8)],'ville':[],'mur':[]}
 def fenetres(scene):
     if scene=='colline': y=np.interp(302,*hill(456,10,8,2.7)[1:])+4; return [(302+w-3.2,y-10.5,6.4,7.5) for w in (-6.5,6)]
     if scene=='ville': return [(39,447,6,9),(51,447,6,9),(296,452,6,9),(309,452,6,9),(321,470,6,9),(39,466,6,9)]
+    if scene=='canal': return [(39,381,6,9),(51,381,6,9),(296,386,6,9),(309,386,6,9),(39,400,6,9)]
     return [(40,352,5,7),(52,352,5,7),(318,356,5,7)]
+def onde(y,a,col,cl,ph=0):
+    def f(c):
+        x=np.linspace(-10,370,260); yy=y-a*np.abs(np.sin(x/19+ph)); c.fill(s3(np.vstack([np.stack([x,yy],1),[(380,640),(-20,640)]])),col); c.line(s3(np.stack([x,yy+5],1)),cl,1.8,.55)
+    return f
 def decor(scene,amb,mc=(180,186)):
     sky,ring,plan,cad,cadf,et=AMB[amb]; n=len(sky); yy=np.linspace(0,1,H); im=np.stack([np.interp(yy,[0,.28,.55,.8,1],[h2b(c)[k] for c in sky]) for k in range(3)],1)[:,None,:].repeat(W,1).astype(np.float32)
     im=np.clip(im*(1+.07*GR[...,None]+.08*GR2[...,None]),0,255).astype(np.uint8)
@@ -44,7 +50,7 @@ def decor(scene,amb,mc=(180,186)):
             x=302; y=np.interp(x,x2,y2)+4; c.fill(rect(x-15,y-15,30,30),plan[2]); c.fill(s3([(x-20,y-13),(x+20,y-13),(x+4,y-36),(x-3,y-36)]),cadf); c.fill(rect(x+7,y-41,5,17),cadf)
         im=put(im,l25,4,7,.36); im=put(im,l3,5,9,.40)
     else:
-        dy=0 if scene=='ville' else -86
+        dy={'ville':0,'mur':-86,'canal':-66}[scene]
         def loin(c):  # clocher octogonal de Saint-Sernin et toits
             c.fill(rect(-5,436+dy,370,220),plan[0]); x=286; b=436+dy
             for k in range(5):
@@ -63,8 +69,10 @@ def decor(scene,amb,mc=(180,186)):
                 for i,x in enumerate(range(-20,380,46)): c.line(s3([(x+20,497),(x-6,540)]),cadf,2.2,.7)
                 c.line(s3([(-5,515),(365,515)]),cadf,2.2,.7)
             im=put(im,trot,5,9,.42)
+        elif scene=='canal':
+            for y,a,t,ph,op in ((420,4,.30,0,.34),(446,5,.62,.9,.38),(478,6,1,.4,.42)): k=mix(plan[1],plan[2],t); im=put(im,onde(y,a,k,mix(k,'#ffffff',.5),ph),5,9,op)
         else:
-            br='#b8707c' if amb in('crepuscule','aube','hiver') else ('#7d4458' if amb=='nuit' else '#a4565a')
+            br='#b8707c' if amb in('crepuscule','aube','hiver','ete') else ('#7d4458' if amb=='nuit' else '#a4565a')
             def mur(c):
                 c.fill(rect(-5,392,370,170),br); j=mix(br,'#ffffff',.22); rg=np.random.default_rng(4)
                 for r in range(12):

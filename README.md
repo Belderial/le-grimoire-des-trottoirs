@@ -5,7 +5,7 @@ Cartes à collectionner des plantes sauvages de Toulouse, à installer sur un t�
 Adresse : https://belderial.github.io/le-grimoire-des-trottoirs/ (à ne jamais changer, la progression y est attachée).
 
 - `contenu.json` : les textes des cartes. L'`id` d'une plante est son nom latin et ne change jamais.
-- `atelier/plantes.py`, `atelier/plantes2.py` : une recette de dessin par plante, avec les pièces de `atelier/theatre.py`.
+- `atelier/plantes.py` à `atelier/plantes4.py` : une recette de dessin par plante, avec les pièces de `atelier/theatre.py`.
 - `atelier/construire.py` : à lancer après chaque changement, avant de déposer.
 - La progression (photos, dates, notes) reste sur le téléphone, dans la base `grimoire-trottoirs`. Rien n'est envoyé ici.
 
