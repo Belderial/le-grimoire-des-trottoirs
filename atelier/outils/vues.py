@@ -12,7 +12,8 @@ with sync_playwright() as p:
     for h,mode,extra in V:
         g.goto('about:blank'); g.goto(B+h); g.wait_for_selector('#menu a'); g.wait_for_timeout(450)
         if g.locator('#q').count()==0 and h=='#/': print('PAGE',er,g.evaluate("document.querySelector('#vue').innerHTML.slice(0,200)"))
-        if extra.startswith('q:'): g.fill('#q',extra[2:]); g.wait_for_timeout(500)
+        if extra.startswith('c:'): g.click(extra[2:]); g.wait_for_timeout(450)
+        elif extra.startswith('q:'): g.fill('#q',extra[2:]); g.wait_for_timeout(500)
         elif extra.startswith('y:'): g.evaluate(f'scrollTo(0,{extra[2:]})'); g.wait_for_timeout(500)
         d=g.evaluate('document.documentElement.scrollWidth-innerWidth'); 
         if d>0: er.append(f'debord {h} {d}')
