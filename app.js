@@ -1,0 +1,175 @@
+'use strict';
+/* Le Grimoire des trottoirs. Le contenu (contenu.json) et la progression (base « grimoire-trottoirs ») sont separes :
+   une mise a jour remplace le premier et ne touche jamais la seconde. Les id des plantes ne changent jamais. */
+const $=(s,r=document)=>r.querySelector(s), esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const typo=t=>esc(t).replace(/ ([:;!?»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
+const I=(n,c='i')=>`<svg class="${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+const MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'], ce=new Date().getMonth()+1;
+const RARE={CC:'Très commune',C:'Commune',PC:'Peu commune',R:'Rare',RR:'Très rare',RRR:'Rarissime'}, RL=Object.keys(RARE);
+const STAT={comestible:['chaudron','Comestible'],toxique:['crane','Toxique'],inconnu:['doute','Non confirmé']};
+const COUL={violet:'#7a4fb5',bleu:'#4a86dc',rose:'#e58fb4',rouge:'#cf3e3a',orange:'#ea7a2d',jaune:'#f5c033',blanc:'#ffffff',vert:'#5fa56c',noir:'#2a2035'};
+const FORME={coeur:['En cœur','M12 21C6 17 2 12 3 7c1-4 7-4 9 0 2-4 8-4 9 0 1 5-3 10-9 14z'],ronde:['Ronde','M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z'],ovale:['Ovale pointue','M12 2c6 5 7 13 0 20C5 15 6 7 12 2z'],spatule:['En spatule','M12 2c5 0 7 5 5 9-1 3-4 4-4 11h-2c0-7-3-8-4-11C5 7 7 2 12 2z'],fleche:['En flèche','M12 1c5 6 7 12 9 21-4-1-7-3-9-6-2 3-5 5-9 6 2-9 4-15 9-21z'],lame:['En lame','M12 1c3 6 3 15 1.5 22h-3C9 16 9 7 12 1z'],decoupee:['Découpée','M12 1l3 4-1 2 5 0-4 4 6 1-6 3 4 3-5 0v5h-4v-5H5l4-3-6-3 6-1-4-4h5L9 5z'],lobee:['À 3 ou 5 pointes','M12 1l4 7 7 1-4 6 1 7-8-3-8 3 1-7-4-6 7-1z']};
+const LIEU={trottoir:'Trottoir',mur:'Mur',pelouse:'Pelouse',haie:'Haie','sous-bois':'Sous-bois',eau:'Au bord de l\'eau'};
+let C,P={},D=new Map(),reg=null;const U=new Map();
+/* --- base de donnees --- */
+const bd=new Promise((ok,ko)=>{const r=indexedDB.open('grimoire-trottoirs',1);r.onupgradeneeded=()=>{r.result.createObjectStore('trouvailles',{keyPath:'id'});r.result.createObjectStore('copies',{keyPath:'quand'})};r.onsuccess=()=>ok(r.result);r.onerror=()=>ko(r.error)});
+const tx=async(s,m,f)=>{const b=await bd;return new Promise((ok,ko)=>{const t=b.transaction(s,m),q=f(t.objectStore(s));t.oncomplete=()=>ok(q&&q.result);t.onerror=t.onabort=()=>ko(t.error)})};
+const reglage=(k,v)=>{try{if(v===undefined)return localStorage.getItem('grimoire-'+k);localStorage.setItem('grimoire-'+k,v)}catch{return null}};
+const url=e=>{if(!e?.photo)return'';if(!U.has(e.id))U.set(e.id,URL.createObjectURL(e.photo));return U.get(e.id)};
+const oublier=id=>{if(U.has(id)){URL.revokeObjectURL(U.get(id));U.delete(id)}};
+/* --- petits outils --- */
+const jour=d=>d?new Date(d+'T12:00').toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'}):'';
+const aujourdhui=()=>{const d=new Date();return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)};
+let mt;const mot=t=>{const m=$('#mot');m.textContent=t;m.classList.add('vu');clearTimeout(mt);mt=setTimeout(()=>m.classList.remove('vu'),3400)};
+const pl=(n,s,p=s+'s')=>`${n} ${n>1?p:s}`;
+const attend=(l)=>{if(!l.length)return 99;for(let k=0;k<12;k++)if(l.includes((ce-1+k)%12+1))return k};
+/* --- la carte --- */
+function carte(p,{lien=true,cl}={}){
+  const t=cl??(D.has(p.id)?'trouvee':'avant'),T=lien?'a':'span';
+  return `<${T} class="carte ${t}" ${lien?`href="#/carte/${p.id}" aria-label="${esc(p.nom)}, ${t==='trouvee'?'trouvée':'pas encore trouvée'}"`:''}><img src="img/${lien?'vignettes':'cartes'}/${p.id}.webp" alt="" ${lien?'loading="lazy"':''}><img class="feux" src="img/scenes/${p.scene}.webp" alt=""><svg class="ic g ${p.statut==='toxique'?'mal':''}"><use href="#i-${STAT[p.statut][0]}"/></svg>${p.sosie==='danger'?'<svg class="ic d mal"><use href="#i-masque"/></svg>':''}<span class="nom ${p.nom.length>14?'long':''}">${esc(p.nom)}</span><span class="lat">${esc(p.latin)}, ${RARE[p.rarete].toLowerCase()}</span></${T}>`;
+}
+/* --- pages --- */
+const F={filtre:'toutes',tri:'famille',now:false},Q={couleurs:null,feuille:null,milieux:null,mois:String(ce)};
+const TRI={famille:'Famille',rarete:'Rareté',floraison:'Floraison',recolte:'Récolte',statut:'Comestible ou non',date:'Date de trouvaille',nom:'Nom'};
+function ranger(l){
+  const cle={famille:p=>[C.familles.findIndex(f=>f.nom===p.famille),p.famille],rarete:p=>[RL.indexOf(p.rarete),RARE[p.rarete]],
+    floraison:p=>{const k=attend(p.fleur);return[k,k===0?`En fleur en ${MOIS[ce-1]}`:`En fleur à partir de ${MOIS[(ce-1+k)%12]}`]},
+    recolte:p=>{const k=attend(p.recolte);return[k,k===99?'Ne se récolte pas':k===0?`À récolter en ${MOIS[ce-1]}`:`À récolter à partir de ${MOIS[(ce-1+k)%12]}`]},
+    statut:p=>[Object.keys(STAT).indexOf(p.statut),STAT[p.statut][1]],
+    date:p=>{const e=D.get(p.id);return e?[-new Date(e.date),jour(e.date)]:[1e15,'Pas encore trouvées']},nom:p=>[0,'De A à Z']}[F.tri], g=new Map();
+  for(const p of l){const [o,t]=cle(p);if(!g.has(t))g.set(t,{o,t,l:[]});g.get(t).l.push(p)}
+  return[...g.values()].sort((a,b)=>a.o-b.o).map(x=>(x.l.sort((a,b)=>a.nom.localeCompare(b.nom,'fr')),x));
+}
+const V={
+  grimoire(){
+    const l=C.plantes.filter(p=>(F.filtre==='toutes'||(F.filtre==='trouvees')===D.has(p.id))&&(!F.now||p.visible.includes(ce))),n=C.plantes.filter(p=>D.has(p.id)).length;
+    return `<header class="une"><h1>Le Grimoire des trottoirs</h1><a class="rond coffre" href="#/sauvegarde" aria-label="Sauvegarde et réglages">${I('coffre')}</a></header>
+    <div class="avance"><span class="t">${pl(n,'trouvée')} sur ${C.plantes.length}</span><div class="jauge"><i style="width:${100*n/C.plantes.length}%"></i></div></div>
+    <div class="bascule" role="group" aria-label="Cartes à montrer">${[['toutes','Toutes'],['trouvees','Trouvées'],['avant','À trouver']].map(([k,t])=>`<button data-filtre="${k}" aria-pressed="${F.filtre===k}">${t}</button>`).join('')}</div>
+    <div class="tri"><label>Trier par <select id="tri">${Object.entries(TRI).map(([k,t])=>`<option value="${k}" ${F.tri===k?'selected':''}>${t}</option>`).join('')}</select></label><button class="puce" data-now aria-pressed="${F.now}">Visibles en ${MOIS[ce-1]}</button></div>
+    ${ranger(l).map(g=>`<h2 class="groupe">${typo(g.t)} <small>${g.l.filter(p=>D.has(p.id)).length} sur ${g.l.length}</small></h2><div class="grille">${g.l.map(p=>carte(p)).join('')}</div>`).join('')||`<p class="intro" style="margin-top:28px">${F.filtre==='trouvees'?'Aucune carte pour l\'instant. Trouve une plante dehors, ouvre sa carte et ajoute ta photo.':'Aucune carte à montrer avec ces réglages.'}</p>`}`;
+  },
+  carte(id){
+    const p=P[id];if(!p)return V.grimoire();const e=D.get(id),[ic,st]=STAT[p.statut],f=C.familles.find(x=>x.nom===p.famille),fr=p.fruit.length;
+    const sc={comestible:p.sosie==='danger'?'Attention, un sosie toxique lui ressemble beaucoup.':p.sosie==='possible'?'Un sosie toxique est possible, vérifie les signes.':'Aucun sosie toxique courant.',toxique:'On la regarde, on ne la mange pas.',inconnu:'Sources insuffisantes : on ne la mange pas.'}[p.statut];
+    const bande=(l,c)=>MOIS.map((m,i)=>`<i class="${l.includes(i+1)?c:''}"></i>`).join('');
+    return `<div class="barre"><a class="rond" href="#/" data-retour aria-label="Retour">${I('retour')}</a><button class="rond" data-tourne aria-label="Retourner la carte">${I('tourne')}</button></div>
+    <div class="scene"><button class="tourne" data-tourne aria-label="Retourner la carte ${esc(p.nom)}">${carte(p,{lien:false})}
+      <span class="dos"><img class="f" src="img/vignettes/${id}.webp" alt=""><span class="pola">${e?.photo?`<img src="${url(e)}" alt="Ta photo : ${esc(p.nom)}">`:`<span class="vide">Ta photo prendra cette place</span>`}<b>${e?`Trouvée le ${jour(e.date)}`:'Pas encore trouvée'}</b></span>
+      <span class="bas"><span class="t">Les trois signes</span><ol>${p.signes.map(s=>`<li>${typo(s)}</li>`).join('')}</ol></span></span></button></div>
+    <div class="actions"><button class="bouton ${e?'doux':''}" data-trouver="${id}">${I('photo')}${e?'Modifier ma trouvaille':'Je l\'ai trouvée !'}</button></div>
+    ${e&&(e.lieu||e.note)?`<section class="feuille">${e.lieu?`<p><b>Lieu :</b> ${esc(e.lieu)}</p>`:''}${e.note?`<p>${esc(e.note)}</p>`:''}</section>`:''}
+    <div class="statut ${p.statut}">${I(ic)}<span>${st}<small>${typo(sc)}</small></span></div>
+    <section class="feuille"><h2>La reconnaître</h2><ol>${p.signes.map(s=>`<li>${typo(s)}</li>`).join('')}</ol>${p.id==='taraxacum-officinale'?'<p class="petit">Pas encore de photo de référence pour cette plante.</p>':`<figure class="reel"><img src="img/photos/${id}.webp" alt="${esc(p.nom)} à Toulouse" loading="lazy"><figcaption>${p.photo?typo(p.photo)+' ':''}Photo Boris Presseq, Muséum de Toulouse</figcaption></figure>`}</section>
+    <section class="feuille"><h2>Ses sosies</h2>${p.sosies.length?p.sosies.map(s=>`<div class="sosie ${s.toxique?'tox':''}">${I(s.toxique?'crane':'masque')}<p><b>${typo(s.nom)}${s.toxique?', toxique':''}.</b> ${typo(s.texte)}</p></div>`).join(''):'<p>Pas de sosie courant à Toulouse.</p>'}</section>
+    <section class="feuille"><h2>${p.statut==='comestible'?'Au chaudron':p.statut==='toxique'?'Pourquoi l\'éviter':'Se mange-t-elle ?'}</h2><ul>${p.usage.map(s=>`<li>${typo(s)}</li>`).join('')}</ul>${p.statut==='comestible'?'<p class="petit">Un seul signe qui manque, et on ne la mange pas. Ne cueille jamais au bord d\'une route ou là où passent les chiens. <a href="#/guide/cueillir">Cueillir en ville</a></p>':''}</section>
+    <section class="feuille"><h2>Son calendrier</h2><div class="mois" role="img" aria-label="En fleur : ${p.fleur.map(m=>MOIS[m-1]).join(', ')}.${fr?` En fruits : ${p.fruit.map(m=>MOIS[m-1]).join(', ')}.`:''}${p.recolte.length?` Récolte : ${p.recolte.map(m=>MOIS[m-1]).join(', ')}.`:''}">${MOIS.map((m,i)=>`<b class="${i+1===ce?'ici':''}">${m[0].toUpperCase()}</b>`).join('')}${bande(p.fleur,'o1')}${fr?bande(p.fruit,'o2'):''}${p.recolte.length?bande(p.recolte,'o3'):''}</div><p class="cle"><span style="--k:#b2579b">Fleurs</span>${fr?'<span style="--k:#d9772f">Fruits ou graines</span>':''}${p.recolte.length?'<span style="--k:#2a7a72">Récolte</span>':''}</p></section>
+    <section class="feuille"><h2>Où la chercher</h2><ul>${p.lieux.map(s=>`<li>${typo(s)}</li>`).join('')}</ul><p class="petit">Relevés du Muséum de Toulouse. Ce sont des pistes : la plante a pu disparaître depuis.</p></section>
+    <section class="feuille"><h2>On raconte</h2><p>${typo(p.anecdote)}</p></section>
+    <section class="feuille"><h2>Sa famille, les ${esc(p.famille)}</h2><p>${typo(f.signe)}</p><p class="petit">Plantes à fleurs, ${f.groupe==='mono'?'monocotylédones (une seule feuille à la naissance)':'eudicotylédones (deux feuilles à la naissance)'}, ${esc(f.latin)}, ${esc(p.latin)}</p><div class="parents">${C.plantes.filter(x=>x.famille===p.famille&&x.id!==id).map(x=>carte(x)).join('')}</div></section>
+    <section class="feuille"><h2>Pour aller plus loin</h2><div class="liens"><a href="https://fr.wikipedia.org/wiki/${encodeURIComponent(p.latin.replace(/ /g,'_'))}" target="_blank" rel="noopener">Wikipédia</a>${p.lien?`<a href="${esc(p.lien)}" target="_blank" rel="noopener">Cuisine sauvage</a>`:''}</div><p class="petit">Ces liens demandent du réseau.${p.sources.length?` Sources de la carte : ${p.sources.map(typo).join(' ; ')}.`:''}</p></section>`;
+  },
+  indices(){
+    const op=(k,l)=>l.map(([v,t])=>`<button class="puce" data-indice="${k}" data-v="${v}" aria-pressed="${Q[k]===v}">${t}</button>`).join(''), dispo=(k,o)=>Object.entries(o).filter(([v])=>C.plantes.some(p=>[].concat(p[k]).includes(v)));
+    const r=C.plantes.filter(p=>(!Q.couleurs||p.couleurs.includes(Q.couleurs))&&(!Q.feuille||p.feuille===Q.feuille)&&(!Q.milieux||p.milieux.includes(Q.milieux))&&(!Q.mois||p.visible.includes(+Q.mois)));
+    return `<h1 class="titre">Quelle est cette plante ?</h1><p class="intro">Choisis ce que tu vois. Laisse vide ce dont tu n'es pas sûre.</p>
+    <h2>Couleur de la fleur ou du fruit</h2><div class="choix">${op('couleurs',dispo('couleurs',COUL).map(([v,c])=>[v,`<span class="pastille" style="--k:${c}"></span>${v[0].toUpperCase()+v.slice(1)}`]))}</div>
+    <h2>Forme des feuilles</h2><div class="choix">${op('feuille',dispo('feuille',FORME).map(([v,[t,d]])=>[v,`<svg class="forme" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>${t}`]))}</div>
+    <h2>Endroit</h2><div class="choix">${op('milieux',dispo('milieux',LIEU))}</div>
+    <h2>Mois</h2><div class="choix"><select id="qmois" aria-label="Mois"><option value="">N'importe quand</option>${MOIS.map((m,i)=>`<option value="${i+1}" ${Q.mois===String(i+1)?'selected':''}>${m[0].toUpperCase()+m.slice(1)}</option>`).join('')}</select></div>
+    <h2 class="groupe" id="res">${r.length?pl(r.length,'carte possible','cartes possibles'):'Aucune carte'} ${Object.values(Q).some(Boolean)?'<button class="puce" data-vider>Effacer</button>':''}</h2>
+    ${r.length?`<div class="grille">${r.map(p=>carte(p)).join('')}</div>`:'<p class="intro">Retire un indice, ou la plante n\'a pas encore sa carte.</p>'}`;
+  },
+  familles(){
+    const L=C.familles.map(f=>({...f,l:C.plantes.filter(p=>p.famille===f.nom)})).filter(f=>f.l.length),dy=92,H=L.length*dy+190,b=H-70;let s='',y=b-40,g='';
+    L.forEach((f,i)=>{if(f.groupe!==g){g=f.groupe;s+=`<g><rect x="96" y="${y-13}" width="168" height="27" rx="4" fill="#fbe9d0"/><text x="180" y="${y+5}" text-anchor="middle" font-size="14.5" style="fill:#33234f">${g==='mono'?'Monocotylédones':'Eudicotylédones'}</text></g>`;y-=54}
+      const d=i%2?1:-1,x1=180+d*138,y1=y-30,n=f.l.filter(p=>D.has(p.id)).length;
+      s+=`<path d="M180 ${y+16}C${180+d*30} ${y-6} ${180+d*70} ${y-10} ${x1} ${y1}" fill="none" stroke="#8a5a6c" stroke-width="7" stroke-linecap="round"/><text x="${180+d*22}" y="${y+27}" text-anchor="${d>0?'start':'end'}" font-size="17">${esc(f.nom)} <tspan font-size="13.5" fill="#d3bfe0">${n} sur ${f.l.length}</tspan></text>`;
+      f.l.forEach((p,k)=>{const t=1-k*.24,xx=180+d*(18+120*t),yy=y+12-t*42-(k%2?-3:3),ok=D.has(p.id),a=d*(k%2?125:38);
+        s+=`<a href="#/carte/${p.id}" aria-label="${esc(p.nom)}${ok?', trouvée':''}"><circle cx="${xx}" cy="${yy-10}" r="25" fill="transparent"/><g transform="translate(${xx} ${yy}) rotate(${a})"><path d="M0 0C-15 -13 -14 -33 0 -45 14 -33 15 -13 0 0z" fill="${ok?'#f0c56b':'#6b5488'}" filter="url(#om)"/><path d="M0 0C15 -13 14 -33 0 -45z" fill="${ok?'#ffdf9a':'#7d669a'}"/><path d="M0 0V-38" stroke="${ok?'#a87a2c':'#513b70'}" stroke-width="1.6"/></g></a>`});
+      y-=dy-14});
+    return `<h1 class="titre">L'arbre des familles</h1><p class="intro">Une feuille par plante. Elle devient dorée quand tu l'as trouvée. Plus deux branches sont proches, plus les familles sont parentes.</p>
+    <svg id="arbre" viewBox="0 ${y-20} 360 ${H-y-10}"><defs><filter id="om" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="1" dy="2.5" stdDeviation="2.2" flood-color="#14082380"/></filter></defs>
+    <path d="M168 ${H}C172 ${b-60} 174 ${y+120} 178 ${y+36}L183 ${y+36}C187 ${y+120} 189 ${b-60} 194 ${H}C214 ${H+4} 230 ${H+8} 240 ${H+14}H120C132 ${H+8} 150 ${H+4} 168 ${H}z" fill="#8a5a6c" filter="url(#om)"/>${s}</svg>`;
+  },
+  quetes(){
+    const T=C.plantes.filter(p=>D.has(p.id)),hiver=T.filter(p=>[12,1,2].includes(+D.get(p.id).date.slice(5,7))).length,n=f=>T.filter(f).length,as=C.plantes.filter(p=>p.famille==='Astéracées').length;
+    const l=[['Premier sortilège','Trouve ta première plante.',T.length,1],['Main verte d\'hiver','Trouve cinq plantes entre décembre et février.',hiver,5],['Œil averti','Trouve trois plantes toxiques, sans les toucher.',n(p=>p.statut==='toxique'),3],['Passe-muraille','Trouve deux plantes qui poussent sur les murs.',n(p=>p.milieux.includes('mur')),2],['Démasquée','Trouve une plante qui a un sosie dangereux.',n(p=>p.sosie==='danger'),1],['Arc-en-ciel','Réunis cinq couleurs de fleurs ou de fruits.',new Set(T.flatMap(p=>p.couleurs)).size,5],['Réunion de famille','Trouve toutes les Astéracées.',n(p=>p.famille==='Astéracées'),as],['Grimoire d\'hiver','Trouve les douze plantes de la version d\'essai.',T.length,C.plantes.length]];
+    const f=l.filter(x=>x[2]>=x[3]).length;
+    return `<h1 class="titre">Quêtes</h1><p class="intro">${f?pl(f,'médaille gagnée','médailles gagnées')+` sur ${l.length}.`:'Chaque quête réussie rapporte une médaille.'}</p>${l.map(([t,d,a,b])=>`<div class="quete ${a>=b?'faite':''}"><svg class="med" viewBox="0 0 58 58" aria-hidden="true"><path d="${Array.from({length:24},(_,i)=>{const r=i%2?23:27,q=i*Math.PI/12;return(i?'L':'M')+(29+r*Math.sin(q)).toFixed(1)+' '+(29-r*Math.cos(q)).toFixed(1)}).join('')}z" fill="currentColor"/><circle cx="29" cy="29" r="18" fill="#33234f"/><path d="m29 16 3.9 8.2 9 1.1-6.7 6.1 1.8 8.9-8-4.5-8 4.5 1.8-8.9-6.7-6.1 9-1.1z" fill="currentColor"/></svg><div><b>${typo(t)}</b>${typo(d)}<div class="jauge" role="img" aria-label="${Math.min(a,b)} sur ${b}"><i style="width:${Math.min(100,100*a/b)}%"></i></div></div></div>`).join('')}`;
+  },
+  guides(){return `<h1 class="titre">Guides</h1><p class="intro">D'autres guides viendront avec les prochaines cartes.</p><div class="feuille"><h2>Cueillir en ville</h2><p>Où, quand et comment manger une plante sans risque.</p><div><a class="bouton" href="#/guide/cueillir">Lire</a></div></div><div class="feuille"><h2>Lire une carte</h2><p>Ce que disent les symboles, le liseré doré et les fenêtres allumées.</p><div><a class="bouton" href="#/guide/carte">Lire</a></div></div>`},
+  guide(q){
+    const h=`<div class="barre"><a class="rond" href="#/guides" aria-label="Retour">${I('retour')}</a></div>`;
+    if(q==='carte')return h+`<section class="feuille"><h2>Lire une carte</h2>${[['chaudron','Comestible. La fiche dit quelles parties, et comment.',''],['crane','Toxique. On la regarde, on ne la mange pas.','tox'],['doute','Non confirmé : pas assez de sources fiables pour la manger.',''],['masque','Un sosie dangereux lui ressemble beaucoup. Lis ses sosies avant tout.','tox']].map(([i,t,c])=>`<div class="sosie ${c}">${I(i)}<p>${typo(t)}</p></div>`).join('')}<p>Une carte pas encore trouvée a des couleurs un peu éteintes. Quand tu ajoutes ta photo, les fenêtres s'allument et le liseré devient doré.</p><p>Les cartes au ciel vert ou rouge sombre sont celles des plantes toxiques.</p></section>`;
+    return h+`<section class="feuille"><h2>Cueillir en ville</h2><ul><li>${typo('Dans la rue, on photographie et on ne cueille pas : pollution, chiens, désherbants.')}</li><li>Pour manger, choisis un jardin que tu connais, loin des voitures et des cultures traitées.</li><li>Vérifie les trois signes et les sosies de la carte. Un doute suffit pour laisser la plante.</li><li>Cueille une par une, jamais par brassées : c'est ainsi qu'une plante toxique se glisse dans le panier.</li><li>Garde une photo de ta cueillette. Elle aidera le médecin en cas de problème.</li><li>Goûte peu la première fois. Arrête si le goût est étrange ou désagréable.</li></ul><h3>En cas de malaise</h3><p>Centre antipoison de Toulouse, jour et nuit</p><div><a class="bouton mal" href="tel:+33561777447">05 61 77 74 47</a></div><p>Malaise grave : <a href="tel:15">appelle le 15</a>.</p><p class="petit">D'après les conseils de l'Anses et des centres antipoison.</p></section>`;
+  },
+  sauvegarde(){
+    const n=D.size,ph=[...D.values()].reduce((s,e)=>s+(e.photo?.size||0),0),der=reglage('sauvegarde');
+    return `<div class="barre"><a class="rond" href="#/" aria-label="Retour">${I('retour')}</a></div><section class="feuille"><h2>Ta sauvegarde</h2><p>${n?`${pl(n,'carte trouvée','cartes trouvées')}, ${(ph/1048576).toFixed(1).replace('.',',')} Mo de photos.`:'Rien à sauvegarder pour l\'instant.'} ${der?`Dernière sauvegarde le ${jour(der.slice(0,10))}.`:n?'Aucune sauvegarde pour l\'instant.':''}</p><p>Un seul fichier contient ton deck et tes photos. Range-le ailleurs que sur ce téléphone, dans tes e-mails ou sur un ordinateur.</p><div class="deux"><button class="bouton" data-sauver ${n?'':'disabled'}>Sauvegarder</button><button class="bouton doux" data-restaurer>Restaurer</button></div><p class="petit">Restaurer ajoute les cartes du fichier à celles que tu as déjà. Rien n'est effacé.</p></section>
+    <section class="feuille"><h2>Mises à jour</h2><p id="etat">Version ${esc(C.version)}, du ${jour(C.date)}. ${typo(C.nouveautes)}</p><div><button class="bouton doux" data-verifier>Chercher une mise à jour</button></div><p class="petit" id="stock"></p></section>
+    <section class="feuille"><h2>Crédits</h2><p class="petit">Illustrations, textes et code : Claude. Photos et relevés : Boris Presseq, Muséum de Toulouse, inventaire de la flore sauvage de Toulouse Métropole, Licence Ouverte 2.0. Polices Macondo et Spectral, licence OFL.</p></section>`;
+  }
+};
+const MENU=[['','livre','Grimoire'],['indices','indice','Indices'],['familles','arbre','Familles'],['quetes','etoile','Quêtes'],['guides','lanterne','Guides']];
+let haut=0,avant='';
+function montrer(garde){
+  const [,r='',a='']=location.hash.split('/'),n=V[r]?r:'grimoire',y=scrollY;
+  if(avant==='grimoire'&&n!=='grimoire')haut=y;
+  $('#vue').innerHTML=V[n](decodeURIComponent(a));
+  const actif={grimoire:'',carte:'',sauvegarde:'',guide:'guides'}[n]??n;
+  $('#menu').innerHTML=MENU.map(([k,i,t])=>`<a href="#/${k}" ${k===actif?'aria-current="page"':''}>${I(i)}${t}</a>`).join('');
+  scrollTo(0,garde?y:n==='grimoire'?haut:0);avant=n;
+  if(n==='sauvegarde')navigator.storage?.persisted?.().then(ok=>{const s=$('#stock');if(s)s.textContent=ok?'Ton téléphone protège les données de l\'appli.':'Installe l\'appli sur l\'écran d\'accueil pour que le téléphone protège tes données.'});
+}
+/* --- ajouter une trouvaille --- */
+async function reduire(f){const b=await createImageBitmap(f,{imageOrientation:'from-image'}),k=Math.min(1,1600/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=Math.round(b.width*k);c.height=Math.round(b.height*k);c.getContext('2d').drawImage(b,0,0,c.width,c.height);b.close();return new Promise(r=>c.toBlob(r,'image/jpeg',.84))}
+function trouver(id){
+  const p=P[id],e=D.get(id)||{},b=$('#boite');let photo=e.photo||null,vue=photo?url(e):'';
+  b.innerHTML=`<form method="dialog"><h2>${esc(p.nom)}</h2><img class="apercu" alt="Aperçu de ta photo" ${vue?`src="${vue}"`:'hidden'}><div class="deux"><button type="button" class="bouton" data-src="environment">Prendre une photo</button><button type="button" class="bouton doux" data-src="">Galerie</button></div><input type="file" accept="image/*" hidden>
+  <label>Date <input type="date" name="date" value="${e.date||aujourdhui()}" max="${aujourdhui()}" required></label><label>Lieu <input name="lieu" value="${esc(e.lieu)}" placeholder="Rue, parc, quartier" maxlength="120"></label><label>Note <textarea name="note" rows="2" maxlength="600">${esc(e.note)}</textarea></label>
+  <div class="deux"><button type="button" class="bouton doux" data-fermer>Annuler</button><button class="bouton" value="ok" ${photo?'':'disabled'}>Garder</button></div>${e.id?'<button type="button" class="bouton mal" data-retirer>Retirer du deck</button>':''}</form>`;
+  const f=$('input[type=file]',b),im=$('.apercu',b),ok=$('[value=ok]',b);
+  b.onclick=async ev=>{const t=ev.target.closest('button');if(!t)return;
+    if('src' in t.dataset){t.dataset.src?f.setAttribute('capture',t.dataset.src):f.removeAttribute('capture');f.value='';f.click()}
+    if('fermer' in t.dataset)b.close();
+    if('retirer' in t.dataset&&confirm(`Retirer « ${p.nom} » du deck ? Ta photo sera effacée de l'appli.`)){await tx('trouvailles','readwrite',s=>s.delete(id));D.delete(id);oublier(id);b.close();montrer(true)}};
+  f.onchange=async()=>{if(!f.files[0])return;try{photo=await reduire(f.files[0]);if(vue&&vue!==U.get(id))URL.revokeObjectURL(vue);vue=URL.createObjectURL(photo);im.src=vue;im.hidden=false;ok.disabled=false}catch{mot('Cette image ne s\'ouvre pas. Essaie une autre photo.')}};
+  $('form',b).onsubmit=async ev=>{ev.preventDefault();if(!photo)return;ok.disabled=true;const d=new FormData(ev.target),x={id,date:d.get('date'),lieu:d.get('lieu').trim(),note:d.get('note').trim(),photo,maj:Date.now()},neuf=!D.has(id);
+    try{await tx('trouvailles','readwrite',s=>s.put(x))}catch{ok.disabled=false;return mot('Enregistrement impossible. Libère un peu de place sur le téléphone.')}
+    if(neuf)navigator.storage?.persist?.();oublier(id);b.close();
+    if(neuf){const s=$('.scene .carte');D.set(id,x);scrollTo({top:0,behavior:'smooth'});s?.classList.replace('avant','trouvee');mot('Carte ajoutée à ton deck');setTimeout(()=>{if(location.hash.endsWith(id))montrer(true);rappel()},2300)}else{D.set(id,x);montrer(true);mot('Trouvaille modifiée')}};
+  b.showModal();
+}
+const rappel=()=>{const n=D.size,s=+(reglage('compte')||0);if(n-s>=5)bandeau(`${n-s} cartes ne sont pas encore sauvegardées.`,'Sauvegarder',()=>location.hash='#/sauvegarde')};
+function bandeau(t,b,f){const x=$('#bandeau');x.innerHTML=`<span>${typo(t)}</span><button class="bouton">${b}</button>`;x.hidden=false;$('button',x).onclick=()=>{x.hidden=true;f()}}
+/* --- sauvegarde : un .zip sans compression, lisible sur un ordinateur --- */
+const TC=Uint32Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xEDB88320^n>>>1:n>>>1;return n>>>0}),crc=u=>{let c=~0;for(const x of u)c=TC[(c^x)&255]^c>>>8;return~c>>>0};
+async function zip(l){const E=new TextEncoder(),out=[],cd=[];let o=0;for(const [nom,bl] of l){const n=E.encode(nom),c=crc(new Uint8Array(await bl.arrayBuffer())),t=(sig,x)=>{const b=new DataView(new ArrayBuffer(x?46:30));let i=0;const w=(v,s)=>{s===4?b.setUint32(i,v,true):b.setUint16(i,v,true);i+=s};w(sig,4);if(x)w(20,2);[20,0x800,0,0,0x5a21].forEach(v=>w(v,2));w(c,4);w(bl.size,4);w(bl.size,4);w(n.length,2);w(0,2);if(x){w(0,2);w(0,2);w(0,2);w(0,4);w(o,4)}return b.buffer};out.push(t(0x04034b50),n,bl);cd.push(t(0x02014b50,1),n);o+=30+n.length+bl.size}
+  const T=cd.reduce((s,x)=>s+x.byteLength,0),b=new DataView(new ArrayBuffer(22));b.setUint32(0,0x06054b50,true);b.setUint16(8,l.length,true);b.setUint16(10,l.length,true);b.setUint32(12,T,true);b.setUint32(16,o,true);return new Blob([...out,...cd,b.buffer],{type:'application/zip'})}
+async function dezip(f){const v=async(a,n)=>new DataView(await f.slice(a,a+n).arrayBuffer()),k=Math.min(f.size,65557),q=await v(f.size-k,k);let i=k-22;while(i>=0&&q.getUint32(i,true)!==0x06054b50)i--;if(i<0)throw Error('zip');const n=q.getUint16(i+10,true),T=q.getUint32(i+12,true),o=q.getUint32(i+16,true),c=await v(o,T),r=new Map();let p=0;for(let j=0;j<n;j++){if(c.getUint16(p+10,true))throw Error('compresse');const s=c.getUint32(p+20,true),a=c.getUint16(p+28,true),x=c.getUint16(p+30,true),m=c.getUint16(p+32,true),l=c.getUint32(p+42,true),nom=new TextDecoder().decode(new Uint8Array(c.buffer,p+46,a)),h=await v(l,30);r.set(nom,f.slice(l+30+h.getUint16(26,true)+h.getUint16(28,true),l+30+h.getUint16(26,true)+h.getUint16(28,true)+s));p+=46+a+x+m}return r}
+async function sauver(){const l=[...D.values()],j={appli:'grimoire-trottoirs',format:1,version:C.version,quand:new Date().toISOString(),cartes:l.map(({photo,...e})=>({...e,photo:photo?`photos/${e.id}.jpg`:null}))},z=await zip([['grimoire.json',new Blob([JSON.stringify(j,null,1)])],...l.filter(e=>e.photo).map(e=>[`photos/${e.id}.jpg`,e.photo])]),a=document.createElement('a');a.href=URL.createObjectURL(z);a.download=`grimoire-${aujourdhui()}.zip`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);reglage('sauvegarde',new Date().toISOString());reglage('compte',D.size);montrer(true);mot('Sauvegarde rangée dans tes téléchargements')}
+function restaurer(){const i=document.createElement('input');i.type='file';i.accept='.zip,application/zip';i.onchange=async()=>{try{const z=await dezip(i.files[0]),j=JSON.parse(await z.get('grimoire.json').text());if(j.appli!=='grimoire-trottoirs')throw 0;let n=0;for(const e of j.cartes){const d=D.get(e.id);if(d&&d.maj>=e.maj)continue;const x={...e,photo:e.photo?new Blob([await z.get(e.photo).arrayBuffer()],{type:'image/jpeg'}):null};await tx('trouvailles','readwrite',s=>s.put(x));oublier(x.id);D.set(x.id,x);n++}montrer(true);mot(n?`${pl(n,'carte restaurée','cartes restaurées')}`:'Ton deck avait déjà tout')}catch{mot('Ce fichier n\'est pas une sauvegarde du grimoire.')}};i.click()}
+/* --- gestes --- */
+document.addEventListener('click',e=>{const t=e.target.closest('button,[data-retour]');if(!t)return;const d=t.dataset;
+  if(d.filtre){F.filtre=d.filtre;montrer(true)}else if('now' in d){F.now=!F.now;montrer(true)}
+  else if(d.indice){Q[d.indice]=Q[d.indice]===d.v?null:d.v;montrer(true)}else if('vider' in d){Object.keys(Q).forEach(k=>Q[k]=null);montrer(true)}
+  else if('tourne' in d)$('.tourne').classList.toggle('verso');else if(d.trouver)trouver(d.trouver);else if('sauver' in d)sauver();else if('restaurer' in d)restaurer();
+  else if('verifier' in d){mot('Je cherche…');reg?reg.update().then(()=>setTimeout(()=>{if(!reg.waiting&&!reg.installing)mot('Tu as déjà la dernière version')},900)).catch(()=>mot('Pas de réseau pour l\'instant')):mot('Indisponible ici')}
+  else if('retour' in d&&history.length>1&&avant==='carte'){e.preventDefault();history.back()}});
+document.addEventListener('change',e=>{if(e.target.id==='tri'){F.tri=e.target.value;montrer(true)}if(e.target.id==='qmois'){Q.mois=e.target.value||null;montrer(true)}});
+addEventListener('hashchange',()=>{if($('#boite').open)$('#boite').close();montrer()});
+/* --- demarrage --- */
+(async()=>{
+  C=await (await fetch('contenu.json')).json();C.plantes.forEach(p=>P[p.id]=p);
+  for(const e of await tx('trouvailles','readonly',s=>s.getAll()))D.set(e.id,e);
+  const v=reglage('version');
+  if(v&&v!==C.version){await tx('copies','readwrite',s=>s.put({quand:new Date().toISOString(),version:v,cartes:[...D.values()].map(({photo,...e})=>e)}));setTimeout(()=>mot(C.nouveautes),700)}
+  reglage('version',C.version);history.scrollRestoration='manual';montrer();
+  if('serviceWorker' in navigator){let neuf=!!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener('controllerchange',()=>{if(neuf)location.reload();neuf=true});
+    reg=await navigator.serviceWorker.register('sw.js');
+    const pret=()=>{if(reg.waiting&&navigator.serviceWorker.controller)bandeau('Une nouvelle version est prête. Ton deck ne bouge pas.','Mettre à jour',()=>reg.waiting.postMessage('maj'))};
+    pret();reg.addEventListener('updatefound',()=>{const w=reg.installing;w.addEventListener('statechange',()=>{if(w.state==='installed')pret()})});
+    document.addEventListener('visibilitychange',()=>{if(!document.hidden)reg.update().catch(()=>{})})}
+})().catch(e=>{$('#vue').innerHTML='<p class="attente">Le grimoire ne s\'ouvre pas. Ferme l\'appli et rouvre-la.</p>';console.error(e)});
