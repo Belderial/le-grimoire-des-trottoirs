@@ -1,2 +1,14 @@
-# le-grimoire-des-trottoirs
-Appli de cartes de plantes
+# Le Grimoire des trottoirs
+
+Cartes à collectionner des plantes sauvages de Toulouse, à installer sur un téléphone Android. L'appli marche hors ligne.
+
+Adresse : https://belderial.github.io/le-grimoire-des-trottoirs/ (à ne jamais changer, la progression y est attachée).
+
+- `contenu.json` : les textes des cartes. L'`id` d'une plante est son nom latin et ne change jamais.
+- `atelier/plantes.py` : une recette de dessin par plante, avec les pièces de `atelier/theatre.py`.
+- `atelier/construire.py` : à lancer après chaque changement, avant de déposer.
+- La progression (photos, dates, notes) reste sur le téléphone, dans la base `grimoire-trottoirs`. Rien n'est envoyé ici.
+
+Ajouter une plante : une recette dans `plantes.py`, une entrée dans `contenu.json`, une photo dans `img/photos`, puis `construire.py`. Une plante est dite comestible seulement si deux sources fiables sont d'accord.
+
+Photos et relevés : Boris Presseq, Muséum de Toulouse, Licence Ouverte 2.0. Polices Macondo et Spectral, licence OFL.

@@ -29,7 +29,7 @@ function carte(p,{lien=true,cl}={}){
   return `<${T} class="carte ${t}" ${lien?`href="#/carte/${p.id}" aria-label="${esc(p.nom)}, ${t==='trouvee'?'trouvée':'pas encore trouvée'}"`:''}><img src="img/${lien?'vignettes':'cartes'}/${p.id}.webp" alt="" ${lien?'loading="lazy"':''}><img class="feux" src="img/scenes/${p.scene}.webp" alt=""><svg class="ic g ${p.statut==='toxique'?'mal':''}"><use href="#i-${STAT[p.statut][0]}"/></svg>${p.sosie==='danger'?'<svg class="ic d mal"><use href="#i-masque"/></svg>':''}<span class="nom ${p.nom.length>14?'long':''}">${esc(p.nom)}</span><span class="lat">${esc(p.latin)}, ${RARE[p.rarete].toLowerCase()}</span></${T}>`;
 }
 /* --- pages --- */
-const F={filtre:'toutes',tri:'famille',now:false},Q={couleurs:null,feuille:null,milieux:null,mois:String(ce)};
+const F={filtre:'toutes',tri:'rarete',now:false},Q={couleurs:null,feuille:null,milieux:null,mois:String(ce)};
 const TRI={famille:'Famille',rarete:'Rareté',floraison:'Floraison',recolte:'Récolte',statut:'Comestible ou non',date:'Date de trouvaille',nom:'Nom'};
 function ranger(l){
   const cle={famille:p=>[C.familles.findIndex(f=>f.nom===p.famille),p.famille],rarete:p=>[RL.indexOf(p.rarete),RARE[p.rarete]],
@@ -53,7 +53,7 @@ const V={
     const p=P[id];if(!p)return V.grimoire();const e=D.get(id),[ic,st]=STAT[p.statut],f=C.familles.find(x=>x.nom===p.famille),fr=p.fruit.length;
     const sc={comestible:p.sosie==='danger'?'Attention, un sosie toxique lui ressemble beaucoup.':p.sosie==='possible'?'Un sosie toxique est possible, vérifie les signes.':'Aucun sosie toxique courant.',toxique:'On la regarde, on ne la mange pas.',inconnu:'Sources insuffisantes : on ne la mange pas.'}[p.statut];
     const bande=(l,c)=>MOIS.map((m,i)=>`<i class="${l.includes(i+1)?c:''}"></i>`).join('');
-    return `<div class="barre"><a class="rond" href="#/" data-retour aria-label="Retour">${I('retour')}</a><button class="rond" data-tourne aria-label="Retourner la carte">${I('tourne')}</button></div>
+    return `<div class="barre"><a class="rond" href="#/" data-retour aria-label="Retour">${I('retour')}</a><button class="rond large" data-tourne>${I('tourne')}Retourner</button></div>
     <div class="scene"><button class="tourne" data-tourne aria-label="Retourner la carte ${esc(p.nom)}">${carte(p,{lien:false})}
       <span class="dos"><img class="f" src="img/vignettes/${id}.webp" alt=""><span class="pola">${e?.photo?`<img src="${url(e)}" alt="Ta photo : ${esc(p.nom)}">`:`<span class="vide">Ta photo prendra cette place</span>`}<b>${e?`Trouvée le ${jour(e.date)}`:'Pas encore trouvée'}</b></span>
       <span class="bas"><span class="t">Les trois signes</span><ol>${p.signes.map(s=>`<li>${typo(s)}</li>`).join('')}</ol></span></span></button></div>
