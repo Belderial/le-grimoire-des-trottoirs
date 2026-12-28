@@ -1,7 +1,7 @@
 {
- "version": "essai-4",
+ "version": "essai-5",
  "date": "2026-12-28",
- "nouveautes": "Quarante nouvelles cartes, la recherche, les fiches de famille et six guides.",
+ "nouveautes": "Cinquante et une nouvelles cartes, la recherche, les fiches de famille et sept guides.",
  "familles": [
   {
    "nom": "Aracées",
@@ -73,7 +73,28 @@
    ],
    "celebres": "Ail, oignon, poireau, ciboulette, narcisse, perce-neige",
    "prudence": "Sans odeur d'ail, on n'y touche pas : le narcisse et le perce-neige font vomir.",
-   "anecdote": "L'oignon ne fait pleurer que si on le blesse : ses cellules coupées libèrent un gaz qui pique les yeux."
+   "anecdote": "L'oignon ne fait pleurer que si on le blesse : ses cellules coupées libèrent un gaz qui pique les yeux.",
+   "ancien": "Liliacées, Alliacées"
+  },
+  {
+   "nom": "Poacées",
+   "latin": "Poaceae",
+   "groupe": "mono",
+   "signe": "Des tiges creuses à nœuds, et des épillets sans pétales.",
+   "surnom": "Les herbes et les céréales",
+   "dessin": "panicule",
+   "nombre": "environ 11 500",
+   "texte": "Des tiges creuses, de longues feuilles étroites et des fleurs sans pétales, faites pour le vent. On les appelle aussi graminées.",
+   "signes": [
+    "Une tige ronde et creuse, avec des nœuds",
+    "Des feuilles longues, enroulées en fourreau autour de la tige",
+    "Des épillets verts ou violets, sans pétales"
+   ],
+   "celebres": "Blé, riz, maïs, orge, avoine, canne à sucre, bambou",
+   "prudence": "Leurs graines nourrissent le monde, mais nos herbes de trottoir ne se cuisinent pas. Leur pollen donne le rhume des foins.",
+   "anecdote": "À elles trois, le riz, le blé et le maïs fournissent près de la moitié des calories de l'humanité.",
+   "ancien": "Graminées",
+   "guide": "herbes"
   },
   {
    "nom": "Renonculacées",
@@ -181,7 +202,9 @@
    ],
    "celebres": "Haricot, lentille, pois chiche, cacahuète, réglisse, glycine, mimosa",
    "prudence": "Une famille de légumes et de poisons. Beaucoup de graines sont toxiques crues.",
-   "anecdote": "Leurs racines hébergent des bactéries qui captent l'azote de l'air : elles fabriquent leur engrais toutes seules."
+   "anecdote": "Leurs racines hébergent des bactéries qui captent l'azote de l'air : elles fabriquent leur engrais toutes seules.",
+   "ancien": "Légumineuses, Papilionacées",
+   "guide": "trefles"
   },
   {
    "nom": "Rosacées",
@@ -235,7 +258,8 @@
    ],
    "celebres": "Oxalis, oca du Pérou, carambole",
    "prudence": "Acides et agréables en petite quantité. À éviter quand on a les reins fragiles.",
-   "anecdote": "La carambole est leur cousine : coupée en tranches, elle donne des étoiles."
+   "anecdote": "La carambole est leur cousine : coupée en tranches, elle donne des étoiles.",
+   "guide": "trefles"
   },
   {
    "nom": "Violacées",
@@ -271,7 +295,8 @@
    ],
    "celebres": "Poinsettia, hévéa, ricin, manioc",
    "prudence": "Jamais à la bouche, jamais près des yeux.",
-   "anecdote": "Le caoutchouc naturel vient du lait d'une cousine, l'hévéa."
+   "anecdote": "Le caoutchouc naturel vient du lait d'une cousine, l'hévéa.",
+   "guide": "lait"
   },
   {
    "nom": "Géraniacées",
@@ -325,7 +350,8 @@
    ],
    "celebres": "Chou, radis, navet, roquette, moutarde, colza, cresson",
    "prudence": "Peu de dangers. Mais le cresson sauvage des ruisseaux peut porter un parasite : jamais cru.",
-   "anecdote": "Le chou, le brocoli, le chou-fleur, le chou de Bruxelles et le kale sont une seule et même espèce."
+   "anecdote": "Le chou, le brocoli, le chou-fleur, le chou de Bruxelles et le kale sont une seule et même espèce.",
+   "ancien": "Crucifères"
   },
   {
    "nom": "Polygonacées",
@@ -379,7 +405,8 @@
    ],
    "celebres": "Épinard, betterave, blette, quinoa, amarante",
    "prudence": "Beaucoup de légumes. Cuits et sans excès, car ils contiennent de l'acide oxalique.",
-   "anecdote": "Le quinoa est un chénopode des Andes, proche parent de celui de nos trottoirs."
+   "anecdote": "Le quinoa est un chénopode des Andes, proche parent de celui de nos trottoirs.",
+   "ancien": "Chénopodiacées"
   },
   {
    "nom": "Phytolaccacées",
@@ -487,7 +514,8 @@
    ],
    "celebres": "Plantain, véronique, muflier, digitale",
    "prudence": "Le plantain se mange. La digitale peut arrêter le cœur.",
-   "anecdote": "En Amérique du Nord, on appelait le plantain « l'empreinte de l'homme blanc » : il poussait partout où passaient les colons."
+   "anecdote": "En Amérique du Nord, on appelait le plantain « l'empreinte de l'homme blanc » : il poussait partout où passaient les colons.",
+   "ancien": "Scrofulariacées"
   },
   {
    "nom": "Lamiacées",
@@ -505,7 +533,8 @@
    ],
    "celebres": "Menthe, thym, romarin, basilic, lavande, sauge, origan",
    "prudence": "La plupart sont sans danger en cuisine. Leurs huiles essentielles, très concentrées, ne se mangent pas.",
-   "anecdote": "Chez la sauge, la fleur cache un levier : l'abeille pousse, et deux étamines se penchent pour lui poudrer le dos."
+   "anecdote": "Chez la sauge, la fleur cache un levier : l'abeille pousse, et deux étamines se penchent pour lui poudrer le dos.",
+   "ancien": "Labiées"
   },
   {
    "nom": "Apiacées",
@@ -523,7 +552,9 @@
    ],
    "celebres": "Carotte, persil, fenouil, céleri, coriandre, cumin, aneth, panais",
    "prudence": "La grande ciguë et l'œnanthe safranée tuent. Au début, on ne mange aucune ombelle blanche sauvage.",
-   "anecdote": "Socrate fut mis à mort avec une coupe de ciguë, en 399 avant notre ère."
+   "anecdote": "Socrate fut mis à mort avec une coupe de ciguë, en 399 avant notre ère.",
+   "ancien": "Ombellifères",
+   "guide": "cigues"
   },
   {
    "nom": "Araliacées",
@@ -559,7 +590,9 @@
    ],
    "celebres": "Sureau noir, laurier-tin, boule-de-neige",
    "prudence": "Le sureau noir se mange cuit. Le sureau hièble et les viornes sont toxiques.",
-   "anecdote": "Au Danemark, on disait qu'une dame habitait le sureau : avant d'en couper une branche, il fallait lui demander la permission."
+   "anecdote": "Au Danemark, on disait qu'une dame habitait le sureau : avant d'en couper une branche, il fallait lui demander la permission.",
+   "wiki": "Adoxaceae",
+   "ancien": "Adoxacées, Caprifoliacées"
   },
   {
    "nom": "Caprifoliacées",
@@ -595,7 +628,8 @@
    ],
    "celebres": "Tournesol, laitue, artichaut, camomille, marguerite, estragon",
    "prudence": "Beaucoup de salades, mais les séneçons abîment le foie.",
-   "anecdote": "C'est l'une des deux plus grandes familles de fleurs du monde, avec les orchidées."
+   "anecdote": "C'est l'une des deux plus grandes familles de fleurs du monde, avec les orchidées.",
+   "ancien": "Composées"
   }
  ],
  "plantes": [
@@ -3446,7 +3480,8 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "seve": true
+   "seve": true,
+   "wiki": "Crepis"
   },
   {
    "id": "datura-stramonium",
@@ -5819,6 +5854,793 @@
    "sources": [
     "PFAF, Vicia sativa"
    ]
+  },
+  {
+   "id": "avena-barbata",
+   "n": 67,
+   "nom": "Avoine barbue",
+   "alias": [
+    "Avoine sauvage"
+   ],
+   "latin": "Avena barbata",
+   "wiki": "Avena",
+   "famille": "Poacées",
+   "rarete": "CC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Grande grappe penchée, souvent tournée d'un seul côté.",
+    "Épillets pendants, avec deux longues arêtes coudées.",
+    "Deux fins poils au bout de chaque écaille."
+   ],
+   "sosies": [
+    {
+     "nom": "Folle avoine",
+     "toxique": false,
+     "texte": "Grappe étalée de tous les côtés, épillets plus gros, sans ces deux fins poils."
+    }
+   ],
+   "usage": [
+    "Pas assez de sources fiables pour la dire comestible.",
+    "Ses arêtes s'accrochent aux chaussettes et au pelage des chiens."
+   ],
+   "anecdote": "Ses graines marchent toutes seules. Leur arête se tord et se détord avec l'humidité, et les pousse vers une fissure du sol.",
+   "guide": "herbes",
+   "fleur": [
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    5,
+    6,
+    7
+   ],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "pelouse",
+    "eau"
+   ],
+   "lieux": [
+    "Bas de la digue à la Croix de Pierre, rive gauche (avril 2008)",
+    "Friches de Montaudran (mai 2005)"
+   ],
+   "sources": [],
+   "sansphoto": true
+  },
+  {
+   "id": "avena-fatua",
+   "n": 68,
+   "nom": "Folle avoine",
+   "alias": [
+    "Avoine folle",
+    "Avoine sauvage"
+   ],
+   "latin": "Avena fatua",
+   "famille": "Poacées",
+   "rarete": "CC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Gros épillets pendants, en grappe étalée tout autour.",
+    "Longues arêtes sombres et coudées.",
+    "Herbe haute, souvent jusqu'à la taille."
+   ],
+   "sosies": [
+    {
+     "nom": "Avoine barbue",
+     "toxique": false,
+     "texte": "Grappe penchée d'un seul côté, épillets plus fins."
+    }
+   ],
+   "usage": [
+    "Pas assez de sources fiables pour la dire comestible.",
+    "Ses arêtes piquantes peuvent blesser les chiens."
+   ],
+   "anecdote": "En anglais, « semer sa folle avoine » veut dire faire des folies de jeunesse.",
+   "guide": "herbes",
+   "fleur": [
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    5,
+    6,
+    7
+   ],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Pech-David (mai 2007)",
+    "Falaises de Pech-David, en graines un 25 juin (2013)"
+   ],
+   "sources": []
+  },
+  {
+   "id": "bromus-erectus",
+   "n": 69,
+   "nom": "Brome dressé",
+   "alias": [
+    "Brome érigé"
+   ],
+   "latin": "Bromus erectus",
+   "famille": "Poacées",
+   "rarete": "CC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Épillets dressés vers le ciel, verts et violets.",
+    "Touffe raide, aux feuilles bordées de cils réguliers.",
+    "Arêtes courtes et droites."
+   ],
+   "sosies": [
+    {
+     "nom": "Brome stérile",
+     "toxique": false,
+     "texte": "Épillets pendants et très longues arêtes."
+    }
+   ],
+   "usage": [
+    "Pas assez de sources fiables pour le dire comestible.",
+    "Laisse-le aux criquets et aux papillons, qui en raffolent."
+   ],
+   "anecdote": "C'est l'herbe des pelouses sèches, celles où poussent les orchidées sauvages. Si tu le trouves, ouvre l'œil : elles sont peut-être à côté.",
+   "guide": "herbes",
+   "fleur": [
+    5,
+    6
+   ],
+   "fruit": [
+    6,
+    7
+   ],
+   "recolte": [],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "couleurs": [
+    "vert",
+    "violet"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "pelouse"
+   ],
+   "lieux": [
+    "Pelouses de Pech-David (mai 2007)",
+    "Partout sur les terrains secs (mai 2005)"
+   ],
+   "sources": [],
+   "sansphoto": true
+  },
+  {
+   "id": "bromus-sterilis",
+   "n": 70,
+   "nom": "Brome stérile",
+   "alias": [
+    "Anisantha"
+   ],
+   "latin": "Bromus sterilis",
+   "famille": "Poacées",
+   "rarete": "CC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Grande grappe molle, qui retombe de tous les côtés.",
+    "Épillets en coin, élargis vers le bout.",
+    "Arêtes très longues, plus longues que les écailles."
+   ],
+   "sosies": [
+    {
+     "nom": "Brome dressé",
+     "toxique": false,
+     "texte": "Épillets dressés et arêtes courtes."
+    },
+    {
+     "nom": "Orge des rats",
+     "toxique": false,
+     "texte": "Un seul épi serré et barbu."
+    }
+   ],
+   "usage": [
+    "Pas assez de sources fiables pour le dire comestible.",
+    "Ses épillets se plantent dans le pelage, les oreilles et les pattes des chiens."
+   ],
+   "anecdote": "Stérile, lui ? Pas du tout : il se ressème partout. Les botanistes voulaient sans doute dire qu'il ne donne aucun grain à manger.",
+   "guide": "herbes",
+   "fleur": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    5,
+    6,
+    7
+   ],
+   "recolte": [],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "couleurs": [
+    "vert",
+    "violet"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "pelouse",
+    "haie"
+   ],
+   "lieux": [
+    "Canal du Midi au pont des Demoiselles, en fleur un 25 février (2008)",
+    "Boulevard Griffoul-Dorval, au pont du chemin de fer (mai 2009)",
+    "Partout le long des voies ferrées (avril 2007)"
+   ],
+   "sources": [],
+   "sansphoto": true
+  },
+  {
+   "id": "cynodon-dactylon",
+   "n": 71,
+   "nom": "Chiendent pied-de-poule",
+   "alias": [
+    "Chiendent",
+    "Herbe des Bermudes"
+   ],
+   "latin": "Cynodon dactylon",
+   "famille": "Poacées",
+   "rarete": "CC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Trois à six doigts fins, partis du même point.",
+    "Feuilles courtes, sur deux rangs bien nets.",
+    "Longues tiges rampantes, qui s'enracinent partout."
+   ],
+   "sosies": [
+    {
+     "nom": "Digitaire sanguine",
+     "toxique": false,
+     "texte": "Doigts plus longs et un peu décalés, feuilles larges et poilues."
+    }
+   ],
+   "usage": [
+    "Pas assez de sources fiables pour le dire comestible.",
+    "Essaie plutôt de compter ses doigts."
+   ],
+   "anecdote": "Cynodon veut dire « dent de chien », à cause de ses bourgeons pointus. Quand tout grille en août, il reste vert : ses racines descendent très profond.",
+   "guide": "herbes",
+   "fleur": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "violet",
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Partout sur les trottoirs (août 2020)"
+   ],
+   "sources": []
+  },
+  {
+   "id": "dactylis-glomerata",
+   "n": 72,
+   "nom": "Dactyle aggloméré",
+   "alias": [
+    "Dactyle pelotonné"
+   ],
+   "latin": "Dactylis glomerata",
+   "famille": "Poacées",
+   "rarete": "CC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Paquets serrés, tous tournés du même côté.",
+    "Premier paquet écarté des autres, comme un pouce.",
+    "Base des tiges aplatie, en grosses touffes."
+   ],
+   "sosies": [
+    {
+     "nom": "Pâturin annuel",
+     "toxique": false,
+     "texte": "Minuscule, avec une petite grappe légère en triangle."
+    }
+   ],
+   "usage": [
+    "Pas assez de sources fiables pour le dire comestible.",
+    "Son pollen est un grand coupable du rhume des foins."
+   ],
+   "anecdote": "Dactyle veut dire « doigt ». Regarde-le de profil : une petite main en peluche, le pouce écarté.",
+   "guide": "herbes",
+   "fleur": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "fruit": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert",
+    "violet"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "pelouse",
+    "eau",
+    "trottoir"
+   ],
+   "lieux": [
+    "Canal du Midi au pont des Demoiselles (avril 2005)",
+    "Friche de la Maourine (mars 2007)",
+    "Talus du périphérique, en fleur un 13 janvier (2007)"
+   ],
+   "sources": []
+  },
+  {
+   "id": "digitaria-sanguinalis",
+   "n": 73,
+   "nom": "Digitaire sanguine",
+   "alias": [
+    "Manne terrestre",
+    "Sanguinelle"
+   ],
+   "latin": "Digitaria sanguinalis",
+   "famille": "Poacées",
+   "rarete": "CC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Quatre à dix longs doigts, presque au même niveau.",
+    "Feuilles larges et molles, aux gaines poilues.",
+    "Teinte rouge violacé à la fin de l'été."
+   ],
+   "sosies": [
+    {
+     "nom": "Chiendent pied-de-poule",
+     "toxique": false,
+     "texte": "Doigts plus courts, tous partis du même point, et feuilles étroites."
+    }
+   ],
+   "usage": [
+    "Pas assez de sources fiables pour la dire comestible.",
+    "Elle n'apparaît qu'avec la chaleur et meurt au premier gel."
+   ],
+   "anecdote": "En Europe centrale, on cultivait autrefois une de ses formes pour ses graines minuscules, cuites en bouillie. On l'appelait la manne.",
+   "guide": "herbes",
+   "fleur": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "recolte": [],
+   "visible": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "violet",
+    "rouge",
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Trottoirs de la gare Saint-Agne, nombreux pieds (août 2019)",
+    "Allées Jules-Guesde, au pied des platanes (août 2011)",
+    "Trottoir de l'avenue de Lavaur (octobre 2020)"
+   ],
+   "sources": []
+  },
+  {
+   "id": "hordeum-murinum",
+   "n": 74,
+   "nom": "Orge des rats",
+   "alias": [
+    "Orge sauvage",
+    "Orge queue-de-rat"
+   ],
+   "latin": "Hordeum murinum",
+   "famille": "Poacées",
+   "rarete": "CC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Épi barbu, tout en longues arêtes raides.",
+    "Épi mûr qui se défait en petits paquets de trois.",
+    "Deux petites oreilles à la base des feuilles."
+   ],
+   "sosies": [
+    {
+     "nom": "Brome stérile",
+     "toxique": false,
+     "texte": "Une grappe qui retombe, jamais un épi serré."
+    }
+   ],
+   "usage": [
+    "Pas assez de sources fiables pour la dire comestible.",
+    "Danger pour les chiens : ses épillets entrent dans les oreilles, le nez et les pattes, et n'en ressortent plus."
+   ],
+   "anecdote": "Glisse un épi tête en bas dans ta manche et bouge le bras : il grimpe tout seul. Ses barbes ne savent avancer que dans un sens.",
+   "guide": "herbes",
+   "fleur": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert",
+    "jaune"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Boulevard de Suisse, en fleur un 28 février (2008)",
+    "Quai de l'écluse de Brienne, sous le Bazacle (mars 2007)",
+    "Talus de la rue de la Caravelle (octobre 2020)"
+   ],
+   "sources": []
+  },
+  {
+   "id": "poa-annua",
+   "n": 75,
+   "nom": "Pâturin annuel",
+   "alias": [
+    "Poa"
+   ],
+   "latin": "Poa annua",
+   "famille": "Poacées",
+   "rarete": "CC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Toute petite herbe, en fleur presque toute l'année.",
+    "Petite grappe légère, en triangle.",
+    "Bout des feuilles en forme de proue de barque."
+   ],
+   "sosies": [
+    {
+     "nom": "Dactyle aggloméré",
+     "toxique": false,
+     "texte": "Bien plus grand, avec de gros paquets serrés."
+    }
+   ],
+   "usage": [
+    "Pas assez de sources fiables pour le dire comestible.",
+    "C'est lui qui verdit les fentes des trottoirs en plein hiver."
+   ],
+   "anecdote": "C'est l'une des plus grandes voyageuses du monde : cette herbe a même atteint l'Antarctique, sous les chaussures des scientifiques.",
+   "guide": "herbes",
+   "fleur": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert",
+    "blanc"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "pelouse",
+    "mur"
+   ],
+   "lieux": [
+    "Partout sur les trottoirs, en fleur un 13 janvier (2007)",
+    "Boulevard Escande (mars 2008)"
+   ],
+   "sources": []
+  },
+  {
+   "id": "sorghum-halepense",
+   "n": 76,
+   "nom": "Sorgho d'Alep",
+   "alias": [
+    "Herbe de Johnson"
+   ],
+   "latin": "Sorghum halepense",
+   "famille": "Poacées",
+   "rarete": "CC",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Herbe géante, souvent plus haute que toi.",
+    "Grande nervure blanche au milieu des feuilles.",
+    "Grappe rougeâtre, large et légère."
+   ],
+   "sosies": [
+    {
+     "nom": "Maïs",
+     "toxique": false,
+     "texte": "Jeune, il lui ressemble, mais il ne pousse jamais en touffes sur les talus."
+    }
+   ],
+   "usage": [
+    "Ses feuilles peuvent libérer du cyanure, surtout après une sécheresse ou un gel.",
+    "On le laisse sur pied."
+   ],
+   "anecdote": "Les Américains l'appellent herbe de Johnson, du nom d'un planteur qui l'avait semé pour ses bêtes. Il a envahi depuis tout le sud du pays.",
+   "guide": "herbes",
+   "fleur": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "recolte": [],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "rouge",
+    "violet"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "pelouse",
+    "eau"
+   ],
+   "lieux": [
+    "Parvis de l'église Saint-Exupéry (juillet 2008)",
+    "Allées Jules-Guesde, parking de la faculté (août 2011)",
+    "Talus de la rue de la Caravelle (octobre 2020)"
+   ],
+   "sources": []
+  },
+  {
+   "id": "sporobolus-indicus",
+   "n": 77,
+   "nom": "Sporobole tenace",
+   "alias": [
+    "Sporobole d'Inde",
+    "Sporobole fertile"
+   ],
+   "latin": "Sporobolus indicus",
+   "famille": "Poacées",
+   "rarete": "CC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Épi très long et très fin, comme une queue de rat.",
+    "Feuilles si solides qu'on n'arrive pas à les arracher.",
+    "Épi souvent noirci par un champignon."
+   ],
+   "sosies": [
+    {
+     "nom": "Orge des rats",
+     "toxique": false,
+     "texte": "Épi court et barbu."
+    }
+   ],
+   "usage": [
+    "Pas assez de sources fiables pour le dire comestible.",
+    "Contente-toi de tirer sur une feuille : c'est elle qui gagne."
+   ],
+   "anecdote": "Arrivé des tropiques, il suit le bord des routes. Mouillées, ses graines deviennent collantes et voyagent sous nos chaussures.",
+   "guide": "herbes",
+   "fleur": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "fruit": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert",
+    "noir"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "eau"
+   ],
+   "lieux": [
+    "Pont Saint-Michel, sur le tablier (août 2011)",
+    "Écluse du pont Saint-Michel (août 2007)",
+    "Bord de la Garonne, après le pont des Catalans (août 2012)"
+   ],
+   "sources": []
   }
  ],
  "guides": [
@@ -6180,6 +7002,112 @@
       "medicago-polymorpha",
       "lotus-corniculatus",
       "duchesnea-indica"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "herbes",
+   "titre": "Lire une herbe",
+   "resume": "Quatre silhouettes pour ne plus dire « de l'herbe ».",
+   "blocs": [
+    "Sans pétales ni couleurs, les herbes ont l'air toutes pareilles. Regarde seulement leur silhouette.",
+    {
+     "h": "Quatre silhouettes"
+    },
+    {
+     "f": [
+      [
+       "panicule",
+       "Une grappe légère",
+       "Avoines, bromes, pâturin, sorgho."
+      ],
+      [
+       "barbu",
+       "Un épi barbu",
+       "L'orge des rats."
+      ],
+      [
+       "doigts",
+       "Des doigts",
+       "Le chiendent et la digitaire."
+      ],
+      [
+       "epi",
+       "Une queue de rat",
+       "Le sporobole."
+      ]
+     ]
+    },
+    {
+     "h": "Herbe, laîche ou jonc ?"
+    },
+    {
+     "l": [
+      "Tige ronde et creuse, avec des nœuds : une herbe, ou graminée.",
+      "Tige triangulaire et pleine : une laîche.",
+      "Tige ronde, sans aucun nœud : un jonc."
+     ]
+    },
+    "Les laîches et les joncs auront leurs cartes plus tard.",
+    {
+     "h": "Les faux jumeaux"
+    },
+    {
+     "s": [
+      "Chiendent pied-de-poule",
+      false,
+      "Tous les doigts partent du même point. Feuilles courtes et étroites."
+     ]
+    },
+    {
+     "s": [
+      "Digitaire sanguine",
+      false,
+      "Les doigts sont un peu décalés. Feuilles larges et poilues."
+     ]
+    },
+    {
+     "s": [
+      "Avoine barbue",
+      false,
+      "Grappe penchée d'un seul côté, deux fins poils au bout des écailles."
+     ]
+    },
+    {
+     "s": [
+      "Folle avoine",
+      false,
+      "Grappe étalée tout autour, gros épillets."
+     ]
+    },
+    {
+     "h": "Les mots"
+    },
+    {
+     "l": [
+      "Épillet : un petit paquet de fleurs, la brique de base des herbes.",
+      "Arête : le long fil raide au bout des écailles.",
+      "Ligule : la petite membrane cachée entre la feuille et la tige. Écarte la feuille pour la voir."
+     ]
+    },
+    {
+     "h": "Si tu te promènes avec un chien"
+    },
+    "Les épillets de l'orge des rats et du brome stérile se plantent dans les oreilles, le nez et les pattes. Regarde son pelage après chaque balade, de mai à août.",
+    {
+     "c": [
+      "avena-barbata",
+      "avena-fatua",
+      "bromus-erectus",
+      "bromus-sterilis",
+      "cynodon-dactylon",
+      "dactylis-glomerata",
+      "digitaria-sanguinalis",
+      "hordeum-murinum",
+      "poa-annua",
+      "sorghum-halepense",
+      "sporobolus-indicus"
      ]
     }
    ]
