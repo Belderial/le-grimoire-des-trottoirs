@@ -139,8 +139,8 @@ const V={
   groupe(k){
     const g=groupe(k);if(!g)return V.familles();const l=C.familles.filter(f=>f.groupe===k),n=C.plantes.filter(p=>l.some(f=>f.nom===p.famille)),gu=C.guides.find(x=>x.id===g.guide),au=C.groupes.filter(x=>x.id!==k);
     return `<div class="barre"><a class="rond" href="#/familles" data-retour aria-label="Retour">${I('retour')}</a></div>
-    <section class="feuille"><div><h2>${g.nom}</h2><p><b>${typo(g.surnom)}</b></p><p class="petit">${typo(g.nombre)}</p></div>${g.image?planche(g.image):''}<p>${lien(g.texte)}</p></section>
-    <section class="feuille"><h2>Trois signes</h2><ol>${g.signes.map(x=>`<li>${typo(x)}</li>`).join('')}</ol>${gu?`<div><a class="bouton" href="#/guide/${gu.id}">${typo(gu.titre)}</a></div>`:''}</section>
+    <section class="feuille"><div><h2>${g.nom}</h2><p><b>${typo(g.surnom)}</b></p><p class="petit">${typo(g.nombre)}</p></div><p>${lien(g.texte)}</p></section>
+    <section class="feuille"><h2>${g.legende?`Quatre signes, côté ${k==='mono'?'gauche':'droit'}`:'Trois signes'}</h2>${g.legende?planche(g.image,'À gauche, une monocotylédone. À droite, une eudicotylédone.',g.legende):`<ol>${g.signes.map(x=>`<li>${typo(x)}</li>`).join('')}</ol>`}${gu?`<div><a class="bouton" href="#/guide/${gu.id}">${typo(gu.titre)}</a></div>`:''}</section>
     <section class="feuille"><h2>Tu les connais déjà</h2><p>${typo(g.celebres)}.</p></section>
     <section class="feuille"><h2>On raconte</h2><p>${typo(g.reste)}</p></section>
     <h2 class="groupe">Ses familles <small>${pl(l.length,'famille')}, ${n.filter(p=>D.has(p.id)).length} sur ${pl(n.length,'plante')}</small></h2><div class="choix">${l.map(x=>`<a class="puce" href="#/famille/${encodeURIComponent(x.nom)}">${SVG(x.dessin)}Les ${esc(x.nom)}</a>`).join('')}</div>

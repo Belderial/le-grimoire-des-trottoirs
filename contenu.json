@@ -1,7 +1,7 @@
 {
- "version": "essai-6",
+ "version": "essai-7",
  "date": "2026-12-28",
- "nouveautes": "Quarante-trois nouvelles cartes, les quêtes par difficulté et des fenêtres aux couleurs du grimoire.",
+ "nouveautes": "Quarante-trois nouvelles cartes et le petit livre des plantes, avec quinze chapitres illustrés.",
  "familles": [
   {
    "nom": "Aspléniacées",
@@ -10135,6 +10135,78 @@
  ],
  "guides": [
   {
+   "id": "parties",
+   "titre": "Les six parties d'une plante",
+   "resume": "Racine, tige, feuille, fleur, fruit, graine : à chacune son métier.",
+   "partie": "livre",
+   "niveau": 1,
+   "image": "parties",
+   "blocs": [
+    "Presque toutes les plantes du grimoire ont six parties. Apprends-les, et tu sauras décrire n'importe laquelle.",
+    {
+     "p": [
+      "parties",
+      "Une plante en coupe, des racines sous la terre jusqu'à la fleur, avec un fruit ouvert.",
+      [
+       [
+        "Racine.",
+        "Elle boit l'eau et les sels minéraux, et elle ancre la plante."
+       ],
+       [
+        "Tige.",
+        "Elle porte les feuilles vers la lumière. Dedans, des tuyaux font circuler l'eau et la sève."
+       ],
+       [
+        "Feuille.",
+        "C'est la cuisine : elle fabrique du sucre avec de la lumière."
+       ],
+       [
+        "Fleur.",
+        "Elle sert à faire des graines."
+       ],
+       [
+        "Fruit.",
+        "C'est l'emballage des graines. Pour un botaniste, la tomate et la gousse de haricot sont des fruits."
+       ],
+       [
+        "Graine.",
+        "Une plante miniature, avec son pique-nique."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Les trompeuses"
+    },
+    {
+     "l": [
+      "La pomme de terre pousse sous la terre, mais c'est une tige : ses yeux sont des bourgeons.",
+      "La carotte et le navet sont des racines.",
+      "L'oignon est un paquet de feuilles gonflées.",
+      "Le chou-fleur est un bouquet de fleurs qui n'ont pas fini de pousser."
+     ]
+    },
+    {
+     "e": "Ouvre ton frigo. Cherche une racine, une tige, une feuille, une fleur, un fruit et une graine."
+    },
+    {
+     "r": [
+      "La racine, la tige et la feuille nourrissent la plante.",
+      "La fleur, le fruit et la graine préparent la suivante.",
+      "Un fruit contient les graines, même s'il n'est pas sucré."
+     ]
+    },
+    {
+     "c": [
+      "daucus-carota",
+      "allium-ampeloprasum",
+      "papaver-rhoeas",
+      "rubus-fruticosus"
+     ]
+    }
+   ]
+  },
+  {
    "id": "mots",
    "titre": "Les mots de la botanique",
    "resume": "Feuilles, fleurs et bouquets, en images.",
@@ -10263,6 +10335,619 @@
    "dessin": "simple"
   },
   {
+   "id": "fleur",
+   "titre": "La fleur, pièce par pièce",
+   "resume": "De dehors en dedans : qui protège, qui attire, qui fabrique.",
+   "partie": "livre",
+   "niveau": 1,
+   "image": "fleur",
+   "blocs": [
+    "Une fleur est une petite usine à graines. De dehors en dedans, chaque étage a son rôle.",
+    {
+     "p": [
+      "fleur",
+      "Une grande fleur rose coupée en deux. On voit les étamines et l'intérieur du pistil.",
+      [
+       [
+        "Sépale.",
+        "Il protégeait le bouton."
+       ],
+       [
+        "Pétale.",
+        "Il attire les insectes, par sa couleur et son parfum."
+       ],
+       [
+        "Étamine.",
+        "La partie mâle : un fil, avec un petit sac au bout."
+       ],
+       [
+        "Pollen.",
+        "La poussière jaune du sac."
+       ],
+       [
+        "Stigmate.",
+        "Le bout collant du pistil, la partie femelle. Il attrape le pollen."
+       ],
+       [
+        "Ovaire.",
+        "Le ventre du pistil. Il deviendra le fruit."
+       ],
+       [
+        "Ovule.",
+        "Il deviendra la graine."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Il en manque parfois"
+    },
+    "Les graminées n'ont pas de pétales : le vent n'a pas besoin de publicité. Chez l'ortie, certains pieds n'ont que des étamines et d'autres que des pistils.",
+    {
+     "h": "Compter, c'est reconnaître"
+    },
+    {
+     "l": [
+      "Trois ou six pétales : souvent une monocotylédone, comme l'iris ou l'ail.",
+      "Quatre pétales en croix : une Brassicacée.",
+      "Cinq pétales : beaucoup d'autres familles."
+     ]
+    },
+    {
+     "e": "Prends une tulipe ou une rose fanée. Retire les pièces une à une, de dehors en dedans, et range-les dans l'ordre sur une feuille."
+    },
+    {
+     "r": [
+      "Les pétales attirent, les étamines donnent le pollen, le pistil le reçoit.",
+      "L'ovaire devient le fruit, l'ovule devient la graine.",
+      "Compter les pétales aide à trouver la famille."
+     ]
+    },
+    {
+     "c": [
+      "malva-sylvestris",
+      "papaver-rhoeas",
+      "ornithogalum-umbellatum",
+      "alliaria-petiolata"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fruit",
+   "titre": "De la fleur au fruit",
+   "resume": "Ce qui se passe quand les pétales tombent.",
+   "partie": "livre",
+   "niveau": 1,
+   "image": "fruit",
+   "blocs": [
+    "Un fruit, c'est une fleur qui a réussi.",
+    {
+     "p": [
+      "fruit",
+      "Quatre étapes sur une branche : une fleur et une abeille, des pétales qui tombent, un petit fruit vert, une cerise ouverte.",
+      [
+       [
+        "La visite.",
+        "Une abeille dépose du pollen sur le pistil."
+       ],
+       [
+        "Les pétales tombent.",
+        "Ils ne servent plus à rien."
+       ],
+       [
+        "L'ovaire s'arrondit.",
+        "Dedans, les ovules deviennent des graines."
+       ],
+       [
+        "Le fruit est mûr.",
+        "Au milieu, le noyau protège la graine."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Charnus ou secs"
+    },
+    {
+     "l": [
+      "Charnus : la mûre, la prunelle, la baie de sureau. Ils invitent à manger.",
+      "Secs : la gousse de la vesce, la capsule du coquelicot, le parachute du pissenlit. Ils s'ouvrent, s'accrochent ou s'envolent."
+     ]
+    },
+    {
+     "h": "Les faux et les bouquets"
+    },
+    "La fraise est un faux fruit : les vrais sont les petits grains à sa surface. La mûre est un bouquet : chaque boule noire est un fruit complet, avec sa graine.",
+    {
+     "e": "Coupe une pomme en deux. À l'opposé de la queue, ces petites pointes sèches sont les restes de la fleur."
+    },
+    {
+     "r": [
+      "Sans pollen, il n'y a presque jamais de fruit.",
+      "Un fruit charnu veut être mangé. Un fruit sec voyage autrement.",
+      "Un fruit encore vert dit : attends, mes graines ne sont pas prêtes."
+     ]
+    },
+    {
+     "c": [
+      "prunus-spinosa",
+      "rubus-fruticosus",
+      "papaver-rhoeas",
+      "vicia-sativa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "graine",
+   "titre": "La graine se réveille",
+   "resume": "Cinq étapes, du haricot sec à la petite plante.",
+   "partie": "livre",
+   "niveau": 1,
+   "image": "graine",
+   "blocs": [
+    "Dans une graine, il y a une plante entière, minuscule, qui dort.",
+    {
+     "p": [
+      "graine",
+      "Un haricot germe sous la terre, puis sa tige sort et ses feuilles s'ouvrent.",
+      [
+       [
+        "La graine boit.",
+        "Elle gonfle, et sa peau craque."
+       ],
+       [
+        "La racine sort la première.",
+        "Elle plonge, toujours vers le bas."
+       ],
+       [
+        "La tige fait un crochet.",
+        "Elle pousse la terre avec son dos, pour protéger le bourgeon."
+       ],
+       [
+        "Les cotylédons s'ouvrent.",
+        "Ce sont ses réserves, et ses deux premières feuilles."
+       ],
+       [
+        "Les vraies feuilles arrivent.",
+        "La plante sait enfin se nourrir seule. Les cotylédons sèchent."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Savoir attendre"
+    },
+    "Certaines graines attendent le froid, d'autres la lumière, la pluie ou même le feu. Celles du coquelicot patientent des dizaines d'années.",
+    "Le record est en Israël : des graines de dattier vieilles de deux mille ans ont germé.",
+    {
+     "e": "Pose trois haricots secs sur un coton humide, près d'une fenêtre. En une semaine, tu verras les premières étapes."
+    },
+    {
+     "r": [
+      "Il faut de l'eau, de l'air et de la chaleur.",
+      "La racine sort avant la tige.",
+      "Les cotylédons sont les réserves de la graine."
+     ]
+    },
+    {
+     "c": [
+      "papaver-rhoeas",
+      "vicia-sativa",
+      "trifolium-pratense",
+      "portulaca-oleracea"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "voyages",
+   "titre": "Les graines voyagent",
+   "resume": "Parachutes, crochets, canons et fourmis.",
+   "partie": "livre",
+   "niveau": 1,
+   "image": "voyages",
+   "blocs": [
+    "Une plante ne marche pas. Ses graines, si. Loin de leur mère, elles trouvent de la place et de la lumière.",
+    {
+     "p": [
+      "voyages",
+      "Un pissenlit lâche ses parachutes, un chardonneret est perché près de baies, un renard porte des boules de bardane, un concombre d'âne crache et des fourmis portent des graines.",
+      [
+       [
+        "Par le vent.",
+        "Le pissenlit et le salsifis ont des parachutes, la clématite a des plumes."
+       ],
+       [
+        "Dans un ventre.",
+        "L'oiseau mange la baie et sème la graine plus loin, avec de l'engrais."
+       ],
+       [
+        "Sur un pelage.",
+        "Les crochets de la bardane et du gaillet gratteron attrapent le premier venu."
+       ],
+       [
+        "Par explosion.",
+        "Le concombre d'âne crache. La cardamine se détend comme un ressort."
+       ],
+       [
+        "À dos de fourmi.",
+        "La violette colle une friandise sur ses graines. La fourmi emporte tout, mange le cadeau et jette la graine."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Et nous ?"
+    },
+    "Nous sommes de grands semeurs. Le séneçon du Cap est arrivé dans la laine de moutons, à Mazamet, à une heure et demie d'ici. Le plantain voyage sous nos semelles. On raconte que la vergerette du Canada est venue dans un oiseau empaillé.",
+    {
+     "e": "Après ta prochaine balade, regarde tes chaussettes et tes semelles. Compte les passagers."
+    },
+    {
+     "r": [
+      "Un plumet ou une aile : le vent.",
+      "Une baie colorée : un oiseau.",
+      "Des crochets : un animal, ou ta chaussette."
+     ]
+    },
+    {
+     "c": [
+      "taraxacum-officinale",
+      "arctium-lappa",
+      "ecballium-elaterium",
+      "viola-odorata",
+      "clematis-vitalba",
+      "galium-aparine",
+      "cardamine-hirsuta",
+      "senecio-inaequidens"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vies",
+   "titre": "Une vie de plante",
+   "resume": "Un an, deux ans ou bien plus : trois façons de vivre.",
+   "partie": "livre",
+   "niveau": 1,
+   "image": "vies",
+   "blocs": [
+    "Toutes les plantes n'ont pas la même idée du temps.",
+    {
+     "p": [
+      "vies",
+      "Trois bandes de terre sur trois années : un coquelicot qui se ressème, un chardon qui fleurit la deuxième année, des pâquerettes qui grossissent.",
+      [
+       [
+        "Annuelle.",
+        "Elle naît, fleurit, sème et meurt en quelques mois. Ses graines prennent la suite."
+       ],
+       [
+        "Bisannuelle.",
+        "La première année, une rosette et des réserves. La deuxième, une tige, des fleurs, puis la mort."
+       ],
+       [
+        "Vivace.",
+        "Elle revient chaque année de la même racine, et elle grossit."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "À quoi ça sert de le savoir"
+    },
+    {
+     "l": [
+      "Les racines à manger sont celles des bisannuelles, la première année. Ensuite, la fleur a tout pris. C'est le cas de la carotte et de la bardane.",
+      "Un coin de terre retourné appartient aux annuelles, toujours pressées.",
+      "Une vieille pelouse appartient aux vivaces, qui prennent leur temps."
+     ]
+    },
+    {
+     "h": "Les pressées et les patientes"
+    },
+    "La drave printanière boucle toute sa vie en quelques semaines. Un olivier peut dépasser mille ans.",
+    {
+     "e": "Repère une rosette au ras du sol. Reviens au printemps suivant : si une grande tige a poussé, c'est sans doute une bisannuelle."
+    },
+    {
+     "r": [
+      "Annuelle : un an. Bisannuelle : deux. Vivace : beaucoup plus.",
+      "Une rosette est souvent la première année d'une bisannuelle.",
+      "Beaucoup de plantes de trottoir sont des annuelles pressées."
+     ]
+    },
+    {
+     "c": [
+      "papaver-rhoeas",
+      "erophila-verna",
+      "daucus-carota",
+      "arctium-lappa",
+      "bellis-perennis",
+      "urtica-dioica"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "noms",
+   "titre": "Les noms des plantes",
+   "resume": "Pourquoi du latin, et comment le lire.",
+   "partie": "livre",
+   "niveau": 1,
+   "image": "noms",
+   "blocs": [
+    "Chaque plante a une adresse, comme une boîte rangée dans une boîte.",
+    {
+     "p": [
+      "noms",
+      "Une grande boîte « Famille des Astéracées » contient deux boîtes : le genre Bellis avec la pâquerette, le genre Taraxacum avec le pissenlit.",
+      [
+       [
+        "La famille.",
+        "Une grande maison, où l'on se ressemble par les fleurs. Son nom finit presque toujours par « acées »."
+       ],
+       [
+        "Le genre.",
+        "Un étage de la maison, avec des cousines très proches. Il prend une majuscule."
+       ],
+       [
+        "L'espèce.",
+        "Une seule sorte de plante. Elle porte deux noms : celui de son genre, puis le sien."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Pourquoi du latin ?"
+    },
+    "« Bouton d'or » désigne des plantes différentes selon les villages. Le nom latin n'en désigne qu'une, partout dans le monde. C'est le Suédois Carl von Linné qui a généralisé ces noms doubles, en 1753.",
+    {
+     "h": "Des mots qui parlent"
+    },
+    {
+     "l": [
+      "officinalis : vendue autrefois par les apothicaires.",
+      "vulgaris : commune.",
+      "arvensis : des champs.",
+      "muralis : des murs.",
+      "sativa : cultivée.",
+      "repens : rampante.",
+      "hirsuta : poilue.",
+      "nigra, alba, rubra : noire, blanche, rouge."
+     ]
+    },
+    {
+     "h": "Pourquoi ils changent"
+    },
+    "Quand l'ADN montre qu'une plante était dans la mauvaise boîte, elle déménage et change de nom. C'est arrivé à la ficaire.",
+    {
+     "e": "Ouvre cinq cartes au hasard. Lis leur nom latin et devine ce qu'il raconte."
+    },
+    {
+     "r": [
+      "Famille, puis genre, puis espèce : de la plus grande boîte à la plus petite.",
+      "Le nom latin est le même partout.",
+      "Il décrit souvent la plante : sa couleur, ses poils ou son lieu."
+     ]
+    },
+    {
+     "c": [
+      "cymbalaria-muralis",
+      "ranunculus-repens",
+      "cardamine-hirsuta",
+      "solanum-nigrum",
+      "trifolium-repens",
+      "ranunculus-ficaria"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deux",
+   "titre": "Une feuille ou deux ?",
+   "resume": "Monocotylédones et eudicotylédones, en quatre coups d'œil.",
+   "partie": "livre",
+   "niveau": 2,
+   "image": "deux",
+   "blocs": [
+    "Les plantes à fleurs se partagent surtout en deux clans. Tout commence dans la graine, avec la première feuille : le cotylédon.",
+    {
+     "p": [
+      "deux",
+      "À gauche, une jeune monocotylédone. À droite, une jeune eudicotylédone. On compare leur première feuille, leurs nervures, leurs pétales et leurs racines.",
+      [
+       [
+        "La naissance.",
+        "Un seul cotylédon à gauche, deux à droite."
+       ],
+       [
+        "Les nervures.",
+        "Parallèles à gauche, en filet à droite."
+       ],
+       [
+        "Les pétales.",
+        "Par trois à gauche, par quatre ou cinq à droite."
+       ],
+       [
+        "Les racines.",
+        "En touffe à gauche. À droite, une grosse avec des petites sur les côtés."
+       ]
+      ]
+     ]
+    },
+    "Chaque clan a sa fiche : [les monocotylédones](#/groupe/mono) et [les eudicotylédones](#/groupe/eudi).",
+    {
+     "h": "Les pièges"
+    },
+    {
+     "l": [
+      "L'arum a des nervures en filet, et c'est pourtant une monocotylédone.",
+      "Le plantain a des nervures presque parallèles, et c'est pourtant une eudicotylédone.",
+      "Un seul signe ne suffit pas. Il en faut deux ou trois."
+     ]
+    },
+    {
+     "e": "Mets une feuille de poireau, puis une feuille de salade, devant une lampe. Compare les nervures."
+    },
+    {
+     "r": [
+      "Mono veut dire un : un cotylédon, des nervures parallèles, des fleurs par trois.",
+      "Eudi veut dire deux, et vrai : deux cotylédons, des nervures en filet, des fleurs par quatre ou cinq.",
+      "Les herbes, les iris et les ails sont des monocotylédones."
+     ]
+    },
+    {
+     "c": [
+      "iris-foetidissima",
+      "allium-ampeloprasum",
+      "arum-italicum",
+      "malva-sylvestris",
+      "plantago-lanceolata",
+      "dactylis-glomerata"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "usine",
+   "titre": "La feuille, une usine à sucre",
+   "resume": "La photosynthèse, sans formule.",
+   "partie": "livre",
+   "niveau": 2,
+   "image": "usine",
+   "blocs": [
+    "Une plante ne mange pas la terre. Elle fabrique son repas avec de l'air, de l'eau et du soleil. C'est la photosynthèse.",
+    {
+     "p": [
+      "usine",
+      "Une grande feuille au soleil. Des flèches montrent la lumière, l'eau, le gaz carbonique qui entre, le sucre et l'oxygène qui sortent.",
+      [
+       [
+        "La lumière.",
+        "C'est l'énergie de l'usine."
+       ],
+       [
+        "L'eau.",
+        "Elle monte des racines."
+       ],
+       [
+        "Le gaz carbonique.",
+        "Il entre par des portes minuscules, surtout sous la feuille : les stomates."
+       ],
+       [
+        "Le sucre.",
+        "Il part nourrir toute la plante."
+       ],
+       [
+        "L'oxygène.",
+        "C'est le déchet de l'usine. Nous le respirons."
+       ]
+      ]
+     ]
+    },
+    "Dans la loupe, les petits grains verts sont les chloroplastes : tout se passe là. Leur couleur vient de la chlorophylle. Elle avale surtout la lumière rouge et la bleue, et renvoie la verte.",
+    {
+     "h": "La nuit"
+    },
+    "Sans lumière, l'usine s'arrête. Mais la plante respire jour et nuit, comme toi, et brûle un peu de son sucre.",
+    {
+     "h": "Celles qui trichent"
+    },
+    "L'orobanche du lierre n'a pas de chlorophylle : elle vole le sucre de sa voisine. Le pourpier assoiffé, lui, ouvre ses portes la nuit, à la fraîche.",
+    {
+     "h": "Un arbre est fait d'air"
+    },
+    "Au 17e siècle, le savant van Helmont fit pousser un saule en pot pendant cinq ans. L'arbre avait pris plus de soixante-dix kilos, et la terre n'avait presque rien perdu. Le bois vient surtout de l'air et de l'eau.",
+    {
+     "e": "Plonge une feuille fraîche dans un verre d'eau, au soleil. Une heure plus tard, de petites bulles la couvrent."
+    },
+    {
+     "r": [
+      "Lumière, eau et gaz carbonique donnent du sucre et de l'oxygène.",
+      "La chlorophylle capte la lumière et donne le vert.",
+      "La plante respire tout le temps, mais ne fabrique que le jour."
+     ]
+    },
+    {
+     "c": [
+      "orobanche-hederae",
+      "portulaca-oleracea",
+      "hedera-helix"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "messagers",
+   "titre": "Les messagers du pollen",
+   "resume": "Abeilles, papillons, vent : à chaque fleur son facteur.",
+   "partie": "livre",
+   "niveau": 2,
+   "image": "messagers",
+   "blocs": [
+    "Le pollen doit passer d'une fleur à l'autre. La plante ne bouge pas, alors elle engage un messager.",
+    {
+     "p": [
+      "messagers",
+      "À gauche, le jour : une abeille près d'un lamier, un papillon sur une centranthe. À droite, la nuit : un papillon gris vers une grande fleur blanche, et du pollen emporté par le vent.",
+      [
+       [
+        "L'abeille.",
+        "Elle aime le bleu, le violet et le jaune. Le lamier lui a préparé une piste d'atterrissage."
+       ],
+       [
+        "Le papillon.",
+        "Sa longue trompe atteint le fond des tubes étroits, comme ceux de la centranthe."
+       ],
+       [
+        "Le papillon de nuit.",
+        "Il suit les fleurs pâles et parfumées, ouvertes le soir."
+       ],
+       [
+        "Le vent.",
+        "Il ne demande rien. Alors les graminées n'ont ni pétale ni parfum, mais énormément de pollen. Ton nez le sait, au printemps."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Un salaire, ou une arnaque"
+    },
+    "Le nectar est un paiement : du sucre contre un transport. Certaines trichent. Des orchidées imitent une abeille femelle, et le mâle repart sans rien, couvert de pollen.",
+    {
+     "h": "L'arum, un piège d'une nuit"
+    },
+    "L'arum d'Italie chauffe et sent mauvais pour attirer des moucherons. Il les enferme une nuit, les poudre de pollen, puis les relâche.",
+    {
+     "h": "Et sans personne ?"
+    },
+    "La violette et le lamier amplexicaule gardent des fleurs toujours fermées, qui se fécondent seules. C'est moins bien, mais c'est sûr.",
+    {
+     "e": "Un jour doux, assieds-toi dix minutes devant un buisson en fleur. Note qui vient, et sur quelle fleur."
+    },
+    {
+     "r": [
+      "Fleur colorée et parfumée : elle attend un animal.",
+      "Fleur verte et sans parfum : elle attend souvent le vent.",
+      "Le nectar est un salaire."
+     ]
+    },
+    {
+     "c": [
+      "lamium-purpureum",
+      "centranthus-ruber",
+      "mirabilis-jalapa",
+      "arum-italicum",
+      "anacamptis-pyramidalis",
+      "dactylis-glomerata"
+     ]
+    }
+   ]
+  },
+  {
    "id": "familles",
    "titre": "Reconnaître une famille",
    "resume": "Un coup d'œil à la fleur, et tu sais où chercher.",
@@ -10360,153 +11045,6 @@
    "partie": "livre",
    "niveau": 2,
    "dessin": "croix"
-  },
-  {
-   "id": "cigues",
-   "titre": "Carottes et ciguës",
-   "resume": "La confusion la plus dangereuse, et comment l'éviter.",
-   "blocs": [
-    "Dans la famille des ombelles, on trouve la carotte, le persil et trois des plantes les plus dangereuses de France.",
-    {
-     "h": "La règle"
-    },
-    "Au début, ne mange aucune ombelle blanche sauvage. Photographie-les, compare-les, et laisse-les.",
-    {
-     "h": "Qui est qui ?"
-    },
-    {
-     "s": [
-      "Carotte sauvage",
-      false,
-      "Tige et feuilles poilues, odeur de carotte. Souvent une fleur pourpre au centre. Fanée, l'ombelle se referme en nid."
-     ]
-    },
-    {
-     "s": [
-      "Grande ciguë",
-      true,
-      "Tige lisse, sans un poil, tachée de pourpre. Odeur désagréable. Elle peut dépasser deux mètres."
-     ]
-    },
-    {
-     "s": [
-      "Œnanthe safranée",
-      true,
-      "Au bord de l'eau et dans les fossés. Racines en bouquet de navets, jus qui jaunit à l'air. Une seule racine peut tuer."
-     ]
-    },
-    {
-     "s": [
-      "Petite ciguë",
-      true,
-      "Dans les jardins et les potagers. Elle ressemble au persil, avec de longues languettes qui pendent sous les petites ombelles."
-     ]
-    },
-    {
-     "h": "Trois questions"
-    },
-    {
-     "l": [
-      "La tige est-elle lisse, sans un seul poil ? On s'arrête là.",
-      "Y a-t-il des taches pourpres ? On s'arrête là.",
-      "Est-ce au bord de l'eau ? On s'arrête là."
-     ]
-    },
-    "Même avec trois bonnes réponses, fais confirmer par quelqu'un qui connaît ces plantes.",
-    {
-     "h": "Et les becs de grue ?"
-    },
-    "Jeunes, leurs feuilles en dentelle ressemblent à celles de la grande ciguë. Attends toujours les fleurs roses et les longs becs.",
-    {
-     "c": [
-      "daucus-carota",
-      "erodium-cicutarium",
-      "geranium-robertianum"
-     ]
-    },
-    {
-     "tel": 1
-    },
-    {
-     "n": "D'après les alertes de l'Anses et des centres antipoison."
-    }
-   ],
-   "partie": "terrain",
-   "niveau": 3,
-   "dessin": "ombelle"
-  },
-  {
-   "id": "trefles",
-   "titre": "Trèfle ou pas trèfle ?",
-   "resume": "Six plantes à trois folioles, dont une toxique.",
-   "blocs": [
-    "Trois folioles ne font pas toujours un trèfle. Sur les trottoirs, six plantes jouent à ce jeu.",
-    {
-     "s": [
-      "Trèfle blanc",
-      false,
-      "Boule blanche, folioles souvent marquées d'un arc clair, tiges rampantes."
-     ]
-    },
-    {
-     "s": [
-      "Trèfle des prés",
-      false,
-      "Boule rose posée sur deux feuilles, un V clair sur les folioles."
-     ]
-    },
-    {
-     "s": [
-      "Oxalis corniculé",
-      false,
-      "Folioles en cœur, comme dessinées par un enfant. Cinq pétales jaunes et des fruits en bougie."
-     ]
-    },
-    {
-     "s": [
-      "Luzerne polymorphe",
-      false,
-      "Folioles dentées au bout. Fleurs jaunes minuscules, puis fruits en spirale à crochets."
-     ]
-    },
-    {
-     "s": [
-      "Lotier corniculé",
-      true,
-      "Compte bien : cinq folioles, dont deux tout en bas. Bouquet de fleurs jaunes et rouges, gousses en patte de poule."
-     ]
-    },
-    {
-     "s": [
-      "Fraisier des Indes",
-      false,
-      "Grandes folioles dentées, fleur jaune et fausse fraise dressée. On ne la mange pas."
-     ]
-    },
-    {
-     "h": "Le bon réflexe"
-    },
-    {
-     "l": [
-      "Folioles en cœur : un oxalis.",
-      "Folioles dentées au bout : une luzerne, ou un fraisier si elles sont grandes.",
-      "Deux folioles de plus à la base : le lotier. On ne le mange pas."
-     ]
-    },
-    {
-     "c": [
-      "trifolium-repens",
-      "trifolium-pratense",
-      "oxalis-corniculata",
-      "medicago-polymorpha",
-      "lotus-corniculatus",
-      "duchesnea-indica"
-     ]
-    }
-   ],
-   "partie": "terrain",
-   "niveau": 2,
-   "dessin": "trefle"
   },
   {
    "id": "herbes",
@@ -10618,6 +11156,73 @@
    "dessin": "panicule"
   },
   {
+   "id": "defenses",
+   "titre": "Se défendre sans bouger",
+   "resume": "Épines, aiguilles, lait et parfums de guerre.",
+   "partie": "livre",
+   "niveau": 2,
+   "image": "defenses",
+   "blocs": [
+    "Une plante ne peut ni fuir ni se cacher. Alors elle s'arme.",
+    {
+     "p": [
+      "defenses",
+      "Cinq loupes : une branche à épines, une tige à aiguillons, des poils d'ortie, une tige d'euphorbe qui coule, une chenille sur une feuille d'alliaire.",
+      [
+       [
+        "L'épine.",
+        "Un bout de branche ou de feuille durci. Elle tient bon."
+       ],
+       [
+        "L'aiguillon.",
+        "Il pousse sur la peau de la tige, et se détache d'une pichenette. La ronce et le rosier en ont."
+       ],
+       [
+        "Le poil urticant.",
+        "Une aiguille de verre, pleine d'un liquide brûlant. C'est l'arme de l'ortie."
+       ],
+       [
+        "Le lait.",
+        "Il englue les insectes et brûle la bouche."
+       ],
+       [
+        "L'odeur.",
+        "L'alliaire ne sent l'ail que si on la croque. La chenille change souvent de menu."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Les poisons"
+    },
+    "Les plantes toxiques ne nous visent pas : elles se protègent des insectes et des animaux qui broutent. Le café et le piment sont aussi des armes. Un poison et un médicament sont parfois la même molécule, à des doses différentes.",
+    {
+     "h": "Appeler au secours"
+    },
+    "Quand des chenilles l'attaquent, le maïs lâche un parfum. Il attire de petites guêpes, qui pondent dans les chenilles.",
+    {
+     "e": "Compare une ronce et un prunellier. Du bout d'un bâton, pousse l'aiguillon, puis l'épine, sur le côté."
+    },
+    {
+     "r": [
+      "Une épine tient, un aiguillon se détache.",
+      "Une odeur forte ou un lait sont souvent des armes.",
+      "Une plante toxique est une plante qui se protège."
+     ]
+    },
+    {
+     "c": [
+      "prunus-spinosa",
+      "rubus-fruticosus",
+      "urtica-dioica",
+      "euphorbia-peplus",
+      "alliaria-petiolata",
+      "datura-stramonium"
+     ]
+    }
+   ]
+  },
+  {
    "id": "lait",
    "titre": "Les plantes qui pleurent",
    "resume": "Lait blanc, jus orange : ce que dit une tige cassée.",
@@ -10653,6 +11258,296 @@
    "partie": "livre",
    "niveau": 2,
    "dessin": "composee"
+  },
+  {
+   "id": "hiver",
+   "titre": "Passer l'hiver",
+   "resume": "Où se cachent les plantes quand tout semble mort.",
+   "partie": "livre",
+   "niveau": 2,
+   "image": "hiver",
+   "blocs": [
+    "Un trottoir d'hiver paraît vide. Il est plein de plantes qui attendent, chacune dans sa cachette.",
+    {
+     "p": [
+      "hiver",
+      "Un paysage de neige en coupe : une rosette, des bourgeons, un bulbe et des graines sous la terre, du lierre sur un tronc.",
+      [
+       [
+        "La rosette.",
+        "Des feuilles plaquées au sol, à l'abri du vent, qui profitent du moindre soleil."
+       ],
+       [
+        "Le bourgeon.",
+        "Les feuilles du printemps, déjà prêtes, emballées dans des écailles."
+       ],
+       [
+        "Le bulbe.",
+        "Un garde-manger sous la terre. La dame de onze heures y dort."
+       ],
+       [
+        "La graine.",
+        "Les annuelles meurent, mais leurs graines attendent."
+       ],
+       [
+        "La feuille qui résiste.",
+        "Le lierre garde les siennes, épaisses et cirées."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Le froid est utile"
+    },
+    "Beaucoup de graines et de bulbes ont besoin d'un coup de froid pour se réveiller. Sans hiver, ils ne sauraient pas que le printemps est arrivé.",
+    {
+     "h": "L'hiver toulousain"
+    },
+    "Ici, il gèle peu. Le mouron des oiseaux, la véronique de Perse et la pâquerette fleurissent même en janvier. C'est une bonne saison pour débuter : il y a moins de plantes, et on les voit mieux.",
+    {
+     "e": "Choisis une rosette près de chez toi et photographie-la chaque mois. Au printemps, tu sauras qui elle est."
+    },
+    {
+     "r": [
+      "Rosette, bourgeon, bulbe, graine : quatre cachettes.",
+      "Une plante sans feuilles n'est pas forcément morte.",
+      "Le froid sert de réveil."
+     ]
+    },
+    {
+     "c": [
+      "taraxacum-officinale",
+      "cardamine-hirsuta",
+      "allium-neapolitanum",
+      "hedera-helix",
+      "stellaria-media",
+      "arum-italicum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trottoir",
+   "titre": "Vivre sur un trottoir",
+   "resume": "Comment une fissure devient un jardin.",
+   "partie": "livre",
+   "niveau": 2,
+   "image": "trottoir",
+   "blocs": [
+    "Il fait chaud, il fait sec, on se fait marcher dessus. Et pourtant, elles y vivent.",
+    {
+     "p": [
+      "trottoir",
+      "Un trottoir en coupe : un pissenlit pousse dans une fente avec une longue racine, une botte marche sur un plantain, des fourmis longent un mur chaud.",
+      [
+       [
+        "La fissure.",
+        "Un peu de poussière, un peu d'eau : c'est assez pour une graine."
+       ],
+       [
+        "La racine.",
+        "Sous le bitume, la terre reste fraîche. Une longue racine va la chercher."
+       ],
+       [
+        "Les pas.",
+        "Les feuilles du plantain plient, s'aplatissent et se relèvent."
+       ],
+       [
+        "La chaleur.",
+        "La nuit, le mur rend la chaleur du jour. Les plantes du Sud adorent."
+       ],
+       [
+        "Les fourmis.",
+        "Elles rangent des graines dans les fentes. Voilà pourquoi la violette fleurit au pied des murs."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Un paysage venu d'ailleurs"
+    },
+    "Pour une plante, un trottoir ressemble à un rocher, à une plage ou à une steppe. Le plantain corne de cerf vient du bord de mer, la pariétaire des falaises, le chiendent pied-de-poule des pays chauds.",
+    {
+     "h": "Elles nous rendent service"
+    },
+    {
+     "l": [
+      "Elles rafraîchissent la rue.",
+      "Elles aident la pluie à entrer dans le sol.",
+      "Elles nourrissent les premières abeilles."
+     ]
+    },
+    {
+     "h": "Leur retour"
+    },
+    "Depuis 2017, les villes françaises ne peuvent plus répandre de désherbants chimiques dans les rues. Les sauvages en ont profité.",
+    {
+     "e": "Compte les espèces différentes entre ta porte et le premier carrefour. Dix, c'est déjà bien."
+    },
+    {
+     "r": [
+      "Une fissure suffit.",
+      "Les plantes de trottoir viennent souvent des rochers, des plages et des pays chauds.",
+      "Piétinée ne veut pas dire vaincue."
+     ]
+    },
+    {
+     "c": [
+      "plantago-coronopus",
+      "parietaria-judaica",
+      "cynodon-dactylon",
+      "polycarpon-tetraphyllum",
+      "viola-odorata",
+      "poa-annua"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "titre": "La longue histoire des plantes",
+   "resume": "De l'algue à la fleur, en 500 millions d'années.",
+   "partie": "livre",
+   "niveau": 3,
+   "image": "histoire",
+   "blocs": [
+    "Chaque marche de cet escalier est une invention. Tu peux encore toutes les croiser en ville.",
+    {
+     "p": [
+      "histoire",
+      "Un escalier de cinq marches : des algues dans l'eau, des mousses, des fougères, un sapin, puis une plante en fleur avec une abeille.",
+      [
+       [
+        "Les algues vertes.",
+        "Elles vivent dans l'eau. Une de leurs cousines en est sortie il y a environ 470 millions d'années."
+       ],
+       [
+        "Les mousses.",
+        "Sur la terre ferme, mais sans vraies racines ni tuyaux. Elles restent petites et boivent par toute leur surface."
+       ],
+       [
+        "Les fougères.",
+        "Elles ont des tuyaux, donc elles grandissent. Elles se sèment avec des spores et ont encore besoin d'eau pour se reproduire."
+       ],
+       [
+        "Les conifères.",
+        "Ils ont la graine, qui résiste au sec. Elle reste nue, posée sur une écaille."
+       ],
+       [
+        "Les plantes à fleurs.",
+        "Elles cachent la graine dans un fruit et engagent les insectes. Elles arrivent il y a environ 140 millions d'années, au temps des dinosaures."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Aujourd'hui"
+    },
+    "Environ neuf plantes terrestres sur dix ont des fleurs. Presque toutes les cartes du grimoire aussi. [Les fougères](#/groupe/fougeres) font exception.",
+    {
+     "h": "Un mystère"
+    },
+    "Les fleurs semblent arriver d'un coup dans les fossiles. Darwin parlait d'un « abominable mystère ». On cherche encore.",
+    {
+     "h": "Attention à l'escalier"
+    },
+    "Les mousses ne sont pas des fleurs ratées. Elles ont continué à évoluer, elles aussi, de leur côté. L'histoire des plantes ressemble moins à une échelle qu'à un arbre.",
+    {
+     "e": "Sur un vieux mur de briques, cherche trois marches : une mousse, une fougère et une plante à fleurs."
+    },
+    {
+     "r": [
+      "Quatre inventions : les tuyaux, la graine, la fleur, le fruit.",
+      "Les fougères ont des spores, pas de graines.",
+      "Les fleurs sont récentes : elles ont connu les dinosaures."
+     ]
+    },
+    {
+     "c": [
+      "asplenium-trichomanes",
+      "polypodium-interjectum",
+      "arum-italicum",
+      "bellis-perennis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capitule",
+   "titre": "Une fleur faite de cent fleurs",
+   "resume": "Le secret de la pâquerette, coupée en deux.",
+   "partie": "livre",
+   "niveau": 3,
+   "image": "capitule",
+   "blocs": [
+    "Tu crois cueillir une fleur ? C'est un bouquet. On l'appelle un capitule, et toutes les Astéracées en ont.",
+    {
+     "p": [
+      "capitule",
+      "Une pâquerette coupée en deux, avec deux loupes : une fleur jaune en tube et une fleur blanche en languette.",
+      [
+       [
+        "La ligule.",
+        "Ce « pétale » blanc est une fleur entière, étirée d'un côté. Elle attire les insectes."
+       ],
+       [
+        "Le tube.",
+        "Chaque point jaune est une fleur aussi, avec cinq pointes, des étamines et un pistil."
+       ],
+       [
+        "Le réceptacle.",
+        "Le coussin qui les porte toutes."
+       ],
+       [
+        "Les bractées.",
+        "De petites feuilles vertes, qui protègent l'ensemble."
+       ],
+       [
+        "L'ovaire.",
+        "Il y en a un par fleur, et chacun donne une seule graine."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Trois sortes de capitules"
+    },
+    {
+     "l": [
+      "Des tubes au centre, des ligules autour : la pâquerette, l'achillée, les vergerettes.",
+      "Rien que des ligules, et du lait dans la tige : le pissenlit, les laitues, la chicorée.",
+      "Rien que des tubes : les cirses, la bardane, le séneçon commun."
+     ]
+    },
+    {
+     "h": "Des spirales de mathématicien"
+    },
+    "Au cœur, les fleurs dessinent des spirales. Compte-les : tu tombes presque toujours sur 13, 21 ou 34. Dans cette suite, chaque nombre est la somme des deux précédents.",
+    {
+     "h": "Pourquoi tricher ainsi ?"
+    },
+    "Une abeille posée sur un capitule visite des dizaines de fleurs sans s'envoler. C'est rapide pour elle, et rentable pour la plante. Avec cette idée, les Astéracées sont devenues l'une des plus grandes familles du monde.",
+    {
+     "e": "Ouvre une pâquerette avec l'ongle et sépare une ligule et un tube. Avec l'appareil photo de ton téléphone, en gros plan, cherche les cinq pointes."
+    },
+    {
+     "r": [
+      "Un capitule est un bouquet serré.",
+      "Le « pétale » d'une pâquerette est une fleur, la ligule.",
+      "Rien que des ligules et du lait : pense au pissenlit et aux salades."
+     ]
+    },
+    {
+     "c": [
+      "bellis-perennis",
+      "taraxacum-officinale",
+      "cirsium-vulgare",
+      "achillea-millefolium",
+      "cichorium-intybus",
+      "arctium-lappa"
+     ]
+    }
+   ]
   },
   {
    "id": "assiette",
@@ -10703,6 +11598,153 @@
    "partie": "terrain",
    "niveau": 2,
    "icone": "chaudron"
+  },
+  {
+   "id": "trefles",
+   "titre": "Trèfle ou pas trèfle ?",
+   "resume": "Six plantes à trois folioles, dont une toxique.",
+   "blocs": [
+    "Trois folioles ne font pas toujours un trèfle. Sur les trottoirs, six plantes jouent à ce jeu.",
+    {
+     "s": [
+      "Trèfle blanc",
+      false,
+      "Boule blanche, folioles souvent marquées d'un arc clair, tiges rampantes."
+     ]
+    },
+    {
+     "s": [
+      "Trèfle des prés",
+      false,
+      "Boule rose posée sur deux feuilles, un V clair sur les folioles."
+     ]
+    },
+    {
+     "s": [
+      "Oxalis corniculé",
+      false,
+      "Folioles en cœur, comme dessinées par un enfant. Cinq pétales jaunes et des fruits en bougie."
+     ]
+    },
+    {
+     "s": [
+      "Luzerne polymorphe",
+      false,
+      "Folioles dentées au bout. Fleurs jaunes minuscules, puis fruits en spirale à crochets."
+     ]
+    },
+    {
+     "s": [
+      "Lotier corniculé",
+      true,
+      "Compte bien : cinq folioles, dont deux tout en bas. Bouquet de fleurs jaunes et rouges, gousses en patte de poule."
+     ]
+    },
+    {
+     "s": [
+      "Fraisier des Indes",
+      false,
+      "Grandes folioles dentées, fleur jaune et fausse fraise dressée. On ne la mange pas."
+     ]
+    },
+    {
+     "h": "Le bon réflexe"
+    },
+    {
+     "l": [
+      "Folioles en cœur : un oxalis.",
+      "Folioles dentées au bout : une luzerne, ou un fraisier si elles sont grandes.",
+      "Deux folioles de plus à la base : le lotier. On ne le mange pas."
+     ]
+    },
+    {
+     "c": [
+      "trifolium-repens",
+      "trifolium-pratense",
+      "oxalis-corniculata",
+      "medicago-polymorpha",
+      "lotus-corniculatus",
+      "duchesnea-indica"
+     ]
+    }
+   ],
+   "partie": "terrain",
+   "niveau": 2,
+   "dessin": "trefle"
+  },
+  {
+   "id": "cigues",
+   "titre": "Carottes et ciguës",
+   "resume": "La confusion la plus dangereuse, et comment l'éviter.",
+   "blocs": [
+    "Dans la famille des ombelles, on trouve la carotte, le persil et trois des plantes les plus dangereuses de France.",
+    {
+     "h": "La règle"
+    },
+    "Au début, ne mange aucune ombelle blanche sauvage. Photographie-les, compare-les, et laisse-les.",
+    {
+     "h": "Qui est qui ?"
+    },
+    {
+     "s": [
+      "Carotte sauvage",
+      false,
+      "Tige et feuilles poilues, odeur de carotte. Souvent une fleur pourpre au centre. Fanée, l'ombelle se referme en nid."
+     ]
+    },
+    {
+     "s": [
+      "Grande ciguë",
+      true,
+      "Tige lisse, sans un poil, tachée de pourpre. Odeur désagréable. Elle peut dépasser deux mètres."
+     ]
+    },
+    {
+     "s": [
+      "Œnanthe safranée",
+      true,
+      "Au bord de l'eau et dans les fossés. Racines en bouquet de navets, jus qui jaunit à l'air. Une seule racine peut tuer."
+     ]
+    },
+    {
+     "s": [
+      "Petite ciguë",
+      true,
+      "Dans les jardins et les potagers. Elle ressemble au persil, avec de longues languettes qui pendent sous les petites ombelles."
+     ]
+    },
+    {
+     "h": "Trois questions"
+    },
+    {
+     "l": [
+      "La tige est-elle lisse, sans un seul poil ? On s'arrête là.",
+      "Y a-t-il des taches pourpres ? On s'arrête là.",
+      "Est-ce au bord de l'eau ? On s'arrête là."
+     ]
+    },
+    "Même avec trois bonnes réponses, fais confirmer par quelqu'un qui connaît ces plantes.",
+    {
+     "h": "Et les becs de grue ?"
+    },
+    "Jeunes, leurs feuilles en dentelle ressemblent à celles de la grande ciguë. Attends toujours les fleurs roses et les longs becs.",
+    {
+     "c": [
+      "daucus-carota",
+      "erodium-cicutarium",
+      "geranium-robertianum"
+     ]
+    },
+    {
+     "tel": 1
+    },
+    {
+     "n": "D'après les alertes de l'Anses et des centres antipoison."
+    }
+   ],
+   "partie": "terrain",
+   "niveau": 3,
+   "dessin": "ombelle"
   }
  ],
  "groupes": [
@@ -10740,7 +11782,26 @@
    "celebres": "Blé, riz, maïs, ail, tulipe, orchidée, palmier, banane",
    "reste": "Elles ne savent pas fabriquer de vrai bois. Le palmier n'est donc pas un arbre comme les autres : c'est une herbe géante.",
    "wiki": "Monocotylédone",
-   "guide": "deux"
+   "guide": "deux",
+   "image": "deux",
+   "legende": [
+    [
+     "Un seul cotylédon.",
+     "La première feuille sort toute seule."
+    ],
+    [
+     "Des nervures parallèles.",
+     "Elles courent tout le long de la feuille."
+    ],
+    [
+     "Des fleurs par trois.",
+     "Trois ou six pétales."
+    ],
+    [
+     "Des racines en touffe.",
+     "Toutes de la même taille."
+    ]
+   ]
   },
   {
    "id": "eudi",
@@ -10758,7 +11819,26 @@
    "celebres": "Rose, haricot, tomate, chou, chêne, pâquerette",
    "reste": "Avant, on disait « dicotylédones ». L'ADN a montré que certaines, comme le laurier-sauce et le magnolia, forment des branches à part. On a gardé « eudicotylédones » pour toutes les autres : les vraies.",
    "wiki": "Dicotylédones vraies",
-   "guide": "deux"
+   "guide": "deux",
+   "image": "deux",
+   "legende": [
+    [
+     "Deux cotylédons.",
+     "Ils s'ouvrent face à face."
+    ],
+    [
+     "Des nervures en filet.",
+     "Comme les mailles d'un filet de pêche."
+    ],
+    [
+     "Des fleurs par quatre ou cinq.",
+     "Compte les pétales."
+    ],
+    [
+     "Une racine principale.",
+     "Avec des petites sur les côtés."
+    ]
+   ]
   }
  ]
 }
