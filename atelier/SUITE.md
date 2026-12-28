@@ -7,17 +7,25 @@ Notes de travail pour Claude, à lire avant d'ajouter des cartes.
 - Première vague : 262 plantes communes, sans les arbres. 161 cartes sont faites : les 73 très communes et 88 communes.
 - Restent 100 plantes communes, à lister avec `python3 atelier/outils/reste.py C`. D'abord les 73 qui ne sont pas des herbes, ensuite les 27 herbes, laîches et joncs.
 - Après : les peu communes (`PC`), les rares (`R`, `RR`), puis les champignons, puis les arbres.
-- Prévu plus tard : un onglet quiz à répétition espacée, avec aussi des questions de botanique tirées du petit livre (les encadrés « À retenir » sont faits pour ça), et des cartes d'avertissement pour les sosies dangereux.
+- Prévu plus tard : des cartes d'avertissement pour les sosies dangereux.
 
 ## Les guides
 
 Deux recueils, choisis en haut de la page : `partie: livre` (Le petit livre des plantes, botanique) et `partie: terrain` (Le carnet de terrain). 
 
-- Plan complet du petit livre : 52 chapitres, 43 faits. Quatre niveaux : 1 Graine (facile, 8, complet), 2 Pousse (moyen), 3 Fleur (difficile), 4 Fruit (avancé).
-- Restent à écrire 9 chapitres. Niveau 2 : `feuilles` (alterne, opposée, composée, stipules), `cle` (se servir d'une clé et d'une flore). Niveau 3 : `ovaire` (diagramme et formule d'une fleur, ovaire dessus ou dessous), `fruits` (akène, silique, gousse, drupe, baie), `dormance` (le sommeil des graines, déjà cité par la carte de l'oseille crépue), `raunkiaer` (formes de vie), `strategies` (rapides, costaudes, endurantes). Niveau 4 : `meristeme` (grandir par les bouts, phyllotaxie), `seve` (la sève sucrée, phloème).
-- Ensuite : un glossaire, puis le livre est complet pour les plantes. Mousses, champignons et arbres auront leurs propres chapitres avec leurs vagues de cartes.
+- Le petit livre a 52 chapitres et il est complet pour les plantes : 8 Graine (facile), 21 Pousse (moyen), 12 Fleur (difficile), 11 Fruit (avancé). Mousses, champignons et arbres auront leurs propres chapitres avec leurs vagues de cartes.
+- Glossaire : `glossaire` dans `contenu.json`, `[mot, définition, chapitre]`, page `#/glossaire`.
 - Un chapitre : une intro, une planche numérotée avec sa légende (`p`), deux ou trois parties courtes (`h`, texte ou liste `l`), « À toi de jouer » (`e`), « À retenir » (`r`), des cartes (`c`).
-- Planches : `atelier/planches.py` à `planches4.py`, 1000 x 700, vignette comprise. Les polices de l'appli doivent être installées sur la machine (convertir les `.woff2` de `polices` en `.ttf` avec fontTools).
+- Planches : `atelier/planches.py` à `planches5.py`, 1000 x 700, vignette comprise. Les polices de l'appli doivent être installées sur la machine (convertir les `.woff2` de `polices` en `.ttf` avec fontTools).
+
+## Le quiz et les chapitres lus
+
+- Tout est dans `quiz.js`. Base version 2 : `lus` (chapitres lus) et `revisions` (mémoire de chaque question). On ajoute des tiroirs, on n'en vide jamais.
+- Questions des chapitres : `atelier/questions.py`, à lancer après chaque changement, puis `construire.py`. Quatre à six par chapitre. Tout nouveau chapitre a les siennes.
+- L'identifiant d'une question ne change jamais : `b:<chapitre>:<clé>`, `b:<chapitre>:n<numéro>` pour une planche (`PLQ`), `p:<plante>:<photo|manger|signes|sosie|famille>`. Ne pas réordonner la légende d'une planche de `PLQ`.
+- Les questions sur les plantes naissent toutes seules des cartes. `repere` dans une plante dit quoi regarder quand la photo du Muséum montre plusieurs espèces.
+- Mémoire : FSRS 4.5, la méthode d'Anki, sans réglage. Une question tenue dix jours perd ses choix.
+- Essai : `atelier/outils/essai_quiz.py` part de la version de `HEAD`, met à jour, lit, répond, avance de 40 jours, sauvegarde et restaure. Captures : `quiz_vues.py`.
 
 ## Ce qui ne change jamais
 

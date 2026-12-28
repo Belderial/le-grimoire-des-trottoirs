@@ -20,7 +20,8 @@ const duree=n=>n<=1?'demain':n<14?`${n} jours`:n<60?`${Math.round(n/7)} semaines
 const lune=e=>!e?0:e.s<7?1:e.s<APPRISE?2:3;
 const LSVG=k=>`<svg class="lune" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.500" fill="${k===3?'#f0c56b':'#1d1230'}" stroke="#f0c56b" stroke-width="1.500"/>${k===1?'<path d="M12 2.500a9.500 9.500 0 0 1 0 19c4.500-5 4.500-14 0-19z" fill="#f0c56b"/>':k===2?'<path d="M12 2.500a9.500 9.500 0 0 1 0 19z" fill="#f0c56b"/>':''}</svg>`;
 /* --- les questions --- */
-const PLQ=['parties','fleur','capitule','generations','cellule','tissus','calvin','fecondation','ovaire','seve','meristeme'];
+/* Planches interrogées par leurs numéros. L'ordre d'une légende ne change plus : la mémoire du quiz s'y rattache. */
+const PLQ=['parties','fleur','capitule','generations','cellule','tissus','calvin','fecondation','ovaire','seve','meristeme','feuilles','fruits','raunkiaer'];
 function questionsDe(ch){
   const g=GUIDES().find(x=>x.id===ch),lien=['#/guide/'+ch,g?.partie==='livre'?'Relire le chapitre':'Relire la page'],l=(QS[ch]||[]).map(([k,q,r,f,x,o])=>({id:`b:${ch}:${k}`,p:ch,titre:g?.titre,pose:()=>({q,r,f,x,lien,libre:o!=='c'})})),pb=PLQ.includes(ch)&&g?.blocs?.find(b=>b.p);
   if(pb){const L=pb.p[2].map(([t,x])=>[t.replace(/\.$/,''),x]);L.forEach(([t,x],i)=>l.push({id:`b:${ch}:n${i+1}`,p:ch,titre:g.titre,pose:()=>({q:`Que montre le numéro ${i+1} ?`,img:`img/planches/${pb.p[0]}.webp`,cadre:[1000,700],r:t,f:melange(L.filter((_,j)=>j!==i).map(y=>y[0])).slice(0,3),x,lien,libre:true})}))}

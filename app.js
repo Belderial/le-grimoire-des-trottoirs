@@ -74,6 +74,12 @@ const bloc=b=>typeof b==='string'?`<p>${lien(b)}</p>`:b.h?`<h3>${typo(b.h)}</h3>
 let G=reglage('partie')||'livre';
 const NIV=[,['graine','Graine','facile'],['pousse','Pousse','moyen'],['fleur','Fleur','difficile'],['fruit','Fruit','avancé']];
 const GUIDES=()=>[{id:'carte',titre:'Lire une carte',resume:'Ce que disent les symboles, le liseré doré et les fenêtres allumées.',partie:'terrain',niveau:1,icone:'livre'},{id:'cueillir',titre:'Cueillir en ville',resume:'Où, quand et comment manger une plante sans risque.',partie:'terrain',niveau:1,icone:'lanterne'},...C.guides];
+/* Le glossaire : un mot, sa définition, le chapitre qui en parle. */
+let GQ='';
+function lexique(){
+  const n=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),q=n(GQ.trim()),l=C.glossaire.filter(x=>!q||n(x[0]).includes(q)||q.length>3&&n(x[1]).includes(q)),R={};l.forEach(x=>(R[n(x[0])[0].toUpperCase()]??=[]).push(x));
+  return l.length?Object.entries(R).map(([k,m])=>`<section class="rang"><h2 class="groupe difficulte colle">${k}</h2><dl class="feuille">${m.map(([t,d,g])=>`<div><dt>${typo(t)}</dt><dd>${typo(d)}${g?` <a href="#/guide/${g}">${typo(C.guides.find(x=>x.id===g).titre)}</a>`:''}</dd></div>`).join('')}</dl></section>`).join(''):'<p class="intro">Aucun mot trouvé. Essaie un mot plus court.</p>';
+}
 const V={
   grimoire(){
     const n=C.plantes.filter(p=>D.has(p.id)).length;
@@ -164,7 +170,7 @@ const V={
   guides(){
     const l=GUIDES().filter(g=>g.partie===G),lus=l.filter(g=>LU.has(g.id)).length,livre=G==='livre',ici=C.guides.some(g=>g.partie==='livre'&&g.image);
     return `<h1 class="titre">Guides</h1><div class="bascule" role="group" aria-label="Guides à montrer">${[['livre','Botanique'],['terrain','Terrain']].map(([k,t])=>`<button data-partie="${k}" aria-pressed="${G===k}">${t}</button>`).join('')}</div>
-    ${livre?`${ici?'<div class="couverture"><img src="img/planches/couverture.webp" alt="" width="1000" height="520"></div>':''}<h2 class="grand">Le petit livre des plantes</h2><p class="intro">La botanique en petits chapitres. Commence par les graines, puis grimpe jusqu'aux fruits, la vraie botanique.</p>`:'<h2 class="grand">Le carnet de terrain</h2><p class="intro">Pour lire tes cartes, reconnaître les pièges et cuisiner ta cueillette.</p>'}
+    ${livre?`${ici?'<div class="couverture"><img src="img/planches/couverture.webp" alt="" width="1000" height="520"></div>':''}<h2 class="grand">Le petit livre des plantes</h2><p class="intro">La botanique en petits chapitres. Commence par les graines, puis grimpe jusqu'aux fruits, la vraie botanique.</p><a class="feuille guide gloss" href="#/glossaire">${I('livre','i gros')}<div><h2>Glossaire</h2><p>${C.glossaire.length} mots de botanique, de l'acaule au xylème.</p></div></a>`:'<h2 class="grand">Le carnet de terrain</h2><p class="intro">Pour lire tes cartes, reconnaître les pièges et cuisiner ta cueillette.</p>'}
     <div class="avance"><span class="t">${lus} ${lus>1?'lus':'lu'} sur ${l.length}</span><div class="jauge"><i style="width:${100*lus/l.length}%"></i></div></div>
     ${[1,2,3,4].map(k=>{const q=l.filter(g=>g.niveau===k);return q.length?`<section class="rang"><h2 class="groupe difficulte colle">${I(NIV[k][0])}${NIV[k][1]} <small>${NIV[k][2]}, ${q.filter(g=>LU.has(g.id)).length} sur ${q.length}</small></h2>${q.map(g=>`<a class="feuille guide ${LU.has(g.id)?'lu':''}" href="#/guide/${g.id}">${LU.has(g.id)?`<span class="sceau" role="img" aria-label="Lu">${I('coche')}</span>`:''}${g.image?`<img src="img/planches/mini/${g.image}.webp" alt="" width="180" height="180" loading="lazy">`:g.icone?I(g.icone,'i gros'):SVG(g.dessin)}<div><h2>${typo(g.titre)}</h2><p>${typo(g.resume)}</p></div></a>`).join('')}</section>`:''}).join('')}`},
   guide(q){
@@ -174,6 +180,7 @@ const V={
     if(q==='carte')return h+`<section class="feuille"><h2>Lire une carte</h2>${[['chaudron','Comestible. La fiche dit quelles parties, et comment.',''],['crane','Toxique. On la regarde, on ne la mange pas.','tox'],['doute','Non confirmé : pas assez de sources fiables pour la manger.',''],['masque','Un sosie dangereux lui ressemble beaucoup. Lis ses sosies avant tout.','tox']].map(([i,t,c])=>`<div class="sosie ${c}">${I(i)}<p>${typo(t)}</p></div>`).join('')}<p>Une carte pas encore trouvée a des couleurs un peu éteintes. Quand tu ajoutes ta photo, les fenêtres s'allument et le liseré devient doré.</p><p>Les cartes au ciel vert ou rouge sombre sont celles des plantes toxiques.</p></section>`+pied;
     return h+`<section class="feuille"><h2>Cueillir en ville</h2><ul><li>${typo('Dans la rue, on photographie et on ne cueille pas : pollution, chiens, désherbants.')}</li><li>Pour manger, choisis un jardin que tu connais, loin des voitures et des cultures traitées.</li><li>Vérifie les trois signes et les sosies de la carte. Un doute suffit pour laisser la plante.</li><li>Cueille une par une, jamais par brassées : c'est ainsi qu'une plante toxique se glisse dans le panier.</li><li>Garde une photo de ta cueillette. Elle aidera le médecin en cas de problème.</li><li>Goûte peu la première fois. Arrête si le goût est étrange ou désagréable.</li></ul>${secours}<p class="petit">D'après les conseils de l'Anses et des centres antipoison.</p></section>`+pied;
   },
+  glossaire:()=>`<div class="barre"><a class="rond" href="#/guides" data-retour aria-label="Retour">${I('retour')}</a></div><h1 class="titre">Glossaire</h1><label class="cherche">${I('indice')}<input type="search" id="gq" value="${esc(GQ)}" placeholder="Un mot" aria-label="Chercher un mot" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label><div id="mots">${lexique()}</div>`,
   quiz:d=>vueQuiz(d),
   sauvegarde(){
     const n=D.size,ph=[...D.values()].reduce((s,e)=>s+(e.photo?.size||0),0),der=reglage('sauvegarde');
@@ -198,7 +205,7 @@ function montrer(garde){
   if(!history.state?.k)history.replaceState({k:Date.now().toString(36)+Math.random().toString(36).slice(2,5),p:ici?ici.p+1:0},'');
   ici=history.state;
   $('#vue').innerHTML=V[n](decodeURIComponent(a));regarder();
-  const actif={grimoire:'',carte:'',sauvegarde:'',guide:'guides',famille:'familles',groupe:'familles'}[n]??n;
+  const actif={grimoire:'',carte:'',sauvegarde:'',guide:'guides',glossaire:'guides',famille:'familles',groupe:'familles'}[n]??n;
   navigation(actif);
   if(la?.v)$('.tourne')?.classList.add('verso');
   scrollTo(0,garde?y:la?la.y:ONGLETS.includes(n)&&!(n==='quiz'&&a)?hauts[n]||0:0);avant=n;placer();if(n==='guide')guetter(decodeURIComponent(a));
@@ -304,7 +311,7 @@ document.addEventListener('click',e=>{const o=e.target.closest('#menu a');if(o&&
   else if('tourne' in d)$('.tourne').classList.toggle('verso');else if(d.trouver)trouver(d.trouver);else if('sauver' in d)sauver();else if('restaurer' in d)restaurer();
   else if('verifier' in d){mot('Je cherche…');reg?reg.update().then(()=>setTimeout(()=>{if(!reg.waiting&&!reg.installing)mot('Tu as déjà la dernière version')},900)).catch(()=>mot('Pas de réseau pour l\'instant')):mot('Indisponible ici')}
   else if('retour' in d&&ici?.p>0){e.preventDefault();history.back()}});
-document.addEventListener('input',e=>{if(e.target.id==='q'){F.q=e.target.value;$('#liste').innerHTML=liste();regarder();placer()}});document.addEventListener('keydown',e=>{if(e.target.id==='q'&&e.key==='Enter')e.target.blur()});
+document.addEventListener('input',e=>{if(e.target.id==='q'){F.q=e.target.value;$('#liste').innerHTML=liste();regarder();placer()}else if(e.target.id==='gq'){GQ=e.target.value;$('#mots').innerHTML=lexique();placer()}});document.addEventListener('keydown',e=>{if((e.target.id==='q'||e.target.id==='gq')&&e.key==='Enter')e.target.blur()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)noter()});addEventListener('pagehide',noter);
 let deja=false;addEventListener('hashchange',()=>{if(!C)return;if(deja)for(const k of['#boite','#choix'])if($(k).open)$(k).close();deja=true;montrer()});setTimeout(()=>deja=true,1500);
 /* --- demarrage --- */

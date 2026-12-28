@@ -1,7 +1,7 @@
 {
- "version": "essai-11",
+ "version": "essai-12",
  "date": "2026-12-28",
- "nouveautes": "Les chapitres lus sont marqués, et l'onglet Quiz ouvre ses portes.",
+ "nouveautes": "Neuf chapitres et un glossaire : le petit livre des plantes est complet.",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -14528,6 +14528,94 @@
    ]
   },
   {
+   "id": "feuilles",
+   "titre": "Lire une feuille",
+   "resume": "Où commence une feuille, où finit-elle ? Le bourgeon a la réponse.",
+   "partie": "livre",
+   "niveau": 2,
+   "image": "feuilles",
+   "blocs": [
+    "Compter les feuilles paraît facile. Pourtant, ce qu'on prend pour dix feuilles n'en est parfois qu'une.",
+    {
+     "p": [
+      "feuilles",
+      "Trois tiges aux feuilles rangées autrement, une feuille en plume, une feuille en main, et une loupe sur la base d'une feuille.",
+      [
+       [
+        "Alternes.",
+        "Une feuille par nœud, d'un côté puis de l'autre."
+       ],
+       [
+        "Opposées.",
+        "Deux feuilles par nœud, face à face."
+       ],
+       [
+        "Verticillées.",
+        "Trois feuilles ou plus au même nœud, en étoile."
+       ],
+       [
+        "Composée pennée.",
+        "Une seule feuille, coupée en folioles des deux côtés d'un axe."
+       ],
+       [
+        "Composée palmée.",
+        "Une seule feuille, dont les folioles partent du même point."
+       ],
+       [
+        "Bourgeon.",
+        "Il se cache toujours à la base d'une feuille entière, jamais à la base d'une foliole."
+       ],
+       [
+        "Stipules.",
+        "Deux petites ailes à la base de certaines feuilles."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "La preuve par le bourgeon"
+    },
+    "Suis la tige jusqu'à la queue de la feuille. Dans l'angle, il y a un bourgeon, même minuscule. Pas de bourgeon ? Alors tu tiens une foliole, et la vraie feuille commence plus bas.",
+    {
+     "h": "Les pièces d'une feuille"
+    },
+    {
+     "l": [
+      "Le limbe : la partie plate.",
+      "Le pétiole : la queue. Sans lui, la feuille est dite sessile.",
+      "La gaine : une base qui enveloppe la tige, comme chez les herbes et la carotte.",
+      "Les stipules : bien visibles chez les vesces, les violettes et les trèfles."
+     ]
+    },
+    {
+     "h": "Pourquoi les ranger ?"
+    },
+    "Le rangement ne change presque jamais dans une espèce. C'est souvent la première question d'une flore. Opposées, avec une tige carrée : pense aux Lamiacées. Alternes, avec des stipules : pense aux Rosacées ou aux Fabacées.",
+    {
+     "h": "Une plante, plusieurs feuilles"
+    },
+    "Le lierre a des feuilles à pointes sur les tiges qui grimpent, et des feuilles simples sur celles qui fleurissent. Regarde toujours plusieurs feuilles avant de décider.",
+    {
+     "e": "Prends une feuille de trèfle, une de vesce et une d'ortie. Pour chacune, cherche le bourgeon et dis où commence la feuille."
+    },
+    {
+     "r": [
+      "Un bourgeon à la base : feuille entière. Pas de bourgeon : foliole.",
+      "Alternes, opposées, verticillées : une, deux, plusieurs par nœud.",
+      "Les stipules aident à reconnaître une famille."
+     ]
+    },
+    {
+     "c": [
+      "vicia-sativa",
+      "urtica-dioica",
+      "galium-aparine",
+      "trifolium-pratense"
+     ]
+    }
+   ]
+  },
+  {
    "id": "usine",
    "titre": "La feuille, une usine à sucre",
    "resume": "La photosynthèse, sans formule.",
@@ -15025,6 +15113,91 @@
    "partie": "livre",
    "niveau": 2,
    "dessin": "croix"
+  },
+  {
+   "id": "cle",
+   "titre": "Se servir d'une clé",
+   "resume": "Deux questions, un choix, et on recommence.",
+   "partie": "livre",
+   "niveau": 2,
+   "image": "cle",
+   "blocs": [
+    "Un livre qui décrit toutes les plantes d'un pays s'appelle une flore. Et une flore se lit avec une clé.",
+    {
+     "p": [
+      "cle",
+      "Un chemin de cartes : une fleur inconnue en haut, une tige carrée barrée, une tige ronde, puis deux fleurs dont une gagnante, et un livre ouvert.",
+      [
+       [
+        "L'inconnue.",
+        "Une plante entière, en fleur si possible. Une feuille seule suffit rarement."
+       ],
+       [
+        "Le choix.",
+        "Une clé pose toujours deux phrases qui se contredisent. Tu suis celle qui est vraie."
+       ],
+       [
+        "Le mauvais chemin.",
+        "Ici, la tige n'est pas carrée. Tout ce côté est éliminé d'un coup."
+       ],
+       [
+        "L'arrivée.",
+        "Un nom. Ce n'est encore qu'une proposition."
+       ],
+       [
+        "La vérification.",
+        "Tu lis la description complète. Si un détail cloche, tu remontes."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Une petite clé pour les fleurs façon pissenlit"
+    },
+    {
+     "l": [
+      "Une seule fleur par tige, tige creuse et sans feuille : pissenlit. Sinon, question suivante.",
+      "Tige sans vraies feuilles, rosette de feuilles poilues : porcelle enracinée. Tige avec des feuilles : question suivante.",
+      "Épines sous la nervure des feuilles : une laitue, scariole ou vireuse, et la vireuse est toxique. Feuilles molles qui entourent la tige : laiteron maraîcher."
+     ]
+    },
+    {
+     "h": "Les pièges"
+    },
+    {
+     "l": [
+      "Répondre trop vite. Lis toujours les deux phrases avant de choisir.",
+      "Regarder une seule fleur ou une feuille abîmée. Compare trois plantes.",
+      "Forcer le résultat. Si rien ne colle, tu t'es trompée plus haut, ou la plante n'est pas dans le livre."
+     ]
+    },
+    {
+     "h": "Quel livre choisir ?"
+    },
+    "Pour commencer, prends une flore illustrée de ta région. Les botanistes utilisent Flora Gallica, la grande flore de France : très complète, mais sans photos. Le site Tela Botanica, gratuit, décrit aussi les plantes de France.",
+    {
+     "h": "Et pour manger ?"
+    },
+    "Une clé donne un nom, pas une permission. Pour l'assiette, il faut toujours tous les signes de la carte.",
+    {
+     "e": "Vide un tiroir de cuisine. Écris une clé qui mène à chaque ustensile, avec deux phrases à chaque étape."
+    },
+    {
+     "r": [
+      "Une clé : deux phrases opposées, un choix, et ainsi de suite.",
+      "Le nom trouvé se vérifie avec la description.",
+      "Si ça coince, on remonte."
+     ]
+    },
+    {
+     "c": [
+      "taraxacum-officinale",
+      "hypochaeris-radicata",
+      "lactuca-serriola",
+      "sonchus-oleraceus"
+     ]
+    }
+   ]
   },
   {
    "id": "herbes",
@@ -15939,6 +16112,180 @@
    ]
   },
   {
+   "id": "ovaire",
+   "titre": "La fleur en formule",
+   "resume": "Un plan, quelques lettres, et la famille apparaît.",
+   "partie": "livre",
+   "niveau": 3,
+   "image": "ovaire",
+   "blocs": [
+    "Un architecte dessine un plan vu d'en haut. Les botanistes font pareil avec les fleurs : c'est le diagramme floral.",
+    {
+     "p": [
+      "ovaire",
+      "Deux fleurs coupées, l'ovaire posé dessus ou caché dessous, puis un plan rond avec cinq arcs verts, cinq arcs roses, dix étamines et un cœur à trois loges.",
+      [
+       [
+        "Ovaire supère.",
+        "Posé au-dessus des pétales, au milieu de la fleur."
+       ],
+       [
+        "Ovaire infère.",
+        "Enfoncé sous les pétales. La fleur semble posée sur un petit ventre."
+       ],
+       [
+        "Sépales.",
+        "Le cercle vert du dehors. Dans la formule, K comme Kalyx, le calice."
+       ],
+       [
+        "Pétales.",
+        "Le deuxième cercle. C comme corolle."
+       ],
+       [
+        "Étamines.",
+        "A comme androcée, la maison des hommes. Ici, dix."
+       ],
+       [
+        "Carpelles.",
+        "G comme gynécée, la maison des femmes. Ici, trois carpelles soudés en un seul ovaire."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Dessus ou dessous ?"
+    },
+    "Regarde la fleur de profil. Si tu vois un renflement sous les pétales, l'ovaire est infère : c'est le cas de l'iris, de la carotte, du gratteron et du pissenlit. Sinon il est supère, comme chez le coquelicot et la violette.",
+    {
+     "h": "Et dans la cuisine"
+    },
+    "Un concombre et une banane viennent d'un ovaire infère : la trace de la fleur est au bout opposé à la queue. La tomate vient d'un ovaire supère : le calice vert est resté du côté de la queue.",
+    {
+     "h": "Lire une formule"
+    },
+    {
+     "l": [
+      "K5 C5 A10 G3 : cinq sépales, cinq pétales, dix étamines, trois carpelles. C'est une stellaire, cousine du mouron.",
+      "K4 C4 A2+4 G2 : la croix des Brassicacées, avec deux étamines courtes et quatre longues.",
+      "K5 C5 A∞ G∞ : la renoncule, avec trop de pièces pour les compter.",
+      "P3+3 A3 G3 : l'iris. Quand sépales et pétales se ressemblent, on écrit P, pour périgone."
+     ]
+    },
+    {
+     "h": "Des parenthèses et des traits"
+    },
+    "Des pièces soudées se mettent entre parenthèses. Un trait sous le G veut dire ovaire supère, un trait dessus, ovaire infère. Avec ça, une ligne remplace un paragraphe.",
+    {
+     "e": "Cueille une fleur de moutarde ou de cardamine. Pose ses pièces en cercle sur une feuille de papier, puis écris sa formule."
+    },
+    {
+     "r": [
+      "K, C, A, G : calice, corolle, étamines, carpelles.",
+      "Un ventre sous les pétales : ovaire infère.",
+      "Le plan de la fleur change peu dans une famille."
+     ]
+    },
+    {
+     "c": [
+      "papaver-rhoeas",
+      "iris-foetidissima",
+      "stellaria-media",
+      "cardamine-hirsuta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fruits",
+   "titre": "La famille des fruits",
+   "resume": "Sec ou charnu, qui s'ouvre ou non : sept fruits à connaître.",
+   "partie": "livre",
+   "niveau": 3,
+   "image": "fruits",
+   "blocs": [
+    "Deux questions suffisent pour ranger presque tous les fruits. Est-il sec ou charnu ? S'ouvre-t-il tout seul ?",
+    {
+     "p": [
+      "fruits",
+      "Sept médaillons : une graine à parachute, deux ailes, une gousse, une silique ouverte, une tête de pavot, une tomate et une prune coupées.",
+      [
+       [
+        "Akène.",
+        "Sec, fermé, avec une seule graine. Le pissenlit y ajoute un parachute."
+       ],
+       [
+        "Samare.",
+        "Un akène avec une aile. Celles de l'érable vont par deux."
+       ],
+       [
+        "Gousse.",
+        "Un seul carpelle, qui s'ouvre par deux fentes. C'est la marque des Fabacées."
+       ],
+       [
+        "Silique.",
+        "Deux valves qui tombent, et une cloison au milieu. C'est la marque des Brassicacées."
+       ],
+       [
+        "Capsule.",
+        "Plusieurs carpelles secs soudés. Le pavot sème par des trous, comme une salière."
+       ],
+       [
+        "Baie.",
+        "Toute molle, avec des pépins. La tomate et le raisin sont des baies."
+       ],
+       [
+        "Drupe.",
+        "De la chair, puis un noyau dur, puis l'amande. Le noyau est la couche interne du fruit."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Trois couches"
+    },
+    "La paroi de l'ovaire donne trois couches : la peau, la chair, et la couche du dedans. Dans une baie, la dernière reste molle. Dans une drupe, elle devient du bois. La graine est à l'intérieur du noyau, pas le noyau lui-même.",
+    {
+     "h": "Les composés"
+    },
+    "La mûre est une grappe de petites drupes, nées d'une seule fleur. La figue, elle, vient de toute une foule de fleurs enfermées dans un sac : c'est une inflorescence entière.",
+    {
+     "h": "Les surprises"
+    },
+    {
+     "l": [
+      "La courge et le concombre sont des baies à peau épaisse.",
+      "L'amande est la graine d'une drupe dont on ne mange pas la chair.",
+      "Le grain de blé est un fruit : sa peau est soudée à la graine. On l'appelle un caryopse.",
+      "La monnaie-du-pape est une silique aussi large que longue, une silicule. Les pièces d'argent sont la cloison."
+     ]
+    },
+    {
+     "h": "Pourquoi c'est utile"
+    },
+    "En été, beaucoup de plantes n'ont plus de fleurs. Le fruit suffit alors à trouver la famille : gousse, silique et capsule sont des signatures.",
+    {
+     "e": "Au marché, classe dix fruits et légumes : baie, drupe, gousse, ou pas un fruit du tout."
+    },
+    {
+     "r": [
+      "Baie : pépins dans du mou. Drupe : un noyau.",
+      "Gousse : Fabacées. Silique : Brassicacées.",
+      "Un akène est un fruit entier, pas une graine nue."
+     ]
+    },
+    {
+     "c": [
+      "taraxacum-officinale",
+      "vicia-sativa",
+      "lunaria-annua",
+      "papaver-rhoeas",
+      "lycopersicum-esculentum",
+      "prunus-spinosa"
+     ]
+    }
+   ]
+  },
+  {
    "id": "capitule",
    "titre": "Une fleur faite de cent fleurs",
    "resume": "Le secret de la pâquerette, coupée en deux.",
@@ -16220,6 +16567,245 @@
    ]
   },
   {
+   "id": "dormance",
+   "titre": "Le sommeil des graines",
+   "resume": "Certaines attendent leur heure pendant plus d'un siècle.",
+   "partie": "livre",
+   "niveau": 3,
+   "image": "dormance",
+   "blocs": [
+    "Une graine mûre, au chaud et bien arrosée, refuse parfois de germer. Elle n'est pas morte. Elle dort.",
+    {
+     "p": [
+      "dormance",
+      "Une coupe de sol : une graine à coque épaisse, une graine violette sous la neige, une graine touchée par le soleil, des dizaines de graines enfouies et une bouteille enterrée.",
+      [
+       [
+        "Coque dure.",
+        "L'eau ne passe pas. Il faut que le gel, les microbes ou un estomac usent la peau. C'est le cas des trèfles et du liseron."
+       ],
+       [
+        "Besoin de froid.",
+        "L'embryon garde un frein chimique. Des semaines de froid humide le desserrent."
+       ],
+       [
+        "Besoin de lumière.",
+        "Une graine minuscule enterrée trop bas mourrait en route. Elle attend un rayon de soleil."
+       ],
+       [
+        "Banque de graines.",
+        "Dans un mètre carré de jardin, des milliers de graines dorment en attendant."
+       ],
+       [
+        "La bouteille de Beal.",
+        "Une expérience commencée en 1879, et pas encore finie."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Pourquoi attendre ?"
+    },
+    "Germer en octobre, c'est risquer de geler en janvier. Le sommeil fait lever la graine à la bonne saison. Et si toutes ne se réveillent pas la même année, une sécheresse ne peut pas tuer toute la famille.",
+    {
+     "h": "Un frein et un accélérateur"
+    },
+    "L'acide abscissique garde la graine endormie. Les gibbérellines la réveillent. Le froid, la lumière ou le temps font pencher la balance.",
+    {
+     "h": "Comment sentir la lumière"
+    },
+    "La graine possède un pigment, le phytochrome. Il distingue la lumière du plein soleil et celle, plus sombre, qui a traversé des feuilles. Sous un voisin trop grand, elle préfère patienter. Voilà pourquoi une terre retournée se couvre de vert en quelques jours.",
+    {
+     "h": "L'expérience la plus lente du monde"
+    },
+    "En 1879, le botaniste William Beal enterra vingt bouteilles de graines dans le Michigan. En avril 2021, on en a déterré une, la nuit, pour ne pas éclairer les graines. Après plus de 140 ans, vingt graines de molène ont germé. La dernière bouteille est prévue pour 2100.",
+    {
+     "n": "Source : jardin botanique Beal, université d'État du Michigan."
+    },
+    {
+     "e": "Frotte dix graines de trèfle au papier de verre, laisse-en dix autres intactes, et sème-les sur du coton humide. Compte chaque jour."
+    },
+    {
+     "r": [
+      "Dormir évite de germer au mauvais moment.",
+      "Froid, lumière, usure : à chaque graine son réveil.",
+      "Le sol cache une banque de graines."
+     ]
+    },
+    {
+     "c": [
+      "verbascum-sinuatum",
+      "rumex-crispus",
+      "trifolium-repens",
+      "papaver-rhoeas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "raunkiaer",
+   "titre": "Où dorment les bourgeons ?",
+   "resume": "Cinq façons de vivre, vues par un botaniste danois en hiver.",
+   "partie": "livre",
+   "niveau": 3,
+   "image": "raunkiaer",
+   "blocs": [
+    "Au début du 20e siècle, Christen Raunkiær cherche une façon simple de comparer les plantes du monde entier. Il pose une seule question : où sont les bourgeons pendant la mauvaise saison ?",
+    {
+     "p": [
+      "raunkiaer",
+      "Un arbre, un petit buisson, une rosette, un bulbe et des graines. Les bourgeons d'hiver sont en rouge.",
+      [
+       [
+        "Phanérophyte.",
+        "Bourgeons en l'air, à plus de cinquante centimètres. Les arbres, les arbustes et les lianes de bois."
+       ],
+       [
+        "Chaméphyte.",
+        "Bourgeons près du sol, sous cinquante centimètres. Le thym et les orpins."
+       ],
+       [
+        "Hémicryptophyte.",
+        "Bourgeons au ras de la terre, protégés par les feuilles. Pissenlit, pâquerette, ortie."
+       ],
+       [
+        "Géophyte.",
+        "Bourgeons sous la terre, sur un bulbe, un rhizome ou un tubercule. Ail, arum, ficaire."
+       ],
+       [
+        "Thérophyte.",
+        "Plus de bourgeon du tout. Il ne reste que des graines. Mouron, coquelicot."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Le mot est long, l'idée est simple"
+    },
+    {
+     "l": [
+      "Phanéro : visible.",
+      "Chamé : à terre.",
+      "Hémi-crypto : à moitié caché.",
+      "Géo : la terre.",
+      "Théro : l'été, la belle saison."
+     ]
+    },
+    {
+     "h": "Un pays en cinq nombres"
+    },
+    "Compte les espèces de chaque type, et tu devines le climat. La forêt tropicale est pleine de phanérophytes : rien n'oblige les bourgeons à se cacher. Le désert est plein de thérophytes, qui attendent la pluie en graines. En France, les hémicryptophytes dominent.",
+    {
+     "h": "Et sur un trottoir ?"
+    },
+    "La ville piétine, arrache et tond. Les bourgeons en l'air n'ont aucune chance. Restent surtout les rosettes et les annuelles. Une fissure ressemble plus à une steppe qu'à une forêt.",
+    {
+     "h": "La mauvaise saison peut être l'été"
+    },
+    "Autour de la Méditerranée, le danger n'est pas le gel mais la sécheresse. La ficaire et l'ail sauvage disparaissent dès la fin du printemps, et dorment pendant les grosses chaleurs.",
+    {
+     "e": "Choisis cinq plantes de ta rue. Où sont leurs bourgeons en ce moment ? Donne à chacune son type."
+    },
+    {
+     "r": [
+      "Une seule question : où est le bourgeon en mauvaise saison ?",
+      "En l'air, bas, au ras du sol, dessous, ou dans une graine.",
+      "La part de chaque type raconte le climat."
+     ]
+    },
+    {
+     "c": [
+      "sambucus-nigra",
+      "sedum-acre",
+      "bellis-perennis",
+      "ranunculus-ficaria",
+      "stellaria-media"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "strategies",
+   "titre": "Rapides, costaudes, endurantes",
+   "resume": "Un triangle pour comprendre qui pousse où.",
+   "partie": "livre",
+   "niveau": 3,
+   "image": "strategies",
+   "blocs": [
+    "Dans les années 1970, l'écologue anglais Philip Grime remarque que deux choses seulement empêchent une plante de grandir.",
+    {
+     "p": [
+      "strategies",
+      "Un triangle. En haut une grande ortie, à gauche un orpin sur un rocher, à droite une touffe fleurie qui sème, au centre une pâquerette.",
+      [
+       [
+        "Les costaudes.",
+        "C, comme compétitrices. Elles poussent haut et vite, et prennent toute la lumière. Il leur faut une terre riche et tranquille."
+       ],
+       [
+        "Les endurantes.",
+        "S, comme stress. Elles poussent lentement et ne gaspillent rien. Elles tiennent là où il fait sec, pauvre ou sombre."
+       ],
+       [
+        "Les rapides.",
+        "R, comme rudérales. Elles germent, fleurissent et sèment en quelques semaines, avant la prochaine catastrophe."
+       ],
+       [
+        "Les mélangées.",
+        "Au centre, un peu de tout. La pâquerette supporte la tonte, le pied et les voisines."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Deux ennuis"
+    },
+    {
+     "l": [
+      "Le stress : pas assez d'eau, de lumière ou de nourriture. La plante pousse mal.",
+      "La perturbation : on la coupe, on l'arrache, on la brûle, on la mange. La plante est détruite."
+     ]
+    },
+    {
+     "h": "Quatre endroits, trois réponses"
+    },
+    {
+     "l": [
+      "Peu de stress, peu de casse : les costaudes gagnent. C'est la friche à orties et à sureaux.",
+      "Beaucoup de stress, peu de casse : les endurantes gagnent. C'est le toit et le vieux mur.",
+      "Peu de stress, beaucoup de casse : les rapides gagnent. C'est le potager retourné.",
+      "Beaucoup des deux : plus rien ne pousse."
+     ]
+    },
+    {
+     "h": "Une friche qui change"
+    },
+    "Après un chantier, les rapides arrivent en premier. Deux ou trois ans plus tard, les costaudes les étouffent. Puis viennent les ronces et les arbustes. Cette suite s'appelle une succession.",
+    {
+     "h": "Pas de meilleure stratégie"
+    },
+    "L'ortie est imbattable dans une terre grasse, et ridicule sur un mur. Personne ne sait tout faire : grandir vite, tenir longtemps et semer beaucoup coûtent la même monnaie, le sucre.",
+    {
+     "e": "Trouve les trois coins du triangle dans ton quartier : un pied de mur, une friche, un parterre retourné. Qui y pousse ?"
+    },
+    {
+     "r": [
+      "C : compétition. S : stress. R : rudérales.",
+      "Le stress freine, la perturbation détruit.",
+      "Une friche passe des rapides aux costaudes."
+     ]
+    },
+    {
+     "c": [
+      "urtica-dioica",
+      "sedum-album",
+      "stellaria-media",
+      "bellis-perennis"
+     ]
+    }
+   ]
+  },
+  {
    "id": "chimie",
    "titre": "L'armoire à poisons",
    "resume": "Cinq bocaux pour comprendre la chimie des plantes.",
@@ -16427,6 +17013,168 @@
       "sambucus-nigra",
       "sorghum-halepense",
       "foeniculum-vulgare"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meristeme",
+   "titre": "Grandir par les bouts",
+   "resume": "Une plante est un chantier qui ne ferme jamais.",
+   "partie": "livre",
+   "niveau": 4,
+   "image": "meristeme",
+   "blocs": [
+    "Un chaton grandit de partout, puis s'arrête. Une plante grandit par ses pointes, et n'a pas de taille finale.",
+    {
+     "p": [
+      "meristeme",
+      "Une jeune plante, une loupe sur son sommet avec un petit dôme orange, une loupe sur la pointe d'une racine, et une rosette vue d'en haut avec un angle tracé.",
+      [
+       [
+        "Méristème apical.",
+        "Un dôme de cellules toutes neuves, plus petit qu'une tête d'épingle. Il fabrique toute la tige."
+       ],
+       [
+        "Ébauches de feuilles.",
+        "De petites bosses sur les flancs du dôme. Chacune deviendra une feuille."
+       ],
+       [
+        "Bourgeon axillaire.",
+        "Une copie du dôme, laissée en réserve à la base de chaque feuille."
+       ],
+       [
+        "Angle d'or.",
+        "Environ 137,5 degrés entre une feuille et la suivante."
+       ],
+       [
+        "Méristème racinaire.",
+        "Le même genre de chantier, au bout de chaque racine."
+       ],
+       [
+        "Coiffe.",
+        "Un casque qui s'use et se refait sans cesse, pour protéger la pointe dans la terre."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Des cellules qui restent jeunes"
+    },
+    "Dans un méristème, les cellules se divisent sans se spécialiser. Une fille reste dans le dôme, l'autre part devenir peau, tuyau ou réserve. Ce sont les cellules souches des plantes. Certaines travaillent depuis des siècles, au sommet des vieux arbres.",
+    {
+     "h": "Le nom gravé sur l'arbre"
+    },
+    "Grave un cœur à un mètre du sol : dans cinquante ans, il sera toujours à un mètre. La tige ne s'allonge que sous le dôme. Plus bas, elle ne fait que grossir.",
+    {
+     "h": "Pourquoi la pelouse repousse"
+    },
+    "Les herbes gardent un chantier à la base de chaque feuille : un méristème intercalaire. La tondeuse et la vache coupent le bout, et la feuille continue de sortir par le bas.",
+    {
+     "h": "L'angle qui évite l'ombre"
+    },
+    "Avec 137,5 degrés, aucune feuille ne tombe exactement au-dessus d'une autre. Il n'y a pas de rapporteur dans la plante. Chaque ébauche pompe l'auxine autour d'elle, et la suivante naît là où il en reste le plus : le plus loin possible. Les spirales du capitule viennent de là.",
+    {
+     "h": "De la feuille à la fleur"
+    },
+    "Quand la saison est bonne, un signal arrive des feuilles : une protéine nommée florigène. Le dôme change de programme. Il ne fait plus des feuilles, mais des fleurs.",
+    {
+     "e": "Regarde une rosette de pissenlit ou de plantain juste d'en haut. Numérote les feuilles, de la plus jeune à la plus vieille, et suis l'angle."
+    },
+    {
+     "r": [
+      "Méristème : le chantier au bout des tiges et des racines.",
+      "Une marque sur un tronc ne monte jamais.",
+      "137,5 degrés : l'angle qui évite l'ombre."
+     ]
+    },
+    {
+     "c": [
+      "plantago-major",
+      "umbilicus-rupestris",
+      "poa-annua",
+      "bellis-perennis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seve",
+   "titre": "Le voyage du sucre",
+   "resume": "Des tuyaux vivants, sous pression, qui changent de sens.",
+   "partie": "livre",
+   "niveau": 4,
+   "image": "seve",
+   "blocs": [
+    "L'eau monte par des tuyaux morts. Le sucre, lui, voyage dans des tuyaux vivants : le phloème.",
+    {
+     "p": [
+      "seve",
+      "Une plante avec une racine orange et une tomate, des flèches jaunes, un puceron, et une loupe sur un tube coupé par des grilles.",
+      [
+       [
+        "Source.",
+        "Une feuille adulte. Elle fabrique plus de sucre qu'elle n'en mange, et charge le surplus dans les tuyaux."
+       ],
+       [
+        "Puits.",
+        "Un fruit qui grossit. Il réclame du sucre."
+       ],
+       [
+        "Réserve.",
+        "Une racine de carotte. Un puits en été, une source au printemps suivant."
+       ],
+       [
+        "Tube criblé.",
+        "Des cellules vivantes, sans noyau, mises bout à bout. Leurs cloisons sont percées comme des passoires."
+       ],
+       [
+        "Cellule compagne.",
+        "La voisine qui garde un noyau, et fait vivre le tube à sa place."
+       ],
+       [
+        "Puceron.",
+        "Il pique dans le tube, et la pression le remplit toute seule."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "L'anneau de Malpighi"
+    },
+    "Au 17e siècle, Marcello Malpighi retire un anneau d'écorce autour d'une branche. Les feuilles restent vertes : l'eau passe encore, dans le bois. Mais un bourrelet gonfle au-dessus de la coupe. Quelque chose descendait par l'écorce, et se trouve coincé.",
+    {
+     "h": "Une pompe à sucre"
+    },
+    "En 1930, l'Allemand Ernst Münch propose une explication, toujours acceptée. La feuille pousse du sucre dans le tube. L'eau le suit, par osmose, et la pression monte. À l'autre bout, le fruit retire le sucre, l'eau ressort, et la pression baisse. La sève coule du plus gonflé au moins gonflé, souvent à près d'un mètre par heure.",
+    {
+     "h": "Pas « descendante »"
+    },
+    "On lit parfois que la sève sucrée descend. En fait, elle va des sources vers les puits, vers le haut comme vers le bas. Et tout s'inverse avec les saisons : au printemps, la racine rend son sucre aux jeunes feuilles.",
+    {
+     "h": "Merci les pucerons"
+    },
+    "La pression est si forte que le puceron ne suce pas : il se laisse remplir. Il rejette le trop-plein, le miellat, que les fourmis adorent. Des chercheurs ont coupé la trompe de pucerons au travail. Elle est restée plantée comme un robinet, et a donné la sève la plus pure du monde.",
+    {
+     "h": "Colmater une fuite"
+    },
+    "Un tube blessé se bouche en quelques secondes, avec des protéines puis avec un sucre, la callose. Sinon, la plante se viderait.",
+    {
+     "e": "Trouve des pucerons sur une tige et cherche les fourmis. Regarde sur quelle partie ils s'installent : c'est presque toujours une jeune pousse, un puits."
+    },
+    {
+     "r": [
+      "Le sucre va des sources vers les puits.",
+      "La pression pousse la sève du phloème.",
+      "Un tube criblé vit sans noyau, grâce à sa voisine."
+     ]
+    },
+    {
+     "c": [
+      "daucus-carota",
+      "lycopersicum-esculentum",
+      "sonchus-oleraceus",
+      "taraxacum-officinale"
      ]
     }
    ]
@@ -17278,5 +18026,540 @@
     ]
    ]
   }
+ ],
+ "glossaire": [
+  [
+   "Acaule",
+   "Sans tige visible : les feuilles et les fleurs partent du sol.",
+   "raunkiaer"
+  ],
+  [
+   "Akène",
+   "Fruit sec et fermé, avec une seule graine.",
+   "fruits"
+  ],
+  [
+   "Albumen",
+   "Réserve de la graine, née de la double fécondation.",
+   "fecondation"
+  ],
+  [
+   "Alcaloïde",
+   "Molécule amère qui agit souvent sur les nerfs. Atropine, solanine, caféine.",
+   "chimie"
+  ],
+  [
+   "Alternes",
+   "Feuilles posées une par une le long de la tige.",
+   "feuilles"
+  ],
+  [
+   "Angiospermes",
+   "Les plantes à fleurs. Leurs graines sont enfermées dans un fruit.",
+   "histoire"
+  ],
+  [
+   "Annuelle",
+   "Elle naît, fleurit et meurt dans l'année.",
+   "vies"
+  ],
+  [
+   "Anthère",
+   "Le sac à pollen, au bout de l'étamine.",
+   "fleur"
+  ],
+  [
+   "Anthocyane",
+   "Pigment rouge, violet ou bleu, dissous dans l'eau des cellules.",
+   "couleurs"
+  ],
+  [
+   "Apomixie",
+   "Faire des graines sans fécondation, toutes copies de la mère.",
+   "clones"
+  ],
+  [
+   "Archéophyte",
+   "Plante arrivée avec les humains avant 1500.",
+   "ailleurs"
+  ],
+  [
+   "Arête",
+   "Poil raide au bout d'un épillet d'herbe.",
+   "herbes"
+  ],
+  [
+   "Auxine",
+   "Hormone du sommet, qui commande la croissance.",
+   "hormones"
+  ],
+  [
+   "Baie",
+   "Fruit tout mou, avec des pépins.",
+   "fruits"
+  ],
+  [
+   "Bisannuelle",
+   "Une rosette la première année, des fleurs la seconde, puis elle meurt.",
+   "vies"
+  ],
+  [
+   "Bractée",
+   "Petite feuille placée sous une fleur ou sous un bouquet.",
+   "mots"
+  ],
+  [
+   "Bulbe",
+   "Tige très courte, entourée de feuilles gonflées de réserves.",
+   "tiges"
+  ],
+  [
+   "Calice",
+   "L'ensemble des sépales.",
+   "fleur"
+  ],
+  [
+   "Cambium",
+   "Anneau de cellules qui fabrique le bois et fait grossir la tige.",
+   "tissus"
+  ],
+  [
+   "Capitule",
+   "Bouquet de fleurs serrées sur un plateau, qui imite une seule fleur.",
+   "capitule"
+  ],
+  [
+   "Capsule",
+   "Fruit sec qui s'ouvre pour laisser sortir ses graines.",
+   "fruits"
+  ],
+  [
+   "Carpelle",
+   "La pièce femelle de la fleur. Elle enferme les ovules.",
+   "ovaire"
+  ],
+  [
+   "Caryopse",
+   "Le grain des herbes : un fruit soudé à sa graine.",
+   "fruits"
+  ],
+  [
+   "Chlorophylle",
+   "Le pigment vert qui capte la lumière.",
+   "usine"
+  ],
+  [
+   "Chloroplaste",
+   "La petite usine à sucre de la cellule, ancienne bactérie.",
+   "cellule"
+  ],
+  [
+   "Clade",
+   "Un ancêtre et tous ses descendants.",
+   "especes"
+  ],
+  [
+   "Cléistogame",
+   "Fleur qui ne s'ouvre jamais et se féconde seule.",
+   "soi"
+  ],
+  [
+   "Coiffe",
+   "Le casque qui protège la pointe d'une racine.",
+   "meristeme"
+  ],
+  [
+   "Composée",
+   "Feuille coupée en plusieurs folioles.",
+   "feuilles"
+  ],
+  [
+   "Corolle",
+   "L'ensemble des pétales.",
+   "fleur"
+  ],
+  [
+   "Cotylédon",
+   "Première feuille, déjà présente dans la graine.",
+   "graine"
+  ],
+  [
+   "Cuticule",
+   "Cire qui rend la peau de la plante imperméable.",
+   "tissus"
+  ],
+  [
+   "Dioïque",
+   "Pieds mâles et pieds femelles séparés.",
+   "soi"
+  ],
+  [
+   "Dormance",
+   "Sommeil d'une graine ou d'un bourgeon.",
+   "dormance"
+  ],
+  [
+   "Drupe",
+   "Fruit à noyau.",
+   "fruits"
+  ],
+  [
+   "Épi",
+   "Bouquet dont les fleurs sont collées à la tige.",
+   "mots"
+  ],
+  [
+   "Épiderme",
+   "La peau de la plante.",
+   "tissus"
+  ],
+  [
+   "Épillet",
+   "Petit paquet de fleurs d'herbe.",
+   "herbes"
+  ],
+  [
+   "Étamine",
+   "La pièce mâle de la fleur, qui porte le pollen.",
+   "fleur"
+  ],
+  [
+   "Eudicotylédones",
+   "Grand groupe de plantes à deux cotylédons.",
+   "deux"
+  ],
+  [
+   "Famille",
+   "Groupe de genres parents. Son nom finit par « acées ».",
+   "familles"
+  ],
+  [
+   "Foliole",
+   "Un morceau d'une feuille composée.",
+   "feuilles"
+  ],
+  [
+   "Gaine",
+   "Base de feuille qui enveloppe la tige.",
+   "feuilles"
+  ],
+  [
+   "Gamétophyte",
+   "La génération qui fait les cellules sexuelles. Un seul jeu de chromosomes.",
+   "generations"
+  ],
+  [
+   "Genre",
+   "Groupe d'espèces très proches. C'est le premier mot du nom latin.",
+   "noms"
+  ],
+  [
+   "Géophyte",
+   "Plante dont les bourgeons dorment sous la terre.",
+   "raunkiaer"
+  ],
+  [
+   "Glabre",
+   "Sans aucun poil."
+  ],
+  [
+   "Gousse",
+   "Le fruit des Fabacées, ouvert par deux fentes.",
+   "fruits"
+  ],
+  [
+   "Grappe",
+   "Bouquet dont chaque fleur a sa petite queue.",
+   "mots"
+  ],
+  [
+   "Haustorium",
+   "Le suçoir d'une plante parasite.",
+   "voleuses"
+  ],
+  [
+   "Hémiparasite",
+   "Plante verte qui vole de l'eau à une autre.",
+   "voleuses"
+  ],
+  [
+   "Hybride",
+   "Enfant de deux espèces différentes.",
+   "genomes"
+  ],
+  [
+   "Inflorescence",
+   "La façon dont les fleurs sont rassemblées.",
+   "mots"
+  ],
+  [
+   "Latex",
+   "Lait blanc ou orange qui coule d'une plante coupée.",
+   "lait"
+  ],
+  [
+   "Ligule",
+   "Chez les herbes, une languette à la base de la feuille. Chez la pâquerette, une fleur en languette.",
+   "herbes"
+  ],
+  [
+   "Limbe",
+   "La partie plate d'une feuille.",
+   "feuilles"
+  ],
+  [
+   "Méristème",
+   "Le chantier : un groupe de cellules qui se divisent.",
+   "meristeme"
+  ],
+  [
+   "Monocotylédones",
+   "Groupe de plantes à un seul cotylédon : herbes, iris, ails.",
+   "deux"
+  ],
+  [
+   "Mycorhize",
+   "Alliance d'une racine et d'un champignon.",
+   "racines"
+  ],
+  [
+   "Nectar",
+   "Sirop sucré offert aux visiteurs de la fleur.",
+   "messagers"
+  ],
+  [
+   "Néophyte",
+   "Plante arrivée après 1500.",
+   "ailleurs"
+  ],
+  [
+   "Nervure",
+   "Un tuyau visible dans une feuille.",
+   "usine"
+  ],
+  [
+   "Nitrophile",
+   "Qui aime les terres riches en azote.",
+   "sol"
+  ],
+  [
+   "Nodosité",
+   "Boule de racine où logent des bactéries.",
+   "racines"
+  ],
+  [
+   "Nœud",
+   "L'endroit de la tige d'où part une feuille.",
+   "mots"
+  ],
+  [
+   "Ombelle",
+   "Bouquet dont les rayons partent du même point.",
+   "mots"
+  ],
+  [
+   "Opposées",
+   "Feuilles par deux, face à face.",
+   "feuilles"
+  ],
+  [
+   "Ovaire",
+   "La base du pistil. Il deviendra le fruit.",
+   "fleur"
+  ],
+  [
+   "Ovule",
+   "Dans l'ovaire, ce qui deviendra une graine.",
+   "fleur"
+  ],
+  [
+   "Pappus",
+   "Le parachute de poils d'un akène.",
+   "voyages"
+  ],
+  [
+   "Pennée",
+   "En plume : des folioles des deux côtés d'un axe.",
+   "feuilles"
+  ],
+  [
+   "Pétiole",
+   "La queue d'une feuille.",
+   "feuilles"
+  ],
+  [
+   "Phloème",
+   "Les tuyaux vivants qui transportent le sucre.",
+   "seve"
+  ],
+  [
+   "Photopériode",
+   "La longueur du jour, qui donne la saison aux plantes.",
+   "horloges"
+  ],
+  [
+   "Phyllotaxie",
+   "La façon dont les feuilles sont rangées sur la tige.",
+   "meristeme"
+  ],
+  [
+   "Pistil",
+   "La partie femelle, au centre de la fleur.",
+   "fleur"
+  ],
+  [
+   "Pivot",
+   "Grosse racine droite.",
+   "racines"
+  ],
+  [
+   "Pollen",
+   "Les grains qui portent les cellules mâles.",
+   "fleur"
+  ],
+  [
+   "Pollinie",
+   "Paquet de pollen collant des orchidées.",
+   "ruses"
+  ],
+  [
+   "Polyploïde",
+   "Qui a plus de deux jeux de chromosomes.",
+   "genomes"
+  ],
+  [
+   "Pubescente",
+   "Couverte de poils fins et doux."
+  ],
+  [
+   "Rhizome",
+   "Tige qui court sous la terre.",
+   "tiges"
+  ],
+  [
+   "Rosette",
+   "Feuilles étalées en rond au ras du sol.",
+   "mots"
+  ],
+  [
+   "Rudérale",
+   "Plante des décombres, des bords de murs et des terrains vagues.",
+   "strategies"
+  ],
+  [
+   "Samare",
+   "Akène muni d'une aile.",
+   "fruits"
+  ],
+  [
+   "Sépale",
+   "Pièce verte qui protège le bouton.",
+   "fleur"
+  ],
+  [
+   "Sessile",
+   "Sans queue, collée à la tige.",
+   "feuilles"
+  ],
+  [
+   "Silique",
+   "Le fruit des Brassicacées, à deux valves et une cloison.",
+   "fruits"
+  ],
+  [
+   "Sore",
+   "Petit tas de spores sous une fronde de fougère.",
+   "generations"
+  ],
+  [
+   "Spore",
+   "Cellule voyageuse des fougères et des mousses.",
+   "generations"
+  ],
+  [
+   "Sporophyte",
+   "La génération qui fait les spores. Deux jeux de chromosomes.",
+   "generations"
+  ],
+  [
+   "Stigmate",
+   "Le bout collant du pistil, qui attrape le pollen.",
+   "fleur"
+  ],
+  [
+   "Stipule",
+   "Petite aile à la base de certaines feuilles.",
+   "feuilles"
+  ],
+  [
+   "Stolon",
+   "Tige qui rampe sur le sol et s'enracine plus loin.",
+   "tiges"
+  ],
+  [
+   "Stomate",
+   "Petite porte de la feuille, pour l'air et l'eau.",
+   "usine"
+  ],
+  [
+   "Style",
+   "Le cou du pistil, entre l'ovaire et le stigmate.",
+   "fleur"
+  ],
+  [
+   "Tanin",
+   "Molécule qui serre la bouche et décourage les mangeurs.",
+   "chimie"
+  ],
+  [
+   "Tépale",
+   "Pièce qui sert de sépale et de pétale à la fois, comme chez l'ail.",
+   "ovaire"
+  ],
+  [
+   "Tropisme",
+   "Croissance dirigée par la lumière, le poids ou le contact.",
+   "bouger"
+  ],
+  [
+   "Tubercule",
+   "Partie souterraine gonflée de réserves.",
+   "tiges"
+  ],
+  [
+   "Turgescence",
+   "Le gonflement des cellules par l'eau, qui tient la plante debout.",
+   "cellule"
+  ],
+  [
+   "Vacuole",
+   "La réserve d'eau de la cellule.",
+   "cellule"
+  ],
+  [
+   "Vernalisation",
+   "Le froid qui débloque la floraison.",
+   "horloges"
+  ],
+  [
+   "Verticille",
+   "Trois feuilles ou plus au même nœud, en étoile.",
+   "feuilles"
+  ],
+  [
+   "Vivace",
+   "Elle revient chaque année du même pied.",
+   "vies"
+  ],
+  [
+   "Vrille",
+   "Fil qui s'enroule pour grimper.",
+   "bouger"
+  ],
+  [
+   "Xylème",
+   "Les tuyaux morts qui montent l'eau. Empilés, ils font le bois.",
+   "tissus"
+  ]
  ]
 }

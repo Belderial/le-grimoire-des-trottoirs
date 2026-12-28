@@ -265,6 +265,59 @@ Q={
 ('a',"Que prétendait la théorie des signatures ?","Une plante ressemble à ce qu'elle soigne",["Chaque plante appartient à un saint","Les plantes toxiques sont signées de rouge","Le nom d'une plante la rend plus forte"],"Elle est fausse, mais elle a laissé beaucoup de noms."),
 ('b',"Quelle herbe de la Saint-Jean pendait-on à la porte contre le diable ?","Le millepertuis",["Le datura","La ficaire","Le pissenlit"],"On le cueillait au solstice d'été."),
 ('c',"D'où viennent en partie les histoires de balais volants ?","Des plantes à visions, comme le datura",["De la fumée des feux de la Saint-Jean","Du parfum du sureau","Du vin de prunelle"],"Ces plantes sont mortelles.")],
+'feuilles':[
+('a',"Comment savoir si tu tiens une feuille entière ou une foliole ?","Je cherche un bourgeon à sa base",["Je regarde si elle est dentée","Je compte ses nervures","Je mesure sa longueur"],"Le bourgeon est toujours à la base de la feuille entière."),
+('b',"Que veut dire « sessile » ?","Sans queue, collée à la tige",["Couverte de poils","Coupée en folioles","Toujours verte"],"Une feuille sessile n'a pas de pétiole."),
+('c',"Qu'est-ce qu'une stipule ?","Une petite aile à la base d'une feuille",["Un poil de la tige","Une foliole du bout","Un bourgeon à fleur"],"Bien visible chez les vesces et les violettes."),
+('d',"Quelle différence entre pennée et palmée ?","Pennée : comme une plume. Palmée : comme une main",["Pennée : lisse. Palmée : poilue","Pennée : alterne. Palmée : opposée","Pennée : persistante. Palmée : fragile"],"Dans une feuille palmée, toutes les folioles partent du même point."),
+('e',"Feuilles opposées et tige carrée : à quelle famille penser ?","Les Lamiacées",["Les Fabacées","Les Astéracées","Les Rosacées"],"Il reste à vérifier la fleur à deux lèvres.")],
+'cle':[
+('a',"Qu'est-ce qu'une flore ?","Un livre qui décrit les plantes d'une région",["Une collection de plantes séchées","Un jardin de botaniste","Une liste de plantes comestibles"],"La collection de plantes séchées s'appelle un herbier."),
+('b',"Que propose une clé à chaque étape ?","Deux phrases opposées",["Trois photos","Une liste de noms","Une odeur à sentir"],"On suit celle qui est vraie."),
+('c',"Tu arrives à un nom, mais un détail de la description cloche. Que fais-tu ?","Je remonte dans la clé",["Je garde le nom, c'est presque ça","Je change de plante","Je choisis le nom voisin"],"Un mauvais choix se cache sûrement plus haut."),
+('d',"Une seule fleur jaune au bout d'une tige creuse et sans feuille. Qui est-ce ?","Le pissenlit",["La porcelle enracinée","Le laiteron maraîcher","La laitue scariole"],"La porcelle a des tiges pleines et souvent ramifiées.",'c')],
+'ovaire':[
+('a',"Qu'est-ce qu'un ovaire infère ?","Un ovaire placé sous les pétales",["Un ovaire trop petit","Un ovaire sans ovules","Un ovaire posé au-dessus des pétales"],"La fleur a l'air posée sur un petit ventre."),
+('b',"Dans une formule florale, que veut dire A10 ?","Dix étamines",["Dix pétales","Dix ovules","Dix feuilles"],"A comme androcée."),
+('c',"Quelle famille se cache derrière K4 C4 A2+4 G2 ?","Les Brassicacées",["Les Renonculacées","Les Iridacées","Les Fabacées"],"Quatre pétales en croix, deux étamines courtes et quatre longues."),
+('d',"À quel bout d'un concombre était la fleur ?","Au bout opposé à la queue",["Du côté de la queue","Au milieu","Des deux côtés"],"Son ovaire est infère : la fleur était posée dessus."),
+('e',"Pourquoi écrit-on P, comme périgone, pour l'iris ?","Ses sépales et ses pétales se ressemblent",["Il n'a pas de sépales","Il a trop de pétales","Ses pétales sont poilus"],"On parle alors de tépales.")],
+'fruits':[
+('a',"Quelle différence entre une baie et une drupe ?","La drupe a un noyau",["La baie est toujours rouge","La drupe est sèche","La baie pousse au sol"],"La tomate est une baie, la prune une drupe."),
+('b',"À quelle famille appartient une plante à gousses ?","Les Fabacées",["Les Brassicacées","Les Papavéracées","Les Solanacées"],"La gousse s'ouvre par deux fentes."),
+('c',"Dans un noyau de prune, où est la graine ?","À l'intérieur du noyau",["C'est le noyau lui-même","Dans la chair","Dans la peau"],"Le noyau est la couche interne du fruit, devenue dure."),
+('d',"Que sont les pièces d'argent de la monnaie-du-pape ?","La cloison du fruit",["Des graines plates","Des pétales séchés","Des feuilles mortes"],"Les deux valves sont tombées avec les graines."),
+('e',"Un grain de blé, c'est quoi ?","Un fruit soudé à sa graine",["Une graine nue","Un bourgeon sec","Un morceau de tige"],"On l'appelle un caryopse.")],
+'dormance':[
+('a',"Pourquoi beaucoup de graines refusent-elles de germer à l'automne ?","Pour ne pas geler en hiver",["Parce qu'il fait trop chaud","Parce qu'elles sont mortes","Parce qu'il pleut trop"],"C'est la dormance : elles attendent la bonne saison."),
+('b',"Qu'est-ce que la banque de graines ?","Toutes les graines qui dorment dans le sol",["Un magasin de semences","Les réserves d'une seule graine","Les graines cachées par les fourmis"],"Des milliers par mètre carré dans un jardin."),
+('c',"Pourquoi une terre retournée verdit-elle si vite ?","Des graines enfouies ont revu la lumière",["Le vent apporte des graines dans la nuit","La terre se réchauffe","Les racines coupées repoussent"],"Elles sentent la lumière avec un pigment, le phytochrome."),
+('d',"Combien de temps ont dormi les graines de molène de l'expérience de Beal ?","Plus de 140 ans",["Environ 10 ans","Une quarantaine d'années","Plus de 1 000 ans"],"L'expérience a commencé en 1879 et doit finir en 2100."),
+('e',"Quelle hormone garde une graine endormie ?","L'acide abscissique",["L'éthylène","Les gibbérellines","L'auxine"],"Les gibbérellines font l'inverse : elles réveillent.")],
+'raunkiaer':[
+('a',"Quelle est l'unique question de Raunkiær ?","Où sont les bourgeons en mauvaise saison ?",["Quelle est la couleur de la fleur ?","Combien de feuilles a la plante ?","Combien de temps vit la plante ?"],"Elle suffit pour comparer les plantes du monde entier."),
+('b',"Où une géophyte cache-t-elle ses bourgeons ?","Sous la terre",["Au bout des branches","Au ras du sol","Dans une graine"],"Sur un bulbe, un rhizome ou un tubercule."),
+('c',"Que laisse une thérophyte pour passer l'hiver ?","Seulement des graines",["Un bulbe","Une rosette","Des branches nues"],"C'est une annuelle, comme le mouron et le coquelicot."),
+('d',"Le pissenlit appartient à quel type ?","Hémicryptophyte",["Phanérophyte","Géophyte","Thérophyte"],"Son bourgeon est au ras du sol, protégé par la rosette."),
+('e',"Un pays plein de thérophytes a probablement quel climat ?","Un climat de désert",["Un climat de forêt tropicale","Un climat de haute montagne enneigée","Un climat toujours doux et humide"],"Les graines y attendent la pluie.")],
+'strategies':[
+('a',"Quels sont les deux ennuis d'une plante, selon Grime ?","Le stress et la perturbation",["Le froid et le vent","Les insectes et les champignons","L'ombre et la pluie"],"Le stress freine, la perturbation détruit."),
+('b',"Qui gagne dans une terre riche où personne ne passe ?","Les compétitrices, comme l'ortie",["Les rudérales, comme le mouron","Les tolérantes, comme l'orpin","Personne"],"Elles prennent toute la lumière."),
+('c',"Comment vit une rudérale ?","Vite : elle sème avant la prochaine catastrophe",["Lentement, sans rien gaspiller","En volant ses voisines","En poussant plus haut que les autres"],"C'est la stratégie des potagers retournés et des trottoirs."),
+('d',"Où trouve-t-on les tolérantes au stress ?","Sur les toits et les vieux murs",["Dans les potagers","Dans les friches à orties","Au bord des ruisseaux riches"],"Il y fait sec et pauvre, mais on y est tranquille."),
+('e',"Comment s'appelle la suite de plantes qui se remplacent dans une friche ?","Une succession",["Une dormance","Une convergence","Une pollinisation"],"Les rapides d'abord, puis les costaudes, puis les arbustes.")],
+'meristeme':[
+('a',"Tu graves un cœur à un mètre du sol sur un arbre. Où sera-t-il dans cinquante ans ?","Toujours à un mètre",["À deux mètres","Au sommet","Sous la terre"],"La tige ne s'allonge que par son bout."),
+('b',"Pourquoi l'herbe repousse-t-elle après la tonte ?","Son chantier est à la base des feuilles",["Ses racines remontent","Elle germe à nouveau","Le bout coupé se répare"],"C'est un méristème intercalaire."),
+('c',"À quoi sert l'angle de 137,5 degrés entre deux feuilles ?","À ne pas se faire d'ombre",["À résister au vent","À attirer les insectes","À économiser l'eau"],"Aucune feuille ne tombe juste au-dessus d'une autre."),
+('d',"Qu'est-ce qu'un méristème ?","Un groupe de cellules qui se divisent",["Une réserve de sucre","Un tuyau de sève","Une feuille transformée"],"On en trouve au bout des tiges et des racines."),
+('e',"Qu'est-ce qui choisit la place de la prochaine feuille ?","L'endroit où il reste le plus d'auxine",["La direction du soleil","Le poids des feuilles","Le hasard"],"Chaque jeune feuille pompe l'auxine autour d'elle.")],
+'seve':[
+('a',"Dans quel sens voyage le sucre ?","Des sources vers les puits, en haut comme en bas",["Toujours vers le bas","Toujours vers le haut","Toujours vers les fleurs"],"Au printemps, la racine rend même son sucre aux jeunes feuilles."),
+('b',"Qu'est-ce qui pousse la sève sucrée ?","La pression de l'eau attirée par le sucre",["L'évaporation par les feuilles","Les battements de la tige","Le vent"],"C'est l'idée d'Ernst Münch, en 1930."),
+('c',"Qu'est-ce qu'un tube criblé ?","Des cellules vivantes, sans noyau, percées aux deux bouts",["Des cellules mortes et vides","Un tunnel creusé par un insecte","Un poil creux de la racine"],"Une cellule compagne les fait vivre."),
+('d',"Pourquoi le puceron rejette-t-il du miellat ?","La pression le remplit de trop de sucre",["Il attire ainsi ses proies","Il nettoie sa trompe","Il se protège du froid"],"Les fourmis adorent."),
+('e',"Que se passe-t-il au-dessus d'un anneau d'écorce retiré ?","Un bourrelet gonfle",["Les feuilles fanent tout de suite","La branche casse","Rien du tout"],"Le sucre qui descendait se trouve coincé.")],
 }
 if __name__=='__main__':
     R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'); G={g['id'] for g in json.load(open(R+'/contenu.json'))['guides']}|{'carte','cueillir'}
