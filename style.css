@@ -28,8 +28,9 @@ select,input,textarea{background:var(--creme);color:var(--encre);border:0;border
 .grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}@media(min-width:520px){.grille{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* carte */
 .carte{position:relative;display:block;aspect-ratio:360/620;border-radius:3.9%/2.3%;overflow:hidden;container-type:inline-size;box-shadow:var(--ombre);text-decoration:none;color:var(--encre);background:#271a3e}
+.grille .carte{content-visibility:auto}.sosie a{color:inherit}
 .carte img{position:absolute;inset:0;width:100%;height:100%;display:block}.carte .feux{opacity:0;transition:opacity 1.4s .5s}
-.carte .nom{position:absolute;left:13.5%;right:13.5%;top:88.3%;height:6.2%;display:grid;place-items:center;font:8.6cqw/1 Macondo,serif;white-space:nowrap}.carte .nom.long{font-size:7.5cqw}
+.carte .nom{position:absolute;left:13.5%;right:13.5%;top:88.3%;height:6.2%;display:grid;place-items:center;font:8.6cqw/1 Macondo,serif;white-space:nowrap}.carte .nom.long{font-size:7.5cqw}.carte .nom.tres{font-size:5.4cqw}
 .carte .lat{position:absolute;left:0;right:0;top:95.7%;text-align:center;font:3.9cqw/1 Macondo,serif;color:#f1e2f2}
 .carte .ic{position:absolute;top:2.4%;width:8.6cqw;height:8.6cqw;color:#ffe9c4;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.carte .g{left:4%}.carte .d{right:4%}.carte .mal{color:#ff9fb0}
 .carte::after{content:"";position:absolute;inset:.9cqw;border:.65cqw solid var(--or);border-radius:3.2cqw;opacity:0;transition:opacity 1s .3s;box-shadow:0 0 2cqw rgba(240,190,90,.55),inset 0 0 1.5cqw rgba(240,190,90,.35);pointer-events:none}

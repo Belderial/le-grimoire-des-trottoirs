@@ -8,7 +8,7 @@ const MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','
 const RARE={CC:'Très commune',C:'Commune',PC:'Peu commune',R:'Rare',RR:'Très rare',RRR:'Rarissime'}, RL=Object.keys(RARE);
 const STAT={comestible:['chaudron','Comestible'],toxique:['crane','Toxique'],inconnu:['doute','Non confirmé']};
 const COUL={violet:'#7a4fb5',bleu:'#4a86dc',rose:'#e58fb4',rouge:'#cf3e3a',orange:'#ea7a2d',jaune:'#f5c033',blanc:'#ffffff',vert:'#5fa56c',noir:'#2a2035'};
-const FORME={coeur:['En cœur','M12 21C6 17 2 12 3 7c1-4 7-4 9 0 2-4 8-4 9 0 1 5-3 10-9 14z'],ronde:['Ronde','M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z'],ovale:['Ovale pointue','M12 2c6 5 7 13 0 20C5 15 6 7 12 2z'],spatule:['En spatule','M12 2c5 0 7 5 5 9-1 3-4 4-4 11h-2c0-7-3-8-4-11C5 7 7 2 12 2z'],fleche:['En flèche','M12 1c5 6 7 12 9 21-4-1-7-3-9-6-2 3-5 5-9 6 2-9 4-15 9-21z'],lame:['En lame','M12 1c3 6 3 15 1.5 22h-3C9 16 9 7 12 1z'],decoupee:['Découpée','M12 1l3 4-1 2 5 0-4 4 6 1-6 3 4 3-5 0v5h-4v-5H5l4-3-6-3 6-1-4-4h5L9 5z'],lobee:['À 3 ou 5 pointes','M12 1l4 7 7 1-4 6 1 7-8-3-8 3 1-7-4-6 7-1z']};
+const FORME={coeur:['En cœur','M12 21C6 17 2 12 3 7c1-4 7-4 9 0 2-4 8-4 9 0 1 5-3 10-9 14z'],ronde:['Ronde','M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z'],ovale:['Ovale pointue','M12 2c6 5 7 13 0 20C5 15 6 7 12 2z'],spatule:['En spatule','M12 2c5 0 7 5 5 9-1 3-4 4-4 11h-2c0-7-3-8-4-11C5 7 7 2 12 2z'],fleche:['En flèche','M12 1c5 6 7 12 9 21-4-1-7-3-9-6-2 3-5 5-9 6 2-9 4-15 9-21z'],lame:['En lame','M12 1c3 6 3 15 1.5 22h-3C9 16 9 7 12 1z'],decoupee:['Découpée','M12 1l3 4-1 2 5 0-4 4 6 1-6 3 4 3-5 0v5h-4v-5H5l4-3-6-3 6-1-4-4h5L9 5z'],etoile:['En étoile','M12 1l1.6 8.3 7-4.7-4.7 7L23 12l-7.1 1.6 4.7 7-7-4.7L12 23l-1.6-7.1-7 4.7 4.7-7L1 12l7.1-1.6-4.7-7 7 4.7z'],lobee:['À 3 ou 5 pointes','M12 1l4 7 7 1-4 6 1 7-8-3-8 3 1-7-4-6 7-1z']};
 const LIEU={trottoir:'Trottoir',mur:'Mur',pelouse:'Pelouse',haie:'Haie','sous-bois':'Sous-bois',eau:'Au bord de l\'eau'};
 let C,P={},D=new Map(),reg=null;const U=new Map();
 /* --- base de donnees --- */
@@ -24,9 +24,11 @@ let mt;const mot=t=>{const m=$('#mot');m.textContent=t;m.classList.add('vu');cle
 const pl=(n,s,p=s+'s')=>`${n} ${n>1?p:s}`;
 const attend=(l)=>{if(!l.length)return 99;for(let k=0;k<12;k++)if(l.includes((ce-1+k)%12+1))return k};
 /* --- la carte --- */
+/* Loin de l'écran, une carte rend son image : la mémoire utilisée ne dépend pas du nombre de cartes. */
+const veilleur=new IntersectionObserver(l=>{for(const{target:a,isIntersecting:v}of l)for(const i of a.querySelectorAll('img'))if(!v)i.removeAttribute('src');else if(!i.hasAttribute('src'))i.src=i.dataset.src},{rootMargin:'800px 0px'});
 function carte(p,{lien=true,cl}={}){
-  const t=cl??(D.has(p.id)?'trouvee':'avant'),T=lien?'a':'span';
-  return `<${T} class="carte ${t}" ${lien?`href="#/carte/${p.id}" aria-label="${esc(p.nom)}, ${t==='trouvee'?'trouvée':'pas encore trouvée'}"`:''}><img src="img/${lien?'vignettes':'cartes'}/${p.id}.webp" alt="" ${lien?'loading="lazy"':''}><img class="feux" src="img/feux/${p.id}.webp" alt=""><svg class="ic g ${p.statut==='toxique'?'mal':''}"><use href="#i-${STAT[p.statut][0]}"/></svg>${p.sosie==='danger'?'<svg class="ic d mal"><use href="#i-masque"/></svg>':''}<span class="nom ${p.nom.length>14?'long':''}">${esc(p.nom)}</span><span class="lat">${esc(p.latin)}, ${RARE[p.rarete].toLowerCase()}</span></${T}>`;
+  const t=cl??(D.has(p.id)?'trouvee':'avant'),T=lien?'a':'span',src=lien?'data-src':'src';
+  return `<${T} class="carte ${t}" ${lien?`href="#/carte/${p.id}" aria-label="${esc(p.nom)}, ${t==='trouvee'?'trouvée':'pas encore trouvée'}"`:''}><img ${src}="img/${lien?'vignettes':'cartes'}/${p.id}.webp" alt="">${!lien||t==='trouvee'?`<img class="feux" ${src}="img/feux/${p.id}.webp" alt="">`:''}<svg class="ic g ${p.statut==='toxique'?'mal':''}"><use href="#i-${STAT[p.statut][0]}"/></svg>${p.sosie==='danger'?'<svg class="ic d mal"><use href="#i-masque"/></svg>':''}<span class="nom ${p.nom.length>22?'tres':p.nom.length>14?'long':''}">${esc(p.nom)}</span><span class="lat">${esc(p.latin)}, ${RARE[p.rarete].toLowerCase()}</span></${T}>`;
 }
 /* --- pages --- */
 const F={filtre:'toutes',tri:'rarete',now:false},Q={couleurs:null,feuille:null,milieux:null,mois:String(ce)};
@@ -60,8 +62,8 @@ const V={
     <div class="actions"><button class="bouton ${e?'doux':''}" data-trouver="${id}">${I('photo')}${e?'Modifier ma trouvaille':'Je l\'ai trouvée !'}</button></div>
     ${e&&(e.lieu||e.note)?`<section class="feuille">${e.lieu?`<p><b>Lieu :</b> ${esc(e.lieu)}</p>`:''}${e.note?`<p>${esc(e.note)}</p>`:''}</section>`:''}
     <div class="statut ${p.statut}">${I(ic)}<span>${st}<small>${typo(sc)}</small></span></div>
-    <section class="feuille"><h2>La reconnaître</h2><ol>${p.signes.map(s=>`<li>${typo(s)}</li>`).join('')}</ol>${p.id==='taraxacum-officinale'?'<p class="petit">Pas encore de photo de référence pour cette plante.</p>':`<figure class="reel"><img src="img/photos/${id}.webp" alt="${esc(p.nom)} à Toulouse" loading="lazy"><figcaption>${p.photo?typo(p.photo)+' ':''}Photo Boris Presseq, Muséum de Toulouse</figcaption></figure>`}</section>
-    <section class="feuille"><h2>Ses sosies</h2>${p.sosies.length?p.sosies.map(s=>`<div class="sosie ${s.toxique?'tox':''}">${I(s.toxique?'crane':'masque')}<p><b>${typo(s.nom)}${s.toxique?', toxique':''}.</b> ${typo(s.texte)}</p></div>`).join(''):'<p>Pas de sosie courant à Toulouse.</p>'}</section>
+    <section class="feuille"><h2>La reconnaître</h2><ol>${p.signes.map(s=>`<li>${typo(s)}</li>`).join('')}</ol>${p.sansphoto?'<p class="petit">Pas encore de photo de référence pour cette plante.</p>':`<figure class="reel"><img src="img/photos/${id}.webp" alt="${esc(p.nom)} à Toulouse" loading="lazy"><figcaption>${p.photo?typo(p.photo)+' ':''}Photo Boris Presseq, Muséum de Toulouse</figcaption></figure>`}</section>
+    <section class="feuille"><h2>Ses sosies</h2>${p.sosies.length?p.sosies.map(s=>{const q=C.plantes.find(x=>x.nom===s.nom);return `<div class="sosie ${s.toxique?'tox':''}">${I(s.toxique?'crane':'masque')}<p><b>${q?`<a href="#/carte/${q.id}">${typo(s.nom)}</a>`:typo(s.nom)}${s.toxique?', toxique':''}.</b> ${typo(s.texte)}</p></div>`}).join(''):'<p>Pas de sosie courant à Toulouse.</p>'}</section>
     <section class="feuille"><h2>${p.statut==='comestible'?'Au chaudron':p.statut==='toxique'?'Pourquoi l\'éviter':'Se mange-t-elle ?'}</h2><ul>${p.usage.map(s=>`<li>${typo(s)}</li>`).join('')}</ul>${p.statut==='comestible'?'<p class="petit">Un seul signe qui manque, et on ne la mange pas. Ne cueille jamais au bord d\'une route ou là où passent les chiens. <a href="#/guide/cueillir">Cueillir en ville</a></p>':''}</section>
     <section class="feuille"><h2>Son calendrier</h2><div class="mois" role="img" aria-label="En fleur : ${p.fleur.map(m=>MOIS[m-1]).join(', ')}.${fr?` En fruits : ${p.fruit.map(m=>MOIS[m-1]).join(', ')}.`:''}${p.recolte.length?` Récolte : ${p.recolte.map(m=>MOIS[m-1]).join(', ')}.`:''}">${MOIS.map((m,i)=>`<b class="${i+1===ce?'ici':''}">${m[0].toUpperCase()}</b>`).join('')}${bande(p.fleur,'o1')}${fr?bande(p.fruit,'o2'):''}${p.recolte.length?bande(p.recolte,'o3'):''}</div><p class="cle"><span style="--k:#b2579b">Fleurs</span>${fr?'<span style="--k:#d9772f">Fruits ou graines</span>':''}${p.recolte.length?'<span style="--k:#2a7a72">Récolte</span>':''}</p></section>
     <section class="feuille"><h2>Où la chercher</h2><ul>${p.lieux.map(s=>`<li>${typo(s)}</li>`).join('')}</ul><p class="petit">Relevés du Muséum de Toulouse. Ce sont des pistes : la plante a pu disparaître depuis.</p></section>
@@ -81,20 +83,23 @@ const V={
     ${r.length?`<div class="grille">${r.map(p=>carte(p)).join('')}</div>`:'<p class="intro">Retire un indice, ou la plante n\'a pas encore sa carte.</p>'}`;
   },
   familles(){
-    const L=C.familles.map(f=>({...f,l:C.plantes.filter(p=>p.famille===f.nom)})).filter(f=>f.l.length),dy=92,H=L.length*dy+190,b=H-70;let s='',y=b-40,g='';
-    L.forEach((f,i)=>{if(f.groupe!==g){g=f.groupe;s+=`<g><rect x="96" y="${y-13}" width="168" height="27" rx="4" fill="#fbe9d0"/><text x="180" y="${y+5}" text-anchor="middle" font-size="14.5" style="fill:#33234f">${g==='mono'?'Monocotylédones':'Eudicotylédones'}</text></g>`;y-=54}
-      const d=i%2?1:-1,x1=180+d*138,y1=y-30,n=f.l.filter(p=>D.has(p.id)).length;
-      s+=`<path d="M180 ${y+16}C${180+d*30} ${y-6} ${180+d*70} ${y-10} ${x1} ${y1}" fill="none" stroke="#8a5a6c" stroke-width="7" stroke-linecap="round"/><text x="${180+d*22}" y="${y+27}" text-anchor="${d>0?'start':'end'}" font-size="17">${esc(f.nom)} <tspan font-size="13.5" fill="#d3bfe0">${n} sur ${f.l.length}</tspan></text>`;
-      f.l.forEach((p,k)=>{const t=1-k*.24,xx=180+d*(18+120*t),yy=y+12-t*42-(k%2?-3:3),ok=D.has(p.id),a=d*(k%2?125:38);
-        s+=`<a href="#/carte/${p.id}" aria-label="${esc(p.nom)}${ok?', trouvée':''}"><circle cx="${xx}" cy="${yy-10}" r="25" fill="transparent"/><g transform="translate(${xx} ${yy}) rotate(${a})"><path d="M0 0C-15 -13 -14 -33 0 -45 14 -33 15 -13 0 0z" fill="${ok?'#f0c56b':'#6b5488'}" filter="url(#om)"/><path d="M0 0C15 -13 14 -33 0 -45z" fill="${ok?'#ffdf9a':'#7d669a'}"/><path d="M0 0V-38" stroke="${ok?'#a87a2c':'#513b70'}" stroke-width="1.6"/></g></a>`});
-      y-=dy-14});
+    const L=C.familles.map(f=>({...f,l:C.plantes.filter(p=>p.famille===f.nom)})).filter(f=>f.l.length),H=1000,pas=58,T=[1,.8,.6,.42],cote={};let s='',y=H-110,g='',haut=y;
+    const feuille=(p,x,y,a,k)=>{const ok=D.has(p.id);return `<a href="#/carte/${p.id}" aria-label="${esc(p.nom)}${ok?', trouvée':''}"><g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${a}) scale(${k})"><circle cy="-22" r="22" fill="transparent"/><path d="M0 0C-15 -13 -14 -33 0 -45 14 -33 15 -13 0 0z" fill="${ok?'#f0c56b':'#6b5488'}" stroke="#2a1c45" stroke-width="1.2"/><path d="M0 0C15 -13 14 -33 0 -45z" fill="${ok?'#ffdf9a':'#7d669a'}"/><path d="M0 0V-38" stroke="${ok?'#a87a2c':'#513b70'}" stroke-width="1.6"/></g></a>`};
+    L.forEach((f,i)=>{const d=i%2?1:-1,R=Math.ceil(f.l.length/4),n=f.l.filter(p=>D.has(p.id)).length;
+      if(f.groupe!==g){g=f.groupe;y=Math.min(y,...Object.values(cote).map(v=>v+30));s+=`<g><rect x="96" y="${y-13}" width="168" height="27" rx="4" fill="#fbe9d0"/><text x="180" y="${y+5}" text-anchor="middle" font-size="14.5" style="fill:#33234f">${g==='mono'?'Monocotylédones':'Eudicotylédones'}</text></g>`;y-=54}
+      if(d in cote)y=Math.min(y,cote[d]);
+      let br='',fe='';for(let r=0;r<R;r++){const o=y-pas*r;br+=`<path d="M180 ${o+16}C${180+d*30} ${o-6} ${180+d*70} ${o-10} ${180+d*138} ${o-30}" fill="none" stroke="#8a5a6c" stroke-width="${r?5:7}" stroke-linecap="round"/>`;
+        f.l.slice(r*4,r*4+4).forEach((p,k)=>{const t=T[k],u=1-t;fe+=feuille(p,180+d*(90*u*u*t+210*u*t*t+138*t*t*t),o+16*u*u*u-18*u*u*t-30*u*t*t-30*t*t*t,d*(k?8:38),k?.86:1)})}
+      s+=br+fe+`<text x="${180+d*22}" y="${y+27}" text-anchor="${d>0?'start':'end'}" font-size="${f.nom.length>13?14.5:17}">${esc(f.nom)} <tspan font-size="13.5" fill="#d3bfe0">${n} sur ${f.l.length}</tspan></text>`;
+      haut=Math.min(haut,y-pas*(R-1));cote[d]=y-pas*R-66;y-=78});
+    y=haut-78;
     return `<h1 class="titre">L'arbre des familles</h1><p class="intro">Une feuille par plante. Elle devient dorée quand tu l'as trouvée. Plus deux branches sont proches, plus les familles sont parentes.</p>
-    <svg id="arbre" viewBox="0 ${y-20} 360 ${H-y-10}"><defs><filter id="om" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="1" dy="2.5" stdDeviation="2.2" flood-color="#14082380"/></filter></defs>
-    <path d="M168 ${H}C172 ${b-60} 174 ${y+120} 178 ${y+36}L183 ${y+36}C187 ${y+120} 189 ${b-60} 194 ${H}C214 ${H+4} 230 ${H+8} 240 ${H+14}H120C132 ${H+8} 150 ${H+4} 168 ${H}z" fill="#8a5a6c" filter="url(#om)"/>${s}</svg>`;
+    <svg id="arbre" viewBox="0 ${y-20} 360 ${H-y-10}">
+    <path d="M168 ${H}C172 ${H-130} 174 ${y+120} 178 ${y+36}L183 ${y+36}C187 ${y+120} 189 ${H-130} 194 ${H}C214 ${H+4} 230 ${H+8} 240 ${H+14}H120C132 ${H+8} 150 ${H+4} 168 ${H}z" fill="#8a5a6c"/>${s}</svg>`;
   },
   quetes(){
-    const T=C.plantes.filter(p=>D.has(p.id)),hiver=T.filter(p=>[12,1,2].includes(+D.get(p.id).date.slice(5,7))).length,n=f=>T.filter(f).length,as=C.plantes.filter(p=>p.famille==='Astéracées').length;
-    const l=[['Premier sortilège','Trouve ta première plante.',T.length,1],['Main verte d\'hiver','Trouve cinq plantes entre décembre et février.',hiver,5],['Œil averti','Trouve trois plantes toxiques, sans les toucher.',n(p=>p.statut==='toxique'),3],['Passe-muraille','Trouve deux plantes qui poussent sur les murs.',n(p=>p.milieux.includes('mur')),2],['Démasquée','Trouve une plante qui a un sosie dangereux.',n(p=>p.sosie==='danger'),1],['Arc-en-ciel','Réunis cinq couleurs de fleurs ou de fruits.',new Set(T.flatMap(p=>p.couleurs)).size,5],['Réunion de famille','Trouve toutes les Astéracées.',n(p=>p.famille==='Astéracées'),as],['Grimoire d\'hiver','Trouve les douze premières plantes du grimoire.',n(p=>p.n<=12),12]];
+    const T=C.plantes.filter(p=>D.has(p.id)),hiver=T.filter(p=>[12,1,2].includes(+D.get(p.id).date.slice(5,7))).length,n=f=>T.filter(f).length;
+    const l=[['Premier sortilège','Trouve ta première plante.',T.length,1],['Main verte d\'hiver','Trouve cinq plantes entre décembre et février.',hiver,5],['Œil averti','Trouve trois plantes toxiques, sans les toucher.',n(p=>p.statut==='toxique'),3],['Passe-muraille','Trouve deux plantes qui poussent sur les murs.',n(p=>p.milieux.includes('mur')),2],['Démasquée','Trouve une plante qui a un sosie dangereux.',n(p=>p.sosie==='danger'),1],['Arc-en-ciel','Réunis cinq couleurs de fleurs ou de fruits.',new Set(T.flatMap(p=>p.couleurs)).size,5],['Réunion de famille','Trouve trois Astéracées, les cousines de la pâquerette.',n(p=>p.famille==='Astéracées'),3],['Grimoire d\'hiver','Trouve les douze premières plantes du grimoire.',n(p=>p.n<=12),12],['Deuxième cercle','Trouve les plantes 13 à 26 du grimoire.',n(p=>p.n>12&&p.n<=26),14],['Larmes de sève','Trouve trois plantes qui coulent blanc ou orange quand on les casse.',n(p=>p.seve),3],['Salade sauvage','Trouve huit plantes comestibles.',n(p=>p.statut==='comestible'),8]];
     const f=l.filter(x=>x[2]>=x[3]).length;
     return `<h1 class="titre">Quêtes</h1><p class="intro">${f?pl(f,'médaille gagnée','médailles gagnées')+` sur ${l.length}.`:'Chaque quête réussie rapporte une médaille.'}</p>${l.map(([t,d,a,b])=>`<div class="quete ${a>=b?'faite':''}"><svg class="med" viewBox="0 0 58 58" aria-hidden="true"><path d="${Array.from({length:24},(_,i)=>{const r=i%2?23:27,q=i*Math.PI/12;return(i?'L':'M')+(29+r*Math.sin(q)).toFixed(1)+' '+(29-r*Math.cos(q)).toFixed(1)}).join('')}z" fill="currentColor"/><circle cx="29" cy="29" r="18" fill="#33234f"/><path d="m29 16 3.9 8.2 9 1.1-6.7 6.1 1.8 8.9-8-4.5-8 4.5 1.8-8.9-6.7-6.1 9-1.1z" fill="currentColor"/></svg><div><b>${typo(t)}</b>${typo(d)}<div class="jauge" role="img" aria-label="${Math.min(a,b)} sur ${b}"><i style="width:${Math.min(100,100*a/b)}%"></i></div></div></div>`).join('')}`;
   },
@@ -116,7 +121,7 @@ let haut=0,avant='';
 function montrer(garde){
   const [,r='',a='']=location.hash.split('/'),n=V[r]?r:'grimoire',y=scrollY;
   if(avant==='grimoire'&&n!=='grimoire')haut=y;
-  $('#vue').innerHTML=V[n](decodeURIComponent(a));
+  veilleur.disconnect();$('#vue').innerHTML=V[n](decodeURIComponent(a));document.querySelectorAll('a.carte').forEach(x=>veilleur.observe(x));
   const actif={grimoire:'',carte:'',sauvegarde:'',guide:'guides'}[n]??n;
   $('#menu').innerHTML=MENU.map(([k,i,t])=>`<a href="#/${k}" ${k===actif?'aria-current="page"':''}>${I(i)}${t}</a>`).join('');
   scrollTo(0,garde?y:n==='grimoire'?haut:0);avant=n;
@@ -184,7 +189,7 @@ let deja=false;addEventListener('hashchange',()=>{if(!C)return;if($('#boite').op
   let br=null;try{br=JSON.parse(reglage('encours')||'null')}catch{}if(br&&P[br.id]&&Date.now()-br.quand<9e5){location.hash='#/carte/'+br.id;montrer();trouver(br.id,{date:br.date,lieu:br.lieu,note:br.note});mot('Le téléphone a fermé l\'appli pendant le choix de la photo. Réessaie, ou utilise « Prendre une photo ».')}else montrer();reglage('encours','');
   if('serviceWorker' in navigator){let neuf=!!navigator.serviceWorker.controller;
     navigator.serviceWorker.addEventListener('controllerchange',()=>{if(neuf)location.reload();neuf=true});
-    reg=await navigator.serviceWorker.register('sw.js');
+    try{reg=await navigator.serviceWorker.register('sw.js')}catch(e){return console.error(e)}
     const pret=()=>{if(reg.waiting&&navigator.serviceWorker.controller)bandeau('Une nouvelle version est prête. Ton deck ne bouge pas.','Mettre à jour',()=>reg.waiting.postMessage('maj'))};
     pret();reg.addEventListener('updatefound',()=>{const w=reg.installing;w.addEventListener('statechange',()=>{if(w.state==='installed')pret()})});
     document.addEventListener('visibilitychange',()=>{if(!document.hidden)reg.update().catch(()=>{})})}

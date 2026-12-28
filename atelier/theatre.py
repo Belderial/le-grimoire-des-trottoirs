@@ -119,8 +119,9 @@ def half(kind,L,R,crn=0,k=7):
         P=chaikin([(0,0),(-.13,.10),(-.25,.30),(-.26,.55),(-.12,.82),(.12,.97),(.38,.93),(.62,.72),(.83,.38),(1,0)],3); q=P-[.36,0]; an=np.arctan2(q[:,1],q[:,0]); f=1-crn*np.abs(np.cos(k*an))**3*np.clip(P[:,1]*4,0,1); return (q*f[:,None]+[.36,0])*[L,R]
     pts={'lierre':[(-.08,0),(-.26,.20),(-.36,.44),(-.20,.66),(-.02,.72),(.10,1),(.24,.74),(.42,.56),(.62,.42),(1,0)],
          'fleche':[(0,0),(-.10,.10),(-.34,.40),(-.46,.62),(-.20,.60),(.02,.50),(.30,.56),(.60,.42),(.84,.18),(1,0)],
+         'laiteron':[(0,.34),(.05,.46),(.12,.18),(.24,.20),(.29,.60),(.37,.24),(.48,.26),(.54,.86),(.64,.40),(.70,.42),(.74,1),(.88,.64),(1,0)],
          'lobe3':[(0,0),(.1,.35),(.34,.95),(.48,.52),(.62,.62),(.8,.36),(1,0)]}
-    if kind in pts: return chaikin([(u*L,v*R) for u,v in pts[kind]],2 if kind!='lierre' else 1)
+    if kind in pts: return chaikin([(u*L,v*R) for u,v in pts[kind]],2 if kind not in('lierre','laiteron') else 1)
     if kind=='pissenlit':
         P=[(0,.05)]
         for i in range(k): u=.16+i*.62/k; w=.26+.62*(i+1)/k; P+=[(u+.045,.13),(u-.02,w),(u+.05,w*.62),(u+.085,.16)]
@@ -143,4 +144,5 @@ def feuille(c,base,ang,L,R,kind='ovale',ca='#2f6f7e',cb='#3f8791',rib='#a9d3c4',
 def tige(c,P,w0,w1,col):
     P=[np.asarray(p,float) for p in P]; q=bez(P[0],P[1],P[2],T) if len(P)==3 else bez3(*P,T); c.fill(s3(taper(q,w0,w1)),col); return q
 def petale(c,o,ang,L,R,ca,cb=None,kind='goutte',**k): feuille(c,o,ang,L,R,kind,ca,cb or ca,mix(ca,'#ffffff',.25),veins=0,lw=.7,**k)
+def larme(c,x,y,r,col): t=np.linspace(-.62,math.pi+.62,40); c.fill(s3([(x,y-r*2.3)]+[(x+r*math.cos(a),y+r*math.sin(a)) for a in t]),col); c.circ(((x-r*.32)*S,(y+r*.05)*S),r*.24*S,'#ffffff',.8)
 def boule(c,x,y,r,col,hl='#ffffff'): c.circ((x*S,y*S),r*S,col); c.circ(((x-r*.32)*S,(y-r*.34)*S),r*.26*S,hl,.75)
