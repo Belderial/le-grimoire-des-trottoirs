@@ -1,7 +1,7 @@
 {
- "version": "essai-9",
+ "version": "essai-10",
  "date": "2026-12-28",
- "nouveautes": "Quarante et une nouvelles cartes et six familles. Les photos ne sont plus étirées.",
+ "nouveautes": "Vingt-cinq nouveaux chapitres dans les guides, dont un niveau avancé : cellule, photosynthèse, gènes des fleurs.",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -14580,6 +14580,199 @@
    ]
   },
   {
+   "id": "boire",
+   "titre": "Comment une plante boit",
+   "resume": "L'eau monte sans pompe et sans cœur.",
+   "partie": "livre",
+   "niveau": 2,
+   "image": "boire",
+   "blocs": [
+    "Personne ne pousse l'eau vers le haut : c'est la feuille qui l'aspire.",
+    {
+     "p": [
+      "boire",
+      "Une plante au soleil, avec deux loupes : les tuyaux de la tige pleins de gouttes, et une petite bouche ouverte sur la feuille.",
+      [
+       [
+        "La racine.",
+        "L'eau y entre avec les sels minéraux."
+       ],
+       [
+        "Le xylème.",
+        "Des tuyaux microscopiques, faits de cellules mortes et vides, mis bout à bout."
+       ],
+       [
+        "Le stomate.",
+        "Une bouche minuscule, entre deux cellules qui s'écartent ou se serrent. Le gaz carbonique y entre, et l'eau s'en échappe."
+       ],
+       [
+        "La vapeur.",
+        "Chaque goutte qui s'évapore tire la suivante. C'est la transpiration."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Une corde liquide"
+    },
+    "Les molécules d'eau se tiennent très fort entre elles. Dans un tuyau assez fin, elles forment une corde. Quand le soleil en évapore un bout, toute la corde monte. Même un arbre de cent mètres marche ainsi.",
+    {
+     "h": "Le risque"
+    },
+    "S'il fait trop sec, la corde casse et une bulle d'air bouche le tuyau. C'est l'embolie. Alors la plante ferme ses stomates : elle ne perd plus d'eau, mais elle ne mange plus.",
+    {
+     "h": "Les gouttes du matin"
+    },
+    "Les perles bien rangées au bout des herbes ne sont pas toujours de la rosée. La nuit, la racine pousse un peu, et la feuille déborde. C'est la guttation.",
+    {
+     "e": "Enferme une branche feuillue dans un sachet transparent, en plein soleil. Une heure plus tard, regarde l'eau à l'intérieur."
+    },
+    {
+     "r": [
+      "L'eau monte parce que la feuille l'évapore.",
+      "Le xylème transporte la sève brute, vers le haut.",
+      "Un stomate fermé économise l'eau, mais arrête la cuisine."
+     ]
+    },
+    {
+     "c": [
+      "cornus-sanguinea",
+      "poa-annua",
+      "plantago-major",
+      "hedera-helix"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "racines",
+   "titre": "Sous la terre",
+   "resume": "Racines, champignons et bactéries : la moitié cachée des plantes.",
+   "partie": "livre",
+   "niveau": 2,
+   "image": "racines",
+   "blocs": [
+    "Une plante a souvent autant à cacher qu'à montrer. Là-dessous, elle boit, elle stocke et elle négocie.",
+    {
+     "p": [
+      "racines",
+      "Quatre plantes en coupe : une racine en pivot, une touffe de racines, un trèfle à boules roses, un arbuste entouré de filaments.",
+      [
+       [
+        "Le pivot.",
+        "Une grosse racine droite, comme chez le pissenlit ou la carotte. Elle va chercher l'eau en profondeur."
+       ],
+       [
+        "Le faisceau.",
+        "Une touffe de racines semblables, comme chez les herbes. Elle retient la terre."
+       ],
+       [
+        "Les nodosités.",
+        "Des boules pleines de bactéries, chez les trèfles et les vesces. Elles changent l'azote de l'air en engrais."
+       ],
+       [
+        "Les mycorhizes.",
+        "Des filaments de champignon soudés aux racines. Ils apportent de l'eau et des minéraux, contre du sucre."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Où boit-elle vraiment ?"
+    },
+    "Pas par la grosse racine, mais par les poils absorbants : des cheveux d'une seule cellule, juste derrière la pointe. Ils vivent quelques jours, et la racine en refait plus loin.",
+    {
+     "h": "Une alliance très ancienne"
+    },
+    "Plus de huit plantes sur dix vivent avec un champignon. Cette alliance date sans doute de leur sortie de l'eau. Les Brassicacées s'en passent, c'est une exception.",
+    {
+     "e": "Arrache doucement un trèfle dans un coin de pelouse, puis rince ses racines. Les petites boules roses sont des usines à engrais."
+    },
+    {
+     "r": [
+      "Pivot ou faisceau : un bon indice pour séparer eudicotylédones et monocotylédones.",
+      "Les Fabacées fabriquent leur engrais grâce à des bactéries.",
+      "Presque toutes les plantes ont un champignon associé."
+     ]
+    },
+    {
+     "c": [
+      "trifolium-repens",
+      "taraxacum-officinale",
+      "daucus-carota",
+      "poa-annua"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tiges",
+   "titre": "Les tiges déguisées",
+   "resume": "Fraisier, iris, pomme de terre, oignon, vigne : cinq déguisements.",
+   "partie": "livre",
+   "niveau": 2,
+   "image": "tiges",
+   "blocs": [
+    "Comment savoir si c'est une tige ? Elle porte des bourgeons ou des feuilles. Une racine, jamais.",
+    {
+     "p": [
+      "tiges",
+      "Un sol en coupe : un stolon, un rhizome, des tubercules, un bulbe, et une vrille dans une loupe.",
+      [
+       [
+        "Le stolon.",
+        "Une tige qui court sur le sol et s'enracine plus loin."
+       ],
+       [
+        "Le rhizome.",
+        "Une tige couchée sous la terre, comme chez l'iris ou l'ortie."
+       ],
+       [
+        "Le tubercule.",
+        "Un bout de tige gonflé de réserves. Les yeux de la pomme de terre sont des bourgeons."
+       ],
+       [
+        "Le bulbe.",
+        "Une tige toute plate, en bas, entourée de feuilles gonflées."
+       ],
+       [
+        "La vrille.",
+        "Un bout de tige, ou de feuille, qui cherche un appui et s'enroule."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Les épines aussi"
+    },
+    "L'épine du prunellier est un rameau durci : elle porte parfois des feuilles. Les rameaux verts du genêt d'Espagne, eux, ont pris le travail des feuilles.",
+    {
+     "h": "Même pièce, autre rôle"
+    },
+    "Quand un même organe change de métier, les botanistes disent qu'il est homologue. C'est en suivant ces homologies que Goethe, puis Darwin, ont relié des plantes très différentes.",
+    {
+     "e": "Regarde une pomme de terre germée et un radis. Lequel a des yeux ? Tu viens de séparer une tige d'une racine."
+    },
+    {
+     "r": [
+      "Un bourgeon trahit toujours une tige.",
+      "Stolon dessus, rhizome dessous.",
+      "Un oignon est surtout fait de feuilles."
+     ]
+    },
+    {
+     "c": [
+      "iris-foetidissima",
+      "urtica-dioica",
+      "duchesnea-indica",
+      "allium-neapolitanum",
+      "prunus-spinosa",
+      "spartium-junceum"
+     ]
+    }
+   ]
+  },
+  {
    "id": "messagers",
    "titre": "Les messagers du pollen",
    "resume": "Abeilles, papillons, vent : à chaque fleur son facteur.",
@@ -14642,6 +14835,77 @@
       "arum-italicum",
       "anacamptis-pyramidalis",
       "dactylis-glomerata"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "couleurs",
+   "titre": "Les couleurs des plantes",
+   "resume": "Vert, jaune, bleu, blanc, et celles qu'on ne voit pas.",
+   "partie": "livre",
+   "niveau": 2,
+   "image": "couleurs",
+   "blocs": [
+    "Une fleur n'est pas belle pour nous. Sa couleur est une enseigne, écrite dans la langue des insectes.",
+    {
+     "p": [
+      "couleurs",
+      "Des cellules vues à la loupe : vertes, jaunes, violettes et incolores. En bas, une fleur vue par toi, puis par une abeille.",
+      [
+       [
+        "La chlorophylle.",
+        "Le vert. Elle est rangée dans les chloroplastes."
+       ],
+       [
+        "Les caroténoïdes.",
+        "Le jaune et l'orange : pissenlit, carotte, chélidoine."
+       ],
+       [
+        "Les anthocyanes.",
+        "Le rouge, le violet et le bleu, dissous dans l'eau de la cellule. La même peut virer du rose au bleu quand l'acidité change."
+       ],
+       [
+        "Le blanc.",
+        "Pas de pigment, mais de l'air entre les cellules, qui renvoie toute la lumière, comme dans la neige."
+       ],
+       [
+        "Les ultraviolets.",
+        "L'abeille y voit des cibles et des pistes, là où nous voyons du jaune uni."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Le feu rouge du myosotis"
+    },
+    "Beaucoup de Boraginacées passent du rose au bleu en vieillissant. L'insecte apprend vite quelle couleur a encore du nectar, et ne perd pas son temps.",
+    {
+     "h": "Les bétalaïnes, un club fermé"
+    },
+    "La betterave, la belle de nuit, l'amarante et le raisin d'Amérique ne fabriquent pas d'anthocyanes. Leur rouge vient d'autres molécules, les bétalaïnes. On ne connaît aucune plante qui fasse les deux.",
+    {
+     "h": "L'automne"
+    },
+    "Avant de perdre ses feuilles, l'arbre récupère sa chlorophylle. Le jaune était déjà là, caché dessous. Le rouge, lui, est fabriqué exprès.",
+    {
+     "e": "Écrase des pétales de mauve dans un peu d'eau. Ajoute du citron dans un verre, du bicarbonate dans l'autre."
+    },
+    {
+     "r": [
+      "Jaune et vert dans de petits grains, rouge et bleu dans l'eau de la cellule.",
+      "Les anthocyanes changent de couleur avec l'acidité.",
+      "Les insectes voient des dessins ultraviolets."
+     ]
+    },
+    {
+     "c": [
+      "myosotis-arvensis",
+      "malva-sylvestris",
+      "phytolacca-americana",
+      "mirabilis-jalapa",
+      "chelidonium-majus",
+      "taraxacum-officinale"
      ]
     }
    ]
@@ -14959,6 +15223,143 @@
    "dessin": "composee"
   },
   {
+   "id": "bouger",
+   "titre": "Grimper, tourner, dormir",
+   "resume": "Les plantes bougent, mais lentement.",
+   "partie": "livre",
+   "niveau": 2,
+   "image": "bouger",
+   "blocs": [
+    "Si on filme une plante pendant une journée et qu'on passe le film en accéléré, elle danse.",
+    {
+     "p": [
+      "bouger",
+      "Une plante penchée vers le soleil, un liseron sur un piquet, un trèfle ouvert et un trèfle endormi, une vigne vierge collée à un mur.",
+      [
+       [
+        "Vers la lumière.",
+        "La tige pousse plus vite du côté de l'ombre, alors elle se penche. C'est le phototropisme."
+       ],
+       [
+        "Autour d'un appui.",
+        "Le liseron tourne en montant. Sa pointe fait des ronds jusqu'à toucher quelque chose."
+       ],
+       [
+        "Le sommeil.",
+        "Le soir, le trèfle replie ses feuilles et l'oxalis baisse les siennes. Un petit coussin plein d'eau, à la base, fait office de muscle."
+       ],
+       [
+        "La colle.",
+        "La vigne vierge japonaise se fixe avec des ventouses, le lierre avec des racines-crampons."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Droitiers et gauchers"
+    },
+    "Vu d'en haut, le liseron monte toujours dans le sens inverse des aiguilles d'une montre. Le houblon fait le contraire. Essaie de les forcer : ils se déroulent.",
+    {
+     "h": "Comment savoir où est le bas ?"
+    },
+    "Au bout des racines, des grains d'amidon tombent au fond de cellules spéciales, comme des billes dans une boîte. Leur position indique le bas.",
+    {
+     "h": "Mouvement ou tropisme ?"
+    },
+    "Un tropisme suit une direction : la lumière, le sol, un contact. Une nastie se fait toujours pareil, d'où que vienne le signal, comme le trèfle qui se ferme.",
+    {
+     "e": "Pose un pot de basilic près d'une fenêtre et prends-le en photo. Tourne-le d'un demi-tour, puis reprends une photo le lendemain."
+    },
+    {
+     "r": [
+      "Une plante bouge en poussant, ou en gonflant des cellules.",
+      "Le liseron et le houblon tournent en sens contraire.",
+      "Un tropisme suit une direction, une nastie non."
+     ]
+    },
+    {
+     "c": [
+      "convolvulus-arvensis",
+      "humulus-lupulus",
+      "parthenocissus-tricuspidata",
+      "hedera-helix",
+      "oxalis-corniculata",
+      "trifolium-repens"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "horloges",
+   "titre": "L'horloge des plantes",
+   "resume": "Elles savent l'heure, et la saison.",
+   "partie": "livre",
+   "niveau": 2,
+   "image": "horloges",
+   "blocs": [
+    "En 1751, Linné imagina une horloge faite de fleurs. Les heures changent avec le pays et le temps qu'il fait, mais l'ordre tient bon.",
+    {
+     "p": [
+      "horloges",
+      "Un cadran de vingt-quatre heures, avec cinq fleurs placées à l'heure où elles s'ouvrent.",
+      [
+       [
+        "Vers 4 ou 5 heures.",
+        "Le salsifis des prés. Il se referme avant midi."
+       ],
+       [
+        "Vers 7 ou 8 heures.",
+        "Le pissenlit."
+       ],
+       [
+        "Vers 11 heures.",
+        "La dame de onze heures, évidemment."
+       ],
+       [
+        "Vers 17 heures.",
+        "La belle de nuit."
+       ],
+       [
+        "Vers 20 ou 21 heures.",
+        "L'onagre, en une minute à peine. Reste devant : on la voit bouger."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Une horloge au-dedans"
+    },
+    "En 1729, l'astronome Jean-Jacques de Mairan enferma une sensitive dans un placard. Dans le noir complet, elle continuait à ouvrir ses feuilles le matin. L'heure était en elle.",
+    {
+     "h": "Le calendrier"
+    },
+    "Pour savoir la saison, la plante mesure la nuit. Certaines fleurissent quand les nuits raccourcissent, d'autres quand elles s'allongent. C'est le photopériodisme. Un simple éclair au milieu de la nuit suffit à les tromper.",
+    {
+     "h": "La mémoire de l'hiver"
+    },
+    "Beaucoup de bisannuelles ne fleurissent qu'après des semaines de froid. C'est la vernalisation : le froid débloque un gène, et la plante s'en souvient.",
+    {
+     "e": "Un soir d'été, vers 21 heures, trouve un bouton d'onagre bien gonflé et attends. Il se déplie sous tes yeux."
+    },
+    {
+     "r": [
+      "Les plantes ont une horloge interne d'environ vingt-quatre heures.",
+      "Elles mesurent la longueur des nuits.",
+      "Certaines ont besoin d'un hiver pour fleurir."
+     ]
+    },
+    {
+     "c": [
+      "oenothera-glazioviana",
+      "mirabilis-jalapa",
+      "ornithogalum-umbellatum",
+      "tragopogon-pratensis",
+      "taraxacum-officinale"
+     ]
+    }
+   ]
+  },
+  {
    "id": "hiver",
    "titre": "Passer l'hiver",
    "resume": "Où se cachent les plantes quand tout semble mort.",
@@ -15021,6 +15422,77 @@
       "hedera-helix",
       "stellaria-media",
       "arum-italicum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clones",
+   "titre": "Se multiplier sans graines",
+   "resume": "Une seule plante peut couvrir toute une berge.",
+   "partie": "livre",
+   "niveau": 2,
+   "image": "clones",
+   "blocs": [
+    "Une plante peut se copier. La fille a exactement les mêmes gènes que la mère : c'est un clone.",
+    {
+     "p": [
+      "clones",
+      "Des plantes reliées par des tiges, une gousse d'ail, une feuille grasse qui refait une plante, un pissenlit qui sème.",
+      [
+       [
+        "Le stolon.",
+        "La renoncule rampante plante une fille à chaque pas."
+       ],
+       [
+        "Le rhizome.",
+        "La renouée du Japon avance sous la terre, puis ressort."
+       ],
+       [
+        "Le caïeu.",
+        "Chaque gousse d'ail est un petit bulbe, prêt à refaire un ail."
+       ],
+       [
+        "La feuille tombée.",
+        "Celle d'un orpin peut faire des racines, puis une plante entière."
+       ],
+       [
+        "La graine sans père.",
+        "Le pissenlit fait souvent ses graines sans pollen. Toutes sont ses copies."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Avantages et prix à payer"
+    },
+    "C'est rapide, et cela ne demande personne. Mais tous les clones ont les mêmes faiblesses. Une seule maladie peut tous les emporter.",
+    {
+     "h": "Des géantes invisibles"
+    },
+    "Dans l'Utah, une forêt de peupliers appelée Pando n'est qu'un seul individu : quarante-sept mille troncs, une seule racine.",
+    {
+     "h": "Le jardinier le sait bien"
+    },
+    "Bouturer, marcotter, diviser une touffe : ce sont des clonages. Toutes les pommes d'une même variété viennent d'un seul arbre, copié par la greffe.",
+    {
+     "e": "Coupe une tige de menthe et mets-la dans un verre d'eau. Dix jours plus tard, elle a des racines."
+    },
+    {
+     "r": [
+      "Un clone est une copie, pas un enfant.",
+      "La renouée du Japon envahit surtout par ses morceaux.",
+      "Des graines sans fécondation : cela s'appelle l'apomixie."
+     ]
+    },
+    {
+     "c": [
+      "fallopia-japonica",
+      "ranunculus-repens",
+      "sedum-album",
+      "taraxacum-officinale",
+      "ajuga-reptans",
+      "mentha-suaveolens"
      ]
     }
    ]
@@ -15103,6 +15575,214 @@
    ]
   },
   {
+   "id": "sol",
+   "titre": "Ce que les plantes disent du sol",
+   "resume": "Lis la terre sans creuser.",
+   "partie": "livre",
+   "niveau": 2,
+   "image": "sol",
+   "blocs": [
+    "Une plante ne choisit pas son sol, mais elle ne survit que là où il lui convient. Son adresse est donc un renseignement.",
+    {
+     "p": [
+      "sol",
+      "Cinq colonnes de terre, avec une plante au-dessus de chacune : ortie, coquelicot, petite oseille, grand plantain, prêles.",
+      [
+       [
+        "Riche en azote.",
+        "L'ortie, le chénopode, le gaillet gratteron. Il y a eu du fumier, des chiens ou des déchets."
+       ],
+       [
+        "Calcaire.",
+        "Le coquelicot, l'orchis pyramidal, la chicorée. La terre mousse avec du vinaigre."
+       ],
+       [
+        "Acide.",
+        "La petite oseille."
+       ],
+       [
+        "Tassé.",
+        "Le grand plantain, la renouée des oiseaux, le pâturin annuel. On y marche."
+       ],
+       [
+        "Humide.",
+        "Les prêles, la renoncule rampante, les menthes. L'eau n'est pas loin."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Une seule ne suffit pas"
+    },
+    "Un pied isolé peut être là par hasard. C'est un groupe d'espèces qui parle. Les écologues donnent à chacune des notes de 1 à 9 pour la lumière, l'eau, l'acidité ou l'azote, puis font la moyenne. Ce sont les valeurs d'Ellenberg.",
+    {
+     "h": "Le trottoir parle aussi"
+    },
+    "Le mortier des vieux murs est calcaire : la cymbalaire et la capillaire des murailles l'adorent. Au pied des arbres, les chiens nourrissent les orties.",
+    {
+     "e": "Choisis un carré d'un mètre sur un mètre. Note tout ce que tu reconnais, puis devine le sol. Un peu de vinaigre sur la terre dira si tu avais raison pour le calcaire."
+    },
+    {
+     "r": [
+      "Ortie : azote. Grand plantain : sol tassé. Petite oseille : acide.",
+      "On écoute un groupe de plantes, jamais une seule.",
+      "Un vieux mur est un petit rocher calcaire."
+     ]
+    },
+    {
+     "c": [
+      "urtica-dioica",
+      "rumex-acetosella",
+      "plantago-major",
+      "anacamptis-pyramidalis",
+      "equisetum-ramosissimum",
+      "asplenium-trichomanes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ailleurs",
+   "titre": "Venues d'ailleurs",
+   "resume": "Passagères clandestines, évadées des jardins et envahisseuses.",
+   "partie": "livre",
+   "niveau": 2,
+   "image": "ailleurs",
+   "blocs": [
+    "Une bonne partie des plantes de Toulouse n'est pas d'ici. Certaines sont si vieilles qu'on l'a oublié.",
+    {
+     "p": [
+      "ailleurs",
+      "Un voilier chargé de caisses, un mouton à la laine fleurie, un jardin d'où dépasse un arbre aux papillons, une voie ferrée.",
+      [
+       [
+        "Les bateaux.",
+        "Dans les caisses, la terre et les graines. La vergerette du Canada voyage depuis le 17e siècle."
+       ],
+       [
+        "La laine.",
+        "Le séneçon du Cap est arrivé dans les toisons traitées à Mazamet."
+       ],
+       [
+        "Les jardins.",
+        "Buddleia, vergerette de Karvinski et renouée ont sauté la clôture."
+       ],
+       [
+        "Les rails.",
+        "Le ballast est sec et chaud comme une steppe. Le train sème le reste."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Avant ou après Colomb"
+    },
+    "Celles arrivées avant 1500 s'appellent des archéophytes. Le coquelicot en fait partie : il a suivi le blé depuis le Proche-Orient. Les autres sont des néophytes.",
+    {
+     "h": "Quand faut-il s'inquiéter ?"
+    },
+    "Très rarement. En gros, sur mille espèces importées, cent s'échappent, dix s'installent et une seule pose problème. La jussie étouffe les mares, la renouée du Japon étouffe les berges.",
+    {
+     "h": "Pourquoi gagnent-elles ?"
+    },
+    "Elles ont laissé leurs ennemis au pays. Aucune chenille ne les reconnaît, aucune maladie ne les freine.",
+    {
+     "e": "Marche dix minutes le long d'une voie ferrée ou d'un canal. Combien de cartes de cette page trouves-tu ?"
+    },
+    {
+     "r": [
+      "Archéophyte : arrivée avant 1500. Néophyte : après.",
+      "Peu d'espèces venues d'ailleurs deviennent envahissantes.",
+      "Ne jette jamais une plante de jardin dans la nature."
+     ]
+    },
+    {
+     "c": [
+      "senecio-inaequidens",
+      "erigeron-canadensis",
+      "buddleja-davidii",
+      "erigeron-karvinskianus",
+      "fallopia-japonica",
+      "papaver-rhoeas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ancetres",
+   "titre": "Les ancêtres de nos légumes",
+   "resume": "Le potager est né au bord des chemins.",
+   "partie": "livre",
+   "niveau": 2,
+   "image": "ancetres",
+   "blocs": [
+    "Tous ces choux sont une seule et même espèce, Brassica oleracea. Personne ne les a inventés : on a juste ressemé, chaque année, les plus gros.",
+    {
+     "p": [
+      "ancetres",
+      "Un chou sauvage au centre, et quatre flèches vers un chou pommé, des choux de Bruxelles, un chou-rave et un chou-fleur.",
+      [
+       [
+        "Le chou sauvage.",
+        "Une plante des falaises, aux feuilles épaisses et amères."
+       ],
+       [
+        "Le chou pommé.",
+        "On a gonflé le bourgeon du sommet."
+       ],
+       [
+        "Le chou de Bruxelles.",
+        "On a gonflé les bourgeons des côtés."
+       ],
+       [
+        "Le chou-rave.",
+        "On a gonflé la tige."
+       ],
+       [
+        "Le chou-fleur.",
+        "On a gonflé un bouquet de boutons, qui n'arrive plus à fleurir."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Tu les croises en ville"
+    },
+    {
+     "l": [
+      "La carotte sauvage, blanche et maigre. La carotte orange s'est imposée aux Pays-Bas, au 17e siècle.",
+      "La laitue scariole, mère de nos laitues. On a retiré ses épines et son amertume.",
+      "La chicorée sauvage. L'endive est sa pousse, élevée dans le noir.",
+      "Le poireau sauvage, la bette maritime, le fenouil et la ravenelle, cousine du radis."
+     ]
+    },
+    {
+     "h": "Toujours les mêmes changements"
+    },
+    "Une plante domestiquée grossit, perd ses poisons et ses épines, et ne sait plus semer seule. Le blé sauvage lâche ses grains, le blé cultivé les garde. On appelle cela le syndrome de domestication.",
+    {
+     "e": "Goûte une feuille de salade et compare avec la photo d'une laitue scariole. Cherche ce que les jardiniers ont enlevé."
+    },
+    {
+     "r": [
+      "Nos légumes sont des sauvages, triés pendant des siècles.",
+      "Une seule espèce peut donner des légumes très différents.",
+      "Domestiquer, c'est aussi désarmer."
+     ]
+    },
+    {
+     "c": [
+      "daucus-carota",
+      "lactuca-serriola",
+      "cichorium-intybus",
+      "allium-ampeloprasum",
+      "raphanus-raphanistrum",
+      "foeniculum-vulgare"
+     ]
+    }
+   ]
+  },
+  {
    "id": "histoire",
    "titre": "La longue histoire des plantes",
    "resume": "De l'algue à la fleur, en 500 millions d'années.",
@@ -15167,6 +15847,76 @@
       "polypodium-interjectum",
       "arum-italicum",
       "bellis-perennis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "generations",
+   "titre": "Deux vies en une",
+   "resume": "Le secret des fougères, que cachent aussi les fleurs.",
+   "partie": "livre",
+   "niveau": 3,
+   "image": "generations",
+   "blocs": [
+    "Une fougère vit deux vies, dans deux corps qui ne se ressemblent pas. On appelle cela l'alternance des générations.",
+    {
+     "p": [
+      "generations",
+      "Un cycle : une fougère, le dessous d'une feuille, des spores, une petite lame verte en cœur, une jeune fougère enroulée.",
+      [
+       [
+        "Le sporophyte.",
+        "La fougère que tu connais. Ses cellules ont deux jeux de chromosomes."
+       ],
+       [
+        "Les sores.",
+        "Des paquets de sacs bruns, sous la feuille. Dedans, une division spéciale, la méiose, coupe les jeux en deux."
+       ],
+       [
+        "Les spores.",
+        "Une seule cellule, un seul jeu de chromosomes, un voyage au vent."
+       ],
+       [
+        "Le gamétophyte.",
+        "La spore donne une lame verte d'un centimètre, le prothalle. C'est une plante à part entière. Elle porte les œufs et les spermatozoïdes."
+       ],
+       [
+        "La nouvelle fougère.",
+        "Dans une goutte d'eau, un spermatozoïde nage jusqu'à l'œuf. Le jeu redevient double, et une crosse se déroule."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Toutes les plantes le font"
+    },
+    {
+     "l": [
+      "Chez les mousses, le coussin vert est le gamétophyte. Le sporophyte n'est que la petite tige brune, posée dessus.",
+      "Chez les fougères et les prêles, les deux vivent séparés, et la grande plante est le sporophyte.",
+      "Chez les plantes à fleurs, le gamétophyte a presque disparu. Côté mâle, c'est le grain de pollen : deux ou trois cellules. Côté femelle, sept cellules cachées dans l'ovule."
+     ]
+    },
+    {
+     "h": "Pourquoi ce changement ?"
+    },
+    "Le spermatozoïde des fougères doit nager. En enfermant le gamétophyte dans du pollen et des ovules, les plantes à graines se sont passées d'eau. Elles ont pu quitter les coins humides.",
+    {
+     "e": "Retourne la feuille d'une capillaire des murailles. Gratte un sore au-dessus d'une feuille blanche : la poussière brune, ce sont des milliers de spores."
+    },
+    {
+     "r": [
+      "Sporophyte : deux jeux de chromosomes, il fait des spores.",
+      "Gamétophyte : un seul jeu, il fait des œufs et des spermatozoïdes.",
+      "Au fil de l'évolution, le gamétophyte a rétréci."
+     ]
+    },
+    {
+     "c": [
+      "asplenium-trichomanes",
+      "polypodium-interjectum",
+      "equisetum-ramosissimum"
      ]
     }
    ]
@@ -15244,6 +15994,929 @@
       "achillea-millefolium",
       "cichorium-intybus",
       "arctium-lappa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "soi",
+   "titre": "Ne pas se marier avec soi-même",
+   "resume": "Cinq façons d'éviter son propre pollen, ou de s'en contenter.",
+   "partie": "livre",
+   "niveau": 3,
+   "image": "soi",
+   "blocs": [
+    "La plupart des fleurs ont des étamines et un pistil. Le plus simple serait de se débrouiller seule. Beaucoup font tout pour l'éviter.",
+    {
+     "p": [
+      "soi",
+      "Cinq vignettes : une fleur mâle et une femelle, deux âges d'une fleur, un pollen refusé, deux primevères différentes, une violette avec un bouton fermé.",
+      [
+       [
+        "Deux pieds.",
+        "Un pied mâle, un pied femelle : le compagnon blanc, l'ortie, le houblon. On dit dioïque."
+       ],
+       [
+        "Deux moments.",
+        "La fleur est mâle d'abord, femelle ensuite. Les mauves et les campanules font ainsi."
+       ],
+       [
+        "Un mot de passe.",
+        "Le pistil reconnaît le pollen de la plante elle-même et bloque sa route. C'est l'auto-incompatibilité."
+       ],
+       [
+        "Deux hauteurs.",
+        "Chez les primevères, un pied a le pistil long et les étamines courtes, l'autre l'inverse. L'insecte passe de l'un à l'autre."
+       ],
+       [
+        "Ou l'inverse.",
+        "La violette garde des boutons qui ne s'ouvrent jamais et se fécondent seuls. C'est la cléistogamie."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Pourquoi tant d'efforts ?"
+    },
+    "Se féconder soi-même réunit les défauts cachés, et donne souvent des enfants plus faibles : c'est la dépression de consanguinité. Mélanger ses gènes avec un voisin, c'est aussi distribuer de nouvelles cartes contre les maladies.",
+    {
+     "h": "Quand le voisin manque"
+    },
+    "Sur un trottoir, on est souvent seule. Le mouron des oiseaux, la cardamine hirsute et l'arabette des dames se fécondent sans aide. Une seule graine suffit à fonder une colonie. Les plantes pressées choisissent souvent cette voie.",
+    {
+     "e": "Trouve deux compagnons blancs. L'un porte des étamines, l'autre un gros pistil dans un calice plus gonflé."
+    },
+    {
+     "r": [
+      "Dioïque : les sexes sont sur deux pieds.",
+      "Le mélange protège, la solitude dépanne.",
+      "Les annuelles des villes se fécondent souvent seules."
+     ]
+    },
+    {
+     "c": [
+      "silene-latifolia",
+      "humulus-lupulus",
+      "malva-sylvestris",
+      "viola-odorata",
+      "cardamine-hirsuta",
+      "arabidopsis-thaliana"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ruses",
+   "titre": "Les ruses des fleurs",
+   "resume": "Fausses femelles, hôtels et cambrioleurs.",
+   "partie": "livre",
+   "niveau": 3,
+   "image": "ruses",
+   "blocs": [
+    "Entre une fleur et son insecte, il y a rarement de l'amitié. Chacun essaie de donner le moins possible.",
+    {
+     "p": [
+      "ruses",
+      "Cinq loupes : une orchidée déguisée en abeille, une abeille avec des paquets de pollen sur la tête, une abeille endormie, un bourdon qui perce une fleur, un papillon devant un long éperon.",
+      [
+       [
+        "Le déguisement.",
+        "La fleur des ophrys ressemble à une abeille femelle. Elle en imite surtout le parfum. Le mâle se laisse prendre."
+       ],
+       [
+        "Le colis.",
+        "Tout le pollen d'une orchidée est serré en deux paquets collants, les pollinies. Elles se collent d'un coup sur la tête du visiteur."
+       ],
+       [
+        "L'hôtel.",
+        "Le sérapias n'offre pas de nectar, mais une chambre. L'abeille y dort, au sec."
+       ],
+       [
+        "Le cambriolage.",
+        "Un bourdon à langue courte perce la fleur par derrière et vole le nectar, sans toucher au pollen."
+       ],
+       [
+        "Le tube.",
+        "Plus l'éperon est long, plus la trompe doit l'être. Les deux s'allongent ensemble, génération après génération."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Une prédiction de Darwin"
+    },
+    "En 1862, on lui envoya une orchidée de Madagascar à l'éperon de trente centimètres. Il paria qu'il existait un papillon à la trompe aussi longue. On se moqua de lui. Le papillon fut trouvé une quarantaine d'années plus tard.",
+    {
+     "h": "La coévolution"
+    },
+    "Quand deux espèces se transforment l'une en réponse à l'autre, on parle de coévolution. Cela marche aussi entre ennemis : la plante invente un poison, la chenille invente l'antidote.",
+    {
+     "h": "Le prix de la ruse"
+    },
+    "Une tricheuse doit rester rare. Si les mâles se font avoir trop souvent, ils apprennent à se méfier.",
+    {
+     "e": "Regarde la base des fleurs en tube, chez une consoude ou une fumeterre. Un petit trou brun ? Un cambrioleur est passé."
+    },
+    {
+     "r": [
+      "Une fleur peut mentir sur sa nourriture, son sexe ou son logis.",
+      "Pollinies : le pollen livré en paquet.",
+      "Coévolution : deux espèces qui se transforment l'une l'autre."
+     ]
+    },
+    {
+     "c": [
+      "serapias-vomeracea",
+      "anacamptis-pyramidalis",
+      "fumaria-officinalis",
+      "arum-italicum",
+      "linaria-vulgaris"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "voleuses",
+   "titre": "Les plantes voleuses",
+   "resume": "Elles se branchent sur les autres.",
+   "partie": "livre",
+   "niveau": 3,
+   "image": "voleuses",
+   "blocs": [
+    "Environ une plante à fleurs sur cent a renoncé à travailler honnêtement.",
+    {
+     "p": [
+      "voleuses",
+      "Une touffe de gui sur une branche, une orobanche reliée à une racine de lierre, une loupe sur le suçoir, des fils orange de cuscute, une orchidée pâle entourée de filaments.",
+      [
+       [
+        "La demi-voleuse.",
+        "Le gui a des feuilles vertes et fait son sucre. Il ne vole que l'eau et les minéraux. C'est une hémiparasite."
+       ],
+       [
+        "La voleuse complète.",
+        "L'orobanche du lierre n'a plus de vert du tout. Elle prend tout : c'est une holoparasite."
+       ],
+       [
+        "Le suçoir.",
+        "Un organe spécial, l'haustorium, perce l'hôte et se soude à ses tuyaux."
+       ],
+       [
+        "Le lacet.",
+        "La cuscute n'a ni feuilles ni racines. Ses fils orange s'enroulent sur la victime et la percent."
+       ],
+       [
+        "La voleuse de champignons.",
+        "La néottie, une orchidée beige, vole un champignon, qui lui-même nourrit un arbre."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Trouver sa victime"
+    },
+    "La graine d'orobanche est une poussière sans réserves. Elle attend, parfois des années. Elle ne germe que si elle sent les strigolactones, des molécules lâchées par les racines. La plante les émet pour appeler ses champignons : la voleuse écoute la conversation.",
+    {
+     "h": "La cuscute a du nez"
+    },
+    "Sa jeune pousse tourne en l'air et se dirige vers l'odeur de l'hôte. En laboratoire, elle préfère nettement une tomate à un pied de blé.",
+    {
+     "h": "Perdre, c'est s'alléger"
+    },
+    "En volant, on peut oublier. Les orobanches ont perdu une grande partie des gènes de la photosynthèse. L'évolution ne va pas toujours vers le plus compliqué.",
+    {
+     "e": "Cherche une orobanche en mai ou juin, au pied d'un vieux lierre. Elle est beige, sans une feuille verte."
+    },
+    {
+     "r": [
+      "Hémiparasite : elle vole l'eau. Holoparasite : elle vole tout.",
+      "Le suçoir s'appelle l'haustorium.",
+      "Les graines d'orobanche sentent les racines de leur hôte."
+     ]
+    },
+    {
+     "c": [
+      "orobanche-hederae",
+      "hedera-helix"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chimie",
+   "titre": "L'armoire à poisons",
+   "resume": "Cinq bocaux pour comprendre la chimie des plantes.",
+   "partie": "livre",
+   "niveau": 3,
+   "image": "chimie",
+   "blocs": [
+    "Pour vivre, une plante a besoin de sucres, de graisses et de protéines. Tout le reste s'appelle métabolites secondaires. Secondaires, mais pas inutiles : c'est son armurerie.",
+    {
+     "p": [
+      "chimie",
+      "Une étagère de cinq bocaux étiquetés : alcaloïdes, terpènes, tanins, moutardes, latex.",
+      [
+       [
+        "Les alcaloïdes.",
+        "Amers et puissants, ils visent les nerfs. Atropine du datura, solanine des morelles, morphine du pavot, mais aussi caféine et nicotine."
+       ],
+       [
+        "Les terpènes.",
+        "Les parfums des menthes, du fenouil et des pins. Ils repoussent les insectes, et attirent les cuisinières."
+       ],
+       [
+        "Les tanins.",
+        "Ils serrent la bouche et bloquent la digestion. Ronces, thé, écorces."
+       ],
+       [
+        "Les glucosinolates.",
+        "Le piquant de la moutarde. Deux ingrédients inoffensifs, rangés séparément. Quand la chenille croque, ils se mélangent et explosent."
+       ],
+       [
+        "Le latex.",
+        "Un lait collant, plein de poisons. Il englue les mâchoires et referme la blessure."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "La famille donne le style"
+    },
+    "Chaque famille a sa spécialité : alcaloïdes chez les Solanacées, moutardes chez les Brassicacées, terpènes chez les Lamiacées, poisons du foie chez les Boraginacées. Voilà pourquoi reconnaître une famille aide à se méfier.",
+    {
+     "h": "Le poison et le remède"
+    },
+    "« Tout est poison, rien n'est poison : la dose fait la différence », disait à peu près Paracelse. L'aspirine a été inspirée par la reine-des-prés et le saule. Beaucoup de médicaments contre le cancer viennent de plantes.",
+    {
+     "h": "Cuire ne suffit pas toujours"
+    },
+    "La chaleur détruit certains poisons, comme ceux du sureau noir. Elle ne fait rien à l'atropine ni aux poisons du séneçon.",
+    {
+     "e": "Froisse une feuille d'alliaire. L'odeur d'ail n'existait pas une seconde plus tôt : tu viens de déclencher le mélange."
+    },
+    {
+     "r": [
+      "Alcaloïdes : amers, ils agissent sur les nerfs.",
+      "Une famille botanique partage souvent sa chimie.",
+      "La cuisson ne rend pas toutes les plantes sûres."
+     ]
+    },
+    {
+     "c": [
+      "datura-stramonium",
+      "solanum-nigrum",
+      "alliaria-petiolata",
+      "origanum-vulgare",
+      "euphorbia-peplus",
+      "senecio-inaequidens",
+      "valeriana-officinalis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cellule",
+   "titre": "La cellule végétale",
+   "resume": "Une boîte, une réserve d'eau et des usines avalées il y a très longtemps.",
+   "partie": "livre",
+   "niveau": 4,
+   "image": "cellule",
+   "blocs": [
+    "Une feuille contient des dizaines de millions de cellules. Chacune mesure environ un vingtième de millimètre.",
+    {
+     "p": [
+      "cellule",
+      "Une grande cellule verte en coupe, avec une paroi, une poche d'eau, des grains verts, un noyau violet et des grains orange.",
+      [
+       [
+        "La paroi.",
+        "Une boîte rigide en cellulose. Les cellules animales n'en ont pas. Le papier et le coton, c'est elle."
+       ],
+       [
+        "La vacuole.",
+        "Une poche d'eau, qui peut remplir neuf dixièmes de la cellule. Elle stocke aussi des pigments, des sucres et des poisons."
+       ],
+       [
+        "Les chloroplastes.",
+        "Les usines à sucre."
+       ],
+       [
+        "Le noyau.",
+        "Il garde l'ADN."
+       ],
+       [
+        "Les plasmodesmes.",
+        "Des couloirs à travers la paroi : les cellules voisines partagent leur contenu."
+       ],
+       [
+        "Les mitochondries.",
+        "Elles brûlent le sucre pour en tirer de l'énergie, jour et nuit."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Tenir debout avec de l'eau"
+    },
+    "La vacuole gonfle et appuie sur la paroi, comme une chambre à air dans un pneu. Cette pression, la turgescence, tient les herbes debout. Quand l'eau manque, la pression tombe : la plante fane.",
+    {
+     "h": "Des locataires devenus organes"
+    },
+    "Le chloroplaste a son propre ADN, et il se divise tout seul. C'est le descendant d'une bactérie, une cyanobactérie, avalée il y a plus d'un milliard d'années et jamais digérée. Les mitochondries ont une histoire semblable. On appelle cela l'endosymbiose.",
+    {
+     "h": "Le mot"
+    },
+    "En 1665, Robert Hooke regarda du liège au microscope. Les petites cases vides lui rappelèrent les chambres des moines : les cellules.",
+    {
+     "e": "Mets une rondelle de concombre dans de l'eau très salée, une autre dans de l'eau pure. Une heure plus tard, plie-les : tu sens la turgescence."
+    },
+    {
+     "r": [
+      "Trois signes d'une cellule végétale : paroi, grande vacuole, chloroplastes.",
+      "La turgescence remplace le squelette.",
+      "Le chloroplaste est une ancienne bactérie."
+     ]
+    },
+    {
+     "c": [
+      "stellaria-media",
+      "urtica-dioica"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tissus",
+   "titre": "Dans l'épaisseur d'une tige",
+   "resume": "Coupe une tige : tu verras deux plans d'architecte.",
+   "partie": "livre",
+   "niveau": 4,
+   "image": "tissus",
+   "blocs": [
+    "Une tige est un câble : de la peau, du rembourrage, et des faisceaux de tuyaux.",
+    {
+     "p": [
+      "tissus",
+      "Deux tiges coupées en rond. À gauche, douze faisceaux rangés en cercle. À droite, des faisceaux éparpillés.",
+      [
+       [
+        "L'épiderme.",
+        "La peau, vernie d'une cire imperméable, la cuticule."
+       ],
+       [
+        "Le xylème.",
+        "En rouge. Des tuyaux morts, renforcés de lignine. Ils montent l'eau."
+       ],
+       [
+        "Le phloème.",
+        "En jaune. Des tuyaux vivants, sans noyau, qui transportent le sucre vers les endroits qui en manquent."
+       ],
+       [
+        "Le cambium.",
+        "En bleu. Un anneau de cellules qui se divisent. Il fabrique du xylème vers l'intérieur et du phloème vers l'extérieur."
+       ],
+       [
+        "La moelle.",
+        "Du remplissage et des réserves. Elle disparaît dans les tiges creuses."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Pourquoi la lavande a un tronc et pas le blé"
+    },
+    "Chez les eudicotylédones, l'anneau de cambium peut épaissir la tige chaque année. Le vieux xylème s'empile : c'est le bois. Un cerne par an, clair au printemps, sombre en été. Les monocotylédones n'ont pas ce cambium. Le palmier grossit autrement, et n'a pas de cernes.",
+    {
+     "h": "Deux sèves"
+    },
+    "La sève brute, de l'eau et des sels, monte par le xylème. La sève élaborée, sucrée, circule par le phloème, poussée par la pression du sucre. Les pucerons l'ont compris : ils piquent en plein dedans, et se laissent remplir.",
+    {
+     "h": "Les coins des tiges carrées"
+    },
+    "Chez les menthes, chaque angle est renforcé par un tissu souple, le collenchyme, comme les montants d'une tente.",
+    {
+     "e": "Coupe un bout de céleri et pose-le dans de l'eau colorée d'encre. Le lendemain, les points colorés sont le xylème."
+    },
+    {
+     "r": [
+      "Xylème : eau, vers le haut. Phloème : sucre, dans tous les sens.",
+      "Faisceaux en cercle : eudicotylédone. Éparpillés : monocotylédone.",
+      "Le bois est du vieux xylème, fait par le cambium."
+     ]
+    },
+    {
+     "c": [
+      "mentha-aquatica",
+      "sambucus-nigra",
+      "sorghum-halepense",
+      "foeniculum-vulgare"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hormones",
+   "titre": "Les messages chimiques",
+   "resume": "Sans nerfs, comment une feuille prévient-elle une racine ?",
+   "partie": "livre",
+   "niveau": 4,
+   "image": "hormones",
+   "blocs": [
+    "Une hormone est une molécule fabriquée ici, qui agit là-bas, à dose infime. Les plantes en ont une dizaine de familles.",
+    {
+     "p": [
+      "hormones",
+      "Une plante penchée, une plante haute et une plante naine, une loupe sur un stomate, un régime de bananes qui mûrit.",
+      [
+       [
+        "L'auxine.",
+        "En rose. Elle part du sommet, descend, et empêche les bourgeons du bas de démarrer. À l'ombre, elle allonge les cellules."
+       ],
+       [
+        "Les gibbérellines.",
+        "En violet. Elles étirent la tige et réveillent les graines. À droite, une plante qui en manque reste naine."
+       ],
+       [
+        "Les cytokinines.",
+        "En bleu. Elles viennent des racines, font diviser les cellules et gardent les feuilles jeunes."
+       ],
+       [
+        "L'acide abscissique.",
+        "En orange. L'alarme de la sécheresse : il ferme les stomates et endort les graines."
+       ],
+       [
+        "L'éthylène.",
+        "Un gaz. Il mûrit les fruits et fait tomber les feuilles."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Tailler, c'est parler auxine"
+    },
+    "Le bourgeon du sommet tient les autres en respect : c'est la dominance apicale. Coupe-le, l'auxine cesse de descendre, et la plante se ramifie. Voilà pourquoi on pince le basilic.",
+    {
+     "h": "La maladie du riz fou"
+    },
+    "Au Japon, un champignon rendait le riz immense et tout mou. En 1926, un chercheur montra que le champignon fabriquait une substance qui étire les tiges. C'était la première gibbérelline.",
+    {
+     "h": "Un gaz qui fait mûrir"
+    },
+    "Au 19e siècle, les arbres perdaient leurs feuilles près des fuites de gaz d'éclairage. Le coupable était l'éthylène. Une banane mûre en dégage, et fait mûrir ses voisines.",
+    {
+     "h": "Un équilibre, pas un interrupteur"
+    },
+    "Ce qui compte, c'est le rapport entre les hormones. Beaucoup d'auxine et peu de cytokinine : le morceau de plante fait des racines. L'inverse : il fait des tiges.",
+    {
+     "e": "Enferme un avocat dur dans un sac en papier avec une banane mûre. Laisse un autre avocat à l'air libre, et compare."
+    },
+    {
+     "r": [
+      "Auxine : le sommet commande.",
+      "Acide abscissique : on ferme tout, il fait sec.",
+      "L'éthylène est un gaz, donc un fruit mûr parle à ses voisins."
+     ]
+    },
+    {
+     "c": [
+      "convolvulus-arvensis",
+      "lycopersicum-esculentum",
+      "galium-aparine"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "calvin",
+   "titre": "La photosynthèse de près",
+   "resume": "Deux actes : la lumière, puis le sucre.",
+   "partie": "livre",
+   "niveau": 4,
+   "image": "calvin",
+   "blocs": [
+    "L'équation de l'école, 6 CO₂ + 6 H₂O donne C₆H₁₂O₆ + 6 O₂, cache deux étapes très différentes.",
+    {
+     "p": [
+      "calvin",
+      "Un chloroplaste ovale. À gauche, des piles de disques verts reçoivent la lumière et l'eau. À droite, un cycle avale du gaz carbonique et sort du sucre.",
+      [
+       [
+        "La lumière.",
+        "Elle frappe les thylakoïdes, des disques verts empilés, et excite la chlorophylle."
+       ],
+       [
+        "L'eau.",
+        "Elle est cassée en deux."
+       ],
+       [
+        "L'oxygène.",
+        "Il vient de l'eau, et non du gaz carbonique. On l'a prouvé en 1941, avec un oxygène plus lourd."
+       ],
+       [
+        "L'énergie de poche.",
+        "Deux molécules chargées, l'ATP et le NADPH, quittent les disques."
+       ],
+       [
+        "Le cycle de Calvin.",
+        "L'enzyme Rubisco accroche le gaz carbonique à un sucre. L'énergie de poche paie la suite."
+       ],
+       [
+        "Le sucre.",
+        "Trois tours du cycle, trois gaz carboniques, et une petite molécule à trois carbones peut sortir."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Premier acte : dans les disques"
+    },
+    "La lumière arrache des électrons à la chlorophylle, qui les remplace en cassant de l'eau. Les électrons descendent une chaîne de protéines, comme de l'eau dans un moulin. Au passage, l'ATP se recharge.",
+    {
+     "h": "Second acte : dans le liquide"
+    },
+    "Le cycle de Calvin n'a pas besoin de lumière, seulement de ses produits. On le disait obscur, mais il s'arrête quand même la nuit, faute de carburant. Melvin Calvin l'a suivi avec du carbone radioactif, et reçut le prix Nobel en 1961.",
+    {
+     "h": "Rubisco, la lente"
+    },
+    "Elle est sans doute la protéine la plus abondante de la planète, parce qu'elle travaille très mal : quelques molécules par seconde. Pire, elle se trompe souvent et attrape de l'oxygène. La plante doit alors réparer, en perdant du carbone. C'est la photorespiration, et c'est un vrai problème quand il fait chaud. [Certaines plantes ont trouvé la parade](#/guide/carbone).",
+    {
+     "e": "Prends une feuille panachée, verte et blanche. Demande-toi quelle partie nourrit l'autre, et ce qui arriverait si le blanc gagnait partout."
+    },
+    {
+     "r": [
+      "Acte 1 : lumière et eau donnent énergie et oxygène.",
+      "Acte 2 : énergie et gaz carbonique donnent du sucre.",
+      "L'oxygène que tu respires vient de l'eau."
+     ]
+    },
+    {
+     "c": [
+      "hedera-helix",
+      "portulaca-oleracea",
+      "amaranthus-retroflexus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "carbone",
+   "titre": "Trois façons de travailler au soleil",
+   "resume": "C3, C4 et CAM : les recettes contre la chaleur.",
+   "partie": "livre",
+   "niveau": 4,
+   "image": "carbone",
+   "blocs": [
+    "Quand il fait chaud et sec, une plante a le choix entre ouvrir ses stomates et mourir de soif, ou les fermer et mourir de faim. Deux inventions contournent le piège.",
+    {
+     "p": [
+      "carbone",
+      "Trois colonnes : une pâquerette, une herbe d'été, un orpin. Sous chacune, le trajet du gaz carbonique jusqu'au sucre.",
+      [
+       [
+        "En C3.",
+        "La recette de base, celle de la pâquerette et de presque toutes les plantes. Le gaz carbonique va droit au cycle de Calvin."
+       ],
+       [
+        "En C4.",
+        "Deux pièces. Dans la première, le gaz est capturé sous forme d'une molécule à quatre carbones. Dans la seconde, tout au fond, il est relâché en masse devant Rubisco, qui ne se trompe plus."
+       ],
+       [
+        "En CAM.",
+        "Une seule pièce, mais deux moments. La nuit, stomates ouverts, on stocke le gaz sous forme d'acide. Le jour, tout est fermé, et on cuisine."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Le C4, championne de l'été"
+    },
+    "Regarde un trottoir en août. Le chiendent pied-de-poule, la digitaire, le sorgho, l'amarante et l'euphorbe maculée restent verts : toutes sont en C4. Ces plantes ne font que trois espèces sur cent, mais presque un quart de la photosynthèse des terres. Le maïs et la canne à sucre en sont. Cette recette a été inventée plus de soixante fois, séparément.",
+    {
+     "h": "Le CAM, l'économe"
+    },
+    "Orpins, cactus, ananas et aloès ouvrent la nuit. Une feuille d'orpin est plus acide à l'aube qu'au soir. Le prix à payer : une croissance très lente. CAM veut dire « métabolisme acide des Crassulacées », la famille des orpins.",
+    {
+     "h": "Le pourpier fait les deux"
+    },
+    "En temps normal, il travaille en C4. Assoiffé, il passe au CAM. Presque aucune autre plante ne sait le faire.",
+    {
+     "h": "Une signature"
+    },
+    "Les plantes en C4 gardent un peu plus de carbone 13, un carbone lourd. En mesurant cela, un laboratoire repère le miel coupé au sirop de maïs.",
+    {
+     "e": "En plein mois d'août, fais la liste des plantes encore bien vertes sur un trottoir sec. Combien sont en C4 ou en CAM ?"
+    },
+    {
+     "r": [
+      "C3 : tout de suite. C4 : deux pièces. CAM : deux moments.",
+      "Le C4 gagne au chaud et au soleil, pas à l'ombre ni au frais.",
+      "L'évolution a trouvé la même solution des dizaines de fois."
+     ]
+    },
+    {
+     "c": [
+      "cynodon-dactylon",
+      "digitaria-sanguinalis",
+      "sorghum-halepense",
+      "amaranthus-retroflexus",
+      "euphorbia-maculata",
+      "portulaca-oleracea",
+      "sedum-album",
+      "sedum-acre"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fecondation",
+   "titre": "La double fécondation",
+   "resume": "Dans chaque graine, deux mariages.",
+   "partie": "livre",
+   "niveau": 4,
+   "image": "fecondation",
+   "blocs": [
+    "Chez les animaux, un spermatozoïde et un œuf suffisent. Les plantes à fleurs en utilisent deux, et c'est leur signature.",
+    {
+     "p": [
+      "fecondation",
+      "Un pistil coupé. Un grain de pollen pousse un long tube jusqu'à l'ovule. À droite, la graine obtenue.",
+      [
+       [
+        "Le grain de pollen.",
+        "Posé sur le stigmate, il germe, comme une graine minuscule."
+       ],
+       [
+        "Le tube.",
+        "Il s'allonge dans le pistil, guidé par des signaux chimiques. Chez le maïs, il parcourt trente centimètres."
+       ],
+       [
+        "Les deux spermatozoïdes.",
+        "Ils voyagent dans le tube, sans nager."
+       ],
+       [
+        "Premier mariage.",
+        "L'un rejoint l'œuf, l'oosphère. Il donnera l'embryon."
+       ],
+       [
+        "Second mariage.",
+        "L'autre rejoint une cellule à deux noyaux. Il donnera l'albumen, la réserve."
+       ],
+       [
+        "La graine.",
+        "Un embryon, son garde-manger et une peau."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Les comptes des chromosomes"
+    },
+    "L'embryon a deux jeux de chromosomes, un de chaque parent. L'albumen en a trois : deux de la mère, un du père. C'est un tissu qui n'existe nulle part ailleurs. Il meurt pour nourrir l'embryon, et n'a pas de descendance.",
+    {
+     "h": "Tu en manges tous les jours"
+    },
+    "La farine blanche, le riz, la semoule, le pop-corn : c'est de l'albumen. L'eau de la noix de coco aussi, avant de durcir. Chez le haricot, l'embryon a déjà tout avalé et rangé dans ses cotylédons.",
+    {
+     "h": "À quoi bon ?"
+    },
+    "Un pin prépare ses réserves avant d'être sûr d'être fécondé. Une fleur attend. Pas de mariage, pas de dépense. C'est peut-être l'une des clés du succès des plantes à fleurs.",
+    {
+     "h": "La découverte"
+    },
+    "Navachine en Russie, puis Guignard en France, l'ont vue sur des lis, en 1898 et 1899.",
+    {
+     "e": "Coupe un grain de maïs cru en long. La partie blanche et farineuse est l'albumen. Le petit triangle, sur le côté, est l'embryon."
+    },
+    {
+     "r": [
+      "Premier spermatozoïde et œuf : l'embryon.",
+      "Second spermatozoïde et deux noyaux : l'albumen, à trois jeux.",
+      "La farine est de l'albumen."
+     ]
+    },
+    {
+     "c": [
+      "ornithogalum-umbellatum",
+      "hordeum-murinum",
+      "papaver-rhoeas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abc",
+   "titre": "L'alphabet des fleurs",
+   "resume": "Trois gènes suffisent à dessiner une fleur.",
+   "partie": "livre",
+   "niveau": 4,
+   "image": "abc",
+   "blocs": [
+    "Comment un bouton sait-il où mettre un pétale, et où mettre une étamine ? Par une combinaison de trois lettres.",
+    {
+     "p": [
+      "abc",
+      "Trois bandes A, B et C au-dessus de quatre pièces : sépale, pétale, étamine, pistil. En dessous, une fleur normale et deux fleurs modifiées.",
+      [
+       [
+        "A seul : un sépale.",
+        "Au bord de la fleur."
+       ],
+       [
+        "A et B : un pétale.",
+        "Juste après."
+       ],
+       [
+        "B et C : une étamine.",
+        "Plus près du cœur."
+       ],
+       [
+        "C seul : un carpelle.",
+        "Au centre. Les carpelles soudés forment le pistil."
+       ],
+       [
+        "Sans C.",
+        "A prend toute la place : des pétales partout. C'est une fleur double."
+       ],
+       [
+        "Sans B.",
+        "Plus de pétales ni d'étamines : la fleur est toute verte."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Une idée de poète"
+    },
+    "En 1790, Goethe écrivit que toutes les pièces d'une fleur sont des feuilles transformées. Deux siècles plus tard, on lui a donné raison : si on éteint A, B et C ensemble, la fleur ne fait plus que des feuilles.",
+    {
+     "h": "Qui l'a trouvé ?"
+    },
+    "En 1991, Enrico Coen et Elliot Meyerowitz ont comparé les mutants de deux plantes : le muflier et l'arabette des dames, une petite herbe de nos trottoirs. Les mêmes pièces manquaient chez les deux.",
+    {
+     "h": "Les roses du jardin"
+    },
+    "L'églantine a cinq pétales et des dizaines d'étamines. La rose double a transformé ses étamines en pétales : son C s'est affaibli. Elle est belle, mais les abeilles n'y trouvent presque rien.",
+    {
+     "h": "Le monstre de Linné"
+    },
+    "D'autres gènes règlent la symétrie. Chez la linaire, un gène endormi suffit à changer la gueule de dragon en étoile à cinq éperons. Le gène n'est pas cassé : il est seulement recouvert de petites étiquettes chimiques. On parle d'épigénétique.",
+    {
+     "e": "Trouve une fleur double, rose ou œillet, et effeuille-la. Vers le centre, cherche des pièces mi-pétale, mi-étamine."
+    },
+    {
+     "r": [
+      "A, AB, BC, C : sépale, pétale, étamine, carpelle.",
+      "Une fleur double a perdu une partie de son C.",
+      "Une pièce de fleur est une feuille qui a changé de métier."
+     ]
+    },
+    {
+     "c": [
+      "arabidopsis-thaliana",
+      "linaria-vulgaris",
+      "ranunculus-acris"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "genomes",
+   "titre": "Croiser et doubler",
+   "resume": "Comment naît une espèce, en une nuit.",
+   "partie": "livre",
+   "niveau": 4,
+   "image": "genomes",
+   "blocs": [
+    "Une plante peut hériter de tous les chromosomes de ses deux parents, sans rien trier. On appelle cela la polyploïdie.",
+    {
+     "p": [
+      "genomes",
+      "Des épis et leurs chromosomes colorés : deux herbes donnent un blé, qui se croise avec une troisième et donne le blé du pain.",
+      [
+       [
+        "Un blé sauvage.",
+        "Chromosomes A."
+       ],
+       [
+        "Une égilope.",
+        "Une herbe voisine, chromosomes B."
+       ],
+       [
+        "L'amidonnier.",
+        "Leur enfant a gardé les deux lots, A et B. Le blé dur des pâtes en descend."
+       ],
+       [
+        "Une autre égilope.",
+        "Chromosomes D. Elle a croisé l'amidonnier dans un champ, il y a environ dix mille ans."
+       ],
+       [
+        "Le blé du pain.",
+        "A, B et D : six jeux, 42 chromosomes."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Pourquoi un hybride est souvent stérile"
+    },
+    "Pour faire du pollen, les chromosomes doivent se ranger par paires. Ceux de deux espèces différentes ne se reconnaissent pas. C'est le cas de la menthe poivrée, fille de la menthe aquatique et de la menthe verte : elle ne se multiplie que par boutures.",
+    {
+     "h": "Le doublement sauve tout"
+    },
+    "Si, par accident, l'hybride double ses chromosomes, chacun retrouve un jumeau. Il redevient fertile, mais ne peut plus se croiser avec ses parents. Une espèce est née, en une ou deux générations. Vers 1890, on a vu apparaître ainsi une herbe des vasières, la spartine anglaise.",
+    {
+     "h": "Tout le monde l'a fait"
+    },
+    "Toutes les plantes à fleurs descendent d'ancêtres qui ont doublé au moins une fois. Le fraisier de nos desserts a huit jeux de chromosomes. La bourse-à-pasteur en a quatre, et c'est peut-être l'un des secrets de sa réussite.",
+    {
+     "h": "Le pissenlit a renoncé"
+    },
+    "Avec trois jeux, il n'arrive plus à trier. Il fait donc ses graines sans fécondation. Chaque lignée évolue seule, et les botanistes en ont décrit plus de mille.",
+    {
+     "e": "Compare une fraise des bois et une fraise du marché. La grosse a quatre fois plus de chromosomes dans chaque cellule."
+    },
+    {
+     "r": [
+      "Hybride : deux espèces. Polyploïde : plus de deux jeux.",
+      "Doubler ses chromosomes rend un hybride fertile.",
+      "Le pain, les pâtes et les fraises sont des polyploïdes."
+     ]
+    },
+    {
+     "c": [
+      "mentha-aquatica",
+      "capsella-bursa-pastoris",
+      "taraxacum-officinale",
+      "hordeum-murinum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "especes",
+   "titre": "Pourquoi les familles changent",
+   "resume": "Lire un arbre de parenté, et accepter les déménagements.",
+   "partie": "livre",
+   "niveau": 4,
+   "image": "especes",
+   "blocs": [
+    "Ranger les plantes par ressemblance, c'est tentant, mais trompeur. Un cactus et une euphorbe d'Afrique se ressemblent, sans être cousins.",
+    {
+     "p": [
+      "especes",
+      "Un arbre à cinq branches : fougères, iris, ail, véronique, pâquerette. Une bulle entoure les deux dernières.",
+      [
+       [
+        "Un nœud.",
+        "L'ancêtre commun de tout ce qui se trouve au-dessus."
+       ],
+       [
+        "Un clade.",
+        "Un ancêtre et tous ses descendants, sans en oublier un seul. On dit monophylétique. Seuls ces groupes ont droit à un nom."
+       ],
+       [
+        "Une déménageuse.",
+        "La véronique vivait chez les Scrophulariacées. Son ADN l'a envoyée chez les Plantaginacées."
+       ],
+       [
+        "Une branche ancienne.",
+        "Les fougères se sont séparées tôt. Elles ne sont pas plus primitives pour autant : elles ont évolué aussi longtemps que les autres."
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Avant : les ressemblances"
+    },
+    "Linné comptait les étamines. C'était pratique, et très faux. Puis on a comparé toute la fleur. Mais deux plantes peuvent inventer la même forme chacune de son côté : c'est la convergence.",
+    {
+     "h": "Maintenant : l'ADN"
+    },
+    "En 1998, des botanistes du monde entier ont publié un nouveau classement fondé sur l'ADN, l'APG. Il a été revu trois fois. Beaucoup de vieilles familles ont tenu bon. D'autres ont éclaté, comme les Scrophulariacées.",
+    {
+     "h": "La fin des dicotylédones"
+    },
+    "Le mot rassemblait tout ce qui n'était pas monocotylédone. Or les monocotylédones sont nées au milieu d'elles. C'est comme dire « ma famille, sauf mes cousins » : un tel groupe, paraphylétique, n'a plus de nom officiel. On a gardé [les eudicotylédones](#/groupe/eudi), un vrai clade.",
+    {
+     "h": "Lire l'arbre"
+    },
+    "Deux plantes sont proches si leur dernier nœud commun est haut. L'ordre des branches, de gauche à droite, ne veut rien dire : on peut faire tourner chaque nœud comme un mobile.",
+    {
+     "e": "Dans l'onglet Familles, cherche où sont les véroniques. Puis demande-toi qui est la plus proche cousine de la menthe : la véronique ou la pâquerette ?"
+    },
+    {
+     "r": [
+      "Un clade : un ancêtre et tous ses descendants.",
+      "Se ressembler ne prouve pas la parenté.",
+      "Un nom qui change, c'est souvent une erreur corrigée."
+     ]
+    },
+    {
+     "c": [
+      "veronica-persica",
+      "verbascum-sinuatum",
+      "linaria-vulgaris",
+      "ranunculus-ficaria"
      ]
     }
    ]
@@ -15370,6 +17043,55 @@
    "partie": "terrain",
    "niveau": 2,
    "dessin": "trefle"
+  },
+  {
+   "id": "grimoires",
+   "titre": "Plantes de sorcières",
+   "resume": "Herbes de la Saint-Jean, onguents et vieilles croyances.",
+   "partie": "terrain",
+   "niveau": 2,
+   "icone": "etoile",
+   "blocs": [
+    "Autrefois, la voisine qui connaissait les herbes soignait, accouchait et inquiétait un peu. Beaucoup de ses plantes poussent encore sur nos trottoirs.",
+    {
+     "h": "La nuit de la Saint-Jean"
+    },
+    "Au solstice d'été, on cueillait les herbes à l'aube, avant la rosée. On les disait plus fortes ce jour-là. L'armoise faisait des couronnes, le millepertuis chassait les démons, l'achillée arrêtait le sang.",
+    {
+     "h": "Le vol des sorcières"
+    },
+    "Datura, belladone et jusquiame donnent des visions terribles, et une impression de flotter. On pense que les histoires de balais volants viennent en partie de là. Ces plantes sont mortelles, et le datura cause encore des empoisonnements chaque année.",
+    {
+     "h": "La nature aurait signé"
+    },
+    "Longtemps, on a cru que chaque plante montrait ce qu'elle soigne. La chélidoine a un lait jaune ? Elle guérit la jaunisse. La ficaire a des racines en grappe ? Elle soigne les hémorroïdes. C'est la théorie des signatures. Elle est fausse, mais elle a laissé beaucoup de noms.",
+    {
+     "h": "Protéger la maison"
+    },
+    {
+     "l": [
+      "Le sureau : une dame y habitait, et on lui demandait la permission avant de couper une branche.",
+      "La verveine : herbe sacrée des Romains, puis des sorciers.",
+      "Le millepertuis : pendu à la porte, il gardait la maison du diable.",
+      "La joubarbe : plantée sur le toit, elle éloignait la foudre."
+     ]
+    },
+    {
+     "n": "Ces usages sont des croyances, pas des remèdes. Pour te soigner, demande à un médecin ou à un pharmacien."
+    },
+    {
+     "c": [
+      "artemisia-vulgaris",
+      "hypericum-perforatum",
+      "achillea-millefolium",
+      "datura-stramonium",
+      "verbena-officinalis",
+      "chelidonium-majus",
+      "sambucus-nigra",
+      "ranunculus-ficaria"
+     ]
+    }
+   ]
   },
   {
    "id": "cigues",
