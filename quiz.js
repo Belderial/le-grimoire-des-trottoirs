@@ -36,7 +36,7 @@ const nu=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function cacher(p,t){const m=(nu(p.nom).match(/[a-z]{5,}/g)||[]).filter(x=>!['feuilles','petite','grand','quatre','trois','commun','commune','sauvage'].includes(x));return t.replace(/[a-zà-ÿœ]{5,}/gi,w=>m.some(x=>nu(w).startsWith(x))?'…':w)}
 function questionsPlante(p){
   const e=D.get(p.id),lien=['#/carte/'+p.id,'Voir la carte'],tox=p.sosies.filter(x=>x.toxique),st=k=>STAT[k][1],l=[];
-  const ph=[...photosDe(p),...(e?.photo?[{img:url(e),note:'Ta photo'}]:[])];
+  const ph=[...photosDe(p),...photosMoi(e).map(x=>({img:urlF(p.id,x),note:'Ta photo'}))];
   if(ph.length)l.push(['photo',()=>({q:'Quelle est cette plante ?',...ph[(RV.get(`p:${p.id}:photo`)?.n||0)%ph.length],r:p.nom,f:voisines(p),x:p.signes.join(' '),lien,libre:true})]);
   l.push(['manger',()=>({q:`« ${p.nom} » : que dit sa carte ?`,r:st(p.statut),f:Object.keys(STAT).filter(k=>k!==p.statut).map(st),x:p.usage.join(' '),lien,libre:true})]);
   l.push(['signes',()=>({q:'Qui se cache derrière ces trois signes ?',liste:p.signes.map(x=>cacher(p,x)),r:p.nom,f:voisines(p),x:`Son nom latin : ${p.latin}.`,lien,libre:true})]);
@@ -104,10 +104,10 @@ function gesteQuiz(d){
   else return false;return true;
 }
 /* --- chapitres lus --- */
-let guet=null,delaiLu=0;const refus=new Set();
+let guet=null,delaiLu=0;const refus=new Set(),DEJALU=new Set();/* relue après avoir été décochée : elle ne compte pas deux fois */
 const pied_=id=>{const l=LU.get(id);return `<p class="fin-lu" id="fin">${l?`<span>${I('coche')}Lu le ${jour(l.quand.slice(0,10))}</span>`:''}<button class="puce" data-lu="${id}">${l?'Marquer comme non lu':'Marquer comme lu'}</button></p>`};
 async function marquer(id,oui){
-  if(oui){const x={id,quand:new Date().toISOString()};LU.set(id,x);refus.delete(id);await tx('lus','readwrite',s=>s.put(x)).catch(()=>{});mot(QS[id]?'Chapitre lu. Ses questions t\'attendent dans le quiz.':'Page lue')}else{LU.delete(id);refus.add(id);await tx('lus','readwrite',s=>s.delete(id)).catch(()=>{})}
+  if(oui){const x={id,quand:new Date().toISOString()};LU.set(id,x);refus.delete(id);await tx('lus','readwrite',s=>s.put(x)).catch(()=>{});const n=!DEJALU.has(id)&&compterLecture();DEJALU.add(id);mot(`${QS[id]?'Page lue. Ses questions t\'attendent dans le quiz.':'Page lue.'}${n?' Lecture du jour faite.':''}`)}else{LU.delete(id);refus.add(id);DEJALU.add(id);await tx('lus','readwrite',s=>s.delete(id)).catch(()=>{})}
   const f=$('#fin');if(f&&location.hash==='#/guide/'+id)f.outerHTML=pied_(id);navigation();
 }
 /* Un chapitre est lu quand sa fin reste un instant à l'écran. */

@@ -4,8 +4,8 @@ const fs=require('fs'),vm=require('vm'),R=__dirname+'/../../';let NOW=Date.UTC(2
 class D2 extends Date{constructor(...a){a.length?super(...a):super(NOW)}static now(){return NOW}}
 const [min=20,taux=21,trouv=30]=process.argv.slice(2).map(Number);
 function monde(){
-  const ctx={console,Math,Object,Array,Set,Map,Number,String,isFinite,Date:D2,navigator:{},document:{hidden:false,querySelector:()=>null},setTimeout:()=>{},clearInterval(){},setInterval(){},tx:async()=>{},mot(){},navigation(){},montrer(){},$:()=>null,D:new Map(),P:{},C:JSON.parse(fs.readFileSync(R+'contenu.json')),pl:(n,s)=>n+s,I:()=>'',esc:x=>x,typo:x=>x,location:{},demander(){},talent:()=>0,porte:()=>false,nourrir:()=>({k:'main'}),TALENTS:{main:{nom:''}},badges(){},voletsP:()=>'',demarrerP(){},verifierQuiz(){},merleJ(){}};
-  vm.createContext(ctx);vm.runInContext(fs.readFileSync(R+'jardin.js','utf8').replace('const boiteJ=','let boiteJ=')+`
+  const ctx={console,Math,Object,Array,Set,Map,Number,String,isFinite,Date:D2,navigator:{},document:{hidden:false,addEventListener(){},querySelector:()=>null},setTimeout:()=>{},clearInterval(){},setInterval(){},tx:async()=>{},mot(){},navigation(){},montrer(){},$:()=>null,D:new Map(),P:{},C:JSON.parse(fs.readFileSync(R+'contenu.json')),pl:(n,s)=>n+s,I:()=>'',esc:x=>x,typo:x=>x,location:{},demander(){},talent:()=>0,porte:()=>false,portes:()=>[],OBJETS:{},nFois:()=>1,RARE:{},nourrir:()=>({k:'main'}),TALENTS:{main:{nom:''}},badges(){},voletsP:()=>'',demarrerP(){},verifierQuiz(){},merleJ(){}};
+  vm.createContext(ctx);vm.runInContext(fs.readFileSync(R+'jardin.js','utf8').replace('const boiteJ=','let boiteJ=')+fs.readFileSync(R+'recoltes.js','utf8').replace("'use strict';",'')+`
 ;C.plantes.forEach(p=>P[p.id]=p);C.plantes.filter(p=>p.rarete==='CC').slice(0,${trouv}).forEach(p=>D.set(p.id,{id:p.id}));
 JA=neufJ();boiteJ=()=>{};let eau=0,rec=0,jeux=0,morts=0,cocc=0,gr=0;
 function visite(joue,agrandir,infini){

@@ -104,6 +104,18 @@ Les outils demandent `cairocffi`, `opencv-python-headless`, `pillow`, `numpy` et
 - Corrections : `corriger()` arrête le jeu jusqu'à « Continuer ». Bilan : adresse `#/bilan`, gardé le temps de la session.
 - Essai : `atelier/outils/essai_perso.py [commit]`.
 
+- Équilibre (essai-22, « assez long et coûteux ») : un cran de talent demande 40 points d'expérience puis 30 de plus à chaque fois, placer un point de médaille coûte `prixPoint` pièces, les objets valent le double de l'essai-20. `versPalier` traduit les anciens points sans perdre un cran. Toute nouvelle échelle doit passer par `migrer` de la même façon.
+- Sauter le quiz du jour, ou ne lire aucune page nouvelle des guides, coûte des pièces (`verifierQuiz`, `JA.quiz`, `JA.lect`). Quand tout est lu, la lecture ne coûte plus rien.
+
+## Trouvailles et récoltes (depuis essai-22)
+
+- `trouvailles.js` : une plante se trouve plusieurs fois, six photos au plus par trouvaille. L'entrée garde sa forme d'origine (`date`, `lieu`, `note`, `photo`) pour la plus ancienne, avec `plus`, `fois`, `k` et `dos` en supplément. Toujours lire par `finds`, `photosMoi`, `nFois`, et écrire par `garderT`.
+- Restaurer réunit les trouvailles du fichier et celles du téléphone, par leur clé `k`.
+- `recoltes.js` : quatre qualités (`QUAL`), le stock dans `JA.panier`, la plus belle de chaque plante dans `JA.meill`. `pointsQ` liste tout ce qui joue. Une récolte extrême demande `foisX` trouvailles dehors : trois, ou deux pour les rares.
+- Le panier attend un usage : elle pense à des recettes, à lui proposer avant de coder.
+- `dessinArbre` (dans `app.js`) sert à l'arbre des familles et à celui des récoltes.
+- Essai : `atelier/outils/essai_recoltes.py [commit]`.
+
 ## Petit Jardin et les mini-jeux (depuis essai-16)
 
 - `jardin.js` : le jardin. Tout l'état est dans un objet, JA, rangé dans le tiroir `jeu` de la base (id `jardin`). On ajoute des champs dans `neufJ()`, on n'en retire jamais. Le temps se calcule à partir des heures notées, rien ne tourne en arrière-plan.

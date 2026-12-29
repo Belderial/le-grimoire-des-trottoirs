@@ -234,8 +234,8 @@ function vueAlbum(id){
   vuA=Math.min(vuA,e.photos.length-1);const n=e.photos.length;
   return h('album')+`<figure class="negatif"><button data-grossir="${id}" aria-label="Agrandir la photo"><img src="${photoA(e,vuA)}" alt="Plante à identifier"></button></figure>
     <div class="vignettes">${n>1?e.photos.map((_,i)=>`<button data-vue="${i}" aria-pressed="${i===vuA}" aria-label="Photo ${i+1} sur ${n}"><img src="${photoA(e,i)}" alt=""></button>`).join(''):''}${n<6?`<button class="encore" data-prise="${id}">${I('photo')}<span>${n>1?'Encore une':'Ajouter une vue'}</span></button>`:''}</div>${n===1?'<p class="intro haut">Fleur, feuille, plante entière : deux ou trois vues aident beaucoup.</p>':''}
-    <div class="pistes"><button class="bouton" data-enquete="${id}">${I('indice')}Chercher avec les indices</button><button class="bouton doux" data-partage="${id}">${I('feuille')}Envoyer à Pl@ntNet</button><button class="bouton doux" data-copie="${id}">${I('album')}Copier dans la galerie</button></div>
-    <section class="feuille"><h2>Tu as son nom ?</h2><p>Écris le nom français ou latin, celui de Pl@ntNet par exemple.</p><input id="nomA" value="${esc(e.nom)}" data-a="${id}" placeholder="Nom de la plante" aria-label="Nom de la plante" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><div id="nomsA">${nomsA(e)}</div></section>
+    <div class="pistes"><button class="bouton" data-reconnue="${id}">${I('coche')}Je sais ce que c'est</button><button class="bouton doux" data-enquete="${id}">${I('indice')}Chercher avec les indices</button><button class="bouton doux" data-partage="${id}">${I('feuille')}Envoyer à Pl@ntNet</button><button class="bouton doux" data-copie="${id}">${I('album')}Copier dans la galerie</button></div>
+    <section class="feuille"><h2>Un nom à garder en tête ?</h2><p>Écris le nom français ou latin, celui de Pl@ntNet par exemple. Il reste noté sous la photo.</p><input id="nomA" value="${esc(e.nom)}" data-a="${id}" placeholder="Nom de la plante" aria-label="Nom de la plante" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><div id="nomsA">${nomsA(e)}</div></section>
     <section class="feuille"><h2>Notes de terrain</h2><div class="etiq">Date<button type="button" class="champ clair" data-dateA="${id}" aria-haspopup="dialog"><b>${jour(e.date)}</b>${I('bas')}</button></div><label class="etiq">Lieu <input data-champA="lieu" data-a="${id}" value="${esc(e.lieu)}" placeholder="Rue, parc, quartier" maxlength="120"></label><label class="etiq">Note <textarea data-champA="note" data-a="${id}" rows="2" maxlength="600" placeholder="Odeur, taille, toucher">${esc(e.note)}</textarea></label></section>
     <div class="actions"><button class="puce" data-jeter="${id}">${n>1?'Effacer cette photo':'Effacer de l\'album'}</button></div>`;
 }
@@ -252,18 +252,8 @@ async function partager(e){
   if(!navigator.canShare?.({files:[f]})){copier(e);return mot('Le partage ne marche pas ici. La photo est dans ta galerie : ouvre Pl@ntNet et choisis-la.')}
   try{await navigator.share({files:[f]})}catch(x){if(x.name!=='AbortError')mot('Le partage n\'a pas marché. Copie la photo dans la galerie, puis ouvre Pl@ntNet.')}
 }
-function copier(e){const a=document.createElement('a'),u=URL.createObjectURL(e.photos[vuA]);a.href=u;a.download=`grimoire-${e.date}-${e.id.slice(-4)}-${vuA+1}.jpg`;a.click();setTimeout(()=>URL.revokeObjectURL(u),6e4);mot('Photo copiée dans tes téléchargements, visible dans la galerie')}
+const copier=e=>enregistrer(e.photos[vuA],`grimoire-${e.date}-${e.id.slice(-4)}-${vuA+1}.jpg`);
 function agrandir(e,i){const d=$('#loupe');d.innerHTML=`<div><img src="${photoA(e,i)}" alt="Plante à identifier"></div><button class="rond" aria-label="Fermer">${I('croix')}</button><p>Touche la photo pour la grossir</p>`;d.onclick=x=>{if(x.target.closest('button'))return d.close();const z=$('div',d),r=z.getBoundingClientRect(),g=!d.classList.contains('zoome'),fx=(x.clientX-r.left)/r.width,fy=(x.clientY-r.top)/r.height;d.classList.toggle('zoome',g);if(g){z.scrollLeft=fx*z.scrollWidth-r.width/2;z.scrollTop=fy*z.scrollHeight-r.height/2}};d.classList.remove('zoome');d.showModal()}
-/* La photo devient la preuve-trophée de la carte. Elle ne quitte l'album qu'une fois la carte enregistrée. */
-function cestElle(id,de){
-  const e=AL.get(de||ET);if(!e)return;const i=location.hash==='#/album/'+e.id?vuA:0,d=D.get(id),go=()=>{const ouvre=()=>trouver(id,{...(d?{}:{date:e.date,lieu:e.lieu,note:e.note}),photo:e.photos[i],apres:()=>ranger1(e,i,id)});if(location.hash!=='#/carte/'+id){location.hash='#/carte/'+id;setTimeout(ouvre,350)}else ouvre()};
-  if(d)demander(`Tu as déjà « ${P[id].nom} »`,'La nouvelle photo remplacera celle de ta carte. Tu pourras encore annuler.','Changer la photo','Annuler',go);else go();
-}
-async function ranger1(e,i,id){
-  const f=e.photos.filter((_,k)=>k!==i),fin=async()=>{await tx('album','readwrite',s=>s.delete(e.id));AL.delete(e.id);oublierA(e.id)};if(ET===e.id){ET=null;garderE()}
-  if(!f.length)return fin();oublierA(e.id);await rangerA({...e,photos:f,nom:P[id].nom});vuA=0;
-  setTimeout(()=>demander('Et les autres photos ?',`Il reste ${pl(f.length,'photo')} de cette plante dans ton album.`,'Les effacer','Les garder',async()=>{await fin();if(location.hash.startsWith('#/album'))montrer(true)}),2600);
-}
 /* --- gestes --- */
 function gesteIdentifier(d){
   if(d.volet){MODE=d.volet;garderE();montrer(true)}

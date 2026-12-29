@@ -40,11 +40,12 @@ with sync_playwright() as p:
         print(k,g.evaluate("[...document.querySelectorAll('#choix [data-v] em')].map(e=>e.textContent).join(' ')"),end=' ');g.click(f'#choix [data-v={v}]');att(200);print('->',g.inner_text('#res').split('\n')[0])
     bord();S('avancee2');g.click('[data-resultats]');att(500);S('resultats');print('oui',g.evaluate("fouille().oui.map(p=>p.id)"),'presque',g.evaluate("fouille().presque.map(x=>x[0].id+':'+x[1])"))
     g.reload();g.wait_for_selector('.cles');print('garde apres fermeture',g.evaluate("[MODE,!!ET,JSON.stringify(QA),Q.mois]"))
-    g.goto(B+'#/carte/mentha-suaveolens');att(500);g.evaluate("scrollTo(0,520)");att(300);S('celle');bord();g.click('[data-celle]');g.wait_for_selector('#boite[open]');att(500);S('boite');print('repris',g.evaluate("[document.querySelector('[name=lieu]').value,document.querySelector('[name=note]').value,document.querySelector('.apercu').naturalWidth]"))
-    g.click('[value=ok]');att(3300);S('reste');print('trophee',g.evaluate("[D.size,D.get('mentha-suaveolens')?.photo?.size>0,[...AL.values()].map(e=>[e.nom,e.photos.length]),ET]"));g.click('#choix [data-non]')
+    g.goto(B+'#/carte/mentha-suaveolens');att(500);g.evaluate("scrollTo(0,520)");att(300);S('celle');bord();g.click('[data-celle]');g.wait_for_selector('#boite[open]');att(500);S('boite');print('repris',g.evaluate("[document.querySelector('[name=lieu]').value,document.querySelector('[name=note]').value,document.querySelectorAll('.apercu').length]"))
+    g.click('[value=ok]');att(3300);S('reste');print('trophee',g.evaluate("[D.size,D.get('mentha-suaveolens')?.photo?.size>0,[...AL.values()].map(e=>[e.nom,e.photos.length]),ET]"))
+    g.click('[data-prise]') if g.locator('[data-prise]').count() else None;g.evaluate("(()=>{viser().then(b=>ajouterA([b]))})()");g.wait_for_selector('.declic');att(700);g.click('.declic');att(700);g.fill('[data-champa=lieu]','Quai');att(100);g.goto(B+'#/carte/mentha-suaveolens');att(500)
     g.evaluate("document.querySelector('.botaniste').open=true;document.querySelector('.botaniste').scrollIntoView()");att(400);S('botaniste');bord()
     # carte deja trouvee : on demande
-    g.goto(B+'#/album');att(300);S('album');bord();g.click('.tirage-a');att(300);g.fill('#nomA','violette odo');att(600);g.click('.noms [data-celle]');att(300);print('deja',g.inner_text('#choixt'));g.click('#choix [data-non]');assert g.evaluate("D.get('viola-odorata').date===aujourdhui()&&AL.size===1")
+    g.goto(B+'#/album');att(300);S('album');bord();g.click('.tirage-a');att(300);g.fill('#nomA','violette odo');att(600);g.click('.noms [data-celle]');att(300);print('deja',g.inner_text('#choixt'));g.keyboard.press('Escape');assert g.evaluate("D.get('viola-odorata').date===aujourdhui()&&AL.size===1")
     # sauvegarde, effacement, restauration
     g.goto(B+'#/sauvegarde');att(300)
     with g.expect_download() as d:g.click('[data-sauver]')
