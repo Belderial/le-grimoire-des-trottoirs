@@ -8,10 +8,11 @@ Adresse : https://belderial.github.io/le-grimoire-des-trottoirs/ (à ne jamais c
 - `atelier/plantes.py` à `atelier/plantes12.py` : une recette de dessin par plante, avec les pièces de `atelier/theatre.py`.
 - `atelier/planches.py` à `atelier/planches5.py` : les planches du petit livre des plantes.
 - `quiz.js` et `questions.json` : le quiz, écrit depuis `atelier/questions.py`.
+- `jardin.js`, `jeux.js`, `jeu.css`, `jeux.json` : Petit Jardin et ses mini-jeux. Images dessinées par `atelier/jardin.py` et `atelier/pousses.py`, tris écrits dans `atelier/tris.py`.
 - `atelier/construire.py` : à lancer après chaque changement, avant de déposer.
 - `atelier/SUITE.md` : où en est le projet et comment ajouter un lot de cartes. `atelier/outils` : les essais et les relevés du Muséum.
 - La progression (photos, dates, notes) reste sur le téléphone, dans la base `grimoire-trottoirs`. Rien n'est envoyé ici.
 
-Ajouter une plante : une recette dans `plantes.py`, une entrée dans `contenu.json`, une photo dans `img/photos`, puis `construire.py`. Une plante est dite comestible seulement si deux sources fiables sont d'accord.
+Ajouter une plante : une recette dans `plantes.py`, une entrée dans `contenu.json`, une photo dans `img/photos`, puis `pousses.py` et `construire.py`. Une plante est dite comestible seulement si deux sources fiables sont d'accord.
 
 Photos et relevés : Boris Presseq, Muséum de Toulouse, Licence Ouverte 2.0. Polices Macondo et Spectral, licence OFL.

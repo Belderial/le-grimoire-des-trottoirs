@@ -1,7 +1,7 @@
 {
- "version": "essai-15",
+ "version": "essai-16",
  "date": "2026-12-29",
- "nouveautes": "Vingt-sept herbes, laîches et joncs : toutes les plantes communes de Toulouse ont leur carte.",
+ "nouveautes": "Petit Jardin : fais pousser les plantes que tu as trouvées. Et trois mini-jeux pour gagner des pièces.",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -1116,6 +1116,7 @@
     "RTBF, livre d'Isabelle Hunault sur les plantes comestibles",
     "consoGlobe, 14 plantes sauvages comestibles"
    ],
+   "vie": "vivace",
    "cadre": [
     800,
     527
@@ -1205,6 +1206,7 @@
     "Cuisiner les plantes sauvages du jardin (extrait, Unithèque)"
    ],
    "repere": "Regarde les fleurs blanches.",
+   "vie": "vivace",
    "cadre": [
     800,
     596
@@ -1300,6 +1302,7 @@
     "EERV Lavaux, recettes de plantes sauvages (2023)",
     "Cuisiner les plantes sauvages du jardin (extrait, Unithèque)"
    ],
+   "vie": "annuelle",
    "cadre": [
     800,
     527
@@ -1397,7 +1400,8 @@
     "RTBF, livre d'Isabelle Hunault sur les plantes comestibles"
    ],
    "sansphoto": true,
-   "seve": true
+   "seve": true,
+   "vie": "vivace"
   },
   {
    "id": "senecio-vulgaris",
@@ -1478,6 +1482,7 @@
     "IFCE, RESPE et CNITV, plantes toxiques pour le foie (2022)",
     "Guide des mauvaises herbes de l'Ontario"
    ],
+   "vie": "annuelle",
    "cadre": [
     800,
     527
@@ -1559,6 +1564,7 @@
     "Jardin botanique de Meise, les plantes toxiques",
     "Caisse d'allocations familiales, végétaux dangereux pour les enfants"
    ],
+   "vie": "ligneuse",
    "cadre": [
     800,
     596
@@ -1635,6 +1641,7 @@
     "Centre antipoison de l'Ontario, plantes et sécurité",
     "MyHealth Alberta, plantes toxiques"
    ],
+   "vie": "vivace",
    "cadre": [
     800,
     596
@@ -1713,6 +1720,7 @@
     "Centre antipoisons belge, brochure plantes toxiques",
     "Centre antipoison de Lille, plantes et baies"
    ],
+   "vie": "vivace",
    "cadre": [
     800,
     596
@@ -1786,6 +1794,7 @@
     "Reporterre, à la découverte des salades sauvages",
     "LaNutrition.fr, 7 plantes sauvages que nous devrions manger"
    ],
+   "vie": "vivace",
    "cadre": [
     800,
     596
@@ -1872,6 +1881,7 @@
     "Parc national des Calanques, fiche du laurier-tin"
    ],
    "repere": "Regarde l'arbuste fleuri.",
+   "vie": "ligneuse",
    "cadre": [
     800,
     596
@@ -1948,6 +1958,7 @@
     "EERV Lavaux, recettes de plantes sauvages (2023)",
     "Cuisiner les plantes sauvages du jardin (extrait, Unithèque)"
    ],
+   "vie": "annuelle",
    "cadre": [
     800,
     527
@@ -2016,6 +2027,7 @@
     "Partout, terre-pleins et pelouses (février 2007)"
    ],
    "sources": [],
+   "vie": "annuelle",
    "cadre": [
     800,
     527
@@ -2092,6 +2104,7 @@
     "Cuisine sauvage, fiche de la ficaire",
     "Jardin botanique de Potsdam, plante du mois"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -2175,7 +2188,8 @@
     "Cuisine sauvage, fiche de la cardamine hirsute",
     "PFAF, Cardamine hirsuta"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "capsella-bursa-pastoris",
@@ -2267,7 +2281,8 @@
     "PFAF, Capsella bursa-pastoris",
     "Livre sur les plantes sauvages comestibles numérisé par BAnQ"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "geranium-robertianum",
@@ -2347,6 +2362,7 @@
     "Partout en ville (avril 2005)"
    ],
    "sources": [],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -2436,6 +2452,7 @@
     "Cuisine sauvage, fiche du plantain lancéolé",
     "consoGlobe, 14 plantes sauvages comestibles"
    ],
+   "vie": "vivace",
    "cadre": [
     599,
     900
@@ -2526,7 +2543,8 @@
     "Centre antipoison de Lille, les euphorbes"
    ],
    "sansphoto": true,
-   "seve": true
+   "seve": true,
+   "vie": "annuelle"
   },
   {
    "id": "cymbalaria-muralis",
@@ -2604,6 +2622,7 @@
    "sources": [
     "Le Potager de mes rêves, fiche de la cymbalaire"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     602
@@ -2690,6 +2709,7 @@
     "Cuisine sauvage, fiche de la pariétaire diffuse",
     "PFAF, Parietaria judaica"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -2777,6 +2797,7 @@
     "Cuisiner les plantes sauvages du jardin (extrait, Unithèque)",
     "Livre sur les plantes sauvages comestibles numérisé par BAnQ"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -2842,6 +2863,7 @@
     "Écluse du pont Saint-Michel (mars 2009)"
    ],
    "sources": [],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -2920,7 +2942,8 @@
     "Cuisiner les plantes sauvages du jardin (extrait, Unithèque)",
     "Livre sur les plantes sauvages comestibles numérisé par BAnQ"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "sonchus-oleraceus",
@@ -3012,6 +3035,7 @@
     "Livre sur les plantes sauvages comestibles numérisé par BAnQ"
    ],
    "seve": true,
+   "vie": "annuelle",
    "cadre": [
     599,
     900
@@ -3100,7 +3124,8 @@
     "Tela Botanica, fiche de la chélidoine"
    ],
    "sansphoto": true,
-   "seve": true
+   "seve": true,
+   "vie": "vivace"
   },
   {
    "id": "malva-sylvestris",
@@ -3195,6 +3220,7 @@
     "Gentiana, société botanique dauphinoise",
     "consoGlobe, 14 plantes sauvages comestibles"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -3282,6 +3308,7 @@
     "Anses, confusions entre colchique, ail des ours et poireau sauvage"
    ],
    "repere": "Regarde les boules violettes.",
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -3358,7 +3385,8 @@
     "Ancien rempart, place Saint-Jacques (mars 2007)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "aster-squamatus",
@@ -3428,6 +3456,7 @@
     "Trottoir de la rue Saule (septembre 2019)"
    ],
    "sources": [],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -3518,6 +3547,7 @@
     "PFAF, Beta vulgaris maritima",
     "The Wildlife Trusts, Sea beet"
    ],
+   "vie": "bisannuelle",
    "cadre": [
     900,
     675
@@ -3605,7 +3635,8 @@
     "Cuisine sauvage, fiche du chénopode blanc",
     "PFAF, Chenopodium album"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "cichorium-intybus",
@@ -3694,7 +3725,8 @@
     "Université Purdue, New Crops"
    ],
    "sansphoto": true,
-   "seve": true
+   "seve": true,
+   "vie": "vivace"
   },
   {
    "id": "cirsium-arvense",
@@ -3766,7 +3798,8 @@
     "PFAF, Cirsium arvense"
    ],
    "sansphoto": true,
-   "pique": true
+   "pique": true,
+   "vie": "vivace"
   },
   {
    "id": "cirsium-vulgare",
@@ -3848,7 +3881,8 @@
     "PFAF, Cirsium vulgare"
    ],
    "sansphoto": true,
-   "pique": true
+   "pique": true,
+   "vie": "bisannuelle"
   },
   {
    "id": "convolvulus-arvensis",
@@ -3919,6 +3953,7 @@
    "sources": [
     "PFAF, Convolvulus"
    ],
+   "vie": "vivace",
    "cadre": [
     598,
     900
@@ -3988,7 +4023,8 @@
    "sources": [],
    "sansphoto": true,
    "seve": true,
-   "wiki": "Crepis"
+   "wiki": "Crepis",
+   "vie": "annuelle"
   },
   {
    "id": "datura-stramonium",
@@ -4073,6 +4109,7 @@
     "Anses, confusions entre plantes toxiques et comestibles",
     "PFAF, Datura stramonium"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     675
@@ -4173,6 +4210,7 @@
     "PFAF, Daucus carota",
     "Anses, confusions entre plantes toxiques et comestibles"
    ],
+   "vie": "bisannuelle",
    "cadre": [
     900,
     598
@@ -4260,6 +4298,7 @@
    "sources": [
     "Cuisine sauvage, fraisier des bois et fraisier des Indes"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     505
@@ -4333,6 +4372,7 @@
     "Angle de la rue Rameau et du boulevard de Suisse (juillet 2006)"
    ],
    "sources": [],
+   "vie": "annuelle",
    "cadre": [
     598,
     900
@@ -4431,6 +4471,7 @@
     "PFAF, Erodium cicutarium",
     "Le Potager de mes rêves, fiche du bec-de-grue"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -4516,6 +4557,7 @@
    "sources": [
     "PFAF, Erodium moschatum"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -4586,7 +4628,8 @@
     "Écluse Roland-Garros (mars 2007)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "euphorbia-helioscopia",
@@ -4662,7 +4705,8 @@
     "Centre antipoison de Lille, les euphorbes"
    ],
    "sansphoto": true,
-   "seve": true
+   "seve": true,
+   "vie": "annuelle"
   },
   {
    "id": "hypochaeris-radicata",
@@ -4752,6 +4796,7 @@
     "Livre sur les plantes sauvages comestibles numérisé par BAnQ"
    ],
    "seve": true,
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -4847,6 +4892,7 @@
    ],
    "seve": true,
    "pique": true,
+   "vie": "bisannuelle",
    "cadre": [
     598,
     900
@@ -4933,6 +4979,7 @@
    "sources": [
     "PFAF, Lotus corniculatus"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -5022,7 +5069,8 @@
     "Université d'État de Caroline du Nord, Medicago polymorpha",
     "ECHO Community, Medicago polymorpha"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "oxalis-corniculata",
@@ -5119,6 +5167,7 @@
     "PFAF, Oxalis corniculata",
     "Université Purdue, Famine Foods"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -5194,6 +5243,7 @@
    "sources": [
     "PFAF, Parthenocissus quinquefolia"
    ],
+   "vie": "ligneuse",
    "cadre": [
     900,
     598
@@ -5280,6 +5330,7 @@
     "MedlinePlus, Pokeweed poisoning",
     "A. Rampnoux, Intoxications par Phytolacca americana dans le Sud-Ouest, 2015"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -5354,6 +5405,7 @@
     "Trottoir de la rue Saint-René (octobre 2020)"
    ],
    "sources": [],
+   "vie": "annuelle",
    "cadre": [
     900,
     675
@@ -5438,6 +5490,7 @@
     "PFAF, Useful Weeds",
     "Université Purdue, Famine Foods"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -5514,7 +5567,8 @@
     "Cuisine sauvage, soupe de pourpier",
     "Livre sur les plantes sauvages comestibles numérisé par BAnQ"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "potamogeton-nodosus",
@@ -5580,7 +5634,8 @@
     "Sous le pont des Catalans, rive droite (août 2012)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "potentilla-reptans",
@@ -5653,6 +5708,7 @@
     "Friche de la rue de la Chaussée (mai 2005)"
    ],
    "sources": [],
+   "vie": "vivace",
    "cadre": [
     900,
     586
@@ -5729,7 +5785,8 @@
    "sources": [
     "PFAF, Ranunculus bulbosus"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "sanguisorba-minor",
@@ -5814,6 +5871,7 @@
     "Cuisine sauvage, fiche de la petite pimprenelle",
     "Livre sur les plantes sauvages comestibles numérisé par BAnQ"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -5881,6 +5939,7 @@
    ],
    "sources": [],
    "repere": "Regarde les minuscules fleurs blanches, près de la pièce.",
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -5962,6 +6021,7 @@
     "Canton de Vaud, fiche du séneçon du Cap",
     "Agence canadienne d'inspection des aliments, séneçon du Cap"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -6048,6 +6108,7 @@
     "Anses, plantes à surveiller en été",
     "MedlinePlus, Black nightshade poisoning"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -6138,6 +6199,7 @@
     "Cuisine sauvage, fiche du trèfle des prés",
     "PFAF, Trifolium pratense"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -6232,6 +6294,7 @@
     "PFAF, Trifolium repens",
     "Université Purdue, Legume Species as Leaf Vegetables"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -6300,6 +6363,7 @@
    "sources": [],
    "seve": true,
    "repere": "Regarde les grosses fleurs jaune pâle.",
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -6377,6 +6441,7 @@
     "PFAF, Vicia hirsuta"
    ],
    "repere": "Regarde la tige fine aux fleurs minuscules.",
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -6458,6 +6523,7 @@
     "PFAF, Vicia sativa"
    ],
    "repere": "Regarde la fleur rose vif.",
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -6527,7 +6593,8 @@
     "Friches de Montaudran (mai 2005)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "avena-fatua",
@@ -6593,6 +6660,7 @@
     "Falaises de Pech-David, en graines un 25 juin (2013)"
    ],
    "sources": [],
+   "vie": "annuelle",
    "cadre": [
     900,
     602
@@ -6659,7 +6727,8 @@
     "Partout sur les terrains secs (mai 2005)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "bromus-sterilis",
@@ -6735,7 +6804,8 @@
     "Partout le long des voies ferrées (avril 2007)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "cynodon-dactylon",
@@ -6802,6 +6872,7 @@
     "Partout sur les trottoirs (août 2020)"
    ],
    "sources": [],
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -6883,6 +6954,7 @@
     "Talus du périphérique, en fleur un 13 janvier (2007)"
    ],
    "sources": [],
+   "vie": "vivace",
    "cadre": [
     598,
     900
@@ -6958,6 +7030,7 @@
     "Trottoir de l'avenue de Lavaur (octobre 2020)"
    ],
    "sources": [],
+   "vie": "annuelle",
    "cadre": [
     900,
     675
@@ -7037,6 +7110,7 @@
     "Talus de la rue de la Caravelle (octobre 2020)"
    ],
    "sources": [],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -7119,6 +7193,7 @@
     "Boulevard Escande (mars 2008)"
    ],
    "sources": [],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -7197,6 +7272,7 @@
    "sources": [
     "classée toxique par prudence, source à confirmer"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -7280,6 +7356,7 @@
    ],
    "sources": [],
    "repere": "Regarde les touffes au pied de la barrière.",
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -7372,6 +7449,7 @@
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
    "pique": true,
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -7465,6 +7543,7 @@
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
    "pique": true,
+   "vie": "ligneuse",
    "cadre": [
     900,
     598
@@ -7555,6 +7634,7 @@
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
    "seve": true,
+   "vie": "annuelle",
    "cadre": [
     900,
     675
@@ -7642,6 +7722,7 @@
     "Cuisine sauvage, fiche du plantain à larges feuilles",
     "PFAF, Plantago major"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -7728,6 +7809,7 @@
     "Cuisine sauvage, les épis de plantain",
     "PFAF, Plantago coronopus"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     675
@@ -7818,6 +7900,7 @@
     "PFAF, Foeniculum vulgare",
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -7905,6 +7988,7 @@
     "Cuisine sauvage, fiche de l'alliaire",
     "PFAF, Alliaria petiolata"
    ],
+   "vie": "bisannuelle",
    "cadre": [
     598,
     900
@@ -7996,6 +8080,7 @@
     "Cuisine sauvage, fiche de l'achillée millefeuille",
     "PFAF, Achillea millefolium"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -8086,6 +8171,7 @@
     "Cuisine sauvage, fiche de la grande bardane",
     "PFAF, Arctium lappa"
    ],
+   "vie": "bisannuelle",
    "cadre": [
     900,
     598
@@ -8171,7 +8257,8 @@
     "Parc naturel régional du Luberon, les salades sauvages de Provence"
    ],
    "sansphoto": true,
-   "pique": true
+   "pique": true,
+   "vie": "bisannuelle"
   },
   {
    "id": "lapsana-communis",
@@ -8257,6 +8344,7 @@
     "PFAF, Lapsana communis"
    ],
    "repere": "Regarde les petites fleurs jaunes.",
+   "vie": "annuelle",
    "cadre": [
     598,
     900
@@ -8341,6 +8429,7 @@
    ],
    "seve": true,
    "repere": "Regarde les tiges à fleurs jaunes.",
+   "vie": "bisannuelle",
    "cadre": [
     598,
     900
@@ -8424,7 +8513,8 @@
     "PFAF, Mentha suaveolens",
     "Jardins botaniques de Kew, Mentha suaveolens"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "origanum-vulgare",
@@ -8504,6 +8594,7 @@
     "PFAF, Origanum vulgare",
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -8585,6 +8676,7 @@
     "PFAF, Prunella vulgaris",
     "Eat The Weeds, Prunella vulgaris"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -8655,6 +8747,7 @@
    "sources": [
     "PFAF, Lamium amplexicaule"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     675
@@ -8743,6 +8836,7 @@
     "PFAF, Sambucus nigra",
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
+   "vie": "ligneuse",
    "cadre": [
     900,
     675
@@ -8828,6 +8922,7 @@
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
    "pique": true,
+   "vie": "ligneuse",
    "cadre": [
     900,
     598
@@ -8910,6 +9005,7 @@
     "PFAF, Humulus lupulus",
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -8999,7 +9095,8 @@
     "PFAF, Centranthus ruber",
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "allium-neapolitanum",
@@ -9065,6 +9162,7 @@
    "sources": [
     "PFAF, Allium neapolitanum"
    ],
+   "vie": "vivace",
    "cadre": [
     599,
     900
@@ -9143,6 +9241,7 @@
    "sources": [
     "Cuisine sauvage, plante du mois : sureau hièble"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -9220,6 +9319,7 @@
    "sources": [
     "Centre antipoison de Lille, plantes et baies"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -9302,7 +9402,8 @@
     "Université de Californie, plantes toxiques",
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "ligneuse"
   },
   {
    "id": "solanum-dulcamara",
@@ -9379,7 +9480,8 @@
    "sources": [
     "Centre antipoison de Lille, plantes et baies"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "mercurialis-annua",
@@ -9462,6 +9564,7 @@
    "sources": [
     "Fondation botanique Klorane, brochure Plantes toxiques"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -9548,6 +9651,7 @@
     "Case Reports in Ophthalmology, 2024, sève d'épurge dans les yeux"
    ],
    "seve": true,
+   "vie": "bisannuelle",
    "cadre": [
     900,
     675
@@ -9618,7 +9722,8 @@
     "Université de Californie, plantes toxiques"
    ],
    "sansphoto": true,
-   "seve": true
+   "seve": true,
+   "vie": "annuelle"
   },
   {
    "id": "ecballium-elaterium",
@@ -9694,6 +9799,7 @@
    "sources": [
     "Centre antipoison d'Angers, cas de l'été 2022"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -9771,7 +9877,8 @@
    "sources": [
     "Université de Californie, plantes toxiques"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "lactuca-virosa",
@@ -9839,7 +9946,8 @@
     "classée toxique par prudence, source à confirmer"
    ],
    "sansphoto": true,
-   "seve": true
+   "seve": true,
+   "vie": "bisannuelle"
   },
   {
    "id": "calystegia-sepium",
@@ -9907,7 +10015,8 @@
    "sources": [
     "classée toxique par prudence, source à confirmer"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "solanum-pseudocapsicum",
@@ -9989,6 +10098,7 @@
    "sources": [
     "Université de Californie, plantes toxiques"
    ],
+   "vie": "ligneuse",
    "cadre": [
     900,
     675
@@ -10060,6 +10170,7 @@
     "Université de Californie, plantes toxiques",
     "Royal Horticultural Society, plantes à risque"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -10136,6 +10247,7 @@
    "sources": [
     "classée toxique par prudence, source à confirmer"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -10211,6 +10323,7 @@
     "Gouttière de la rue des Sept-Troubadours (octobre 2020)"
    ],
    "sources": [],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -10287,7 +10400,8 @@
     "Jardins du Muséum, à la Maourine (janvier 2019)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "orobanche-hederae",
@@ -10361,6 +10475,7 @@
     "Île du Ramier, pointe nord-ouest (juin 2007)"
    ],
    "sources": [],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -10443,6 +10558,7 @@
    ],
    "sources": [],
    "pique": true,
+   "vie": "bisannuelle",
    "cadre": [
     598,
     900
@@ -10500,6 +10616,7 @@
    ],
    "sources": [],
    "repere": "Regarde les épis roses.",
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -10573,6 +10690,7 @@
     "Fondation botanique Klorane, brochure Plantes toxiques",
     "Université de Californie, plantes toxiques"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -10651,6 +10769,7 @@
     "Université de Californie, plantes toxiques"
    ],
    "repere": "Regarde les massifs fleuris.",
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -10737,6 +10856,7 @@
     "Voie ferrée de la rue Frédeau (avril 2005)"
    ],
    "sources": [],
+   "vie": "bisannuelle",
    "cadre": [
     900,
     675
@@ -10821,6 +10941,7 @@
     "Étude sur les plantes sauvages de la cuisine sicilienne (2007)",
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
+   "vie": "annuelle",
    "cadre": [
     598,
     900
@@ -10906,6 +11027,7 @@
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
    "pique": true,
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -10989,7 +11111,8 @@
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
    "sansphoto": true,
-   "seve": true
+   "seve": true,
+   "vie": "vivace"
   },
   {
    "id": "crepis-vesicaria",
@@ -11080,7 +11203,8 @@
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
    "sansphoto": true,
-   "seve": true
+   "seve": true,
+   "vie": "bisannuelle"
   },
   {
    "id": "galactites-tomentosa",
@@ -11158,7 +11282,8 @@
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
    "sansphoto": true,
-   "pique": true
+   "pique": true,
+   "vie": "annuelle"
   },
   {
    "id": "picris-echioides",
@@ -11243,7 +11368,8 @@
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
    "sansphoto": true,
-   "seve": true
+   "seve": true,
+   "vie": "annuelle"
   },
   {
    "id": "artemisia-vulgaris",
@@ -11322,6 +11448,7 @@
     "PFAF, Artemisia vulgaris",
     "Cuisine sauvage, fiche de l'armoise commune"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -11405,6 +11532,7 @@
     "Étude sur les plantes sauvages de la cuisine sicilienne (2007)",
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -11495,6 +11623,7 @@
     "Étude sur les plantes sauvages de la cuisine sicilienne (2007)",
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     675
@@ -11580,6 +11709,7 @@
     "Étude sur les plantes sauvages de la cuisine sicilienne (2007)",
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -11659,6 +11789,7 @@
     "PFAF, Mentha aquatica",
     "Étude sur les plantes sauvages de la cuisine sicilienne (2007)"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -11748,6 +11879,7 @@
     "Étude sur les plantes sauvages de la cuisine sicilienne (2007)",
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -11839,7 +11971,8 @@
     "Étude sur les plantes sauvages de la cuisine sicilienne (2007)",
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "rumex-acetosella",
@@ -11923,7 +12056,8 @@
     "PFAF, Rumex acetosella",
     "Étude sur les plantes sauvages mangées en Pologne (2007)"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "fallopia-japonica",
@@ -11991,6 +12125,7 @@
     "PFAF, Polygonum japonicum",
     "Éditions Quae, les plantes invasives comestibles"
    ],
+   "vie": "vivace",
    "cadre": [
     675,
     900
@@ -12085,6 +12220,7 @@
     "PFAF, Malva neglecta",
     "Étude sur les plantes sauvages mangées en Pologne (2007)"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -12167,6 +12303,7 @@
    ],
    "pique": true,
    "repere": "Regarde les feuilles du bord, au premier plan.",
+   "vie": "ligneuse",
    "cadre": [
     900,
     598
@@ -12253,7 +12390,8 @@
     "PFAF, Solanum lycopersicum",
     "Légume cultivé partout"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "lycium-barbarum",
@@ -12338,6 +12476,7 @@
     "Memorial Sloan Kettering, fiche Lycium"
    ],
    "pique": true,
+   "vie": "ligneuse",
    "cadre": [
     900,
     675
@@ -12416,7 +12555,8 @@
     "Université de Californie, plantes toxiques",
     "PFAF, Ranunculus acris"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "spartium-junceum",
@@ -12493,6 +12633,7 @@
     "Centre antipoison d'Angers, végétaux à éviter près des enfants"
    ],
    "repere": "Regarde l'arbuste à fleurs jaunes.",
+   "vie": "ligneuse",
    "cadre": [
     900,
     598
@@ -12577,6 +12718,7 @@
     "Université de Californie, plantes toxiques",
     "Centre antipoison d'Angers, végétaux à éviter près des enfants"
    ],
+   "vie": "ligneuse",
    "cadre": [
     900,
     675
@@ -12663,6 +12805,7 @@
     "Centre antipoison de Lille, buisson ardent"
    ],
    "pique": true,
+   "vie": "ligneuse",
    "cadre": [
     900,
     675
@@ -12737,6 +12880,7 @@
    "sources": [
     "PFAF, Sedum acre"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -12809,6 +12953,7 @@
    "sources": [
     "PFAF, Sedum album"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -12887,6 +13032,7 @@
    "sources": [
     "PFAF, Fumaria officinalis"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -12962,6 +13108,7 @@
    ],
    "sources": [],
    "repere": "Regarde la grappe violette, derrière la barrière.",
+   "vie": "ligneuse",
    "cadre": [
     900,
     675
@@ -13041,6 +13188,7 @@
    "sources": [
     "PFAF, Cornus sanguinea"
    ],
+   "vie": "ligneuse",
    "cadre": [
     900,
     598
@@ -13121,6 +13269,7 @@
     "PFAF, Silene latifolia"
    ],
    "repere": "Regarde les fleurs blanches.",
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -13196,7 +13345,8 @@
    "sources": [
     "PFAF, Verbena officinalis"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "valeriana-officinalis",
@@ -13265,7 +13415,8 @@
    "sources": [
     "PFAF, Valeriana officinalis"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "ajuga-reptans",
@@ -13333,6 +13484,7 @@
    "sources": [
     "PFAF, Ajuga reptans"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -13406,6 +13558,7 @@
    "sources": [
     "PFAF, Linaria vulgaris"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -13480,7 +13633,8 @@
     "Friche des Ponts-Jumeaux (juillet 2010)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "bisannuelle"
   },
   {
    "id": "myosotis-arvensis",
@@ -13547,7 +13701,8 @@
     "Berges de l'Hers, à Montaudran (mars 2007)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "knautia-arvensis",
@@ -13616,6 +13771,7 @@
     "Pied d'un platane, quai du canal du Midi (avril 2005)"
    ],
    "sources": [],
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -13691,7 +13847,8 @@
    "sources": [
     "PFAF, Oenothera glazioviana"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "bisannuelle"
   },
   {
    "id": "serapias-vomeracea",
@@ -13752,6 +13909,7 @@
    ],
    "sources": [],
    "repere": "Regarde l'épi rouge sombre.",
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -13823,6 +13981,7 @@
     "Voie ferrée vers l'Hers, à Montaudran (avril 2012)"
    ],
    "sources": [],
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -13902,6 +14061,7 @@
     "Port Saint-Sauveur, rive droite (mai 2009)"
    ],
    "sources": [],
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -13977,7 +14137,8 @@
    "sources": [
     "PFAF, Centaurea jacea"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "stellaria-holostea",
@@ -14041,6 +14202,7 @@
    ],
    "sources": [],
    "repere": "Regarde les étoiles blanches.",
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -14115,7 +14277,8 @@
    "sources": [
     "PFAF, Cerastium viscosum"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "silene-gallica",
@@ -14187,6 +14350,7 @@
    "sources": [
     "PFAF, Silene gallica"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -14259,7 +14423,8 @@
     "Sous le pont du métro, avenue Yves-Brunaud (octobre 2020)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "arenaria-serpyllifolia",
@@ -14327,6 +14492,7 @@
    "sources": [
     "PFAF, Arenaria serpyllifolia"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -14402,6 +14568,7 @@
     "Jardinières de la rue Lascrosses (février 2007)"
    ],
    "sources": [],
+   "vie": "annuelle",
    "cadre": [
     900,
     675
@@ -14483,6 +14650,7 @@
    "sources": [
     "PFAF, Geranium rotundifolium"
    ],
+   "vie": "annuelle",
    "cadre": [
     598,
     900
@@ -14565,6 +14733,7 @@
    "sources": [
     "PFAF, Geranium dissectum"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -14649,6 +14818,7 @@
    "sources": [
     "PFAF, Geranium molle"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -14725,6 +14895,7 @@
     "Friche du canal du Midi, près de la cale sèche (mai 2017)"
    ],
    "sources": [],
+   "vie": "annuelle",
    "cadre": [
     900,
     675
@@ -14813,7 +14984,8 @@
    "sources": [
     "PFAF, Medicago lupulina"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "medicago-arabica",
@@ -14892,6 +15064,7 @@
     "Friche du chemin Lapujade (avril 2012)"
    ],
    "sources": [],
+   "vie": "annuelle",
    "cadre": [
     599,
     900
@@ -14976,6 +15149,7 @@
     "PFAF, Medicago sativa",
     "EFSA, avis sur le concentré de luzerne (2009)"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -15047,7 +15221,8 @@
    "sources": [
     "PFAF, Lathyrus pratensis"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "psoralea-bituminosa",
@@ -15127,6 +15302,7 @@
     "Étude sur les psoralènes à la surface de sept plantes"
    ],
    "repere": "Regarde les boules violettes.",
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -15205,7 +15381,8 @@
     "PFAF, Cardaria draba",
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "carduus-pycnocephalus",
@@ -15295,7 +15472,8 @@
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
    "sansphoto": true,
-   "pique": true
+   "pique": true,
+   "vie": "annuelle"
   },
   {
    "id": "galinsoga-quadriradiata",
@@ -15371,7 +15549,8 @@
     "Missouri Department of Conservation, Galinsoga quadriradiata",
     "Eat The Weeds, Galinsoga ciliata"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "arctium-minus",
@@ -15457,6 +15636,7 @@
     "PFAF, Arctium minus",
     "Université d'État de Caroline du Nord, Arctium minus"
    ],
+   "vie": "bisannuelle",
    "cadre": [
     900,
     675
@@ -15548,6 +15728,7 @@
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
    "seve": true,
+   "vie": "bisannuelle",
    "cadre": [
     900,
     675
@@ -15635,6 +15816,7 @@
    ],
    "seve": true,
    "repere": "Regarde les petites têtes jaunes et leurs rosettes.",
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -15715,6 +15897,7 @@
     "Bord de l'Hers, à Montaudran (avril 2005)"
    ],
    "sources": [],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -15787,6 +15970,7 @@
     "Revue des plantes sauvages mangées en Espagne (2006)"
    ],
    "seve": true,
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -15863,6 +16047,7 @@
    ],
    "sources": [],
    "seve": true,
+   "vie": "annuelle",
    "cadre": [
     900,
     675
@@ -15942,6 +16127,7 @@
    "sources": [
     "PFAF, Ballota nigra"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -16011,6 +16197,7 @@
    "sources": [
     "PFAF, Lycopus europaeus"
    ],
+   "vie": "vivace",
    "cadre": [
     598,
     900
@@ -16093,7 +16280,8 @@
    "sources": [
     "PFAF, Salvia verbenaca"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "scutellaria-galericulata",
@@ -16159,6 +16347,7 @@
     "PFAF, Scutellaria galericulata"
    ],
    "repere": "Regarde les fleurs bleues, au bord de l'eau.",
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -16237,6 +16426,7 @@
     "PFAF, Epilobium tetragonum"
    ],
    "repere": "Regarde la plante au pied du mur.",
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -16320,6 +16510,7 @@
    "sources": [
     "PFAF, Oxalis articulata"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -16392,6 +16583,7 @@
     "Bout de la chaussée de la Poudrerie (février 2007)"
    ],
    "sources": [],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -16480,7 +16672,8 @@
     "PFAF, Rumex obtusifolius",
     "Université de Bihać, Rumex crispus et Rumex obtusifolius (2022)"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "persicaria-maculosa",
@@ -16560,6 +16753,7 @@
     "PFAF, Polygonum persicaria",
     "Étude sur les plantes sauvages mangées à Ağrı, en Turquie (2020)"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     675
@@ -16632,6 +16826,7 @@
    "sources": [
     "PFAF, Sherardia arvensis"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     675
@@ -16708,6 +16903,7 @@
     "PFAF, Verbascum blattaria",
     "Expérience de Beal, université d'État du Michigan"
    ],
+   "vie": "bisannuelle",
    "cadre": [
     598,
     900
@@ -16784,6 +16980,7 @@
     "PFAF, Veronica arvensis"
    ],
    "repere": "Regarde la minuscule fleur bleue.",
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -16861,6 +17058,7 @@
    "sources": [
     "PFAF, Viola reichenbachiana"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -16930,6 +17128,7 @@
    "sources": [
     "PFAF, Asplenium adiantum-nigrum"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -17007,6 +17206,7 @@
    ],
    "sources": [],
    "repere": "Regarde la plante devant la roue.",
+   "vie": "annuelle",
    "cadre": [
     598,
     900
@@ -17084,6 +17284,7 @@
    ],
    "sources": [],
    "repere": "Regarde les fruits bruns, au bout des tiges.",
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -17155,6 +17356,7 @@
     "Rue de la Chaussée (mai 2005)"
    ],
    "sources": [],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -17236,6 +17438,7 @@
     "PFAF, Helosciadium nodiflorum",
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -17329,6 +17532,7 @@
     "Étude sur les plantes sauvages mangées en Pologne (2007)"
    ],
    "repere": "Regarde les ombelles jaunes, au bord de la route.",
+   "vie": "bisannuelle",
    "cadre": [
     598,
     900
@@ -17403,7 +17607,8 @@
    "sources": [
     "PFAF, Torilis nodosa"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "anchusa-arvensis",
@@ -17475,6 +17680,7 @@
     "Chemin des Daturas, à Ginestous (avril 2005)"
    ],
    "sources": [],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -17545,7 +17751,8 @@
     "Ancien aérodrome de Montaudran (avril 2007)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "myosotis-ramosissima",
@@ -17613,6 +17820,7 @@
     "Graviers du port de l'Embouchure (mars 2008)"
    ],
    "sources": [],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -17692,6 +17900,7 @@
     "Union européenne, liste des espèces exotiques envahissantes"
    ],
    "repere": "Regarde les éventails, sous l'eau.",
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -17765,7 +17974,8 @@
    "sources": [
     "PFAF, Ceratophyllum demersum"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "sedum-brevifolium",
@@ -17833,6 +18043,7 @@
     "Digue du quai de Tounis (mars 2005)"
    ],
    "sources": [],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -17904,6 +18115,7 @@
     "Piscine Léo-Lagrange, boulevard Riquet (novembre 2019)"
    ],
    "sources": [],
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -17978,6 +18190,7 @@
    "sources": [
     "PFAF, Sedum sediforme"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -18052,7 +18265,8 @@
     "Centre antipoison de Lille, les euphorbes"
    ],
    "sansphoto": true,
-   "seve": true
+   "seve": true,
+   "vie": "annuelle"
   },
   {
    "id": "euphorbia-prostrata",
@@ -18124,7 +18338,8 @@
     "Centre antipoison de Lille, les euphorbes"
    ],
    "sansphoto": true,
-   "seve": true
+   "seve": true,
+   "vie": "annuelle"
   },
   {
    "id": "euphorbia-flavicoma",
@@ -18197,7 +18412,8 @@
     "Centre antipoison de Lille, les euphorbes"
    ],
    "sansphoto": true,
-   "seve": true
+   "seve": true,
+   "vie": "vivace"
   },
   {
    "id": "blackstonia-perfoliata",
@@ -18261,6 +18477,7 @@
     "PFAF, Blackstonia perfoliata"
    ],
    "repere": "Regarde la tige : elle traverse les feuilles.",
+   "vie": "annuelle",
    "cadre": [
     598,
     900
@@ -18329,7 +18546,8 @@
    "sources": [
     "PFAF, Myriophyllum spicatum"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "egeria-densa",
@@ -18397,6 +18615,7 @@
     "Pointe nord de l'île du Ramier (août 2016)"
    ],
    "sources": [],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -18472,7 +18691,8 @@
    "sources": [
     "PFAF, Elodea canadensis"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "vallisneria-spiralis",
@@ -18543,6 +18763,7 @@
     "PFAF, Vallisneria spiralis"
    ],
    "repere": "Regarde les longs rubans, sous l'eau.",
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -18612,7 +18833,8 @@
    "sources": [
     "Union européenne, liste des espèces exotiques envahissantes"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "ludwigia-peploides",
@@ -18680,6 +18902,7 @@
    "sources": [
     "Union européenne, liste des espèces exotiques envahissantes"
    ],
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -18758,7 +18981,8 @@
    "sources": [
     "PFAF, Rumex conglomeratus"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "rumex-pulcher",
@@ -18848,6 +19072,7 @@
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
    "repere": "Regarde la grande rosette, au milieu.",
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -18922,7 +19147,8 @@
    "sources": [
     "PFAF, Potamogeton pectinatus"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "ranunculus-parviflorus",
@@ -18992,7 +19218,8 @@
    "sources": [
     "Université de Californie, plantes toxiques"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "ranunculus-aquatilis",
@@ -19058,7 +19285,8 @@
     "PFAF, Ranunculus aquatilis",
     "Université de Californie, plantes toxiques"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "aphanes-arvensis",
@@ -19123,6 +19351,7 @@
    "sources": [
     "PFAF, Aphanes arvensis"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     675
@@ -19194,6 +19423,7 @@
    ],
    "sources": [],
    "repere": "Regarde le nuage vert, au pied du mur.",
+   "vie": "annuelle",
    "cadre": [
     900,
     602
@@ -19266,7 +19496,8 @@
     "Étang-déversoir de Montaudran (mai 2016)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "kickxia-elatine",
@@ -19337,7 +19568,8 @@
    "sources": [
     "PFAF, Kickxia elatine"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "verbascum-densiflorum",
@@ -19418,6 +19650,7 @@
     "PFAF, Verbascum densiflorum"
    ],
    "repere": "Regarde le grand cierge jaune.",
+   "vie": "bisannuelle",
    "cadre": [
     900,
     675
@@ -19513,6 +19746,7 @@
    "sources": [
     "Université de Californie, plantes toxiques"
    ],
+   "vie": "vivace",
    "cadre": [
     598,
     900
@@ -19596,6 +19830,7 @@
     "Talus du périphérique, au pont-canal (mars 2008)"
    ],
    "sources": [],
+   "vie": "vivace",
    "cadre": [
     598,
     900
@@ -19667,6 +19902,7 @@
    ],
    "sources": [],
    "repere": "Regarde les plumeaux blancs.",
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -19740,7 +19976,8 @@
     "Rue Michel-Ange (mars 2009)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "bromus-hordeaceus",
@@ -19813,7 +20050,8 @@
     "Rive droite du canal du Midi, à la cale sèche (mai 2017)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "carex-divulsa",
@@ -19889,7 +20127,8 @@
     "Bois de l'île du Ramier (avril 2016)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "catapodium-rigidum",
@@ -19959,7 +20198,8 @@
     "Friche du boulevard Escande (mars 2008)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "nassella-tenuissima",
@@ -20034,6 +20274,7 @@
    ],
    "sources": [],
    "repere": "Regarde la touffe, au pied du poteau.",
+   "vie": "vivace",
    "cadre": [
     900,
     675
@@ -20126,7 +20367,8 @@
     "PFAF, Elytrigia repens",
     "Archives des plantes sauvages mangées en Pologne en 1948 (2008)"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "elytrigia-pungens",
@@ -20195,7 +20437,8 @@
     "Berge droite du canal du Midi, aux Minimes (avril 2009)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "echinochloa-crus-galli",
@@ -20272,7 +20515,8 @@
     "PFAF, Echinochloa crus-galli",
     "Université Purdue, Famine Foods, Panicum crus-galli"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "eleusine-indica",
@@ -20350,6 +20594,7 @@
     "PFAF, Eleusine indica",
     "Université Purdue, Famine Foods, Eleusine indica"
    ],
+   "vie": "annuelle",
    "cadre": [
     900,
     598
@@ -20423,6 +20668,7 @@
     "Ancien aérodrome de Montaudran (août 2010)"
    ],
    "sources": [],
+   "vie": "vivace",
    "cadre": [
     598,
     900
@@ -20500,7 +20746,8 @@
    "sources": [
     "PFAF, Lolium perenne"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "juncus-effusus",
@@ -20571,7 +20818,8 @@
    "sources": [
     "PFAF, Juncus effusus"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "juncus-glaucus",
@@ -20645,7 +20893,8 @@
    "sources": [
     "PFAF, Juncus inflexus"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "rostraria-cristata",
@@ -20717,6 +20966,7 @@
    ],
    "sources": [],
    "repere": "Regarde la petite herbe, au pied du mur.",
+   "vie": "annuelle",
    "cadre": [
     900,
     675
@@ -20792,7 +21042,8 @@
     "Berges du Roussimort, domaine de Candie (mai 2014)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "carex-vulpina",
@@ -20860,7 +21111,8 @@
     "Étang du port de l'Embouchure (mars 2014)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "carex-flacca",
@@ -20933,7 +21185,8 @@
     "Ancienne piste de Montaudran (avril 2007)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "luzula-campestris",
@@ -21004,7 +21257,8 @@
     "Rive droite du canal du Midi, anciens terrains de sport (février 2016)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "paspalum-dilatatum",
@@ -21075,7 +21329,8 @@
     "Berge du canal du Midi, à Compans (novembre 2006)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "poa-trivialis",
@@ -21145,7 +21400,8 @@
     "Canal du Midi, boulevard de la Méditerranée (avril 2010)"
    ],
    "sources": [],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   },
   {
    "id": "phragmites-australis",
@@ -21217,6 +21473,7 @@
     "PFAF, Phragmites australis"
    ],
    "repere": "Regarde les plumeaux, au bord de l'eau.",
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -21297,7 +21554,8 @@
     "Université Purdue, Famine Foods, Setaria verticillata",
     "Université d'Arizona, les Setaria mangées par les humains"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "annuelle"
   },
   {
    "id": "setaria-viridis",
@@ -21379,6 +21637,7 @@
     "PFAF, Setaria viridis",
     "Université d'Arizona, les Setaria mangées par les humains"
    ],
+   "vie": "annuelle",
    "cadre": [
     598,
     900
@@ -21460,6 +21719,7 @@
    ],
    "sources": [],
    "repere": "Regarde la touffe, au bord de l'eau.",
+   "vie": "vivace",
    "cadre": [
     900,
     598
@@ -21530,7 +21790,8 @@
    "sources": [
     "PFAF, Cyperus longus"
    ],
-   "sansphoto": true
+   "sansphoto": true,
+   "vie": "vivace"
   }
  ],
  "guides": [

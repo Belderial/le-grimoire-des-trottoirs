@@ -70,3 +70,15 @@ Les outils demandent `cairocffi`, `opencv-python-headless`, `pillow`, `numpy` et
 - `places` (sessionStorage) garde la position de chaque page de l'historique ; `hauts` garde celle de chaque onglet.
 - `#defile` est l'onglet doré ; `reperes()` lui donne les noms à afficher. `.rang` et `.colle` sont les catégories qui restent en haut.
 - `atelier/outils/essai_place.py` vérifie tout cela. À lancer après chaque changement de `app.js`.
+
+## Petit Jardin et les mini-jeux (depuis essai-16)
+
+- `jardin.js` : le jardin. Tout l'état est dans un objet, JA, rangé dans le tiroir `jeu` de la base (id `jardin`). On ajoute des champs dans `neufJ()`, on n'en retire jamais. Le temps se calcule à partir des heures notées, rien ne tourne en arrière-plan.
+- `jeux.js` : les mini-jeux. Ajouter un jeu : une entrée dans `JEUX`, une fonction du même nom, une affiche `img/jardin/affiche-<id>.webp`. `finir()` paie et règle le niveau. La rotation (`payer`) s'adapte toute seule au nombre de jeux.
+- `jeux.json` : les tris de L'averse, écrits par `atelier/tris.py`. Un tri par chapitre quand le chapitre s'y prête.
+- Images : `atelier/jardin.py` (ciels, tuiles, clients, affiches) et `atelier/pousses.py` (les plantes sans décor).
+- **Pour chaque nouvelle carte** : ajouter le champ `vie` (annuelle, bisannuelle, vivace, ligneuse) et lancer `python3 atelier/pousses.py`. `construire.py` refuse sinon.
+- Équilibre : `node atelier/outils/economie.js 4 27 12` simule deux mois. À garder : l'eau achetée reste sous 15 pièces par jour, même avec 40 tuiles.
+- Essai : `python3 atelier/outils/essai_jardin.py`.
+- Avant de coder un mini-jeu qui n'est pas dans sa liste, elle veut valider l'idée. Sa liste : mots croisés, memory (normal, et cartes coupées en deux), snake, le faussaire d'herbiers, deux planches de six photos, plante à construire, plante cachée à dévoiler. Déjà faits : L'averse, L'échoppe, Le carré secret.
+- Plus tard, peut-être : un côté RPG au jardin.

@@ -11,8 +11,9 @@ c=json.load(open('contenu.json')) # la page reserve la place de la photo : le re
 for x in c['plantes']:
     f=f"img/photos/{x['id']}.webp"; x.pop('cadre',None)
     if os.path.exists(f): x['cadre']=cadre(f)
+for x in c['plantes']: assert x.get('vie') in('annuelle','bisannuelle','vivace','ligneuse') and os.path.exists(f"img/pousses/{x['id']}.webp"),('Petit Jardin a besoin du champ vie et de atelier/pousses.py',x['id'])
 json.dump(c,open('contenu.json','w'),ensure_ascii=False,indent=1)
-L=['index.html','style.css','app.js','quiz.js','dessins.js','contenu.json','questions.json','manifest.webmanifest']+sorted(os.path.join(d,f) for r in('img','polices') for d,_,fs in os.walk(r) for f in fs)
+L=['index.html','style.css','app.js','quiz.js','jardin.js','jeux.js','jeu.css','dessins.js','contenu.json','questions.json','jeux.json','manifest.webmanifest']+sorted(os.path.join(d,f) for r in('img','polices') for d,_,fs in os.walk(r) for f in fs)
 F={p:hashlib.sha1(open(p,'rb').read()).hexdigest()[:10] for p in L}; v=hashlib.sha1(json.dumps(F,sort_keys=True).encode()).hexdigest()[:10]
 json.dump({'version':v,'fichiers':F},open('fichiers.json','w'),indent=0)
 s=open('sw.js').read(); open('sw.js','w').write(re.sub(r"const V='[^']*'",f"const V='{v}'",s)); print(v,len(F),'fichiers',round(sum(os.path.getsize(p) for p in L)/1e6,2),'Mo')

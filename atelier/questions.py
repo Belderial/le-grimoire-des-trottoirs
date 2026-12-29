@@ -318,6 +318,14 @@ Q={
 ('c',"Qu'est-ce qu'un tube criblé ?","Des cellules vivantes, sans noyau, percées aux deux bouts",["Des cellules mortes et vides","Un tunnel creusé par un insecte","Un poil creux de la racine"],"Une cellule compagne les fait vivre."),
 ('d',"Pourquoi le puceron rejette-t-il du miellat ?","La pression le remplit de trop de sucre",["Il attire ainsi ses proies","Il nettoie sa trompe","Il se protège du froid"],"Les fourmis adorent."),
 ('e',"Que se passe-t-il au-dessus d'un anneau d'écorce retiré ?","Un bourrelet gonfle",["Les feuilles fanent tout de suite","La branche casse","Rien du tout"],"Le sucre qui descendait se trouve coincé.")],
+'carte':[
+('a',"Que veut dire le petit masque en haut d'une carte ?","Un sosie dangereux lui ressemble",["La plante est protégée","La plante est très rare","La carte n'est pas encore trouvée"],"On lit ses sosies avant tout le reste."),
+('b',"Que signifie « Non confirmé » sur une carte ?","Pas assez de sources fiables pour la manger",["Personne n'a encore vu la plante ici","La plante n'a pas de nom sûr","La photo est floue"],"Dans le doute, on ne mange pas."),
+('c',"Comment reconnaître d'un coup d'œil la carte d'une plante toxique ?","Son ciel est vert ou rouge sombre",["Son liseré est doré","Ses fenêtres sont allumées","Ses couleurs sont éteintes"],"Le liseré doré et les fenêtres allumées, c'est pour les plantes que tu as trouvées.")],
+'cueillir':[
+('a',"Dans la rue, que fait-on d'une plante comestible ?","On la photographie, sans la cueillir",["On la rince deux fois à l'eau","On ne prend que les fleurs","On cueille après la pluie"],"Pollution, chiens, désherbants : le trottoir n'est pas un potager."),
+('b',"Où cueillir pour manger ?","Dans un jardin que tu connais, loin des voitures",["Au pied des arbres d'une avenue","Au bord d'un champ traité","Contre un mur, à l'abri de la pluie"],"L'endroit compte autant que la plante."),
+('c',"Que vérifie-t-on avant de goûter ?","Les trois signes et les sosies de la carte",["Seulement la couleur des fleurs","Seulement l'odeur des feuilles","Si un animal en a mangé"],"Un oiseau peut manger des baies qui nous rendraient malades.")],
 }
 if __name__=='__main__':
     R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'); G={g['id'] for g in json.load(open(R+'/contenu.json'))['guides']}|{'carte','cueillir'}

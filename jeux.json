@@ -1,0 +1,767 @@
+{
+ "tris": [
+  {
+   "ch": "parties",
+   "a": "Racine",
+   "b": "Tige",
+   "A": [
+    "carotte",
+    "panais",
+    "salsifis",
+    "manioc",
+    "patate douce",
+    "scorsonère"
+   ],
+   "B": [
+    "pomme de terre",
+    "asperge",
+    "gingembre",
+    "chou-rave",
+    "canne à sucre",
+    "topinambour"
+   ],
+   "x": "Une tige porte des nœuds ou des bourgeons. Une racine n'en a jamais."
+  },
+  {
+   "ch": "fruit",
+   "a": "Un fruit",
+   "b": "Pas un fruit",
+   "A": [
+    "tomate",
+    "courgette",
+    "aubergine",
+    "concombre",
+    "poivron",
+    "gousse de haricot",
+    "olive"
+   ],
+   "B": [
+    "carotte",
+    "laitue",
+    "poireau",
+    "brocoli",
+    "épinard",
+    "oignon",
+    "asperge"
+   ],
+   "x": "Un fruit vient de l'ovaire et contient les graines."
+  },
+  {
+   "ch": "fruits",
+   "a": "Fruit sec",
+   "b": "Fruit charnu",
+   "A": [
+    "gousse",
+    "silique",
+    "akène",
+    "samare",
+    "capsule",
+    "noisette",
+    "gland"
+   ],
+   "B": [
+    "baie",
+    "drupe",
+    "cerise",
+    "tomate",
+    "olive",
+    "raisin",
+    "prune"
+   ],
+   "x": "Le fruit charnu a une chair juteuse. Le fruit sec n'a qu'une enveloppe."
+  },
+  {
+   "ch": "fleur",
+   "a": "Côté mâle",
+   "b": "Côté femelle",
+   "A": [
+    "étamine",
+    "anthère",
+    "filet",
+    "pollen"
+   ],
+   "B": [
+    "pistil",
+    "stigmate",
+    "style",
+    "ovaire",
+    "ovule",
+    "carpelle"
+   ],
+   "x": "L'étamine fabrique le pollen. Le pistil le reçoit et garde les ovules."
+  },
+  {
+   "ch": "voyages",
+   "a": "Par le vent",
+   "b": "Par les animaux",
+   "A": [
+    "pissenlit",
+    "samare d'érable",
+    "orme",
+    "clématite",
+    "peuplier",
+    "massette"
+   ],
+   "B": [
+    "bardane",
+    "gaillet gratteron",
+    "gland",
+    "mûre",
+    "lierre",
+    "sureau",
+    "violette"
+   ],
+   "x": "Aigrettes et ailes pour le vent. Crochets, chair ou petites friandises pour les animaux."
+  },
+  {
+   "ch": "vies",
+   "a": "Annuelle",
+   "b": "Vivace",
+   "A": [
+    "coquelicot",
+    "mouron des oiseaux",
+    "blé",
+    "tournesol",
+    "haricot",
+    "bourse-à-pasteur"
+   ],
+   "B": [
+    "pâquerette",
+    "ortie dioïque",
+    "pissenlit",
+    "menthe",
+    "fraisier",
+    "iris"
+   ],
+   "x": "L'annuelle meurt après ses graines. La vivace repart chaque année."
+  },
+  {
+   "ch": "deux",
+   "a": "Un cotylédon",
+   "b": "Deux cotylédons",
+   "A": [
+    "blé",
+    "maïs",
+    "tulipe",
+    "ail",
+    "iris",
+    "palmier",
+    "orchidée",
+    "bananier"
+   ],
+   "B": [
+    "haricot",
+    "rosier",
+    "tomate",
+    "chou",
+    "chêne",
+    "pâquerette",
+    "tournesol",
+    "menthe"
+   ],
+   "x": "Nervures parallèles et fleurs par trois d'un côté, nervures en filet de l'autre."
+  },
+  {
+   "ch": "feuilles",
+   "a": "Feuille simple",
+   "b": "Feuille composée",
+   "A": [
+    "lierre",
+    "chêne",
+    "ortie",
+    "plantain",
+    "tilleul",
+    "violette"
+   ],
+   "B": [
+    "trèfle",
+    "rosier",
+    "robinier",
+    "marronnier",
+    "frêne",
+    "vesce",
+    "fraisier"
+   ],
+   "x": "Une feuille composée est faite de plusieurs folioles."
+  },
+  {
+   "ch": "racines",
+   "a": "Racine pivot",
+   "b": "Racines en touffe",
+   "A": [
+    "carotte",
+    "pissenlit",
+    "panais",
+    "luzerne",
+    "coquelicot",
+    "bardane"
+   ],
+   "B": [
+    "blé",
+    "maïs",
+    "pâturin",
+    "ail",
+    "poireau",
+    "ray-grass"
+   ],
+   "x": "Un gros pivot chez beaucoup d'eudicotylédones, une touffe chez les monocotylédones."
+  },
+  {
+   "ch": "tiges",
+   "a": "Stolon",
+   "b": "Rhizome",
+   "A": [
+    "fraisier",
+    "potentille rampante",
+    "trèfle rampant",
+    "renoncule rampante",
+    "violette odorante"
+   ],
+   "B": [
+    "iris",
+    "chiendent rampant",
+    "menthe",
+    "fougère",
+    "prêle",
+    "roseau",
+    "gingembre"
+   ],
+   "x": "Le stolon court sur le sol. Le rhizome avance dessous."
+  },
+  {
+   "ch": "messagers",
+   "a": "Pollen au vent",
+   "b": "Pollen aux insectes",
+   "A": [
+    "ortie",
+    "plantain",
+    "blé",
+    "noisetier",
+    "chêne",
+    "pariétaire",
+    "maïs"
+   ],
+   "B": [
+    "trèfle",
+    "sauge",
+    "coquelicot",
+    "lavande",
+    "mauve",
+    "tournesol",
+    "lamier"
+   ],
+   "x": "Fleur verte et sans parfum : elle attend souvent le vent."
+  },
+  {
+   "ch": "couleurs",
+   "a": "Anthocyane",
+   "b": "Caroténoïde",
+   "A": [
+    "violette",
+    "mauve",
+    "myrtille",
+    "chou rouge",
+    "bleuet",
+    "cassis"
+   ],
+   "B": [
+    "carotte",
+    "pissenlit",
+    "potiron",
+    "maïs",
+    "chélidoine",
+    "abricot"
+   ],
+   "x": "Rouge, violet et bleu dans l'eau de la cellule. Jaune et orange dans de petits grains."
+  },
+  {
+   "ch": "familles",
+   "a": "Lamiacée",
+   "b": "Apiacée",
+   "A": [
+    "menthe",
+    "sauge",
+    "thym",
+    "lavande",
+    "basilic",
+    "romarin",
+    "lamier"
+   ],
+   "B": [
+    "carotte",
+    "persil",
+    "fenouil",
+    "cerfeuil",
+    "aneth",
+    "cumin",
+    "panais"
+   ],
+   "x": "Tige carrée et fleur à lèvres, ou fleurs en ombelle."
+  },
+  {
+   "ch": "familles",
+   "a": "Brassicacée",
+   "b": "Fabacée",
+   "A": [
+    "chou",
+    "navet",
+    "moutarde",
+    "roquette",
+    "colza",
+    "bourse-à-pasteur"
+   ],
+   "B": [
+    "pois",
+    "trèfle",
+    "haricot",
+    "luzerne",
+    "lentille",
+    "genêt",
+    "vesce"
+   ],
+   "x": "Quatre pétales en croix, ou fleur en papillon."
+  },
+  {
+   "ch": "herbes",
+   "a": "Vraie herbe",
+   "b": "Laîche, jonc et compagnie",
+   "A": [
+    "blé",
+    "roseau",
+    "pâturin",
+    "bambou",
+    "maïs",
+    "ray-grass",
+    "dactyle"
+   ],
+   "B": [
+    "jonc épars",
+    "laîche écartée",
+    "papyrus",
+    "souchet long",
+    "luzule",
+    "laîche glauque"
+   ],
+   "x": "L'herbe a une tige creuse à nœuds. La laîche a trois angles, le jonc est rond et lisse."
+  },
+  {
+   "ch": "defenses",
+   "a": "Des piquants",
+   "b": "Un poison",
+   "A": [
+    "chardon",
+    "ronce",
+    "rosier",
+    "prunellier",
+    "houx",
+    "panicaut"
+   ],
+   "B": [
+    "datura",
+    "ciguë",
+    "if",
+    "digitale",
+    "laurier-rose",
+    "colchique"
+   ],
+   "x": "Deux façons de dire non aux herbivores."
+  },
+  {
+   "ch": "lait",
+   "a": "Pleure du lait",
+   "b": "Reste sèche",
+   "A": [
+    "euphorbe",
+    "pissenlit",
+    "laitue",
+    "figuier",
+    "laiteron",
+    "pavot"
+   ],
+   "B": [
+    "trèfle",
+    "menthe",
+    "ortie",
+    "carotte",
+    "mauve",
+    "violette",
+    "plantain"
+   ],
+   "x": "Le latex coule dès qu'on casse la tige."
+  },
+  {
+   "ch": "bouger",
+   "a": "Des vrilles",
+   "b": "Une tige qui s'enroule",
+   "A": [
+    "vesce",
+    "bryone",
+    "vigne",
+    "pois",
+    "courge",
+    "gesse"
+   ],
+   "B": [
+    "liseron",
+    "houblon",
+    "haricot",
+    "glycine",
+    "chèvrefeuille"
+   ],
+   "x": "La vrille attrape. La tige volubile fait elle-même le tour du poteau."
+  },
+  {
+   "ch": "hiver",
+   "a": "Garde ses feuilles",
+   "b": "Perd ses feuilles",
+   "A": [
+    "lierre",
+    "houx",
+    "laurier",
+    "buis",
+    "olivier",
+    "pin"
+   ],
+   "B": [
+    "platane",
+    "vigne",
+    "sureau noir",
+    "noisetier",
+    "érable",
+    "figuier"
+   ],
+   "x": "Une feuille épaisse et cirée peut passer l'hiver."
+  },
+  {
+   "ch": "sol",
+   "a": "Aime l'azote",
+   "b": "Aime le calcaire",
+   "A": [
+    "ortie",
+    "chénopode blanc",
+    "gaillet gratteron"
+   ],
+   "B": [
+    "coquelicot",
+    "orchis pyramidal",
+    "chicorée",
+    "cymbalaire",
+    "capillaire des murailles"
+   ],
+   "x": "L'ortie trahit une terre trop riche. La cymbalaire adore le vieux mortier."
+  },
+  {
+   "ch": "ailleurs",
+   "a": "D'ici",
+   "b": "Venue d'ailleurs",
+   "A": [
+    "pâquerette",
+    "lierre",
+    "ortie",
+    "pissenlit",
+    "primevère",
+    "ronce"
+   ],
+   "B": [
+    "ailante",
+    "robinier",
+    "buddleia",
+    "renouée du Japon",
+    "séneçon du Cap",
+    "herbe de la pampa",
+    "raisin d'Amérique"
+   ],
+   "x": "Le trottoir mélange les voyageuses et les anciennes."
+  },
+  {
+   "ch": "ancetres",
+   "a": "D'Amérique",
+   "b": "De l'Ancien Monde",
+   "A": [
+    "tomate",
+    "maïs",
+    "pomme de terre",
+    "courge",
+    "piment",
+    "tournesol"
+   ],
+   "B": [
+    "carotte",
+    "chou",
+    "laitue",
+    "pois",
+    "poireau",
+    "oignon",
+    "lentille"
+   ],
+   "x": "Avant 1492, pas une seule tomate en Italie."
+  },
+  {
+   "ch": "histoire",
+   "a": "Des graines",
+   "b": "Des spores",
+   "A": [
+    "sapin",
+    "pâquerette",
+    "blé",
+    "ginkgo",
+    "chêne",
+    "ortie"
+   ],
+   "B": [
+    "fougère",
+    "prêle",
+    "mousse",
+    "polypode",
+    "capillaire",
+    "lycopode"
+   ],
+   "x": "La graine est une invention plus récente que la spore."
+  },
+  {
+   "ch": "capitule",
+   "a": "Astéracée",
+   "b": "Une autre famille",
+   "A": [
+    "pissenlit",
+    "pâquerette",
+    "chardon",
+    "artichaut",
+    "laitue",
+    "tournesol",
+    "bleuet"
+   ],
+   "B": [
+    "coquelicot",
+    "carotte",
+    "mauve",
+    "trèfle",
+    "menthe",
+    "violette",
+    "ortie"
+   ],
+   "x": "Chez les Astéracées, la fleur est un bouquet de petites fleurs."
+  },
+  {
+   "ch": "soi",
+   "a": "Deux sexes sur un pied",
+   "b": "Un sexe par pied",
+   "A": [
+    "maïs",
+    "courge",
+    "noisetier",
+    "chêne",
+    "pin",
+    "pâquerette"
+   ],
+   "B": [
+    "ortie dioïque",
+    "houblon",
+    "compagnon blanc",
+    "houx",
+    "kiwi",
+    "saule",
+    "gui"
+   ],
+   "x": "Un sexe par pied : la plante est dioïque."
+  },
+  {
+   "ch": "voleuses",
+   "a": "Voleuse",
+   "b": "Innocente",
+   "A": [
+    "gui",
+    "orobanche",
+    "cuscute",
+    "lathrée",
+    "rafflésie"
+   ],
+   "B": [
+    "lierre",
+    "clématite",
+    "houblon",
+    "ronce",
+    "mousse",
+    "liseron"
+   ],
+   "x": "Le lierre s'accroche à l'arbre, mais ne lui prend pas sa sève."
+  },
+  {
+   "ch": "raunkiaer",
+   "a": "Géophyte",
+   "b": "Thérophyte",
+   "A": [
+    "ail",
+    "arum",
+    "ficaire",
+    "tulipe",
+    "crocus"
+   ],
+   "B": [
+    "coquelicot",
+    "mouron des oiseaux",
+    "blé",
+    "cardamine hirsute",
+    "haricot"
+   ],
+   "x": "Bourgeon sous la terre, ou plus de bourgeon du tout : seulement des graines."
+  },
+  {
+   "ch": "strategies",
+   "a": "Costaude",
+   "b": "Endurante",
+   "A": [
+    "ortie",
+    "sureau",
+    "ronce",
+    "renouée du Japon",
+    "roseau"
+   ],
+   "B": [
+    "orpin",
+    "joubarbe",
+    "lichen",
+    "cactus",
+    "capillaire des murailles"
+   ],
+   "x": "La costaude veut une terre riche. L'endurante se contente d'un mur."
+  },
+  {
+   "ch": "chimie",
+   "a": "Alcaloïde",
+   "b": "Huile essentielle",
+   "A": [
+    "caféine",
+    "nicotine",
+    "morphine",
+    "atropine",
+    "quinine",
+    "solanine"
+   ],
+   "B": [
+    "menthol",
+    "limonène",
+    "camphre",
+    "thymol",
+    "eucalyptol",
+    "pinène"
+   ],
+   "x": "L'alcaloïde est souvent amer et puissant. L'huile essentielle s'envole et se sent."
+  },
+  {
+   "ch": "cellule",
+   "a": "Seulement chez les plantes",
+   "b": "Aussi chez toi",
+   "A": [
+    "chloroplaste",
+    "paroi de cellulose",
+    "grande vacuole",
+    "plasmodesme",
+    "grain d'amidon"
+   ],
+   "B": [
+    "noyau",
+    "mitochondrie",
+    "membrane",
+    "ribosome",
+    "ADN"
+   ],
+   "x": "Trois trésors des plantes : paroi, chloroplaste et grande vacuole."
+  },
+  {
+   "ch": "seve",
+   "a": "Xylème",
+   "b": "Phloème",
+   "A": [
+    "eau et sels minéraux",
+    "monte depuis les racines",
+    "cellules mortes",
+    "le bois"
+   ],
+   "B": [
+    "sève sucrée",
+    "tubes criblés",
+    "cellules vivantes",
+    "descend souvent vers les racines"
+   ],
+   "x": "Le xylème monte l'eau. Le phloème distribue le sucre."
+  },
+  {
+   "ch": "calvin",
+   "a": "Dans les disques",
+   "b": "Dans le cycle de Calvin",
+   "A": [
+    "lumière captée",
+    "eau cassée",
+    "oxygène libéré",
+    "ATP rechargé",
+    "chlorophylle"
+   ],
+   "B": [
+    "gaz carbonique accroché",
+    "Rubisco",
+    "sucre fabriqué",
+    "ATP dépensé"
+   ],
+   "x": "D'abord l'énergie, dans les disques. Ensuite le sucre, dans le liquide."
+  },
+  {
+   "ch": "carbone",
+   "a": "Plante C3",
+   "b": "Plante C4",
+   "A": [
+    "blé",
+    "riz",
+    "tomate",
+    "trèfle",
+    "ray-grass",
+    "ortie"
+   ],
+   "B": [
+    "maïs",
+    "canne à sucre",
+    "chiendent pied-de-poule",
+    "sorgho",
+    "sétaire verte",
+    "pied-de-coq"
+   ],
+   "x": "Les C4 concentrent le gaz carbonique. Elles adorent la chaleur."
+  },
+  {
+   "ch": "cigues",
+   "a": "Se mange",
+   "b": "Tue",
+   "A": [
+    "carotte sauvage",
+    "panais",
+    "fenouil",
+    "cerfeuil cultivé",
+    "angélique"
+   ],
+   "B": [
+    "grande ciguë",
+    "petite ciguë",
+    "œnanthe safranée",
+    "ciguë aquatique"
+   ],
+   "x": "Toutes des Apiacées. C'est pour ça qu'on ne cueille jamais une ombelle au hasard."
+  },
+  {
+   "ch": "trefles",
+   "a": "Fabacée",
+   "b": "Oxalis",
+   "A": [
+    "trèfle blanc",
+    "luzerne lupuline",
+    "mélilot",
+    "trèfle des prés"
+   ],
+   "B": [
+    "oxalis corniculé",
+    "oxalis articulé",
+    "surelle"
+   ],
+   "x": "L'oxalis a des folioles en cœur, et un goût acide."
+  }
+ ]
+}
