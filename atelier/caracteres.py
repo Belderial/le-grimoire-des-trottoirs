@@ -8,9 +8,12 @@ import json,os
 T='''
 # Équisétacées
 equisetum-ramosissimum p=dr h=2,3 t=cn s=ac c=ab d=ve y=nu q=0 i=ep f=sp
+equisetum-arvense p=dr h=1,2 t=cn s=ac,gl c=ab d=ve y=nu q=0 i=ep f=sp x=rh
 # Aspléniacées p=to h=1 d=ba a=pe y=nu q=0 f=sp
 asplenium-trichomanes c=pe b=cr,en
 asplenium-adiantum-nigrum h=1,2 c=bi b=de,dc
+asplenium-scolopendrium h=1,2 c=si b=en n=pn s=gl
+asplenium-ceterach c=pe,si b=lo,dc s=ac,ve
 # Polypodiacées p=to h=1,2 d=ba a=pe y=nu q=0 f=sp
 polypodium-interjectum c=pe,si b=dc,lo x=rh
 # Cabombacées
@@ -31,11 +34,16 @@ anacamptis-pyramidalis h=2 x=bu,ep
 serapias-vomeracea h=1,2
 # Iridacées
 iris-foetidissima p=to,dr h=2,3 d=ba c=si b=en n=pa a=ga,em s=gl y=ra q=6,3 i=so,cy f=cp o=fe x=rh
+iris-pseudacorus p=dr,aq h=3 d=ba,al c=si b=en n=pa a=ga,em s=gl y=ra q=6,3 u=li,so i=so,cy f=cp x=rh
 # Amaryllidacées c=si b=en n=pa a=ga s=gl y=ra q=6 i=om f=cp o=ai x=bu
 allium-ampeloprasum p=dr h=3 d=al,ba
 allium-neapolitanum p=ro,dr h=1,2 t=tr d=ba
+narcissus-pseudonarcissus p=ro,to h=1,2 d=ba q=6 i=so o=-
+galanthus-nivalis p=ro,to h=1 d=ba q=6,3 i=so o=-
 # Asparagacées
 ornithogalum-umbellatum p=ro h=1,2 d=ba c=si b=en n=pa s=gl y=ra q=6 u=li i=co,gr f=cp x=bu
+muscari-comosum p=ro,dr h=1,2 d=ba c=si b=en n=pa a=ga s=gl y=ra q=6 u=so i=gr f=cp x=bu
+ruscus-aculeatus p=li,to h=2,3 t=cn d=al c=si b=en a=se n=pa s=ep y=ra q=6,3 u=li i=so f=ba x=rh
 # Joncacées p=to y=nu,ra q=0,6 f=cp
 juncus-effusus h=2,3 c=ab s=gl i=cy,gl
 juncus-glaucus h=2,3 t=cn c=ab s=gl i=cy
@@ -119,6 +127,7 @@ medicago-arabica p=et h=1,2 b=de i=ca,gr s=gl x=sp,ta
 medicago-sativa p=dr h=2,3 b=de
 lathyrus-pratensis p=gr h=2,3 t=cn,ca c=pe n=pa,pn x=sp,vr
 psoralea-bituminosa p=dr h=2,3 i=ca s=ve o=fe
+melilotus-officinalis p=dr h=2,3 b=de s=gl o=ar
 # Rosacées y=ra q=5 u=li x=sp d=al f=ak a=pe b=de
 duchesnea-indica p=et h=1 c=tr b=de,cr i=so f=ak,ba s=ve x=sp,st
 potentilla-reptans p=et h=1 c=pa i=so x=sp,st
@@ -128,11 +137,15 @@ prunus-spinosa p=li h=4 c=si i=so f=dr s=ep
 rubus-caesius p=li,et h=2,3 c=tr i=co,cy s=ep f=dr
 pyracantha-coccinea p=li h=4 c=si b=de,cr i=co f=dr,ba s=ep
 aphanes-arvensis p=et h=1 c=si b=lo,dc n=pm y=nu q=0,4 i=gl s=ve
+crataegus-monogyna p=li h=4 c=si b=lo,dc i=co f=ba,dr s=ep
+rosa-canina p=li h=3,4 c=pe i=so,co f=ak,ba s=ep
+geum-urbanum p=dr,ro h=2 c=pe,tr b=de,cr i=so,cy s=ve d=al,ba o=ar
 # Cannabacées
 humulus-lupulus p=gr h=4 t=ro,cn d=op c=si b=lo,de a=pe n=pm s=ac y=nu q=0,5 i=ep,pa f=ak x=sp
 # Urticacées c=si a=pe y=nu q=0,4 f=ak n=pn
 parietaria-judaica p=dr,et h=1,2 d=al b=en s=ve,ac i=gl,cy
 urtica-dioica p=dr h=3 t=ca d=op b=de s=ur i=gr,ep x=sp,rh
+urtica-urens p=dr h=1,2 t=ca d=op b=de,dc s=ur i=gr,gl x=sp
 # Cucurbitacées d=al c=si a=pe n=pm y=ra q=5 u=so f=ba s=ve,ac
 bryonia-dioica p=gr h=4 t=cn b=lo i=cy,co,gr x=vr
 ecballium-elaterium p=et h=1,2 b=de,lo i=so,gr
@@ -179,6 +192,7 @@ sinapis-alba p=dr h=2,3 c=si,pe b=dc,lo,de a=pe f=si s=ve
 raphanus-raphanistrum p=dr h=2,3 c=si,pe b=lo,dc,de a=pe f=si s=ve
 sisymbrium-irio p=dr h=2 b=dc,lo a=pe f=si
 cardaria-draba p=dr h=2 b=de,en a=em i=co f=sl s=ve x=rh
+sinapis-arvensis p=dr h=2,3 c=si,pe b=dc,lo,de a=pe,se f=si s=ve
 # Polygonacées d=al c=si b=en a=pe x=oc f=ak s=gl y=nu q=0,6 i=pa,ve
 polygonum-aviculare p=et h=1,2 a=pe,se y=ra q=5 i=gl,so
 rumex-crispus p=dr h=3
@@ -188,6 +202,7 @@ rumex-obtusifolius p=dr h=3
 persicaria-maculosa p=dr h=2 y=ra q=5,4 i=ep x=oc,ta
 rumex-conglomeratus p=dr h=2,3
 rumex-pulcher p=dr h=2
+rumex-acetosa p=dr,ro h=2,3 d=al,ba a=pe,em
 # Caryophyllacées d=op c=si b=en a=se y=ra q=5 u=li i=cy f=cp
 stellaria-media p=et h=1 a=pe,se q=5,+ s=ve,gl
 polycarpon-tetraphyllum p=et h=1 d=ve,op a=pe,se q=5,0 s=gl
@@ -198,6 +213,8 @@ silene-gallica p=dr h=1,2 i=gr,ep s=ve,ac
 petrorhagia-prolifera p=dr h=1,2 i=ca,so s=gl
 arenaria-serpyllifolia p=et,dr h=1 i=cy,so s=ve
 sagina-apetala p=et,dr h=1 y=nu,ra q=0,4 i=so
+saponaria-officinalis p=dr h=2,3 s=gl i=cy,co u=li n=pa o=ar x=rh
+silene-vulgaris p=dr h=2 s=gl
 # Amaranthacées y=nu q=0 d=al c=si a=pe i=gl,ep f=ak
 beta-vulgaris p=dr,ro h=2,3 t=cn d=al,ba b=en s=gl
 chenopodium-album p=dr h=2,3 t=cn b=de,en,lo s=gl
@@ -222,6 +239,8 @@ myosotis-arvensis p=dr h=1,2 a=se,pe
 anchusa-arvensis p=dr h=2 b=en,de s=ve,ac
 myosotis-stricta p=dr h=1
 myosotis-ramosissima p=dr h=1
+borrago-officinalis p=dr h=2 b=en,cr a=pe,em,se n=pn
+echium-vulgare p=dr,ro h=2,3 y=bi i=sc,ep n=pn
 # Solanacées d=al c=si a=pe b=en y=ra q=5 u=so f=ba
 datura-stramonium p=dr h=2,3 b=de,lo i=so f=cp o=fe s=gl
 solanum-nigrum p=dr h=1,2 b=en,de i=om,cy
@@ -264,6 +283,9 @@ ballota-nigra p=dr h=2,3 b=cr,de o=fe
 lycopus-europaeus p=dr h=2,3 b=dc,de a=pe,se y=bi,ra q=4
 salvia-verbenaca p=dr,ro h=2 d=op,ba b=lo,cr i=ep,ve o=ar
 scutellaria-galericulata p=dr h=2 b=cr,de i=so,gr
+glechoma-hederacea p=et h=1 b=cr n=pm o=ar x=st i=so,ve
+melissa-officinalis p=dr h=2,3 b=de,cr o=ar
+lamium-maculatum p=dr h=2 b=de,cr o=fe x=ta,st
 # Orobanchacées
 orobanche-hederae p=dr h=1,2 c=ab s=ve y=bi u=so i=ep f=cp
 # Apiacées d=al,ba y=ra q=5 u=li i=om f=di c=bi b=dc a=ga,pe t=cn
@@ -275,6 +297,8 @@ torilis-arvensis p=dr h=2 s=ve,ac
 helosciadium-nodiflorum p=aq,et h=1,2 c=pe b=de s=gl
 pastinaca-sativa p=dr h=3 c=pe b=de,lo s=ve o=ar
 torilis-nodosa p=et h=1,2 i=om,gl s=ve,ac
+smyrnium-olusatrum p=dr h=3 c=bi,tr b=de,cr s=gl o=ar
+chaerophyllum-temulum p=dr h=2,3 b=dc,cr,lo s=ve x=-
 # Araliacées
 hedera-helix p=gr,li h=4 d=al c=si b=lo,en a=pe n=pm s=gl y=ra q=5 u=li i=om f=ba
 # Viburnacées d=op a=pe y=ra q=5 u=so i=co
@@ -287,6 +311,7 @@ centranthus-ruber p=dr h=2,3 c=si b=en a=se s=gl y=bi,ra q=5 i=co,pa f=ai x=ep
 dipsacus-fullonum p=dr h=3,4 t=cn c=si b=de,cr a=em,se s=ep y=ra,bi q=4 i=ca f=ak
 valeriana-officinalis p=dr h=3 t=cn c=pe b=de a=se,pe y=ra q=5 i=co,cy f=ai o=ar
 knautia-arvensis p=dr h=2,3 c=si,pe b=en,lo,dc a=se s=ve y=ra,bi q=4,5,+ i=ca f=ak
+lonicera-periclymenum p=li,gr h=4 c=si b=en a=pe,se y=bi q=5 i=ca,so f=ba o=ar
 # Astéracées d=al,ba c=si y=ra q=+ i=ca f=ai
 bellis-perennis p=ro h=1 d=ba b=cr,en,de a=pe s=ve k=mi f=ak
 taraxacum-officinale p=ro h=1,2 d=ba b=dc,lo,de a=pe k=li s=gl
@@ -323,6 +348,23 @@ hieracium-pilosella p=ro h=1 d=ba b=en a=pe,se k=li s=ve,to x=st
 tripleurospermum-perforatum p=dr h=2 c=bi,si b=dc a=se k=mi f=ak s=gl
 andryala-integrifolia p=dr h=2 b=en,de a=se,em k=li s=to
 lactuca-saligna p=dr h=2,3 b=en,dc a=em k=li s=gl
+leucanthemum-vulgare p=dr h=2 b=de,cr,lo a=se,pe,em k=mi f=ak s=gl,ve
+matricaria-recutita p=dr h=1,2 d=al c=bi b=dc a=se k=mi f=ak s=gl o=ar
+jacobaea-vulgaris p=dr h=2,3 t=cn b=dc,lo a=em,se,pe k=mi s=gl,ve
+calendula-arvensis p=dr,et h=1,2 d=al b=en,de a=se,em k=mi f=ak s=ve,ac o=ar,fe
+sonchus-asper p=dr h=2,3 b=ep,de,dc a=em k=li s=gl,ep
+# Célastracées
+euonymus-europaeus p=li h=4 t=ca,ro d=op c=si b=de a=pe n=pn s=gl y=ra q=4 u=li i=cy f=cp
+# Lythracées
+lythrum-salicaria p=dr h=3 t=ca,cn d=op,ve c=si b=en a=se s=ve y=ra q=6,5 u=li i=ep f=cp
+# Santalacées
+viscum-album p=li h=2,3 d=op c=si b=en a=se n=pa s=gl y=nu q=0,4 i=gl,so f=ba
+# Primulacées
+anagallis-arvensis p=et h=1,2 t=ca d=op c=si b=en a=se s=gl y=ra q=5 u=so i=so f=cp
+# Apocynacées
+vinca-major p=et h=1,2 d=op c=si b=en a=pe s=gl y=ra q=5 u=so i=so f=fo x=st
+# Campanulacées
+campanula-rapunculus p=dr,ro h=2,3 t=cn,ro d=al,ba c=si b=en,cr a=se,pe s=ve,gl y=ra q=5 u=so i=gr,pa f=cp x=bu
 '''
 def lire(m):return {k:v.split(',') for k,v in (x.split('=') for x in m)}
 CAR={};com={}

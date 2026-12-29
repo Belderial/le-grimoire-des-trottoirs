@@ -762,6 +762,342 @@
     "surelle"
    ],
    "x": "L'oxalis a des folioles en cœur, et un goût acide."
+  },
+  {
+   "ch": "pissenlits",
+   "a": "Lait blanc",
+   "b": "Pas de lait",
+   "A": [
+    "pissenlit",
+    "porcelle",
+    "laiteron",
+    "crépide",
+    "picride",
+    "piloselle",
+    "laitue"
+   ],
+   "B": [
+    "séneçon commun",
+    "séneçon jacobée",
+    "séneçon du Cap",
+    "souci des champs",
+    "tussilage"
+   ],
+   "x": "Sans lait blanc, une fleur jaune n'est ni un pissenlit ni un de ses cousins."
+  },
+  {
+   "ch": "marguerites",
+   "a": "Feuilles en fils",
+   "b": "Feuilles entières",
+   "A": [
+    "camomille vraie",
+    "matricaire inodore",
+    "anthémis fétide"
+   ],
+   "B": [
+    "pâquerette",
+    "marguerite",
+    "vergerette",
+    "galinsoga"
+   ],
+   "x": "La feuille trie déjà la moitié des fleurs blanches à cœur jaune."
+  },
+  {
+   "ch": "orties",
+   "a": "Pique",
+   "b": "Ne pique pas",
+   "A": [
+    "ortie dioïque",
+    "ortie brûlante",
+    "chardon",
+    "panicaut"
+   ],
+   "B": [
+    "lamier pourpre",
+    "lamier tacheté",
+    "mélisse",
+    "ballote noire",
+    "mercuriale",
+    "lierre terrestre"
+   ],
+   "x": "Les fausses orties ont copié la feuille, pas les aiguilles."
+  },
+  {
+   "ch": "mourons",
+   "a": "Mouron des oiseaux",
+   "b": "Mouron rouge",
+   "A": [
+    "fleurs blanches",
+    "tige ronde",
+    "une ligne de poils",
+    "se mange"
+   ],
+   "B": [
+    "fleurs orange",
+    "tige carrée",
+    "points noirs dessous",
+    "toxique"
+   ],
+   "x": "La tige et le dessous des feuilles suffisent, même sans fleur."
+  },
+  {
+   "ch": "fleches",
+   "a": "Oseille",
+   "b": "Arum",
+   "A": [
+    "feuille mate",
+    "goût acide",
+    "gaine en papier",
+    "feuille souple"
+   ],
+   "B": [
+    "feuille luisante",
+    "brûle la bouche",
+    "taches blanches",
+    "nervures en filet",
+    "baies en épi"
+   ],
+   "x": "L'oseille est mate et souple. L'arum brille, et il brûle."
+  },
+  {
+   "ch": "menthes",
+   "a": "Sent bon",
+   "b": "Mauvaise odeur ou rien",
+   "A": [
+    "menthe aquatique",
+    "mélisse",
+    "origan",
+    "calament"
+   ],
+   "B": [
+    "ballote noire",
+    "lycope",
+    "brunelle"
+   ],
+   "x": "Au nez, puis à la fleur. Le lycope est une menthe sans parfum."
+  },
+  {
+   "ch": "mauves",
+   "a": "Mauve",
+   "b": "Géranium",
+   "A": [
+    "fruit en fromage",
+    "fleur rayée de violet",
+    "feuille plissée comme un éventail"
+   ],
+   "B": [
+    "fruit en bec",
+    "point rouge au creux des lobes",
+    "odeur souvent forte"
+   ],
+   "x": "Le fruit tranche toujours : un fromage ou un bec."
+  },
+  {
+   "ch": "boutons",
+   "a": "Bouton-d'or",
+   "b": "Autre fleur jaune",
+   "A": [
+    "pétales vernis",
+    "irrite la peau",
+    "renoncule âcre",
+    "renoncule rampante"
+   ],
+   "B": [
+    "pétales mats",
+    "potentille",
+    "benoîte",
+    "fraisier des Indes",
+    "deux ailes au pied de la feuille"
+   ],
+   "x": "Le vernis des pétales trahit les renoncules."
+  },
+  {
+   "ch": "murs",
+   "a": "Traits dessous",
+   "b": "Autre chose",
+   "A": [
+    "capillaire",
+    "doradille noire",
+    "scolopendre"
+   ],
+   "B": [
+    "polypode : des points ronds",
+    "cétérach : des écailles",
+    "prêle : un épi"
+   ],
+   "x": "Les doradilles rangent leurs spores en petits traits."
+  },
+  {
+   "ch": "grimpantes",
+   "a": "A des vrilles",
+   "b": "S'enroule",
+   "A": [
+    "bryone",
+    "vigne vierge",
+    "vesce",
+    "gesse"
+   ],
+   "B": [
+    "houblon",
+    "liseron",
+    "chèvrefeuille",
+    "haricot"
+   ],
+   "x": "Une vrille, et ce n'est pas du houblon."
+  },
+  {
+   "ch": "rosettes",
+   "a": "À connaître",
+   "b": "À laisser",
+   "A": [
+    "pissenlit",
+    "porcelle",
+    "cardamine",
+    "mâche",
+    "raiponce"
+   ],
+   "B": [
+    "digitale",
+    "séneçon jacobée",
+    "grande ciguë",
+    "vipérine",
+    "arum"
+   ],
+   "x": "Même les bonnes, on les cueille là où on les a vues fleurir."
+  },
+  {
+   "ch": "rugueuses",
+   "a": "Ça gratte",
+   "b": "C'est doux",
+   "A": [
+    "bourrache",
+    "vipérine",
+    "consoude",
+    "buglosse"
+   ],
+   "B": [
+    "digitale",
+    "molène",
+    "guimauve"
+   ],
+   "x": "Une grande feuille douce : on ne la mange pas, c'est peut-être une digitale."
+  },
+  {
+   "ch": "ails",
+   "a": "Sent l'ail",
+   "b": "Ne sent pas l'ail",
+   "A": [
+    "ail des ours",
+    "poireau sauvage",
+    "ail de Naples",
+    "alliaire"
+   ],
+   "B": [
+    "colchique",
+    "muguet",
+    "jonquille",
+    "perce-neige",
+    "ornithogale",
+    "iris"
+   ],
+   "x": "Pas d'odeur d'ail, pas de cueillette."
+  },
+  {
+   "ch": "baies",
+   "a": "Comestible bien préparé",
+   "b": "Toxique",
+   "A": [
+    "mûre",
+    "prunelle",
+    "aubépine",
+    "sureau noir",
+    "cynorrhodon"
+   ],
+   "B": [
+    "baie de lierre",
+    "fragon",
+    "bryone",
+    "fusain",
+    "gui",
+    "chèvrefeuille",
+    "sureau hièble",
+    "morelle noire"
+   ],
+   "x": "La couleur ne dit rien : il faut connaître chaque plante."
+  },
+  {
+   "ch": "toucher",
+   "a": "Pique",
+   "b": "Brûle par son jus",
+   "A": [
+    "ortie",
+    "panicaut",
+    "chardon",
+    "fragon",
+    "ronce"
+   ],
+   "B": [
+    "euphorbe",
+    "berce",
+    "chélidoine",
+    "clématite",
+    "panais"
+   ],
+   "x": "Les épines se voient. Le jus, lui, se fait oublier jusqu'au lendemain."
+  },
+  {
+   "ch": "calendrier",
+   "a": "Printemps",
+   "b": "Automne et hiver",
+   "A": [
+    "sureau en fleurs",
+    "coquelicot",
+    "jonquille",
+    "bourrache en fleurs"
+   ],
+   "B": [
+    "prunelle mûre",
+    "gui dans les arbres nus",
+    "fruits du fusain",
+    "cynorrhodon"
+   ],
+   "x": "Les fleurs d'abord, les fruits ensuite."
+  },
+  {
+   "ch": "photographier",
+   "a": "Utile",
+   "b": "Inutile",
+   "A": [
+    "feuille recto et verso",
+    "fleur de profil",
+    "bas de la tige",
+    "une pièce pour la taille"
+   ],
+   "B": [
+    "cinq plantes à la fois",
+    "fleur floue de loin",
+    "filtre de couleur",
+    "bouquet mélangé"
+   ],
+   "x": "Un sujet par photo, et chaque organe sa photo."
+  },
+  {
+   "ch": "regards",
+   "a": "Ça se voit",
+   "b": "Ça se sent ou se touche",
+   "A": [
+    "nombre de pétales",
+    "port couché",
+    "feuilles opposées",
+    "couleur"
+   ],
+   "B": [
+    "odeur de citron",
+    "poils rudes",
+    "tige carrée sous les doigts",
+    "feuille collante"
+   ],
+   "x": "L'œil ne fait que la moitié du travail."
   }
  ]
 }

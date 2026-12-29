@@ -326,6 +326,104 @@ Q={
 ('a',"Dans la rue, que fait-on d'une plante comestible ?","On la photographie, sans la cueillir",["On la rince deux fois à l'eau","On ne prend que les fleurs","On cueille après la pluie"],"Pollution, chiens, désherbants : le trottoir n'est pas un potager."),
 ('b',"Où cueillir pour manger ?","Dans un jardin que tu connais, loin des voitures",["Au pied des arbres d'une avenue","Au bord d'un champ traité","Contre un mur, à l'abri de la pluie"],"L'endroit compte autant que la plante."),
 ('c',"Que vérifie-t-on avant de goûter ?","Les trois signes et les sosies de la carte",["Seulement la couleur des fleurs","Seulement l'odeur des feuilles","Si un animal en a mangé"],"Un oiseau peut manger des baies qui nous rendraient malades.")],
+'regards':[
+('a',"Tige carrée et feuilles face à face : à quelle famille penser ?","Les Lamiacées",["Les Astéracées","Les Poacées","Les Rosacées"],"C'est la famille de la menthe, des lamiers et de la mélisse."),
+('b',"Dans quel ordre regarder une inconnue ?","La silhouette d'abord, la fleur vers la fin",["La fleur, et rien d'autre si elle est jolie","L'odeur, puis le goût","La couleur, puis le nom"],"L'œil saute toujours sur la fleur. Le reste tranche souvent mieux."),
+('c',"Quelle question se poser quand on croit avoir trouvé ?","Qu'est-ce qui prouverait que je me trompe ?",["Quelle est la plus jolie réponse ?","Est-ce la plante que je cherchais ?","Quelle plante est la plus commune ?"],"Un seul signe qui ne colle pas suffit pour recommencer."),
+('d',"Quand vaut-il mieux ne pas froisser une feuille ?","Si elle pique ou si elle a du lait",["Si elle est poilue","Si elle est encore humide de rosée","Si elle est très petite"],"On garde ses doigts et ses yeux à l'abri.")],
+'photographier':[
+('a',"Quelles vues prendre pour identifier une plante ?","La plante, la fleur, la feuille et la tige",["Vingt fois la même fleur, de près","Le ciel, le sol et la fleur","Seulement le fruit, s'il y en a un"],"Quatre photos utiles valent mieux que vingt jolies."),
+('b',"Comment aider l'appareil à faire la mise au point ?","Glisser la main derrière la fleur",["Reculer de trois mètres","Allumer le flash, même au soleil","Secouer la tige"],"Sinon, il choisit souvent le fond."),
+('c',"Que veut dire un pourcentage dans Pl@ntNet ?","Un degré de ressemblance",["Une preuve","La part de la plante qui se mange","Le nombre de photos envoyées"],"On compare toujours les premières propositions avec sa plante."),
+('d',"Que faut-il noter, parce que la photo ne le dit pas ?","L'odeur et le lait",["Le nombre de pétales","La couleur de la fleur","La forme de la feuille"],"Le lieu et la date aussi.")],
+'pissenlits':[
+('a',"Quel signe prouve le vrai pissenlit ?","Une fleur seule sur une tige creuse et nue",["Des fleurs jaunes en bouquet","Une tige pleine, ramifiée, avec des feuilles","Des feuilles sur toute la tige"],"Pas de branche, pas de feuille sur la tige."),
+('b',"Une fleur jaune, une tige feuillée, et pas de lait. À quoi penser ?","À un séneçon, toxique",["À un vieux pissenlit","À un laiteron","À une porcelle"],"Le lait blanc manque : on laisse la plante."),
+('c',"Comment distinguer les deux laiterons ?","Par les oreilles autour de la tige",["Par la couleur du lait","Par le nombre de fleurs sur la tige","Par l'odeur"],"Pointues chez le maraîcher, rondes et piquantes chez le rude."),
+('d',"Que cherche-t-on sous la nervure d'une laitue sauvage ?","Une rangée d'épines",["Des points noirs","Une ligne de lait","Des œufs d'insecte"],"La laitue vireuse en a. Le laiteron, jamais."),
+('e',"La porcelle ressemble au pissenlit. Qu'a-t-elle de différent ?","Une tige pleine et ramifiée",["Un lait orange","Des fleurs blanches","Des feuilles face à face"],"Ses feuilles sont aussi rudes et poilues.")],
+'marguerites':[
+('a',"Quelle fleur a une tige sans aucune feuille ?","La pâquerette",["La marguerite","La camomille vraie","La vergerette du Canada"],"Toutes ses feuilles sont au sol."),
+('b',"Comment vérifier une camomille vraie ?","Son cœur est creux quand on le coupe",["Son lait est blanc","Ses pétales jaunissent quand on les froisse","Sa tige est carrée"],"Et elle sent la pomme."),
+('c',"Une petite pâquerette pend d'un mur, blanche et rose à la fois. Laquelle ?","La vergerette de Karvinski",["Le galinsoga","La marguerite","La matricaire inodore"],"Ses fleurs s'ouvrent blanches et rosissent."),
+('d',"Combien de pétales a le galinsoga ?","Cinq, très courts",["Trois, très longs","Une vingtaine","Aucun"],"Chacun porte trois petites dents.")],
+'orties':[
+('a',"Quelle plante toxique pousse souvent au milieu des orties ?","La mercuriale annuelle",["Le lamier pourpre","La mélisse","Le lierre terrestre"],"Pas de poils piquants, et des fleurs vertes."),
+('b',"Laquelle pique le plus fort ?","L'ortie brûlante",["L'ortie dioïque","Le lamier tacheté","La ballote noire"],"Elle est pourtant la plus petite."),
+('c',"Comment reconnaître une fausse ortie en fleurs ?","À ses fleurs à deux lèvres",["À ses longs cordons verts","À sa tige ronde","À son lait blanc"],"Les vraies orties n'ont que des fleurs vertes et discrètes."),
+('d',"Une bande blanche au milieu de chaque feuille : quel lamier ?","Le lamier tacheté",["Le lamier pourpre","Le lamier amplexicaule","La ballote noire"],"Ses grandes fleurs sont roses.")],
+'mourons':[
+('a',"Où sont les poils du mouron des oiseaux ?","Sur une seule ligne, le long de la tige",["Partout sur la feuille, dessus et dessous","Sous les pétales","Nulle part"],"La ligne change de côté à chaque étage."),
+('b',"Que voit-on sous les feuilles du mouron rouge ?","De petits points noirs",["Une poudre blanche","Des épines","Une grande tache rouge"],"C'est le mauvais mouron."),
+('c',"Tu casses la tige et du lait blanc coule. Qu'as-tu en main ?","Une euphorbe",["Un mouron des oiseaux","Une sabline","Une stellaire"],"On lâche, et on se lave les mains sans toucher ses yeux."),
+('d',"Quelle forme a la tige du mouron rouge ?","Carrée",["Ronde","Triangulaire","Aplatie en ruban"],"Celle du mouron des oiseaux est ronde.")],
+'fleches':[
+('a',"Une feuille en flèche épaisse et luisante. Laquelle ?","L'arum d'Italie",["La grande oseille","La petite oseille","Le liseron des champs"],"Elle brûle la bouche. L'oseille est mate et souple."),
+('b',"Quel détail n'existe que chez les oseilles ?","Une gaine en papier au bas des feuilles",["Du lait blanc dans la tige et les feuilles","Des taches blanches","Des vrilles"],"Elle entoure la tige, juste au-dessus de la feuille."),
+('c',"Vers où pointent les oreilles de la petite oseille ?","Vers les côtés",["Vers la queue","Vers le ciel","Elle n'en a pas"],"Chez la grande, elles pointent vers la queue."),
+('d',"En mars, pourquoi cueillir l'oseille feuille par feuille ?","L'arum sort au même moment, parfois mêlé",["Elle devient plus acide en grosse poignée","Ses racines cassent","Elle pique les mains"],"Une seule intruse suffit.")],
+'menthes':[
+('a',"Une allure de menthe au bord de l'eau, mais aucune odeur. Qui est-ce ?","Le lycope",["La menthe aquatique","L'origan","Le calament"],"L'odeur manque : ce n'est pas une menthe."),
+('b',"Quelle plante sent le citron ?","La mélisse",["L'origan","La ballote noire","La brunelle"],"Ses fleurs sont blanches."),
+('c',"Pourquoi essuyer ses doigts entre deux plantes ?","L'odeur de la première y reste",["Pour ne pas les tacher","Pour garder les poils","Pour les réchauffer"],"Sinon, tout sent la menthe."),
+('d',"Laquelle sent franchement mauvais ?","La ballote noire",["La menthe à feuilles rondes","Le calament népéta","La mélisse"],"Une seule feuille froissée suffit pour s'en souvenir.")],
+'mauves':[
+('a',"Quel fruit porte la mauve ?","Un petit fromage à tranches",["Un long bec de grue","Une gousse","Une boule de crochets"],"Les enfants l'appellent souvent fromageon."),
+('b',"Quel fruit porte le géranium ?","Un long bec",["Un petit fromage","Une baie rouge","Une étoile de poils"],"Géranium vient du grec « geranos », la grue."),
+('c',"Une feuille ronde et charnue, creusée au milieu, sur un mur ?","Le nombril de Vénus",["Le lierre terrestre","La petite mauve","La ficaire"],"Le creux lui a donné son nom."),
+('d',"Un point rouge au creux de chaque lobe : quelle plante ?","Le géranium à feuilles rondes",["La grande mauve","Le lierre terrestre","Le nombril de Vénus"],"Regarde le bord de la feuille, pas le centre.")],
+'boutons':[
+('a',"Que disent des pétales jaunes vernis, qui brillent ?","C'est une renoncule, toxique",["C'est une potentille, sans danger","C'est une benoîte","C'est un fraisier"],"Les boutons-d'or irritent la bouche et la peau."),
+('b',"Cinq pétales jaunes mats, et cinq folioles en étoile ?","La potentille rampante",["La renoncule rampante","Le fraisier des Indes","Le millepertuis"],"Le fraisier des Indes n'en a que trois."),
+('c',"Que cherche-t-on à la base de la feuille pour reconnaître une Rosacée ?","Deux petites ailes vertes",["Une goutte de lait","Une vrille","Un anneau de poils"],"Ce sont les stipules."),
+('d',"Des feuilles pleines de points clairs, à contre-jour ?","Le millepertuis",["La benoîte","La renoncule âcre","La potentille"],"Ces points sont de petites poches d'huile.")],
+'murs':[
+('a',"Quelle fougère a une feuille en ruban, sans découpe ?","La scolopendre",["Le polypode","Le cétérach","La doradille noire"],"On l'appelle aussi langue-de-cerf."),
+('b',"Des points ronds sur deux lignes, sous la feuille : laquelle ?","Le polypode",["Le capillaire","La scolopendre","La doradille noire"],"Les autres portent des traits."),
+('c',"Laquelle a le dessous roux, couvert d'écailles ?","Le cétérach",["Le capillaire","Le polypode","La scolopendre"],"Au sec, elle s'enroule et montre ce côté-là."),
+('d',"Quelle est la meilleure saison pour chercher ces fougères ?","L'hiver",["Le plein été","Aucune, elles sont rares","Seulement mai"],"Elles restent vertes quand le reste a disparu.")],
+'grimpantes':[
+('a',"Tu vois une vrille sur la pousse que tu allais cueillir. Que faire ?","La laisser : ce n'est pas du houblon",["La couper et garder la pousse","La faire cuire beaucoup plus longtemps","Vérifier l'odeur"],"La bryone a des vrilles, et elle est très toxique."),
+('b',"Comment sont les feuilles du houblon ?","Face à face",["Une par une","En rosette","Par trois"],"Celles de la bryone sont une par une."),
+('c',"Comment la clématite s'accroche-t-elle ?","Avec la queue de ses feuilles",["Avec des ventouses, au bout des vrilles","Avec des crochets","Avec des racines"],"La queue s'enroule autour du support."),
+('d',"À quoi ressemble la tige du houblon au toucher ?","À une râpe",["À de la soie","À du savon","À du liège"],"De petits crochets l'aident à monter.")],
+'rosettes':[
+('a',"Quelle est la méthode la plus sûre pour cueillir une rosette d'hiver ?","L'avoir vue en fleurs au même endroit",["Goûter un tout petit bout, puis attendre","Choisir la plus verte","Prendre celles sans poils"],"On note l'endroit l'été, on revient l'hiver."),
+('b',"Une grande rosette grise et duveteuse près d'un jardin ?","Peut-être une digitale, mortelle",["Sûrement une mâche","Un pissenlit très vieux, encore bon","Une raiponce géante"],"Elle est douce au toucher. On n'y touche pas pour manger."),
+('c',"Où pointent les dents du pissenlit ?","Vers le cœur de la rosette",["Vers l'extérieur, comme un soleil","Vers le ciel","Il n'en a pas"],"Et du lait blanc coule quand on la casse."),
+('d',"Quelle rosette de dentelle lisse est déjà là en janvier, et tue ?","La grande ciguë",["La cardamine hirsute","La carotte sauvage","La bourse-à-pasteur"],"Lisse, sans un poil, avec une odeur désagréable.")],
+'rugueuses':[
+('a',"Une grande feuille douce comme une couverture. Que faire ?","Ne pas la manger : c'est peut-être une digitale",["La cuire comme une bourrache","La goûter : si elle est douce, elle est bonne","La sécher pour une tisane"],"La bourrache et la consoude grattent."),
+('b',"Quelle fleur confirme la bourrache ?","Une étoile bleue au cœur noir",["Un doigt de gant rose","Une clochette en crosse","Une trompette jaune"],"C'est la seule règle sûre quand on débute."),
+('c',"Sur quel organe agit la digitale ?","Le cœur",["La peau","Les poumons","Les os"],"Quelques feuilles peuvent tuer."),
+('d',"Qu'est-ce qui dépasse des fleurs de la vipérine ?","Des étamines rouges",["Des vrilles","Des graines blanches","Deux longues épines"],"Comme de petites langues de serpent.")],
+'ails':[
+('a',"Une feuille froissée ne sent pas l'ail. Que fais-tu ?","Je la laisse",["J'en froisse une autre et je cueille tout","Je goûte la pointe","Je vérifie au bulbe"],"Pas d'odeur d'ail, pas de cueillette."),
+('b',"Pourquoi essuyer ses doigts après chaque feuille ?","Ils gardent l'odeur et peuvent tromper",["Pour ne pas salir le panier","Pour enlever le lait","Pour ne pas abîmer la feuille"],"Une feuille de colchique semblerait alors sentir l'ail."),
+('c',"Quand fleurit le colchique ?","En automne, sans feuilles",["Au printemps, avec ses feuilles","En plein été","Toute l'année"],"Au printemps, on ne voit que ses feuilles : c'est le piège."),
+('d',"Après un repas douteux, aucun signe au bout d'une heure. Es-tu tranquille ?","Non, j'appelle le centre antipoison",["Oui, le danger est passé au bout d'une heure","Oui, si c'était bien cuit","Oui, si le goût était bon"],"Le poison du colchique met des heures à se montrer."),
+('e',"Quelle erreur de jardin faut-il éviter ?","Ranger des bulbes de fleurs avec les oignons",["Planter l'ail en automne plutôt qu'au printemps","Arroser les poireaux le soir","Laisser fleurir l'ail"],"Le bulbe de jonquille ressemble à un oignon.")],
+'baies':[
+('a',"Quelle règle de couleur permet de reconnaître une baie qui se mange ?","Aucune",["Les noires se mangent","Les rouges sont toutes toxiques","Les bleues sont toutes bonnes"],"Il faut connaître chaque plante."),
+('b',"Des grappes noires dressées vers le ciel, sur une herbe sans bois ?","Le sureau hièble, toxique",["Le sureau noir, bon une fois cuit","Le prunellier","La ronce"],"Le sureau noir est un arbuste, et ses grappes pendent."),
+('c',"Une baie rouge posée au milieu d'une feuille piquante ?","Le fragon",["L'aubépine","La bryone","Le chèvrefeuille"],"Cette feuille est en fait une tige aplatie."),
+('d',"Un oiseau mange des baies devant toi. Qu'est-ce que ça prouve ?","Rien pour nous",["Qu'elles sont mûres et bonnes","Qu'elles sont sans danger cuites","Qu'elles sont sucrées"],"Une grive mange du gui sans souci."),
+('e',"Un enfant a avalé une baie inconnue et va bien. Que faire ?","Appeler tout de suite le centre antipoison",["Attendre les premiers signes avant d'agir","Lui faire boire du lait","Le faire vomir"],"Garde un rameau ou une photo pour les aider.")],
+'toucher':[
+('a',"Quand apparaît la brûlure de la berce ?","Un ou deux jours après",["Tout de suite","Au bout d'un mois","Seulement en hiver"],"Il faut le jus et le soleil."),
+('b',"Du lait d'euphorbe dans l'œil : premier geste ?","Rincer à l'eau claire un quart d'heure",["Frotter doucement","Mettre du lait de vache","Fermer l'œil et attendre que ça passe"],"Puis appeler le centre antipoison."),
+('c',"Que fait le concombre d'âne quand on le frôle ?","Il explose",["Il se referme","Il change de couleur","Il sent la rose"],"Son jus est toxique : écarte ton visage."),
+('d',"Après du jus de panais sur la main, que faire ?","Laver, puis garder la peau à l'ombre",["Rincer, puis sécher la main au soleil","Mettre du citron","Gratter la peau"],"Le soleil déclenche la brûlure. Le citron l'aggrave.")],
+'promenades':[
+('a',"Quand voir les perce-neige de l'île du Ramier ?","En janvier et février",["En mai","En août","En octobre"],"C'est un vrai sous-bois en pleine ville."),
+('b',"Où aller en plein été, quand la ville est sèche ?","Au bord de la Garonne",["Sur les coteaux de Pech David","Au canal de Brienne","Dans les vieilles rues"],"Salicaire, lycope et menthe aquatique y fleurissent."),
+('c',"Quel lieu de Toulouse a le plus d'espèces notées par le Muséum ?","Le canal du Midi",["Le canal de Brienne","Borderouge","Le port de l'Embouchure"],"Plus de deux cents espèces."),
+('d',"Que trouve-t-on sur les murs du canal de Brienne ?","Le nombril de Vénus et des capillaires",["Des salicaires et des menthes aquatiques","Des iris jaunes","Des orchidées"],"Vas-y en mars.")],
+'calendrier':[
+('a',"Quel mois est à la fois celui des jeunes feuilles et du colchique ?","Mars",["Juillet","Octobre","Décembre"],"On cueille feuille par feuille, au nez."),
+('b',"Quand chercher le gui ?","En décembre",["En mai","En juillet","En septembre"],"Les arbres sont nus, et il est seul à rester vert."),
+('c',"Quel fruit des haies attend le premier froid ?","La prunelle",["La mûre","La fraise des Indes","La baie de sureau"],"Le froid la rend moins âpre."),
+('d',"Quelle est la meilleure école pour apprendre les plantes ?","Repasser au même endroit chaque semaine",["Changer de lieu à chaque nouvelle sortie","Sortir seulement en mai","N'apprendre que les fleurs"],"On voit la même plante naître, fleurir et mourir.")]
 }
 if __name__=='__main__':
     R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'); G={g['id'] for g in json.load(open(R+'/contenu.json'))['guides']}|{'carte','cueillir'}

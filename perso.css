@@ -26,3 +26,4 @@
 .pz-heros{display:grid;grid-template-columns:104px 1fr;gap:12px;align-items:center}.pz-heros .pz-av{width:104px;height:112px;border-radius:52px;background:#b9c3e6;overflow:hidden}
 .bilan .pz-heros>div{display:grid;gap:6px}
 #menu a:last-child{flex:1.16}
+.pz-voies .pz-don{color:#6b3f8f;font-weight:600}
