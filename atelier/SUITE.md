@@ -4,8 +4,8 @@ Notes de travail pour Claude, à lire avant d'ajouter des cartes.
 
 ## Où on en est
 
-- Première vague : 262 plantes communes, sans les arbres. 201 cartes sont faites : les 73 très communes et 128 communes.
-- Restent 60 plantes communes, à lister avec `python3 atelier/outils/reste.py C`. D'abord les 33 qui ne sont pas des herbes, ensuite les 27 herbes, laîches et joncs.
+- Première vague : 262 plantes communes, sans les arbres. 234 cartes sont faites : les 73 très communes et 161 communes.
+- Restent les 27 herbes, laîches et joncs communs, à lister avec `python3 atelier/outils/reste.py C`.
 - Après : les peu communes (`PC`), les rares (`R`, `RR`), puis les champignons, puis les arbres.
 - Prévu plus tard : des cartes d'avertissement pour les sosies dangereux.
 
@@ -42,7 +42,7 @@ Deux recueils, choisis en haut de la page : `partie: livre` (Le petit livre des 
 - `lieux` : deux ou trois relevés du Muséum, avec l'année. Les mois de `fleur` tiennent compte de ces relevés.
 - `wiki` : la page de Wikipédia, seulement si elle n'a pas le nom latin pour titre. Vérifier que la page existe.
 - `guide` : l'`id` d'un guide à lire. `sansphoto` : vrai si le Muséum n'a pas de photo. `pique` : vrai si elle pique. `seve` : vrai si elle coule blanc ou orange.
-- `groupes` : fougères, monocotylédones, eudicotylédones. Chaque famille dit son `groupe`, et les familles restent dans l'ordre de l'évolution.
+- `groupes` : fougères, plantes à part, monocotylédones, eudicotylédones. Chaque famille dit son `groupe`, et les familles restent dans l'ordre de l'évolution.
 - Textes : tutoiement, phrases courtes, mots simples.
 - Image : ambiances `crepuscule`, `aube`, `hiver` et `ete` pour les plantes comestibles ou non confirmées, `nuit` et `braise` pour les toxiques. Scènes `colline`, `ville`, `mur` et `canal`.
 

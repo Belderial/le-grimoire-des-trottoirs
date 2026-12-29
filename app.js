@@ -130,7 +130,7 @@ const V={
       s+=br+fe+`<a href="#/famille/${encodeURIComponent(f.nom)}" aria-label="Fiche des ${esc(f.nom)}"><rect x="${d>0?190:1}" y="${y+7}" width="169" height="31" rx="15.5" fill="#44305f"/><text x="${180+d*22}" y="${y+27}" text-anchor="${d>0?'start':'end'}" font-size="${f.nom.length>12?14.5:17}">${esc(f.nom)} <tspan font-size="13.5" fill="#d3bfe0">${n} sur ${f.l.length}</tspan></text></a>`;
       haut=Math.min(haut,y-pas*(R-1));cote[d]=y-pas*R-66;y-=78});
     y=haut-78;
-    return `<h1 class="titre">L'arbre des familles</h1><p class="intro">Touche une famille, ou l'une des trois étiquettes claires, pour ouvrir sa fiche. Chaque feuille est une plante, dorée quand tu l'as trouvée.</p>
+    return `<h1 class="titre">L'arbre des familles</h1><p class="intro">Touche une famille, ou l'une des étiquettes claires, pour ouvrir sa fiche. Chaque feuille est une plante, dorée quand tu l'as trouvée.</p>
     <svg id="arbre" viewBox="0 ${y-20} 360 ${H-y-10}">
     <path d="M168 ${H}C172 ${H-130} 174 ${y+120} 178 ${y+36}L183 ${y+36}C187 ${y+120} 189 ${H-130} 194 ${H}C214 ${H+4} 230 ${H+8} 240 ${H+14}H120C132 ${H+8} 150 ${H+4} 168 ${H}z" fill="#8a5a6c"/>${s}</svg>`;
   },
@@ -153,7 +153,7 @@ const V={
     <section class="feuille"><h2>Tu les connais déjà</h2><p>${typo(g.celebres)}.</p></section>
     <section class="feuille"><h2>On raconte</h2><p>${typo(g.reste)}</p></section>
     <h2 class="groupe">Ses familles <small>${pl(l.length,'famille')}, ${n.filter(p=>D.has(p.id)).length} sur ${pl(n.length,'plante')}</small></h2><div class="choix">${l.map(x=>`<a class="puce" href="#/famille/${encodeURIComponent(x.nom)}">${SVG(x.dessin)}Les ${esc(x.nom)}</a>`).join('')}</div>
-    <section class="feuille" style="margin-top:20px"><h2>Pour aller plus loin</h2><div class="liens"><a href="https://fr.wikipedia.org/wiki/${encodeURIComponent(g.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener">Wikipédia</a></div><p class="petit">À comparer avec ${au.map(x=>`<a href="#/groupe/${x.id}">${x.nom.toLowerCase()}</a>`).join(' et ')}.</p></section>`;
+    <section class="feuille" style="margin-top:20px"><h2>Pour aller plus loin</h2><div class="liens"><a href="https://fr.wikipedia.org/wiki/${encodeURIComponent(g.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener">Wikipédia</a></div><p class="petit">À comparer avec ${au.map(x=>`<a href="#/groupe/${x.id}">${x.nom.toLowerCase()}</a>`).join(', ').replace(/, (?!.*, )/,' et ')}.</p></section>`;
   },
   quetes(){
     const T=C.plantes.filter(p=>D.has(p.id)),quand=p=>+D.get(p.id).date.slice(5,7),mois=(...m)=>T.filter(p=>m.includes(quand(p))).length,n=f=>T.filter(f).length,div=f=>new Set(T.flatMap(f)).size,st=k=>n(p=>p.statut===k),fam=k=>n(p=>p.famille===k);
