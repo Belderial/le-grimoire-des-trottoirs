@@ -1,7 +1,7 @@
 {
- "version": "essai-17",
+ "version": "essai-18",
  "date": "2026-12-29",
- "nouveautes": "Deux mini-jeux, un rayon Soins au marché, et un jardin plus facile à parcourir.",
+ "nouveautes": "Une vraie photo pour chaque plante, et souvent deux ou trois à faire défiler.",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -1117,6 +1117,28 @@
     "consoGlobe, 14 plantes sauvages comestibles"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "viola-odorata-c1",
+     "par": "Fritz Geller-Grimm",
+     "lic": "CC BY-SA 2.5",
+     "src": "Viola odorata fg01.JPG",
+     "cadre": [
+      586,
+      389
+     ]
+    },
+    {
+     "f": "viola-odorata-c2",
+     "par": "Jörg Hempel",
+     "lic": "CC BY-SA 2.0 de",
+     "src": "Viola odorata 02.jpg",
+     "cadre": [
+      586,
+      432
+     ]
+    }
+   ],
    "cadre": [
     800,
     527
@@ -1207,6 +1229,28 @@
    ],
    "repere": "Regarde les fleurs blanches.",
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "bellis-perennis-c1",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Bellis perennis sl1.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    },
+    {
+     "f": "bellis-perennis-c2",
+     "par": "Matthias Süßen",
+     "lic": "CC BY-SA 4.0",
+     "src": "Gaensebluemchen-Krusenkoppel-2022 05 msu-7425-7154.jpg",
+     "cadre": [
+      586,
+      389
+     ]
+    }
+   ],
    "cadre": [
     800,
     596
@@ -1303,6 +1347,28 @@
     "Cuisiner les plantes sauvages du jardin (extrait, Unithèque)"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "stellaria-media-c1",
+     "par": "Robert Flogaus-Faust",
+     "lic": "CC BY 4.0",
+     "src": "Stellaria media 3 RF.jpg",
+     "cadre": [
+      759,
+      569
+     ]
+    },
+    {
+     "f": "stellaria-media-c2",
+     "par": "Krzysztof Ziarnek (Kenraiz)",
+     "lic": "CC BY-SA 4.0",
+     "src": "Stellaria media kz06.jpg",
+     "cadre": [
+      586,
+      417
+     ]
+    }
+   ],
    "cadre": [
     800,
     527
@@ -1401,7 +1467,29 @@
    ],
    "sansphoto": true,
    "seve": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "taraxacum-officinale-c1",
+     "par": "Rasbak",
+     "lic": "CC BY-SA 3.0",
+     "src": "Taraxacum officinale in pasture.jpg",
+     "cadre": [
+      587,
+      439
+     ]
+    },
+    {
+     "f": "taraxacum-officinale-c2",
+     "par": "H. Zell",
+     "lic": "CC BY-SA 3.0",
+     "src": "Taraxacum officinale 003.JPG",
+     "cadre": [
+      586,
+      440
+     ]
+    }
+   ]
   },
   {
    "id": "senecio-vulgaris",
@@ -1483,6 +1571,18 @@
     "Guide des mauvaises herbes de l'Ontario"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "senecio-vulgaris-c1",
+     "par": "carol",
+     "lic": "CC BY-SA 3.0",
+     "src": "Common Groundsel-first fruits.jpg",
+     "cadre": [
+      349,
+      466
+     ]
+    }
+   ],
    "cadre": [
     800,
     527
@@ -1565,6 +1665,28 @@
     "Caisse d'allocations familiales, végétaux dangereux pour les enfants"
    ],
    "vie": "ligneuse",
+   "photos": [
+    {
+     "f": "hedera-helix-c1",
+     "par": "kallerna",
+     "lic": "CC BY-SA 4.0",
+     "src": "Hedera helix Dover.jpg",
+     "cadre": [
+      586,
+      390
+     ]
+    },
+    {
+     "f": "hedera-helix-c2",
+     "par": "H. Zell",
+     "lic": "CC BY-SA 3.0",
+     "src": "Hedera helix 002.JPG",
+     "cadre": [
+      350,
+      466
+     ]
+    }
+   ],
    "cadre": [
     800,
     596
@@ -1642,6 +1764,28 @@
     "MyHealth Alberta, plantes toxiques"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "iris-foetidissima-c1",
+     "par": "Jymm",
+     "lic": "domaine public",
+     "src": "Iris foetidissima PaR.JPG",
+     "cadre": [
+      586,
+      439
+     ]
+    },
+    {
+     "f": "iris-foetidissima-c2",
+     "par": "Andrea Moro",
+     "lic": "CC BY-SA 4.0",
+     "src": "Iris foetidissima flower (36).jpg",
+     "cadre": [
+      448,
+      466
+     ]
+    }
+   ],
    "cadre": [
     800,
     596
@@ -1721,6 +1865,28 @@
     "Centre antipoison de Lille, plantes et baies"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "arum-italicum-c1",
+     "par": "Consultaplantas",
+     "lic": "CC BY-SA 4.0",
+     "src": "Flor de Arum italicum.jpg",
+     "cadre": [
+      278,
+      466
+     ]
+    },
+    {
+     "f": "arum-italicum-c2",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Arum italicum subsp. italicum sl1.jpg",
+     "cadre": [
+      349,
+      466
+     ]
+    }
+   ],
    "cadre": [
     800,
     596
@@ -1795,6 +1961,18 @@
     "LaNutrition.fr, 7 plantes sauvages que nous devrions manger"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "umbilicus-rupestris-c1",
+     "par": "sannse",
+     "lic": "CC BY-SA 3.0",
+     "src": "Navelwort 700.jpg",
+     "cadre": [
+      349,
+      466
+     ]
+    }
+   ],
    "cadre": [
     800,
     596
@@ -1882,6 +2060,18 @@
    ],
    "repere": "Regarde l'arbuste fleuri.",
    "vie": "ligneuse",
+   "photos": [
+    {
+     "f": "viburnum-tinus-c1",
+     "par": "Bernard Dupont",
+     "lic": "CC BY-SA 2.0",
+     "src": "Laurustinus (Viburnum tinus) fruits (15726383257).jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ],
    "cadre": [
     800,
     596
@@ -1959,6 +2149,18 @@
     "Cuisiner les plantes sauvages du jardin (extrait, Unithèque)"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "lamium-purpureum-c1",
+     "par": "Ivar Leidus",
+     "lic": "CC BY-SA 4.0",
+     "src": "Lamium purpureum - Tutermaa.jpg",
+     "cadre": [
+      309,
+      466
+     ]
+    }
+   ],
    "cadre": [
     800,
     527
@@ -2028,6 +2230,18 @@
    ],
    "sources": [],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "veronica-persica-c1",
+     "par": "Strobilomyces",
+     "lic": "CC BY-SA 3.0",
+     "src": "Veronica persica 060403Fw.jpg",
+     "cadre": [
+      586,
+      390
+     ]
+    }
+   ],
    "cadre": [
     800,
     527
@@ -2105,6 +2319,18 @@
     "Jardin botanique de Potsdam, plante du mois"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "ranunculus-ficaria-c1",
+     "par": "Michal Osmenda",
+     "lic": "CC BY-SA 2.0",
+     "src": "Flowers (2425723494) cropped.jpg",
+     "cadre": [
+      367,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -2189,7 +2415,29 @@
     "PFAF, Cardamine hirsuta"
    ],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "cardamine-hirsuta-c1",
+     "par": "Rasbak",
+     "lic": "CC BY-SA 3.0",
+     "src": "Kleine veldkers Cardamine hirsuta plant.jpg",
+     "cadre": [
+      362,
+      468
+     ]
+    },
+    {
+     "f": "cardamine-hirsuta-c2",
+     "par": "Patrice78500",
+     "lic": "domaine public",
+     "src": "Cardamine hérissée.JPG",
+     "cadre": [
+      587,
+      422
+     ]
+    }
+   ]
   },
   {
    "id": "capsella-bursa-pastoris",
@@ -2282,7 +2530,19 @@
     "Livre sur les plantes sauvages comestibles numérisé par BAnQ"
    ],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "capsella-bursa-pastoris-c1",
+     "par": "H. Zell",
+     "lic": "CC BY-SA 3.0",
+     "src": "Capsella bursa-pastoris 002.JPG",
+     "cadre": [
+      360,
+      482
+     ]
+    }
+   ]
   },
   {
    "id": "geranium-robertianum",
@@ -2363,6 +2623,28 @@
    ],
    "sources": [],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "geranium-robertianum-c1",
+     "par": "sannse",
+     "lic": "CC BY-SA 3.0",
+     "src": "Herb-Robert 800.jpg",
+     "cadre": [
+      350,
+      467
+     ]
+    },
+    {
+     "f": "geranium-robertianum-c2",
+     "par": "Ivar Leidus",
+     "lic": "CC BY-SA 3.0",
+     "src": "Geranium robertianum - haisev kurereha.jpg",
+     "cadre": [
+      309,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -2453,6 +2735,28 @@
     "consoGlobe, 14 plantes sauvages comestibles"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "plantago-lanceolata-c1",
+     "par": "sannse",
+     "lic": "CC BY-SA 3.0",
+     "src": "Ribwort 600.jpg",
+     "cadre": [
+      386,
+      466
+     ]
+    },
+    {
+     "f": "plantago-lanceolata-c2",
+     "par": "Hans Hillewaert",
+     "lic": "CC BY-SA 3.0",
+     "src": "Plantago lanceolata (inflorescense).jpg",
+     "cadre": [
+      349,
+      466
+     ]
+    }
+   ],
    "cadre": [
     599,
     900
@@ -2544,7 +2848,29 @@
    ],
    "sansphoto": true,
    "seve": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "euphorbia-peplus-c1",
+     "par": "Rasbak",
+     "lic": "CC BY-SA 3.0",
+     "src": "Tuinwolfsmelk Euphorbia peplus.jpg",
+     "cadre": [
+      293,
+      467
+     ]
+    },
+    {
+     "f": "euphorbia-peplus-c2",
+     "par": "Steve1nova",
+     "lic": "domaine public",
+     "src": "E peplus.jpg",
+     "cadre": [
+      397,
+      467
+     ]
+    }
+   ]
   },
   {
    "id": "cymbalaria-muralis",
@@ -2623,6 +2949,28 @@
     "Le Potager de mes rêves, fiche de la cymbalaire"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "cymbalaria-muralis-c1",
+     "par": "Franco Folini",
+     "lic": "CC BY-SA 2.0",
+     "src": "Ivy-leaved Toadflax (Cymbalaria muralis) (4732404596).jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    },
+    {
+     "f": "cymbalaria-muralis-c2",
+     "par": "Mars 2002",
+     "lic": "CC BY-SA 3.0",
+     "src": "Cymbalaria-muralis-2036.jpg",
+     "cadre": [
+      351,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     602
@@ -2710,6 +3058,18 @@
     "PFAF, Parietaria judaica"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "parietaria-judaica-c1",
+     "par": "Franco Folini",
+     "lic": "CC BY 2.5",
+     "src": "Parietaria judaica 000.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -2798,6 +3158,18 @@
     "Livre sur les plantes sauvages comestibles numérisé par BAnQ"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "galium-aparine-c1",
+     "par": "Kieran Roy Powell",
+     "lic": "CC BY 4.0",
+     "src": "Galium aparine Lincolnshire 2024.jpg",
+     "cadre": [
+      586,
+      385
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -2864,6 +3236,18 @@
    ],
    "sources": [],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "veronica-hederifolia-c1",
+     "par": "Kaldari",
+     "lic": "domaine public",
+     "src": "Veronica hederifolia Nashville.jpg",
+     "cadre": [
+      466,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -2943,7 +3327,19 @@
     "Livre sur les plantes sauvages comestibles numérisé par BAnQ"
    ],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "valerianella-locusta-c1",
+     "par": "Kristian Peters (Fabelfroh)",
+     "lic": "CC BY-SA 3.0",
+     "src": "Valerianella locusta.jpeg",
+     "cadre": [
+      596,
+      446
+     ]
+    }
+   ]
   },
   {
    "id": "sonchus-oleraceus",
@@ -3036,6 +3432,18 @@
    ],
    "seve": true,
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "sonchus-oleraceus-c1",
+     "par": "Alvesgaspar",
+     "lic": "CC BY-SA 3.0",
+     "src": "Sonchus February 2008-1.jpg",
+     "cadre": [
+      586,
+      434
+     ]
+    }
+   ],
    "cadre": [
     599,
     900
@@ -3125,7 +3533,19 @@
    ],
    "sansphoto": true,
    "seve": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "chelidonium-majus-c1",
+     "par": "Bff",
+     "lic": "CC BY-SA 3.0",
+     "src": "Chelidonium majus20100511 10.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ]
   },
   {
    "id": "malva-sylvestris",
@@ -3221,6 +3641,28 @@
     "consoGlobe, 14 plantes sauvages comestibles"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "malva-sylvestris-c1",
+     "par": "Alvesgaspar",
+     "lic": "CC BY-SA 3.0",
+     "src": "Mallow January 2008-1.jpg",
+     "cadre": [
+      586,
+      440
+     ]
+    },
+    {
+     "f": "malva-sylvestris-c2",
+     "par": "Meneerke bloem",
+     "lic": "CC BY-SA 3.0",
+     "src": "Malva sylvestris RHu 001.JPG",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -3309,6 +3751,18 @@
    ],
    "repere": "Regarde les boules violettes.",
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "allium-ampeloprasum-c1",
+     "par": "Philmarin",
+     "lic": "CC BY-SA 3.0",
+     "src": "A.ampeloprasum 1.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -3386,7 +3840,29 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "arabidopsis-thaliana-c1",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Arabidopsis thaliana sl10.jpg",
+     "cadre": [
+      368,
+      491
+     ]
+    },
+    {
+     "f": "arabidopsis-thaliana-c2",
+     "par": "Roepers",
+     "lic": "CC BY-SA 3.0",
+     "src": "Arabidopsis thaliana.jpg",
+     "cadre": [
+      335,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "aster-squamatus",
@@ -3548,6 +4024,18 @@
     "The Wildlife Trusts, Sea beet"
    ],
    "vie": "bisannuelle",
+   "photos": [
+    {
+     "f": "beta-vulgaris-c1",
+     "par": "H. Zell",
+     "lic": "CC BY-SA 3.0",
+     "src": "Beta vulgaris maritima 001.JPG",
+     "cadre": [
+      587,
+      440
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -3636,7 +4124,29 @@
     "PFAF, Chenopodium album"
    ],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "chenopodium-album-c1",
+     "par": "Harry Rose",
+     "lic": "CC BY 2.0",
+     "src": "Chenopodium album plant6 (14149706419).jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    },
+    {
+     "f": "chenopodium-album-c2",
+     "par": "Rasbak",
+     "lic": "CC BY-SA 3.0",
+     "src": "Melganzenvoet bloeiwijze Chenopodium album.jpg",
+     "cadre": [
+      308,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "cichorium-intybus",
@@ -3726,7 +4236,19 @@
    ],
    "sansphoto": true,
    "seve": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "cichorium-intybus-c1",
+     "par": "Christian Fischer",
+     "lic": "CC BY-SA 3.0",
+     "src": "Cichorium Intybus.jpg",
+     "cadre": [
+      368,
+      491
+     ]
+    }
+   ]
   },
   {
    "id": "cirsium-arvense",
@@ -3799,7 +4321,29 @@
    ],
    "sansphoto": true,
    "pique": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "cirsium-arvense-c1",
+     "par": "Richard Bartz",
+     "lic": "CC BY-SA 2.5",
+     "src": "Cirsium arvense with Bees Richard Bartz.jpg",
+     "cadre": [
+      377,
+      468
+     ]
+    },
+    {
+     "f": "cirsium-arvense-c2",
+     "par": "Ivar Leidus",
+     "lic": "CC BY-SA 3.0",
+     "src": "Cirsium arvense - põldohakas.jpg",
+     "cadre": [
+      326,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "cirsium-vulgare",
@@ -3882,7 +4426,29 @@
    ],
    "sansphoto": true,
    "pique": true,
-   "vie": "bisannuelle"
+   "vie": "bisannuelle",
+   "photos": [
+    {
+     "f": "cirsium-vulgare-c1",
+     "par": "Sciadopitys",
+     "lic": "CC BY-SA 2.0",
+     "src": "Cirsium vulgare Harthope.jpg",
+     "cadre": [
+      409,
+      491
+     ]
+    },
+    {
+     "f": "cirsium-vulgare-c2",
+     "par": "AnRo0002",
+     "lic": "CC0",
+     "src": "20160729Cirsium vulgare5.jpg",
+     "cadre": [
+      588,
+      440
+     ]
+    }
+   ]
   },
   {
    "id": "convolvulus-arvensis",
@@ -3954,6 +4520,18 @@
     "PFAF, Convolvulus"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "convolvulus-arvensis-c1",
+     "par": "Krzysztof Golik",
+     "lic": "CC BY-SA 4.0",
+     "src": "Convolvulus arvensis in Aveyron (2).jpg",
+     "cadre": [
+      311,
+      466
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -4024,7 +4602,19 @@
    "sansphoto": true,
    "seve": true,
    "wiki": "Crepis",
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "crepis-sancta-c1",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Crepis sancta sl25.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "datura-stramonium",
@@ -4110,6 +4700,28 @@
     "PFAF, Datura stramonium"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "datura-stramonium-c1",
+     "par": "Taka",
+     "lic": "CC BY-SA 3.0",
+     "src": "Datura stramonium 2 (2005 07 07).jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    },
+    {
+     "f": "datura-stramonium-c2",
+     "par": "bdk",
+     "lic": "CC BY-SA 3.0",
+     "src": "Datura stramonium 2000.jpg",
+     "cadre": [
+      586,
+      404
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -4211,6 +4823,18 @@
     "Anses, confusions entre plantes toxiques et comestibles"
    ],
    "vie": "bisannuelle",
+   "photos": [
+    {
+     "f": "daucus-carota-c1",
+     "par": "Kieran Roy Powell",
+     "lic": "CC BY 4.0",
+     "src": "Daucus carota Aberystwyth 2024 Far.jpg",
+     "cadre": [
+      587,
+      440
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -4299,6 +4923,18 @@
     "Cuisine sauvage, fraisier des bois et fraisier des Indes"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "duchesnea-indica-c1",
+     "par": "Famartin",
+     "lic": "CC BY-SA 4.0",
+     "src": "2025-06-21 17 35 08 Mock strawberry along Aquetong Lane in the Mountainview section of Ewing Township, Mercer County, New Jersey.jpg",
+     "cadre": [
+      587,
+      440
+     ]
+    }
+   ],
    "cadre": [
     900,
     505
@@ -4373,6 +5009,18 @@
    ],
    "sources": [],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "erigeron-canadensis-c1",
+     "par": "Meteorquake",
+     "lic": "CC BY 4.0",
+     "src": "Erigeron canadensis from Britain by D Merrick 14.jpg",
+     "cadre": [
+      411,
+      466
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -4472,6 +5120,18 @@
     "Le Potager de mes rêves, fiche du bec-de-grue"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "erodium-cicutarium-c1",
+     "par": "E Wusk",
+     "lic": "CC BY-SA 4.0",
+     "src": "Erodium cicutarium whole plant.jpg",
+     "cadre": [
+      468,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -4558,6 +5218,18 @@
     "PFAF, Erodium moschatum"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "erodium-moschatum-c1",
+     "par": "E Wusk",
+     "lic": "CC BY-SA 4.0",
+     "src": "Erodium moschatum flower.jpg",
+     "cadre": [
+      401,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -4629,7 +5301,29 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "erophila-verna-c1",
+     "par": "Bernd Haynold",
+     "lic": "CC BY 2.5",
+     "src": "Erophila verna 210406b.jpg",
+     "cadre": [
+      586,
+      440
+     ]
+    },
+    {
+     "f": "erophila-verna-c2",
+     "par": "Gauna",
+     "lic": "domaine public",
+     "src": "MDF Draba verna 01.jpg",
+     "cadre": [
+      586,
+      437
+     ]
+    }
+   ]
   },
   {
    "id": "euphorbia-helioscopia",
@@ -4706,7 +5400,29 @@
    ],
    "sansphoto": true,
    "seve": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "euphorbia-helioscopia-c1",
+     "par": "Frank Vincentz",
+     "lic": "CC BY-SA 3.0",
+     "src": "E helioscopia1 ies.jpg",
+     "cadre": [
+      533,
+      466
+     ]
+    },
+    {
+     "f": "euphorbia-helioscopia-c2",
+     "par": "Júlio Reis",
+     "lic": "CC BY-SA 3.0",
+     "src": "Euphorbia helioscopia flowers.jpg",
+     "cadre": [
+      586,
+      440
+     ]
+    }
+   ]
   },
   {
    "id": "hypochaeris-radicata",
@@ -4797,6 +5513,18 @@
    ],
    "seve": true,
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "hypochaeris-radicata-c1",
+     "par": "Roc0ast3r",
+     "lic": "CC0",
+     "src": "Hypochaeris radicata at Game Farm Park in Auburn, Washington.jpg",
+     "cadre": [
+      586,
+      389
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -4893,6 +5621,18 @@
    "seve": true,
    "pique": true,
    "vie": "bisannuelle",
+   "photos": [
+    {
+     "f": "lactuca-serriola-c1",
+     "par": "publiée par Rasbak",
+     "lic": "domaine public",
+     "src": "Lactucaserriola2web.jpg",
+     "cadre": [
+      564,
+      466
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -4980,6 +5720,18 @@
     "PFAF, Lotus corniculatus"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "lotus-corniculatus-c1",
+     "par": "Didier Descouens",
+     "lic": "CC BY-SA 4.0",
+     "src": "(MHNT) Lotus corniculatus - Plant habit.jpg",
+     "cadre": [
+      586,
+      322
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -5070,7 +5822,29 @@
     "ECHO Community, Medicago polymorpha"
    ],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "medicago-polymorpha-c1",
+     "par": "Ixitixel",
+     "lic": "CC BY-SA 3.0",
+     "src": "Medicago polymorpha (Flower).jpg",
+     "cadre": [
+      587,
+      439
+     ]
+    },
+    {
+     "f": "medicago-polymorpha-c2",
+     "par": "Macleay Grass Man",
+     "lic": "CC BY 2.0",
+     "src": "Medicago polymorpha flower NC4 - 45132596201.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ]
   },
   {
    "id": "oxalis-corniculata",
@@ -5168,6 +5942,18 @@
     "Université Purdue, Famine Foods"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "oxalis-corniculata-c1",
+     "par": "Norio Nomura",
+     "lic": "CC BY-SA 4.0",
+     "src": "Oxalis corniculata23.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -5244,6 +6030,18 @@
     "PFAF, Parthenocissus quinquefolia"
    ],
    "vie": "ligneuse",
+   "photos": [
+    {
+     "f": "parthenocissus-quinquefolia-c1",
+     "par": "Linnaeus",
+     "lic": "CC BY-SA 3.0",
+     "src": "Virginia creeper Parthenocissus quinquifolia 169.JPG",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -5331,6 +6129,28 @@
     "A. Rampnoux, Intoxications par Phytolacca americana dans le Sud-Ouest, 2015"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "phytolacca-americana-c1",
+     "par": "Jakec",
+     "lic": "CC BY-SA 4.0",
+     "src": "Pokeweed bush in Northumberland County, Pennsylvania.JPG",
+     "cadre": [
+      588,
+      390
+     ]
+    },
+    {
+     "f": "phytolacca-americana-c2",
+     "par": "AnRo0002",
+     "lic": "CC0",
+     "src": "20161005Phytolacca americana2.jpg",
+     "cadre": [
+      588,
+      441
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -5406,6 +6226,18 @@
    ],
    "sources": [],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "polycarpon-tetraphyllum-c1",
+     "par": "Forest et Kim Starr",
+     "lic": "CC BY 3.0 us",
+     "src": "Starr-110705-6755-Polycarpon tetraphyllum-habit-Waiale Gulch-Maui (24730654619).jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -5491,6 +6323,18 @@
     "Université Purdue, Famine Foods"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "polygonum-aviculare-c1",
+     "par": "Dalgial",
+     "lic": "CC BY-SA 3.0",
+     "src": "Polygonum aviculare 4.JPG",
+     "cadre": [
+      309,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -5568,7 +6412,19 @@
     "Livre sur les plantes sauvages comestibles numérisé par BAnQ"
    ],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "portulaca-oleracea-c1",
+     "par": "Tyler Ekholm",
+     "lic": "CC BY 4.0",
+     "src": "Common Purslane, United States imported from iNaturalist photo 541953905.jpg",
+     "cadre": [
+      461,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "potamogeton-nodosus",
@@ -5635,7 +6491,19 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "potamogeton-nodosus-c1",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Potamogeton nodosus sl121.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "potentilla-reptans",
@@ -5709,6 +6577,18 @@
    ],
    "sources": [],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "potentilla-reptans-c1",
+     "par": "Olivier Pichard",
+     "lic": "CC BY-SA 3.0",
+     "src": "Potentilla reptans beauvais-carriere-bracheux 60 20062008 1.jpg",
+     "cadre": [
+      587,
+      392
+     ]
+    }
+   ],
    "cadre": [
     900,
     586
@@ -5786,7 +6666,19 @@
     "PFAF, Ranunculus bulbosus"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "ranunculus-bulbosus-c1",
+     "par": "publiée par TeunSpaans",
+     "lic": "CC BY-SA 3.0",
+     "src": "Ranunculus bulbosus plant.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ]
   },
   {
    "id": "sanguisorba-minor",
@@ -5872,6 +6764,18 @@
     "Livre sur les plantes sauvages comestibles numérisé par BAnQ"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "sanguisorba-minor-c1",
+     "par": "Ermell",
+     "lic": "CC BY-SA 4.0",
+     "src": "Wiesenknopf Blüte 6260037-PSD-PSD.jpg",
+     "cadre": [
+      586,
+      449
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -5940,6 +6844,18 @@
    "sources": [],
    "repere": "Regarde les minuscules fleurs blanches, près de la pièce.",
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "saxifraga-tridactylites-c1",
+     "par": "Iangpark",
+     "lic": "CC BY-SA 4.0",
+     "src": "Saxifraga tridactylites.jpg",
+     "cadre": [
+      459,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -6022,6 +6938,18 @@
     "Agence canadienne d'inspection des aliments, séneçon du Cap"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "senecio-inaequidens-c1",
+     "par": "Pieter Pelser",
+     "lic": "CC BY 3.0",
+     "src": "Senecio inaequidens 1.jpg",
+     "cadre": [
+      587,
+      440
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -6109,6 +7037,28 @@
     "MedlinePlus, Black nightshade poisoning"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "solanum-nigrum-c1",
+     "par": "Harald Hubich",
+     "lic": "CC BY-SA 3.0",
+     "src": "Solanum nigrum flower.jpg",
+     "cadre": [
+      586,
+      438
+     ]
+    },
+    {
+     "f": "solanum-nigrum-c2",
+     "par": "John Tann",
+     "lic": "CC BY 2.0",
+     "src": "Black nightshade flower (3438091564).jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -6200,6 +7150,18 @@
     "PFAF, Trifolium pratense"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "trifolium-pratense-c1",
+     "par": "Ivar Leidus",
+     "lic": "CC BY-SA 4.0",
+     "src": "Trifolium pratense - Keila2.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -6295,6 +7257,18 @@
     "Université Purdue, Legume Species as Leaf Vegetables"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "trifolium-repens-c1",
+     "par": "Vinayaraj",
+     "lic": "CC BY-SA 4.0",
+     "src": "Trifolium repens - white clover on way from Govindghat to Gangria at Valley of Flowers National Park - during LGFC - VOF 2019 (1).jpg",
+     "cadre": [
+      349,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -6364,6 +7338,18 @@
    "seve": true,
    "repere": "Regarde les grosses fleurs jaune pâle.",
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "urospermum-dalechampii-c1",
+     "par": "Hectonichus",
+     "lic": "CC BY-SA 3.0",
+     "src": "Asteraceae - Urospermum dalechampii-3.JPG",
+     "cadre": [
+      347,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -6442,6 +7428,18 @@
    ],
    "repere": "Regarde la tige fine aux fleurs minuscules.",
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "vicia-hirsuta-c1",
+     "par": "Didier Descouens",
+     "lic": "CC BY-SA 4.0",
+     "src": "(MHNT) Vicia hirsuta - Plant habit.jpg",
+     "cadre": [
+      299,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -6524,6 +7522,18 @@
    ],
    "repere": "Regarde la fleur rose vif.",
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "vicia-sativa-c1",
+     "par": "Didier Descouens",
+     "lic": "CC BY-SA 4.0",
+     "src": "(MHNT) Vicia sativa.jpg",
+     "cadre": [
+      298,
+      467
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -6594,7 +7604,19 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "avena-barbata-c1",
+     "par": "Ettore Balocchi",
+     "lic": "CC BY 2.0",
+     "src": "Poaceae - Avena barbata (8304690940).jpg",
+     "cadre": [
+      586,
+      438
+     ]
+    }
+   ]
   },
   {
    "id": "avena-fatua",
@@ -6661,6 +7683,18 @@
    ],
    "sources": [],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "avena-fatua-c1",
+     "par": "Alvesgaspar",
+     "lic": "CC BY-SA 3.0",
+     "src": "Avena May 2010-3.jpg",
+     "cadre": [
+      586,
+      391
+     ]
+    }
+   ],
    "cadre": [
     900,
     602
@@ -6728,7 +7762,19 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "bromus-erectus-c1",
+     "par": "Petr Filippov",
+     "lic": "CC BY-SA 3.0",
+     "src": "Bromus erectus1.JPG",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "bromus-sterilis",
@@ -6805,7 +7851,19 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "bromus-sterilis-c1",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Bromus sterilis sl11.jpg",
+     "cadre": [
+      350,
+      467
+     ]
+    }
+   ]
   },
   {
    "id": "cynodon-dactylon",
@@ -6873,6 +7931,18 @@
    ],
    "sources": [],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "cynodon-dactylon-c1",
+     "par": "Bidgee",
+     "lic": "CC BY-SA 3.0",
+     "src": "Cynodon dactylon 2.jpg",
+     "cadre": [
+      588,
+      388
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -6955,6 +8025,18 @@
    ],
    "sources": [],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "dactylis-glomerata-c1",
+     "par": "Notafly2",
+     "lic": "CC BY-SA 3.0",
+     "src": "DactylisGlomerataIreland.JPG",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -7031,6 +8113,18 @@
    ],
    "sources": [],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "digitaria-sanguinalis-c1",
+     "par": "Rasbak",
+     "lic": "CC BY-SA 3.0",
+     "src": "Harig vingergras plant (Digitaria sanguinalis).jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -7111,6 +8205,18 @@
    ],
    "sources": [],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "hordeum-murinum-c1",
+     "par": "Rasbak",
+     "lic": "CC BY-SA 3.0",
+     "src": "Kruipertje Hordeum murinum plant.jpg",
+     "cadre": [
+      301,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -7194,6 +8300,18 @@
    ],
    "sources": [],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "poa-annua-c1",
+     "par": "Kristian Peters (Fabelfroh)",
+     "lic": "CC BY-SA 3.0",
+     "src": "Poa annua.jpeg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -7450,6 +8568,28 @@
    ],
    "pique": true,
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "urtica-dioica-c1",
+     "par": "Evelyn Simak",
+     "lic": "CC BY-SA 2.0",
+     "src": "Fen nettle (Urtica dioica ssp. galeopsifolia) - geograph.org.uk - 5423125.jpg",
+     "cadre": [
+      444,
+      466
+     ]
+    },
+    {
+     "f": "urtica-dioica-c2",
+     "par": "publiée par Anghy",
+     "lic": "CC BY-SA 3.0",
+     "src": "Brennnessel.jpg",
+     "cadre": [
+      360,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -7544,6 +8684,28 @@
    ],
    "pique": true,
    "vie": "ligneuse",
+   "photos": [
+    {
+     "f": "rubus-fruticosus-c1",
+     "par": "Ivar Leidus",
+     "lic": "CC BY-SA 4.0",
+     "src": "Blackberry (Rubus fruticosus).jpg",
+     "cadre": [
+      586,
+      389
+     ]
+    },
+    {
+     "f": "rubus-fruticosus-c2",
+     "par": "Sven Teschke",
+     "lic": "CC BY-SA 3.0 de",
+     "src": "Brombeere 0815-23.jpg",
+     "cadre": [
+      586,
+      374
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -7635,6 +8797,18 @@
    ],
    "seve": true,
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "papaver-rhoeas-c1",
+     "par": "Kieran Roy Powell",
+     "lic": "CC BY 4.0",
+     "src": "Papaver rhoeas Lincolnshire 2026.jpg",
+     "cadre": [
+      586,
+      438
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -7723,6 +8897,28 @@
     "PFAF, Plantago major"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "plantago-major-c1",
+     "par": "Rasbak",
+     "lic": "CC BY-SA 3.0",
+     "src": "Grote weegbree bloeiwijze Plantago major subsp. major.jpg",
+     "cadre": [
+      332,
+      466
+     ]
+    },
+    {
+     "f": "plantago-major-c2",
+     "par": "Frank Vincentz",
+     "lic": "CC BY-SA 3.0",
+     "src": "Plantago major 02 ies.jpg",
+     "cadre": [
+      533,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -7901,6 +9097,18 @@
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "foeniculum-vulgare-c1",
+     "par": "Alvesgaspar",
+     "lic": "CC BY-SA 3.0",
+     "src": "Foeniculum July 2011-1a.jpg",
+     "cadre": [
+      389,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -7989,6 +9197,18 @@
     "PFAF, Alliaria petiolata"
    ],
    "vie": "bisannuelle",
+   "photos": [
+    {
+     "f": "alliaria-petiolata-c1",
+     "par": "O. Pichard",
+     "lic": "CC BY-SA 3.0",
+     "src": "Alliaria petiolata marais-belloy-sur-somme 80 26042007 3.jpg",
+     "cadre": [
+      310,
+      466
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -8081,6 +9301,18 @@
     "PFAF, Achillea millefolium"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "achillea-millefolium-c1",
+     "par": "SAplants",
+     "lic": "CC BY-SA 4.0",
+     "src": "Achillea millefolium (bright).jpg",
+     "cadre": [
+      311,
+      468
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -8172,6 +9404,18 @@
     "PFAF, Arctium lappa"
    ],
    "vie": "bisannuelle",
+   "photos": [
+    {
+     "f": "arctium-lappa-c1",
+     "par": "Christian Fischer",
+     "lic": "CC BY-SA 3.0",
+     "src": "ArctiumLappa1.jpg",
+     "cadre": [
+      412,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -8258,7 +9502,29 @@
    ],
    "sansphoto": true,
    "pique": true,
-   "vie": "bisannuelle"
+   "vie": "bisannuelle",
+   "photos": [
+    {
+     "f": "silybum-marianum-c1",
+     "par": "Fir0002",
+     "lic": "GFDL 1.2",
+     "src": "Milk thistle flowerhead.jpg",
+     "cadre": [
+      586,
+      389
+     ]
+    },
+    {
+     "f": "silybum-marianum-c2",
+     "par": "Curtis Clark",
+     "lic": "CC BY-SA 2.5",
+     "src": "Silybum marianum 2003-04-07.jpg",
+     "cadre": [
+      527,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "lapsana-communis",
@@ -8345,6 +9611,18 @@
    ],
    "repere": "Regarde les petites fleurs jaunes.",
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "lapsana-communis-c1",
+     "par": "H. Zell",
+     "lic": "CC BY-SA 3.0",
+     "src": "Lapsana communis 003.JPG",
+     "cadre": [
+      350,
+      466
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -8430,6 +9708,18 @@
    "seve": true,
    "repere": "Regarde les tiges à fleurs jaunes.",
    "vie": "bisannuelle",
+   "photos": [
+    {
+     "f": "tragopogon-pratensis-c1",
+     "par": "publiée par Immanuel Giel",
+     "lic": "CC BY-SA 3.0",
+     "src": "Tragopogon pratense 2004-05-30 JOF.JPG",
+     "cadre": [
+      309,
+      466
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -8514,7 +9804,19 @@
     "Jardins botaniques de Kew, Mentha suaveolens"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "mentha-suaveolens-c1",
+     "par": "KENPEI",
+     "lic": "CC BY-SA 3.0",
+     "src": "Mentha suaveolens3.jpg",
+     "cadre": [
+      349,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "origanum-vulgare",
@@ -8595,6 +9897,18 @@
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "origanum-vulgare-c1",
+     "par": "Ivar Leidus",
+     "lic": "CC BY-SA 3.0",
+     "src": "Origanum vulgare - harilik pune.jpg",
+     "cadre": [
+      309,
+      467
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -8677,6 +9991,18 @@
     "Eat The Weeds, Prunella vulgaris"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "prunella-vulgaris-c1",
+     "par": "Ivar Leidus",
+     "lic": "CC BY-SA 3.0",
+     "src": "Prunella vulgaris - harilik käbihein.jpg",
+     "cadre": [
+      309,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -8748,6 +10074,18 @@
     "PFAF, Lamium amplexicaule"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "lamium-amplexicaule-c1",
+     "par": "Gilles San Martin",
+     "lic": "CC BY-SA 2.0",
+     "src": "Lamium amplexicaule (52878370216).jpg",
+     "cadre": [
+      342,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -8837,6 +10175,18 @@
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
    "vie": "ligneuse",
+   "photos": [
+    {
+     "f": "sambucus-nigra-c1",
+     "par": "Willow",
+     "lic": "CC BY 2.5",
+     "src": "Sambucus nigra 004.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -8923,6 +10273,28 @@
    ],
    "pique": true,
    "vie": "ligneuse",
+   "photos": [
+    {
+     "f": "prunus-spinosa-c1",
+     "par": "Martin Olsson",
+     "lic": "CC BY-SA 3.0",
+     "src": "Closeup of blackthorn aka sloe aka prunus spinosa sweden 20050924.jpg",
+     "cadre": [
+      587,
+      440
+     ]
+    },
+    {
+     "f": "prunus-spinosa-c2",
+     "par": "Manfred Werner (Tsui)",
+     "lic": "CC BY-SA 3.0",
+     "src": "Schlehdorn (Prunus spinosa) Nationalpark Donau-Auen Orth an der Donau 2012 c.jpg",
+     "cadre": [
+      586,
+      389
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -9006,6 +10378,18 @@
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "humulus-lupulus-c1",
+     "par": "JackyM59",
+     "lic": "CC BY-SA 4.0",
+     "src": "Inflorescences femelles de houblon (Humulus lupulus) 01.jpg",
+     "cadre": [
+      309,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -9096,7 +10480,29 @@
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "centranthus-ruber-c1",
+     "par": "Magnus Manske",
+     "lic": "CC BY-SA 3.0",
+     "src": "Centranthus ruber 2007-06-02 (plant).jpg",
+     "cadre": [
+      349,
+      467
+     ]
+    },
+    {
+     "f": "centranthus-ruber-c2",
+     "par": "Jean-Jacques Milan",
+     "lic": "CC BY-SA 3.0",
+     "src": "Centranthus ruber (1).jpg",
+     "cadre": [
+      332,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "allium-neapolitanum",
@@ -9163,6 +10569,18 @@
     "PFAF, Allium neapolitanum"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "allium-neapolitanum-c1",
+     "par": "Jean Tosti",
+     "lic": "CC BY-SA 3.0",
+     "src": "Ailblanc.jpg",
+     "cadre": [
+      586,
+      466
+     ]
+    }
+   ],
    "cadre": [
     599,
     900
@@ -9242,6 +10660,28 @@
     "Cuisine sauvage, plante du mois : sureau hièble"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "sambucus-ebulus-c1",
+     "par": "Bogdan",
+     "lic": "CC BY-SA 3.0",
+     "src": "Sambucus ebulus bgiu.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    },
+    {
+     "f": "sambucus-ebulus-c2",
+     "par": "Willow",
+     "lic": "CC BY 2.5",
+     "src": "Sambucus ebulus 002.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -9320,6 +10760,18 @@
     "Centre antipoison de Lille, plantes et baies"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "bryonia-dioica-c1",
+     "par": "Magnus Manske",
+     "lic": "CC BY-SA 3.0",
+     "src": "P1000627 Bryonia dioica (Cucurbitaceae) Plant.JPG",
+     "cadre": [
+      350,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -9403,7 +10855,29 @@
     "Étude sur les plantes sauvages mangées dans 21 régions d'Italie"
    ],
    "sansphoto": true,
-   "vie": "ligneuse"
+   "vie": "ligneuse",
+   "photos": [
+    {
+     "f": "clematis-vitalba-c1",
+     "par": "Michael Gasperl (Migas)",
+     "lic": "CC BY-SA 3.0",
+     "src": "Clematis-vitalba-Waldrebe(Samenstand).jpg",
+     "cadre": [
+      577,
+      466
+     ]
+    },
+    {
+     "f": "clematis-vitalba-c2",
+     "par": "J.F. Gaffard (Jeffdelonge)",
+     "lic": "CC BY-SA 3.0",
+     "src": "Clematis vitalba1.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "solanum-dulcamara",
@@ -9481,7 +10955,29 @@
     "Centre antipoison de Lille, plantes et baies"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "solanum-dulcamara-c1",
+     "par": "J.F. Gaffard (Jeffdelonge)",
+     "lic": "CC BY-SA 3.0",
+     "src": "Solanum dulcamara1.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    },
+    {
+     "f": "solanum-dulcamara-c2",
+     "par": "D. Gordon E. Robertson",
+     "lic": "CC BY-SA 3.0",
+     "src": "Bitterweet Nightshade 2.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ]
   },
   {
    "id": "mercurialis-annua",
@@ -9565,6 +11061,28 @@
     "Fondation botanique Klorane, brochure Plantes toxiques"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "mercurialis-annua-c1",
+     "par": "Michael Becker",
+     "lic": "CC BY-SA 3.0",
+     "src": "Mercurialis annua 2005.07.11 11.37.49-p7110221.jpg",
+     "cadre": [
+      372,
+      466
+     ]
+    },
+    {
+     "f": "mercurialis-annua-c2",
+     "par": "Jan Eckstein",
+     "lic": "CC BY-SA 3.0",
+     "src": "Mercurialis annua female male plant IMG 5402.jpg",
+     "cadre": [
+      586,
+      313
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -9723,7 +11241,29 @@
    ],
    "sansphoto": true,
    "seve": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "euphorbia-maculata-c1",
+     "par": "publiée par Ies",
+     "lic": "CC BY-SA 3.0",
+     "src": "Euphorbia maculata 3.jpg",
+     "cadre": [
+      587,
+      332
+     ]
+    },
+    {
+     "f": "euphorbia-maculata-c2",
+     "par": "Jean-Jacques Milan",
+     "lic": "CC BY-SA 3.0",
+     "src": "Euphorbia maculata.jpg",
+     "cadre": [
+      329,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "ecballium-elaterium",
@@ -9800,6 +11340,18 @@
     "Centre antipoison d'Angers, cas de l'été 2022"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "ecballium-elaterium-c1",
+     "par": "Katja Schulz",
+     "lic": "CC BY 2.0",
+     "src": "Squirting Cucumber (15796509091).jpg",
+     "cadre": [
+      586,
+      440
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -9878,7 +11430,29 @@
     "Université de Californie, plantes toxiques"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "ranunculus-repens-c1",
+     "par": "publiée par Panterka",
+     "lic": "CC BY-SA 3.0",
+     "src": "Creeping butercup close 800.jpg",
+     "cadre": [
+      554,
+      466
+     ]
+    },
+    {
+     "f": "ranunculus-repens-c2",
+     "par": "Jörg Hempel",
+     "lic": "CC BY-SA 2.0 de",
+     "src": "Ranunculus repens LC0036.jpg",
+     "cadre": [
+      321,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "lactuca-virosa",
@@ -9947,7 +11521,19 @@
    ],
    "sansphoto": true,
    "seve": true,
-   "vie": "bisannuelle"
+   "vie": "bisannuelle",
+   "photos": [
+    {
+     "f": "lactuca-virosa-c1",
+     "par": "David Ebro",
+     "lic": "CC BY-SA 4.0",
+     "src": "Lactuca virosa, repousse printanière.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ]
   },
   {
    "id": "calystegia-sepium",
@@ -10016,7 +11602,29 @@
     "classée toxique par prudence, source à confirmer"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "calystegia-sepium-c1",
+     "par": "Ivar Leidus",
+     "lic": "CC BY-SA 3.0",
+     "src": "Calystegia sepium - tara-seatapp.jpg",
+     "cadre": [
+      309,
+      466
+     ]
+    },
+    {
+     "f": "calystegia-sepium-c2",
+     "par": "André Karwath",
+     "lic": "CC BY-SA 2.5",
+     "src": "Calystegia sepium sepium (aka).jpg",
+     "cadre": [
+      310,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "solanum-pseudocapsicum",
@@ -10099,6 +11707,18 @@
     "Université de Californie, plantes toxiques"
    ],
    "vie": "ligneuse",
+   "photos": [
+    {
+     "f": "solanum-pseudocapsicum-c1",
+     "par": "Paul venter",
+     "lic": "CC BY-SA 3.0",
+     "src": "Solanum pseudocapsicum04.jpg",
+     "cadre": [
+      588,
+      391
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -10171,6 +11791,18 @@
     "Royal Horticultural Society, plantes à risque"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "ornithogalum-umbellatum-c1",
+     "par": "Meneerke bloem",
+     "lic": "CC BY-SA 3.0",
+     "src": "Ornithogalum umbellatum close-up2.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -10248,6 +11880,18 @@
     "classée toxique par prudence, source à confirmer"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "galega-officinalis-c1",
+     "par": "publiée par JoJan",
+     "lic": "CC BY-SA 3.0",
+     "src": "Galegaofficinalis03.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -10324,6 +11968,18 @@
    ],
    "sources": [],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "asplenium-trichomanes-c1",
+     "par": "Bjoertvedt",
+     "lic": "CC BY-SA 3.0",
+     "src": "Asplenium trichomanes IMG 7821 Langaara Asker Norway.JPG",
+     "cadre": [
+      309,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -10401,7 +12057,29 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "polypodium-interjectum-c1",
+     "par": "Vojtěch Zavadil",
+     "lic": "CC BY-SA 4.0",
+     "src": "3970-Polypodium interjectum-Foresta Umbra-5.06.jpg",
+     "cadre": [
+      567,
+      466
+     ]
+    },
+    {
+     "f": "polypodium-interjectum-c2",
+     "par": "Krzysztof Ziarnek (Kenraiz)",
+     "lic": "CC BY-SA 4.0",
+     "src": "Polypodium interjectum kz02.jpg",
+     "cadre": [
+      332,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "orobanche-hederae",
@@ -10476,6 +12154,18 @@
    ],
    "sources": [],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "orobanche-hederae-c1",
+     "par": "Aroche",
+     "lic": "CC BY 2.5",
+     "src": "Orobanche hederae1.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -10559,6 +12249,18 @@
    "sources": [],
    "pique": true,
    "vie": "bisannuelle",
+   "photos": [
+    {
+     "f": "dipsacus-fullonum-c1",
+     "par": "MPF",
+     "lic": "CC BY-SA 3.0",
+     "src": "Dipsacus fullonum1.jpg",
+     "cadre": [
+      333,
+      466
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -10617,6 +12319,18 @@
    "sources": [],
    "repere": "Regarde les épis roses.",
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "anacamptis-pyramidalis-c1",
+     "par": "Didier Descouens",
+     "lic": "CC BY-SA 4.0",
+     "src": "(MHNT) Anacamptis pyramidalis - Immature inflorescence.jpg",
+     "cadre": [
+      588,
+      404
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -10691,6 +12405,28 @@
     "Université de Californie, plantes toxiques"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "hypericum-perforatum-c1",
+     "par": "Didier Descouens",
+     "lic": "CC BY-SA 4.0",
+     "src": "(MHNT) Hypericum perforatum flower and buttons.jpg",
+     "cadre": [
+      342,
+      466
+     ]
+    },
+    {
+     "f": "hypericum-perforatum-c2",
+     "par": "Agnieszka Kwiecień (Nova)",
+     "lic": "CC BY-SA 4.0",
+     "src": "Hypericum perforatum Dziurawiec zwyczajny 2020-07-12 02.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -10770,6 +12506,18 @@
    ],
    "repere": "Regarde les massifs fleuris.",
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "mirabilis-jalapa-c1",
+     "par": "Khalid Mahmood",
+     "lic": "domaine public",
+     "src": "Gul-Abas-4-O'clock plant.JPG",
+     "cadre": [
+      588,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -10857,6 +12605,18 @@
    ],
    "sources": [],
    "vie": "bisannuelle",
+   "photos": [
+    {
+     "f": "lunaria-annua-c1",
+     "par": "publiée par TeunSpaans",
+     "lic": "CC BY-SA 3.0",
+     "src": "Lunaria annua flowers.jpg",
+     "cadre": [
+      587,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -10942,6 +12702,18 @@
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "amaranthus-retroflexus-c1",
+     "par": "Lynk media",
+     "lic": "CC BY-SA 3.0",
+     "src": "Amaranthus retroflexus flower1.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -11028,6 +12800,18 @@
    ],
    "pique": true,
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "eryngium-campestre-c1",
+     "par": "Bernd Haynold",
+     "lic": "CC BY-SA 2.5",
+     "src": "Eryngium campestre 310705b.jpg",
+     "cadre": [
+      562,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -11112,7 +12896,19 @@
    ],
    "sansphoto": true,
    "seve": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "chondrilla-juncea-c1",
+     "par": "Franz Xaver",
+     "lic": "CC BY-SA 3.0",
+     "src": "Chondrilla juncea2.jpg",
+     "cadre": [
+      492,
+      468
+     ]
+    }
+   ]
   },
   {
    "id": "crepis-vesicaria",
@@ -11204,7 +13000,19 @@
    ],
    "sansphoto": true,
    "seve": true,
-   "vie": "bisannuelle"
+   "vie": "bisannuelle",
+   "photos": [
+    {
+     "f": "crepis-vesicaria-c1",
+     "par": "Krzysztof Ziarnek (Kenraiz)",
+     "lic": "CC BY-SA 4.0",
+     "src": "Crepis vesicaria subsp. taraxacifolia kz03.jpg",
+     "cadre": [
+      586,
+      417
+     ]
+    }
+   ]
   },
   {
    "id": "galactites-tomentosa",
@@ -11283,7 +13091,19 @@
    ],
    "sansphoto": true,
    "pique": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "galactites-tomentosa-c1",
+     "par": "Javier martin",
+     "lic": "domaine public",
+     "src": "Galactites tomentosa Plant DehesaBoyalPuertollano.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "picris-echioides",
@@ -11369,7 +13189,19 @@
    ],
    "sansphoto": true,
    "seve": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "picris-echioides-c1",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Helminthotheca echioides sl67.jpg",
+     "cadre": [
+      586,
+      440
+     ]
+    }
+   ]
   },
   {
    "id": "artemisia-vulgaris",
@@ -11449,6 +13281,18 @@
     "Cuisine sauvage, fiche de l'armoise commune"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "artemisia-vulgaris-c1",
+     "par": "Christian Fischer",
+     "lic": "CC BY-SA 3.0",
+     "src": "ArtemisiaVulgaris.jpg",
+     "cadre": [
+      297,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -11533,6 +13377,18 @@
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "sinapis-alba-c1",
+     "par": "Ariel Palmon",
+     "lic": "CC BY-SA 3.0",
+     "src": "Sinapis alba 1.JPG",
+     "cadre": [
+      348,
+      467
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -11624,6 +13480,28 @@
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "raphanus-raphanistrum-c1",
+     "par": "Didier Descouens",
+     "lic": "CC BY-SA 4.0",
+     "src": "(MHNT) Raphanus raphanistrum - Habitus.jpg",
+     "cadre": [
+      587,
+      349
+     ]
+    },
+    {
+     "f": "raphanus-raphanistrum-c2",
+     "par": "publiée par Lin linao",
+     "lic": "CC BY-SA 3.0",
+     "src": "Raphanus raphanistrum habito.jpg",
+     "cadre": [
+      314,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -11710,6 +13588,18 @@
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "sisymbrium-irio-c1",
+     "par": "ZooFari",
+     "lic": "CC BY-SA 3.0",
+     "src": "Sisymbrium irio flower.JPG",
+     "cadre": [
+      465,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -11790,6 +13680,18 @@
     "Étude sur les plantes sauvages de la cuisine sicilienne (2007)"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "mentha-aquatica-c1",
+     "par": "Michael Hansen",
+     "lic": "CC BY 4.0",
+     "src": "Mentha aquatica - Michael Hansen - 105134598.jpeg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -11880,6 +13782,18 @@
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "clinopodium-nepeta-c1",
+     "par": "Margoth195",
+     "lic": "CC BY-SA 4.0",
+     "src": "Clinopodium nepeta flowers.jpg",
+     "cadre": [
+      586,
+      389
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -11972,7 +13886,19 @@
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "rumex-crispus-c1",
+     "par": "Harry Rose",
+     "lic": "CC BY 2.0",
+     "src": "Rumex crispus plant2 (14901124830).jpg",
+     "cadre": [
+      310,
+      467
+     ]
+    }
+   ]
   },
   {
    "id": "rumex-acetosella",
@@ -12057,7 +13983,19 @@
     "Étude sur les plantes sauvages mangées en Pologne (2007)"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "rumex-acetosella-c1",
+     "par": "publiée par Alterego(fin)",
+     "lic": "CC BY-SA 3.0",
+     "src": "Ahosuolaheinä (Rumex acetosella).jpg",
+     "cadre": [
+      315,
+      467
+     ]
+    }
+   ]
   },
   {
    "id": "fallopia-japonica",
@@ -12126,6 +14064,18 @@
     "Éditions Quae, les plantes invasives comestibles"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "fallopia-japonica-c1",
+     "par": "W.carter",
+     "lic": "CC0",
+     "src": "Reynoutria japonica in Brastad 1.jpg",
+     "cadre": [
+      586,
+      403
+     ]
+    }
+   ],
    "cadre": [
     675,
     900
@@ -12221,6 +14171,18 @@
     "Étude sur les plantes sauvages mangées en Pologne (2007)"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "malva-neglecta-c1",
+     "par": "carol",
+     "lic": "CC BY-SA 3.0",
+     "src": "Malva neglecta-flower.jpg",
+     "cadre": [
+      587,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -12304,6 +14266,18 @@
    "pique": true,
    "repere": "Regarde les feuilles du bord, au premier plan.",
    "vie": "ligneuse",
+   "photos": [
+    {
+     "f": "rubus-caesius-c1",
+     "par": "Ivar Leidus",
+     "lic": "CC BY-SA 4.0",
+     "src": "Põldmuraka õis Rubus caesius.jpg",
+     "cadre": [
+      586,
+      389
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -12391,7 +14365,19 @@
     "Légume cultivé partout"
    ],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "lycopersicum-esculentum-c1",
+     "par": "publiée par Sanbec",
+     "lic": "CC BY-SA 3.0",
+     "src": "Tomatoes-on-the-bush.jpg",
+     "cadre": [
+      332,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "lycium-barbarum",
@@ -12477,6 +14463,18 @@
    ],
    "pique": true,
    "vie": "ligneuse",
+   "photos": [
+    {
+     "f": "lycium-barbarum-c1",
+     "par": "Paul Gross et Richard Zhang",
+     "lic": "domaine public",
+     "src": "Lycium barbarum - Wolfberries China 7-05.jpg",
+     "cadre": [
+      348,
+      468
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -12556,7 +14554,19 @@
     "PFAF, Ranunculus acris"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "ranunculus-acris-c1",
+     "par": "Alinja",
+     "lic": "CC BY-SA 4.0",
+     "src": "Ranunculus acris niittyleinikki.jpg",
+     "cadre": [
+      255,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "spartium-junceum",
@@ -12634,6 +14644,18 @@
    ],
    "repere": "Regarde l'arbuste à fleurs jaunes.",
    "vie": "ligneuse",
+   "photos": [
+    {
+     "f": "spartium-junceum-c1",
+     "par": "Hans Hillewaert",
+     "lic": "CC BY-SA 3.0",
+     "src": "Spartium junceum (habitus).jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -12719,6 +14741,18 @@
     "Centre antipoison d'Angers, végétaux à éviter près des enfants"
    ],
    "vie": "ligneuse",
+   "photos": [
+    {
+     "f": "parthenocissus-tricuspidata-c1",
+     "par": "Johann Jaritz",
+     "lic": "CC BY-SA 4.0",
+     "src": "Poertschach Hauptstrasse Parthenocissus tricuspidata Blattwerk 04062015 4423.jpg",
+     "cadre": [
+      586,
+      390
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -12806,6 +14840,18 @@
    ],
    "pique": true,
    "vie": "ligneuse",
+   "photos": [
+    {
+     "f": "pyracantha-coccinea-c1",
+     "par": "noebse",
+     "lic": "CC BY-SA 2.5",
+     "src": "Feuerdorn (Pyracantha coccinea).JPG",
+     "cadre": [
+      587,
+      440
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -12881,6 +14927,18 @@
     "PFAF, Sedum acre"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "sedum-acre-c1",
+     "par": "Ivar Leidus",
+     "lic": "CC BY-SA 4.0",
+     "src": "Sedum acre single - Niitvälja.jpg",
+     "cadre": [
+      332,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -12954,6 +15012,18 @@
     "PFAF, Sedum album"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "sedum-album-c1",
+     "par": "Thierry Arbault",
+     "lic": "CC BY 4.0",
+     "src": "White stonecrop, Autonomous Province of Bolzano – South Tyrol, Italy imported from iNaturalist photo 382140510.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -13033,6 +15103,18 @@
     "PFAF, Fumaria officinalis"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "fumaria-officinalis-c1",
+     "par": "Didier Descouens",
+     "lic": "CC BY-SA 4.0",
+     "src": "(MHNT) Fumaria officinalis - Habit.jpg",
+     "cadre": [
+      339,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -13109,6 +15191,18 @@
    "sources": [],
    "repere": "Regarde la grappe violette, derrière la barrière.",
    "vie": "ligneuse",
+   "photos": [
+    {
+     "f": "buddleja-davidii-c1",
+     "par": "IKAl",
+     "lic": "CC BY-SA 2.5",
+     "src": "BuddlejaDavidiiStrauch.jpg",
+     "cadre": [
+      587,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -13270,6 +15364,18 @@
    ],
    "repere": "Regarde les fleurs blanches.",
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "silene-latifolia-c1",
+     "par": "JackyM59",
+     "lic": "CC BY-SA 4.0",
+     "src": "Compagnon blanc (Silene latifolia).jpg",
+     "cadre": [
+      567,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -13346,7 +15452,29 @@
     "PFAF, Verbena officinalis"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "verbena-officinalis-c1",
+     "par": "Konrad Lackerbeck",
+     "lic": "CC BY-SA 2.5",
+     "src": "Eisenkraut, Passau.JPG",
+     "cadre": [
+      348,
+      466
+     ]
+    },
+    {
+     "f": "verbena-officinalis-c2",
+     "par": "Olivier Pichard",
+     "lic": "CC BY-SA 3.0",
+     "src": "Verbena officinalis sabliere-morriere-plailly 60 30062008 1.jpg",
+     "cadre": [
+      310,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "valeriana-officinalis",
@@ -13416,7 +15544,29 @@
     "PFAF, Valeriana officinalis"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "valeriana-officinalis-c1",
+     "par": "Ivar Leidus",
+     "lic": "CC BY-SA 4.0",
+     "src": "Valeriana officinalis - Niitvälja.jpg",
+     "cadre": [
+      332,
+      466
+     ]
+    },
+    {
+     "f": "valeriana-officinalis-c2",
+     "par": "Ivar Leidus",
+     "lic": "CC BY-SA 4.0",
+     "src": "Valeriana officinalis inflorescence - Niitvälja.jpg",
+     "cadre": [
+      586,
+      389
+     ]
+    }
+   ]
   },
   {
    "id": "ajuga-reptans",
@@ -13485,6 +15635,18 @@
     "PFAF, Ajuga reptans"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "ajuga-reptans-c1",
+     "par": "G. Edward Johnson",
+     "lic": "CC BY-SA 3.0",
+     "src": "Ajuga reptans 20070429 132711 1.jpg",
+     "cadre": [
+      587,
+      389
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -13559,6 +15721,18 @@
     "PFAF, Linaria vulgaris"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "linaria-vulgaris-c1",
+     "par": "Ivar Leidus",
+     "lic": "CC BY-SA 4.0",
+     "src": "Linaria vulgaris flowers - Keila.jpg",
+     "cadre": [
+      309,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -13634,7 +15808,19 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "bisannuelle"
+   "vie": "bisannuelle",
+   "photos": [
+    {
+     "f": "verbascum-sinuatum-c1",
+     "par": "Christian Ferrer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Verbascum sinuatum, Sète 01.jpg",
+     "cadre": [
+      315,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "myosotis-arvensis",
@@ -13702,7 +15888,19 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "myosotis-arvensis-c1",
+     "par": "AnRo0002",
+     "lic": "CC0",
+     "src": "20130603Myosotis arvensis4.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "knautia-arvensis",
@@ -13772,6 +15970,18 @@
    ],
    "sources": [],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "knautia-arvensis-c1",
+     "par": "Ivar Leidus",
+     "lic": "CC BY-SA 4.0",
+     "src": "Knautia arvensis flower (side view) - Keila.jpg",
+     "cadre": [
+      309,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -13848,7 +16058,19 @@
     "PFAF, Oenothera glazioviana"
    ],
    "sansphoto": true,
-   "vie": "bisannuelle"
+   "vie": "bisannuelle",
+   "photos": [
+    {
+     "f": "oenothera-glazioviana-c1",
+     "par": "Frank Vincentz",
+     "lic": "CC BY-SA 3.0",
+     "src": "Oenothera glazioviana 03 ies.jpg",
+     "cadre": [
+      533,
+      467
+     ]
+    }
+   ]
   },
   {
    "id": "serapias-vomeracea",
@@ -13910,6 +16132,18 @@
    "sources": [],
    "repere": "Regarde l'épi rouge sombre.",
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "serapias-vomeracea-c1",
+     "par": "SnoopyBentschi",
+     "lic": "CC BY-SA 4.0",
+     "src": "Serapias vomeracea habitus.jpg",
+     "cadre": [
+      349,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -13982,6 +16216,18 @@
    ],
    "sources": [],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "equisetum-ramosissimum-c1",
+     "par": "Javier martin",
+     "lic": "domaine public",
+     "src": "Equisetum ramosissimum Enfoque 2010-7-17 SierradeAlfacar.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -14062,6 +16308,18 @@
    ],
    "sources": [],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "erigeron-karvinskianus-c1",
+     "par": "André Karwath",
+     "lic": "CC BY-SA 2.5",
+     "src": "Erigeron karvinskianus - blossom top (aka).jpg",
+     "cadre": [
+      478,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -14138,7 +16396,19 @@
     "PFAF, Centaurea jacea"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "centaurea-jacea-c1",
+     "par": "Uoaei1",
+     "lic": "CC BY-SA 3.0",
+     "src": "Centaurea jacea 01.JPG",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ]
   },
   {
    "id": "stellaria-holostea",
@@ -14203,6 +16473,18 @@
    "sources": [],
    "repere": "Regarde les étoiles blanches.",
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "stellaria-holostea-c1",
+     "par": "Rasbak",
+     "lic": "CC BY-SA 3.0",
+     "src": "Stellaria holostea Grote muur.jpg",
+     "cadre": [
+      586,
+      457
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -14278,7 +16560,29 @@
     "PFAF, Cerastium viscosum"
    ],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "cerastium-glomeratum-c1",
+     "par": "Harry Rose",
+     "lic": "CC BY 2.0",
+     "src": "Cerastium glomeratum plant10 (14975975017).jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    },
+    {
+     "f": "cerastium-glomeratum-c2",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Cerastium glomeratum sl14.jpg",
+     "cadre": [
+      350,
+      467
+     ]
+    }
+   ]
   },
   {
    "id": "silene-gallica",
@@ -14351,6 +16655,18 @@
     "PFAF, Silene gallica"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "silene-gallica-c1",
+     "par": "Hans Hillewaert",
+     "lic": "CC BY-SA 3.0",
+     "src": "Silene gallica quinquevulnera.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -14424,7 +16740,19 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "petrorhagia-prolifera-c1",
+     "par": "publiée par Rasbak",
+     "lic": "domaine public",
+     "src": "Petrorhagia prolifera eF.jpg",
+     "cadre": [
+      310,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "arenaria-serpyllifolia",
@@ -14493,6 +16821,18 @@
     "PFAF, Arenaria serpyllifolia"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "arenaria-serpyllifolia-c1",
+     "par": "Fornax",
+     "lic": "CC BY-SA 3.0",
+     "src": "Arenaria serpyllifolia W.jpg",
+     "cadre": [
+      517,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -14569,6 +16909,18 @@
    ],
    "sources": [],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "sagina-apetala-c1",
+     "par": "Robert Steers, NPS",
+     "lic": "CC0",
+     "src": "Sagina apetala.jpeg",
+     "cadre": [
+      349,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -14734,6 +17086,18 @@
     "PFAF, Geranium dissectum"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "geranium-dissectum-c1",
+     "par": "Alvesgaspar",
+     "lic": "CC BY-SA 3.0",
+     "src": "Geranium February 2008-1.jpg",
+     "cadre": [
+      586,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -14819,6 +17183,18 @@
     "PFAF, Geranium molle"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "geranium-molle-c1",
+     "par": "Svdmolen",
+     "lic": "CC BY 2.5",
+     "src": "Geranium molle-01 (xndr).jpg",
+     "cadre": [
+      587,
+      389
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -14896,6 +17272,18 @@
    ],
    "sources": [],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "trifolium-campestre-c1",
+     "par": "Bernd Haynold",
+     "lic": "CC BY-SA 3.0",
+     "src": "Trifolium campestre 300907.jpg",
+     "cadre": [
+      319,
+      467
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -14985,7 +17373,29 @@
     "PFAF, Medicago lupulina"
    ],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "medicago-lupulina-c1",
+     "par": "publiée par Tigerente",
+     "lic": "CC BY-SA 3.0",
+     "src": "MedicagoLupulina.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    },
+    {
+     "f": "medicago-lupulina-c2",
+     "par": "publiée par Tigerente",
+     "lic": "CC BY-SA 3.0",
+     "src": "MedicagoLupulina02.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "medicago-arabica",
@@ -15065,6 +17475,18 @@
    ],
    "sources": [],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "medicago-arabica-c1",
+     "par": "Amada44",
+     "lic": "CC BY-SA 3.0",
+     "src": "Medicago arabica-001.jpg",
+     "cadre": [
+      586,
+      382
+     ]
+    }
+   ],
    "cadre": [
     599,
     900
@@ -15222,7 +17644,19 @@
     "PFAF, Lathyrus pratensis"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "lathyrus-pratensis-c1",
+     "par": "Ivar Leidus",
+     "lic": "CC BY-SA 3.0",
+     "src": "Lathyrus pratensis - aas-seahernes.jpg",
+     "cadre": [
+      309,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "psoralea-bituminosa",
@@ -15303,6 +17737,18 @@
    ],
    "repere": "Regarde les boules violettes.",
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "psoralea-bituminosa-c1",
+     "par": "Iorsh",
+     "lic": "domaine public",
+     "src": "Bituminaria bituminosa flower.jpg",
+     "cadre": [
+      586,
+      438
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -15382,7 +17828,19 @@
     "Étude sur les légumes sauvages de Sicile (2018)"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "cardaria-draba-c1",
+     "par": "Luis Fernández García",
+     "lic": "CC BY-SA 3.0",
+     "src": "Cardaria draba 20070415.jpg",
+     "cadre": [
+      428,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "carduus-pycnocephalus",
@@ -15473,7 +17931,19 @@
    ],
    "sansphoto": true,
    "pique": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "carduus-pycnocephalus-c1",
+     "par": "Franz Xaver",
+     "lic": "CC BY-SA 3.0",
+     "src": "Carduus pycnocephalus 2.jpg",
+     "cadre": [
+      339,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "galinsoga-quadriradiata",
@@ -15550,7 +18020,19 @@
     "Eat The Weeds, Galinsoga ciliata"
    ],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "galinsoga-quadriradiata-c1",
+     "par": "Rasbak",
+     "lic": "CC BY-SA 3.0",
+     "src": "Harig knopkruid bloemen Galinsoga quadiradiata.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "arctium-minus",
@@ -15637,6 +18119,18 @@
     "Université d'État de Caroline du Nord, Arctium minus"
    ],
    "vie": "bisannuelle",
+   "photos": [
+    {
+     "f": "arctium-minus-c1",
+     "par": "HoosierMan1816",
+     "lic": "CC BY 4.0",
+     "src": "Arctium minus in Indiana.jpg",
+     "cadre": [
+      587,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -15817,6 +18311,18 @@
    "seve": true,
    "repere": "Regarde les petites têtes jaunes et leurs rosettes.",
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "hieracium-pilosella-c1",
+     "par": "publiée par TeunSpaans",
+     "lic": "CC BY-SA 3.0",
+     "src": "Hieracium pilosella plant.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -15898,6 +18404,18 @@
    ],
    "sources": [],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "tripleurospermum-perforatum-c1",
+     "par": "Georg Slickers",
+     "lic": "CC BY-SA 4.0",
+     "src": "Tripleurospermum perforatum 20041012 2572.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -15971,6 +18489,18 @@
    ],
    "seve": true,
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "andryala-integrifolia-c1",
+     "par": "Krzysztof Golik",
+     "lic": "CC BY-SA 4.0",
+     "src": "Andryala integrifolia in Herault.jpg",
+     "cadre": [
+      420,
+      467
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -16128,6 +18658,18 @@
     "PFAF, Ballota nigra"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "ballota-nigra-c1",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Ballota nigra subsp. nigra sl13.jpg",
+     "cadre": [
+      349,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -16198,6 +18740,18 @@
     "PFAF, Lycopus europaeus"
    ],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "lycopus-europaeus-c1",
+     "par": "TeunSpaans",
+     "lic": "CC BY-SA 3.0",
+     "src": "Wolfspoot R0012816.JPG",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -16281,7 +18835,29 @@
     "PFAF, Salvia verbenaca"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "salvia-verbenaca-c1",
+     "par": "Javier martin",
+     "lic": "domaine public",
+     "src": "Salvia verbenaca SierraMadrona.jpg",
+     "cadre": [
+      586,
+      440
+     ]
+    },
+    {
+     "f": "salvia-verbenaca-c2",
+     "par": "publiée par Lumbar",
+     "lic": "CC BY-SA 3.0",
+     "src": "Salvia verbenaca b.JPG",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ]
   },
   {
    "id": "scutellaria-galericulata",
@@ -16348,6 +18924,18 @@
    ],
    "repere": "Regarde les fleurs bleues, au bord de l'eau.",
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "scutellaria-galericulata-c1",
+     "par": "J.F. Gaffard (Jeffdelonge)",
+     "lic": "CC BY-SA 3.0",
+     "src": "Scutetellaria galericulata1.jpg",
+     "cadre": [
+      586,
+      446
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -16427,6 +19015,18 @@
    ],
    "repere": "Regarde la plante au pied du mur.",
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "epilobium-tetragonum-c1",
+     "par": "Rasbak",
+     "lic": "CC BY-SA 3.0",
+     "src": "Epilobium tetragonum flower, kantige basterdwederik bloem.jpg",
+     "cadre": [
+      352,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -16584,6 +19184,18 @@
    ],
    "sources": [],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "fumaria-capreolata-c1",
+     "par": "Alvesgaspar",
+     "lic": "CC BY-SA 3.0",
+     "src": "Fumaria April 2010-1.jpg",
+     "cadre": [
+      586,
+      408
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -16673,7 +19285,29 @@
     "Université de Bihać, Rumex crispus et Rumex obtusifolius (2022)"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "rumex-obtusifolius-c1",
+     "par": "Sten Porse",
+     "lic": "CC BY-SA 3.0",
+     "src": "Rumex-obtusifolius-foliage.JPG",
+     "cadre": [
+      587,
+      366
+     ]
+    },
+    {
+     "f": "rumex-obtusifolius-c2",
+     "par": "H. Zell",
+     "lic": "CC BY-SA 3.0",
+     "src": "Rumex obtusifolius 001.JPG",
+     "cadre": [
+      350,
+      467
+     ]
+    }
+   ]
   },
   {
    "id": "persicaria-maculosa",
@@ -16827,6 +19461,18 @@
     "PFAF, Sherardia arvensis"
    ],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "sherardia-arvensis-c1",
+     "par": "publiée par Warden",
+     "lic": "CC BY-SA 3.0",
+     "src": "Sherardia arvensis 050731.jpg",
+     "cadre": [
+      409,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -16904,6 +19550,18 @@
     "Expérience de Beal, université d'État du Michigan"
    ],
    "vie": "bisannuelle",
+   "photos": [
+    {
+     "f": "verbascum-blattaria-c1",
+     "par": "Sphl",
+     "lic": "CC BY-SA 3.0",
+     "src": "Verbascum blattaria 1.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -16981,6 +19639,18 @@
    ],
    "repere": "Regarde la minuscule fleur bleue.",
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "veronica-arvensis-c1",
+     "par": "AnRo0002",
+     "lic": "CC0",
+     "src": "20190604Veronica arvensis1.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -17207,6 +19877,18 @@
    "sources": [],
    "repere": "Regarde la plante devant la roue.",
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "anthriscus-caucalis-c1",
+     "par": "Curtis Clark",
+     "lic": "CC BY-SA 2.5",
+     "src": "Anthriscus caucalis 2004-04-07.jpg",
+     "cadre": [
+      566,
+      466
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -17285,6 +19967,18 @@
    "sources": [],
    "repere": "Regarde les fruits bruns, au bout des tiges.",
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "torilis-arvensis-c1",
+     "par": "Humoyun Mehridinov",
+     "lic": "CC BY-SA 4.0",
+     "src": "Torilis arvensis.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -17608,7 +20302,19 @@
     "PFAF, Torilis nodosa"
    ],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "torilis-nodosa-c1",
+     "par": "Anthony Valois, National Park Service",
+     "lic": "domaine public",
+     "src": "Torilisnodosa.jpg",
+     "cadre": [
+      496,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "anchusa-arvensis",
@@ -17681,6 +20387,18 @@
    ],
    "sources": [],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "anchusa-arvensis-c1",
+     "par": "A. Roche",
+     "lic": "CC BY-SA 3.0",
+     "src": "Anchusa arvensis3.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -17752,7 +20470,19 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "myosotis-stricta-c1",
+     "par": "publiée par Rasbak",
+     "lic": "domaine public",
+     "src": "Myosotis stricta eF.jpg",
+     "cadre": [
+      286,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "myosotis-ramosissima",
@@ -17821,6 +20551,18 @@
    ],
    "sources": [],
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "myosotis-ramosissima-c1",
+     "par": "Svdmolen",
+     "lic": "CC BY 2.5",
+     "src": "Myosotis ramosissima-02 (xndr).jpg",
+     "cadre": [
+      374,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -17901,6 +20643,18 @@
    ],
    "repere": "Regarde les éventails, sous l'eau.",
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "cabomba-caroliniana-c1",
+     "par": "Leslie J. Mehrhoff, Univ. du Connecticut, Bugwood.org",
+     "lic": "CC BY 3.0",
+     "src": "Cabomba caroliniana 5447100.jpg",
+     "cadre": [
+      586,
+      438
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -17975,7 +20729,19 @@
     "PFAF, Ceratophyllum demersum"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "ceratophyllum-demersum-c1",
+     "par": "Bernd Haynold",
+     "lic": "CC BY-SA 3.0",
+     "src": "Ceratophyllum demersum 240907a.jpg",
+     "cadre": [
+      519,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "sedum-brevifolium",
@@ -18044,6 +20810,18 @@
    ],
    "sources": [],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "sedum-brevifolium-c1",
+     "par": "Joan Simon",
+     "lic": "CC BY-SA 2.0",
+     "src": "Sedum brevifolium (15906400635).jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -18266,7 +21044,19 @@
    ],
    "sansphoto": true,
    "seve": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "euphorbia-chamaesyce-c1",
+     "par": "Eitan f",
+     "lic": "CC BY-SA 3.0",
+     "src": "Euphorbia chamaesyce.JPG",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ]
   },
   {
    "id": "euphorbia-prostrata",
@@ -18339,7 +21129,19 @@
    ],
    "sansphoto": true,
    "seve": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "euphorbia-prostrata-c1",
+     "par": "toony",
+     "lic": "CC BY-SA 3.0",
+     "src": "Euphorbia prostrata.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ]
   },
   {
    "id": "euphorbia-flavicoma",
@@ -18413,7 +21215,19 @@
    ],
    "sansphoto": true,
    "seve": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "euphorbia-flavicoma-c1",
+     "par": "Fornax",
+     "lic": "CC BY-SA 3.0",
+     "src": "Euphorbia verrucosa W.jpg",
+     "cadre": [
+      306,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "blackstonia-perfoliata",
@@ -18478,6 +21292,18 @@
    ],
    "repere": "Regarde la tige : elle traverse les feuilles.",
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "blackstonia-perfoliata-c1",
+     "par": "Jeffdelonge",
+     "lic": "CC BY-SA 3.0",
+     "src": "Blackstonia perfoliata1.jpg",
+     "cadre": [
+      341,
+      466
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -18547,7 +21373,19 @@
     "PFAF, Myriophyllum spicatum"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "myriophyllum-spicatum-c1",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Myriophyllum spicatum sl9.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ]
   },
   {
    "id": "egeria-densa",
@@ -18692,7 +21530,19 @@
     "PFAF, Elodea canadensis"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "egeria-canadensis-c1",
+     "par": "Christian Fischer",
+     "lic": "CC BY-SA 3.0",
+     "src": "ElodeaCanadensis.jpg",
+     "cadre": [
+      406,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "vallisneria-spiralis",
@@ -18764,6 +21614,18 @@
    ],
    "repere": "Regarde les longs rubans, sous l'eau.",
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "vallisneria-spiralis-c1",
+     "par": "Lara Gudmundsdottir",
+     "lic": "CC BY-SA 4.0",
+     "src": "Vallisneria spiralis.jpg",
+     "cadre": [
+      309,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -18834,7 +21696,19 @@
     "Union européenne, liste des espèces exotiques envahissantes"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "ludwigia-grandiflora-c1",
+     "par": "Traumrune",
+     "lic": "CC BY-SA 3.0",
+     "src": "Ludwigia grandiflora, Etang-StEstephe-sept 06 Jussie.jpg",
+     "cadre": [
+      587,
+      388
+     ]
+    }
+   ]
   },
   {
    "id": "ludwigia-peploides",
@@ -18982,7 +21856,19 @@
     "PFAF, Rumex conglomeratus"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "rumex-conglomeratus-c1",
+     "par": "Fornax",
+     "lic": "CC BY-SA 3.0",
+     "src": "Rumex conglomeratus24062025.jpg",
+     "cadre": [
+      586,
+      402
+     ]
+    }
+   ]
   },
   {
    "id": "rumex-pulcher",
@@ -19073,6 +21959,18 @@
    ],
    "repere": "Regarde la grande rosette, au milieu.",
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "rumex-pulcher-c1",
+     "par": "Henry Brisse",
+     "lic": "CC BY-SA 3.0",
+     "src": "Rumex pulcher01062002inflorescence.JPG",
+     "cadre": [
+      585,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -19148,7 +22046,19 @@
     "PFAF, Potamogeton pectinatus"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "potamogeton-pectinatus-c1",
+     "par": "Christian Fischer",
+     "lic": "CC BY-SA 3.0",
+     "src": "PotamogetonPectinatus1.jpg",
+     "cadre": [
+      588,
+      390
+     ]
+    }
+   ]
   },
   {
    "id": "ranunculus-parviflorus",
@@ -19219,7 +22129,19 @@
     "Université de Californie, plantes toxiques"
    ],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "ranunculus-parviflorus-c1",
+     "par": "Javier martin",
+     "lic": "CC BY-SA 3.0",
+     "src": "Ranunculus parviflorus Enfoque 2012-05-01 SierraMadrona.jpg",
+     "cadre": [
+      588,
+      440
+     ]
+    }
+   ]
   },
   {
    "id": "ranunculus-aquatilis",
@@ -19286,7 +22208,19 @@
     "Université de Californie, plantes toxiques"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "ranunculus-aquatilis-c1",
+     "par": "Hans Hillewaert",
+     "lic": "CC BY-SA 3.0",
+     "src": "Ranunculus aquatilis (plants).jpg",
+     "cadre": [
+      586,
+      438
+     ]
+    }
+   ]
   },
   {
    "id": "aphanes-arvensis",
@@ -19497,7 +22431,29 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "kickxia-spuria-c1",
+     "par": "publiée par Rasbak",
+     "lic": "domaine public",
+     "src": "Kickxia spuria eF.jpg",
+     "cadre": [
+      586,
+      426
+     ]
+    },
+    {
+     "f": "kickxia-spuria-c2",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Kickxia spuria sl51.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    }
+   ]
   },
   {
    "id": "kickxia-elatine",
@@ -19569,7 +22525,29 @@
     "PFAF, Kickxia elatine"
    ],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "kickxia-elatine-c1",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Kickxia elatine sl42.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    },
+    {
+     "f": "kickxia-elatine-c2",
+     "par": "Aroche",
+     "lic": "CC BY-SA 2.5",
+     "src": "Kickxia elatine1.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "verbascum-densiflorum",
@@ -19651,6 +22629,18 @@
    ],
    "repere": "Regarde le grand cierge jaune.",
    "vie": "bisannuelle",
+   "photos": [
+    {
+     "f": "verbascum-densiflorum-c1",
+     "par": "Magnus Manske",
+     "lic": "CC BY-SA 3.0",
+     "src": "Verbascum densiflorum 'dense-flowered mullein' 2007-06-02 (plant).jpg",
+     "cadre": [
+      348,
+      467
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -19977,7 +22967,19 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "bromus-racemosus-c1",
+     "par": "Bildoj",
+     "lic": "CC BY-SA 3.0",
+     "src": "Bromus racemosus.jpg",
+     "cadre": [
+      587,
+      361
+     ]
+    }
+   ]
   },
   {
    "id": "bromus-hordeaceus",
@@ -20051,7 +23053,29 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "bromus-hordeaceus-c1",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Bromus hordeaceus subsp. hordeaceus sl27.jpg",
+     "cadre": [
+      586,
+      439
+     ]
+    },
+    {
+     "f": "bromus-hordeaceus-c2",
+     "par": "Rasbak",
+     "lic": "CC BY-SA 3.0",
+     "src": "Zachte dravik in bloei Bromus mollis.jpg",
+     "cadre": [
+      349,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "carex-divulsa",
@@ -20128,7 +23152,29 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "carex-divulsa-c1",
+     "par": "Petitesruches",
+     "lic": "CC BY-SA 2.0 fr",
+     "src": "Carex divulsa plant (7).jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    },
+    {
+     "f": "carex-divulsa-c2",
+     "par": "Liliane Roubaudi",
+     "lic": "CC BY-SA 2.0 fr",
+     "src": "Carex divulsa inflorescens (12).jpg",
+     "cadre": [
+      310,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "catapodium-rigidum",
@@ -20199,7 +23245,19 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "catapodium-rigidum-c1",
+     "par": "Audrey Muratet",
+     "lic": "CC BY-SA 4.0",
+     "src": "Catapodium rigidum 2.jpg",
+     "cadre": [
+      309,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "nassella-tenuissima",
@@ -20275,6 +23333,18 @@
    "sources": [],
    "repere": "Regarde la touffe, au pied du poteau.",
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "nassella-tenuissima-c1",
+     "par": "Stan Shebs",
+     "lic": "CC BY-SA 3.0",
+     "src": "Nassella tenuissima.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -20368,7 +23438,19 @@
     "Archives des plantes sauvages mangées en Pologne en 1948 (2008)"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "elytrigia-repens-c1",
+     "par": "Rasbak",
+     "lic": "CC BY-SA 3.0",
+     "src": "Kweek Elytrigia repens.jpg",
+     "cadre": [
+      352,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "elytrigia-pungens",
@@ -20438,7 +23520,19 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "elytrigia-pungens-c1",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Elymus athericus sl1.jpg",
+     "cadre": [
+      588,
+      441
+     ]
+    }
+   ]
   },
   {
    "id": "echinochloa-crus-galli",
@@ -20516,7 +23610,19 @@
     "Université Purdue, Famine Foods, Panicum crus-galli"
    ],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "echinochloa-crus-galli-c1",
+     "par": "Michael Becker",
+     "lic": "CC BY-SA 3.0",
+     "src": "Echinochloa crus-galli 2006.08.27 15.00.29-p8270054.jpg",
+     "cadre": [
+      586,
+      442
+     ]
+    }
+   ]
   },
   {
    "id": "eleusine-indica",
@@ -20669,6 +23775,18 @@
    ],
    "sources": [],
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "cortaderia-selloana-c1",
+     "par": "JLPC",
+     "lic": "CC BY-SA 3.0",
+     "src": "Herbe Pampa FR 2008.jpg",
+     "cadre": [
+      588,
+      390
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -20747,7 +23865,29 @@
     "PFAF, Lolium perenne"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "lolium-perenne-c1",
+     "par": "Rasbak",
+     "lic": "CC BY-SA 3.0",
+     "src": "Lolium perenne Engels raaigras doorschietend.jpg",
+     "cadre": [
+      349,
+      466
+     ]
+    },
+    {
+     "f": "lolium-perenne-c2",
+     "par": "Alexis",
+     "lic": "CC BY 4.0",
+     "src": "Lolium perenne 297312507.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "juncus-effusus",
@@ -20819,7 +23959,19 @@
     "PFAF, Juncus effusus"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "juncus-effusus-c1",
+     "par": "Christian Fischer",
+     "lic": "CC BY-SA 3.0",
+     "src": "JuncusEffusus.jpg",
+     "cadre": [
+      302,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "juncus-glaucus",
@@ -20894,7 +24046,19 @@
     "PFAF, Juncus inflexus"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "juncus-glaucus-c1",
+     "par": "publiée par Pethan",
+     "lic": "CC BY-SA 3.0",
+     "src": "Juncus inflexus01.jpg",
+     "cadre": [
+      349,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "rostraria-cristata",
@@ -20967,6 +24131,18 @@
    "sources": [],
    "repere": "Regarde la petite herbe, au pied du mur.",
    "vie": "annuelle",
+   "photos": [
+    {
+     "f": "rostraria-cristata-c1",
+     "par": "Harry Rose",
+     "lic": "CC BY 2.0",
+     "src": "Rostraria cristata plant2 (7405576404).jpg",
+     "cadre": [
+      350,
+      467
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -21043,7 +24219,29 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "carex-pendula-c1",
+     "par": "Franz Xaver",
+     "lic": "CC BY-SA 3.0",
+     "src": "Carex pendula 1.jpg",
+     "cadre": [
+      357,
+      466
+     ]
+    },
+    {
+     "f": "carex-pendula-c2",
+     "par": "Franz Xaver",
+     "lic": "CC BY-SA 3.0",
+     "src": "Carex pendula 2.jpg",
+     "cadre": [
+      309,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "carex-vulpina",
@@ -21112,7 +24310,19 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "carex-vulpina-c1",
+     "par": "T. Kebert",
+     "lic": "CC BY-SA 4.0",
+     "src": "Carex vulpina TK 2023-05-20 1.jpg",
+     "cadre": [
+      309,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "carex-flacca",
@@ -21186,7 +24396,19 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "carex-flacca-c1",
+     "par": "Krzysztof Ziarnek (Kenraiz)",
+     "lic": "CC BY-SA 4.0",
+     "src": "Carex flacca kz12.jpg",
+     "cadre": [
+      332,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "luzula-campestris",
@@ -21258,7 +24480,29 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "luzula-campestris-c1",
+     "par": "Jerzy Opioła",
+     "lic": "CC BY-SA 4.0",
+     "src": "Luzula campestris a2.jpg",
+     "cadre": [
+      327,
+      466
+     ]
+    },
+    {
+     "f": "luzula-campestris-c2",
+     "par": "Cwmhiraeth",
+     "lic": "CC BY-SA 4.0",
+     "src": "Luzula campestris in Wales.JPG",
+     "cadre": [
+      588,
+      440
+     ]
+    }
+   ]
   },
   {
    "id": "paspalum-dilatatum",
@@ -21330,7 +24574,19 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "paspalum-dilatatum-c1",
+     "par": "Didier Descouens",
+     "lic": "CC BY-SA 4.0",
+     "src": "(MHNT) Paspalum dilatatum inflorescences.jpg",
+     "cadre": [
+      207,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "poa-trivialis",
@@ -21401,7 +24657,19 @@
    ],
    "sources": [],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "poa-trivialis-c1",
+     "par": "publiée par Rasbak",
+     "lic": "CC BY-SA 3.0",
+     "src": "Poa trivialis bloeiwijze.jpg",
+     "cadre": [
+      348,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "phragmites-australis",
@@ -21474,6 +24742,18 @@
    ],
    "repere": "Regarde les plumeaux, au bord de l'eau.",
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "phragmites-australis-c1",
+     "par": "W.carter",
+     "lic": "CC0",
+     "src": "Reed panicle at Brodalen 1.jpg",
+     "cadre": [
+      586,
+      464
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -21555,7 +24835,19 @@
     "Université d'Arizona, les Setaria mangées par les humains"
    ],
    "sansphoto": true,
-   "vie": "annuelle"
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "setaria-verticillata-c1",
+     "par": "J.M. Garg",
+     "lic": "CC BY 3.0",
+     "src": "Setaria verticillata W IMG 1083.jpg",
+     "cadre": [
+      329,
+      466
+     ]
+    }
+   ]
   },
   {
    "id": "setaria-viridis",
@@ -21720,6 +25012,18 @@
    "sources": [],
    "repere": "Regarde la touffe, au bord de l'eau.",
    "vie": "vivace",
+   "photos": [
+    {
+     "f": "cyperus-eragrostis-c1",
+     "par": "Eric in SF",
+     "lic": "CC BY-SA 3.0",
+     "src": "Cyperus eragrostis goldengatepark.jpg",
+     "cadre": [
+      586,
+      390
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -21791,7 +25095,19 @@
     "PFAF, Cyperus longus"
    ],
    "sansphoto": true,
-   "vie": "vivace"
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "cyperus-longus-c1",
+     "par": "Krzysztof Ziarnek (Kenraiz)",
+     "lic": "CC BY-SA 4.0",
+     "src": "Cyperus longus kz1.jpg",
+     "cadre": [
+      309,
+      466
+     ]
+    }
+   ]
   }
  ],
  "guides": [

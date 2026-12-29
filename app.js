@@ -3,6 +3,31 @@
    une mise a jour remplace le premier et ne touche jamais la seconde. Les id des plantes ne changent jamais. */
 const $=(s,r=document)=>r.querySelector(s), esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const typo=t=>esc(t).replace(/ ([:;!?»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
+/* Toutes les vraies photos d'une plante. La plus nette d'abord : une photo du Muséum où plusieurs plantes se mêlent (champ repere) passe après. */
+const photosDe=p=>{const m=p.sansphoto?[]:[{img:`img/photos/${p.id}.webp`,cadre:p.cadre,dit:p.photo,note:'Photo Boris Presseq, Muséum de Toulouse',aide:p.repere}],c=(p.photos||[]).map(x=>({img:`img/photos/${x.f}.webp`,cadre:x.cadre,note:`Photo ${esc(x.par)}, Wikimedia Commons, ${x.lic}`,page:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(x.src.replace(/ /g,'_'))}));return p.repere?[...c,...m]:[...m,...c]};
+const legende=x=>`${x.dit?typo(x.dit)+' ':''}${x.page?`<a href="${x.page}" target="_blank" rel="noopener">${x.note}</a>`:x.note}`;
+/* Les tirages sont empilés : on écarte celui du dessus avec le doigt ou les flèches. */
+function pile(p){
+  const L=photosDe(p),im=(x,i)=>`<img src="${x.img}" alt="${esc(p.nom)}${L.length>1?`, photo ${i+1} sur ${L.length}`:''}" width="${x.cadre[0]}" height="${x.cadre[1]}" draggable="false">`;
+  if(L.length<2)return L.length?`<figure class="reel">${im(L[0],0)}<figcaption>${legende(L[0])}</figcaption></figure>`:'';
+  const h=Math.min(1.12,Math.max(...L.map(x=>x.cadre[1]/x.cadre[0])));
+  return `<figure class="reel pile" data-pile="0" role="group" aria-label="${L.length} photos"><div class="tirages" style="aspect-ratio:1/${h.toFixed(3)}">${L.map((x,i)=>`<div class="tirage" data-r="${i<3?i:3}" style="--a:${(x.cadre[0]/x.cadre[1]).toFixed(3)}">${im(x,i)}</div>`).join('')}</div>
+    <div class="feuilleter"><button class="rond" data-pile-pas="-1" aria-label="Photo précédente">${I('retour')}</button><span class="points" aria-hidden="true">${L.map((_,i)=>`<i${i?'':' class="ici"'}></i>`).join('')}</span><button class="rond" data-pile-pas="1" aria-label="Photo suivante">${I('retour')}</button></div>
+    <div class="legendes" aria-live="polite">${L.map((x,i)=>`<figcaption${i?' class="off"':''}>${legende(x)}</figcaption>`).join('')}</div></figure>`;
+}
+function empiler(f,i,sens=1){const t=[...f.querySelectorAll('.tirage')],n=t.length;t.forEach((x,k)=>{const r=((k-i)*sens%n+n)%n;x.dataset.r=r<3?r:3})}
+function feuilleter(f,sens,dx=0){
+  const t=[...f.querySelectorAll('.tirage')],n=t.length,i=+f.dataset.pile,j=(i+sens+n)%n,haut=t[i];if(f.dataset.va)return;f.dataset.va=1;f.dataset.pile=j;
+  empiler(f,i,sens);haut.style.transition='';haut.style.transform=`translate(${-sens*115}%,${Math.abs(dx)/12}px) rotate(${-sens*11}deg)`;
+  f.querySelectorAll('.points i').forEach((x,k)=>x.classList.toggle('ici',k===j));f.querySelectorAll('figcaption').forEach((x,k)=>x.classList.toggle('off',k!==j));
+  setTimeout(()=>{haut.style.transition='none';haut.style.transform='';empiler(f,j);haut.offsetWidth;haut.style.transition='';delete f.dataset.va},matchMedia('(prefers-reduced-motion:reduce)').matches?0:260);
+}
+{let g=null;
+document.addEventListener('pointerdown',e=>{const z=e.target.closest?.('.tirages'),f=z?.parentNode;if(f&&!f.dataset.va&&e.isPrimary)g={f,x:e.clientX,y:e.clientY,id:e.pointerId,t:f.querySelector('.tirage[data-r="0"]'),dx:0}});
+document.addEventListener('pointermove',e=>{if(!g||e.pointerId!==g.id)return;g.dx=e.clientX-g.x;if(Math.abs(g.dx)<6)return;const s=g.dx<0?1:-1;if(s!==g.s){g.s=s;empiler(g.f,+g.f.dataset.pile,s)}g.t.style.transition='none';g.t.style.transform=`translate(${g.dx}px,${Math.abs(g.dx)/12}px) rotate(${g.dx/28}deg)`});
+const fin=e=>{if(!g||e.pointerId!==g.id)return;const{f,t,dx,s}=g;g=null;t.style.transition='';if(e.type==='pointerup'&&Math.abs(dx)>45)feuilleter(f,s,dx);else t.style.transform=''};
+document.addEventListener('pointerup',fin);document.addEventListener('pointercancel',fin);
+document.addEventListener('click',e=>{const b=e.target.closest?.('[data-pile-pas]');if(b)feuilleter(b.closest('.pile'),+b.dataset.pilePas)});}
 const I=(n,c='i')=>`<svg class="${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'], ce=new Date().getMonth()+1;
 const RARE={CC:'Très commune',C:'Commune',PC:'Peu commune',R:'Rare',RR:'Très rare',RRR:'Rarissime'}, RL=Object.keys(RARE);
@@ -99,7 +124,7 @@ const V={
     <div class="actions"><button class="bouton ${e?'doux':''}" data-trouver="${id}">${I('photo')}${e?'Modifier ma trouvaille':'Je l\'ai trouvée !'}</button></div>
     ${e&&(e.lieu||e.note)?`<section class="feuille">${e.lieu?`<p><b>Lieu :</b> ${esc(e.lieu)}</p>`:''}${e.note?`<p>${esc(e.note)}</p>`:''}</section>`:''}
     <div class="statut ${p.statut}">${I(ic)}<span>${st}<small>${typo(sc)}</small></span></div>
-    <section class="feuille"><h2>La reconnaître</h2><ol>${p.signes.map(s=>`<li>${typo(s)}</li>`).join('')}</ol>${p.sansphoto?'<p class="petit">Pas encore de photo de référence pour cette plante.</p>':`<figure class="reel"><img src="img/photos/${id}.webp" alt="${esc(p.nom)} à Toulouse" loading="lazy" ${p.cadre?`width="${p.cadre[0]}" height="${p.cadre[1]}"`:''}><figcaption>${p.photo?typo(p.photo)+' ':''}Photo Boris Presseq, Muséum de Toulouse</figcaption></figure>`}${p.alias?`<p class="petit">Autres noms : ${p.alias.map(typo).join(', ')}.</p>`:''}</section>
+    <section class="feuille"><h2>La reconnaître</h2><ol>${p.signes.map(s=>`<li>${typo(s)}</li>`).join('')}</ol>${pile(p)}${p.alias?`<p class="petit">Autres noms : ${p.alias.map(typo).join(', ')}.</p>`:''}</section>
     <section class="feuille"><h2>Ses sosies</h2>${p.sosies.length?p.sosies.map(x=>sosie(x.nom,x.toxique,x.texte)).join(''):'<p>Pas de sosie courant à Toulouse.</p>'}${gu?`<p class="petit">À lire : <a href="#/guide/${gu.id}">${typo(gu.titre)}</a></p>`:''}</section>
     <section class="feuille"><h2>${p.statut==='comestible'?'Au chaudron':p.statut==='toxique'?'Pourquoi l\'éviter':'Se mange-t-elle ?'}</h2><ul>${p.usage.map(s=>`<li>${typo(s)}</li>`).join('')}</ul>${p.statut==='comestible'?'<p class="petit">Un seul signe qui manque, et on ne la mange pas. Ne cueille jamais au bord d\'une route ou là où passent les chiens. <a href="#/guide/cueillir">Cueillir en ville</a></p>':''}</section>
     <section class="feuille"><h2>Son calendrier</h2><div class="mois" role="img" aria-label="${fl?`En fleur : ${p.fleur.map(m=>MOIS[m-1]).join(', ')}.`:''}${fr?` ${fou?'Spores':'En fruits'} : ${p.fruit.map(m=>MOIS[m-1]).join(', ')}.`:''}${p.recolte.length?` Récolte : ${p.recolte.map(m=>MOIS[m-1]).join(', ')}.`:''}">${MOIS.map((m,i)=>`<b class="${i+1===ce?'ici':''}">${m[0].toUpperCase()}</b>`).join('')}${fl?bande(p.fleur,'o1'):''}${fr?bande(p.fruit,'o2'):''}${p.recolte.length?bande(p.recolte,'o3'):''}</div><p class="cle">${fl?'<span style="--k:#b2579b">Fleurs</span>':''}${fr?`<span style="--k:#d9772f">${fou?'Spores':'Fruits ou graines'}</span>`:''}${p.recolte.length?'<span style="--k:#2a7a72">Récolte</span>':''}</p></section>
@@ -187,7 +212,7 @@ const V={
     const n=D.size,ph=[...D.values()].reduce((s,e)=>s+(e.photo?.size||0),0),der=reglage('sauvegarde');
     return `<div class="barre"><a class="rond" href="#/" data-retour aria-label="Retour">${I('retour')}</a></div><section class="feuille"><h2>Ta sauvegarde</h2><p>${n?`${pl(n,'carte trouvée','cartes trouvées')}, ${(ph/1048576).toFixed(1).replace('.',',')} Mo de photos.`:LU.size||RV.size?'Aucune carte trouvée pour l\'instant.':'Rien à sauvegarder pour l\'instant.'} ${LU.size||RV.size?`${pl(LU.size,'chapitre lu','chapitres lus')}, ${pl(RV.size,'question vue','questions vues')} au quiz. `:''}${der?`Dernière sauvegarde le ${jour(der.slice(0,10))}.`:n?'Aucune sauvegarde pour l\'instant.':''}</p><p>Un seul fichier contient ton deck, tes photos, tes lectures, ton quiz et ton jardin. Range-le ailleurs que sur ce téléphone, dans tes e-mails ou sur un ordinateur.</p><div class="deux"><button class="bouton" data-sauver ${n||LU.size||RV.size?'':'disabled'}>Sauvegarder</button><button class="bouton doux" data-restaurer>Restaurer</button></div><p class="petit">Restaurer ajoute ce que contient le fichier à ce que tu as déjà. Rien n'est effacé.</p></section>
     <section class="feuille"><h2>Mises à jour</h2><p id="etat">Version ${esc(C.version)}, du ${jour(C.date)}. ${typo(C.nouveautes)}</p><div><button class="bouton doux" data-verifier>Chercher une mise à jour</button></div><p class="petit" id="stock"></p></section>
-    <section class="feuille"><h2>Crédits</h2><p class="petit">Illustrations, textes et code : Claude. Photos et relevés : Boris Presseq, Muséum de Toulouse, inventaire de la flore sauvage de Toulouse Métropole, Licence Ouverte 2.0. Polices Macondo et Spectral, licence OFL.</p></section>`;
+    <section class="feuille"><h2>Crédits</h2><p class="petit">Illustrations, textes et code : Claude. Photos et relevés : Boris Presseq, Muséum de Toulouse, inventaire de la flore sauvage de Toulouse Métropole, Licence Ouverte 2.0. Les autres photos viennent de Wikimedia Commons : le nom de l\'auteur ou de l\'autrice et la licence sont écrits sous chacune, avec un lien vers l\'original ; elles ont été réduites. Polices Macondo et Spectral, licence OFL.</p></section>`;
   }
 };
 const MENU=[['','livre','Grimoire'],['indices','indice','Indices'],['familles','arbre','Familles'],['quetes','etoile','Quêtes'],['guides','lanterne','Guides'],['quiz','boule','Quiz'],['jardin','pot','Jardin']];

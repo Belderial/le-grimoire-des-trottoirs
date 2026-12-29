@@ -6,7 +6,7 @@ const JEUX={
   averse:{nom:'L\'averse',texte:'Des cartes tombent du ciel. Envoie-les dans le bon panier.',genre:'Réflexes',regle:['Touche la gauche ou la droite pour envoyer la carte dans ce panier.','Trois tris, huit cartes chacun au plus. Trois erreurs, et l\'averse s\'arrête.','La loupe montre le bon panier, mais la carte ne rapporte rien.']},
   echoppe:{nom:'L\'échoppe',texte:'Des clients pressés, douze plantes à l\'étal. Sers-les avant qu\'ils partent.',genre:'Vitesse',regle:['Le client entouré d\'or parle : touche la plante qu\'il demande.','Touche un autre client pour le servir avant.','La loupe garde trois plantes possibles, mais il paie moitié prix.']},
   carre:{nom:'Le carré secret',texte:'Un démineur d\'herbes : retrouve toutes les plantes d\'une même famille.',genre:'Déduction',regle:['Un chiffre compte les plantes cherchées dans les huit cases autour de lui.','Touche une plante pour la cueillir. Avec « Écarter », tu notes celles que tu élimines.','La loupe révèle une case, contre deux pièces.']},
-  jumelles:{nom:'Les jumelles',texte:'Deux planches de six plantes. Une seule est sur les deux.',genre:'Coup d\'œil',regle:['En haut, de vraies photos. En bas, les cartes du grimoire.','Une seule plante est sur les deux planches : touche-la, en haut ou en bas.','La loupe écarte deux plantes sur chaque planche.']},
+  jumelles:{nom:'Les jumelles',texte:'Deux planches de six plantes. Une seule est sur les deux.',genre:'Coup d\'œil',regle:['En haut, de vraies photos, qui changent d\'une fois à l\'autre. En bas, les cartes du grimoire.','Une seule plante est sur les deux planches : touche-la, en haut ou en bas.','La loupe écarte deux plantes sur chaque planche.']},
   faussaire:{nom:'Le faussaire',texte:'Il a glissé un mensonge dans chaque fiche d\'herbier. Démasque-le.',genre:'Savoir',regle:['Chaque fiche porte quatre étiquettes. Une seule est fausse : touche-la.','Dix fiches, et le temps file un peu.','La loupe valide deux étiquettes vraies.']}};
 const jx=id=>JA.jeux[id]??={las:0,t:Date.now(),n:0,niv:1,rec:0};
 /* La rotation des cultures. Dix parties d'affilée au plein tarif, puis la terre du jeu se fatigue.
@@ -183,8 +183,10 @@ function chrono(rate){const S=PJ;boucle(dt=>{if(S.r===undefined)return;S.r-=dt;$
 const prime=()=>PJ.r>PJ.tps*.62?3:2;
 function tourSuivant(f){const S=PJ;S.n++;S.fait=S.n/S.total;if(S.vies<=0)return finir(false);if(S.n>=S.total)return finir(true);f()}
 const genre_=p=>p.latin.split(' ')[0];
+/* Les photos où la plante se voit bien : on en tire une au hasard à chaque manche. */
+const nettes=p=>photosDe(p).filter(x=>!x.aide);
 function jumelles(){
-  const S=PJ;S.total=10;S.n=0;S.tps=[18,16,14,12,10,9][S.niv-1];S.B=bassin(20,p=>!p.sansphoto&&!p.repere||!!D.get(p.id)?.photo);S.sac=melange(S.B);
+  const S=PJ;S.total=10;S.n=0;S.tps=[18,16,14,12,10,9][S.niv-1];S.B=bassin(20,p=>nettes(p).length||!!D.get(p.id)?.photo);S.sac=melange(S.B);
   $('.table').innerHTML=`<div class="planche-j" data-h="1"></div>${MONTRE}<div class="planche-j" data-h="0"></div>`;chrono(()=>jugerJ(null));tourJ();
 }
 /* Au début, les autres plantes ne ressemblent pas à celle qu'on cherche. Deux espèces d'un même genre ne se font jamais face. */
@@ -193,7 +195,7 @@ function tourJ(){
   let R=S.B.filter(p=>p!==c&&genre_(p)!==genre_(c));const facile=R.filter(p=>!proche(p,c));if(S.niv<3&&facile.length>=10)R=facile;R=melange(R);
   const h=[],b=[];for(const p of R){const ok=l=>!l.some(q=>genre_(q)===genre_(p));if(h.length<5&&ok(b))h.push(p);else if(b.length<5&&ok(h))b.push(p)}
   S.haut=melange([c,...h]);S.bas=melange([c,...b]);S.r=undefined;S.bloc=true;
-  const im=(p,k)=>{const e=D.get(p.id);return k?(e?.photo&&(p.sansphoto||p.repere||Math.random()<.5)?url(e):`img/photos/${p.id}.webp`):`img/vignettes/${p.id}.webp`};
+  const im=(p,k)=>{const e=D.get(p.id);return k?au([...nettes(p).map(x=>x.img),...(e?.photo?[url(e)]:[])]):`img/vignettes/${p.id}.webp`};
   const[H,L]=document.querySelectorAll('.planche-j');[[H,S.haut,1],[L,S.bas,0]].forEach(([z,l,k])=>{z.innerHTML=l.map(p=>`<button data-jum="${p.id}" class="arrive"><img src="${im(p,k)}" alt=""></button>`).join('')});
   Promise.all([...document.querySelectorAll('.planche-j img')].map(i=>i.decode().catch(()=>{}))).then(()=>{if(PJ===S&&S.c===c){S.bloc=false;S.r=S.tps;majBarre()}});
 }

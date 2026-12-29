@@ -15,4 +15,4 @@ Adresse : https://belderial.github.io/le-grimoire-des-trottoirs/ (à ne jamais c
 
 Ajouter une plante : une recette dans `plantes.py`, une entrée dans `contenu.json`, une photo dans `img/photos`, puis `pousses.py` et `construire.py`. Une plante est dite comestible seulement si deux sources fiables sont d'accord.
 
-Photos et relevés : Boris Presseq, Muséum de Toulouse, Licence Ouverte 2.0. Polices Macondo et Spectral, licence OFL.
+Photos et relevés : Boris Presseq, Muséum de Toulouse, Licence Ouverte 2.0. Autres photos : Wikimedia Commons, réduites, auteur et licence sous chaque photo et dans `contenu.json`. Polices Macondo et Spectral, licence OFL.

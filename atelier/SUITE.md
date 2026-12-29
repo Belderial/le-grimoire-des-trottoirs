@@ -26,6 +26,15 @@ Deux recueils, choisis en haut de la page : `partie: livre` (Le petit livre des 
 - Mémoire : FSRS 4.5, la méthode d'Anki, sans réglage. Une question tenue dix jours perd ses choix.
 - Essai : `atelier/outils/essai_quiz.py` part de la version de `HEAD`, met à jour, lit, répond, avance de 40 jours, sauvegarde et restaure. Captures : `quiz_vues.py`.
 
+## Les photos
+
+- La photo du Muséum est `img/photos/<id>.webp`. Les autres viennent de Wikimedia Commons : `<id>-c1.webp`, `<id>-c2.webp`, décrites dans le champ `photos` de la plante (`f` fichier, `par` auteur, `lic` licence, `src` page Commons, `cadre` taille).
+- `photosDe(p)` dans `app.js` donne toutes les photos d'une plante. La fiche les empile, le quiz et Les jumelles en tirent une au hasard.
+- Seulement des licences libres, avec l'auteur et le lien : le site est public.
+- `python3 atelier/photos_commons.py <dossier>` refait les fichiers et le champ `photos` à partir de `coupes.json`, `coupes/` et `credits*.txt`. Attention, il remplace tout : pour en ajouter à la main, écrire l'image et le champ directement.
+- Regarder chaque photo avant de la garder : Commons contient des erreurs de nom.
+- Essai : `atelier/outils/essai_pile.py`.
+
 ## Ce qui ne change jamais
 
 - L'adresse du site, la base `grimoire-trottoirs` et l'`id` des plantes : la progression y est attachée.
@@ -40,7 +49,7 @@ Deux recueils, choisis en haut de la page : `partie: livre` (Le petit livre des 
 - `signes` : trois, de 68 caractères au plus.
 - `lieux` : deux ou trois relevés du Muséum, avec l'année. Les mois de `fleur` tiennent compte de ces relevés.
 - `wiki` : la page de Wikipédia, seulement si elle n'a pas le nom latin pour titre. Vérifier que la page existe.
-- `guide` : l'`id` d'un guide à lire. `sansphoto` : vrai si le Muséum n'a pas de photo. `pique` : vrai si elle pique. `seve` : vrai si elle coule blanc ou orange.
+- `guide` : l'`id` d'un guide à lire. `sansphoto` : vrai si le Muséum n'a pas de photo (il en faut alors une de Commons). `pique` : vrai si elle pique. `seve` : vrai si elle coule blanc ou orange.
 - `groupes` : fougères, plantes à part, monocotylédones, eudicotylédones. Chaque famille dit son `groupe`, et les familles restent dans l'ordre de l'évolution.
 - Textes : tutoiement, phrases courtes, mots simples.
 - Image : ambiances `crepuscule`, `aube`, `hiver` et `ete` pour les plantes comestibles ou non confirmées, `nuit` et `braise` pour les toxiques. Scènes `colline`, `ville`, `mur` et `canal`.
