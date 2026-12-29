@@ -1,7 +1,7 @@
 {
- "version": "essai-14",
+ "version": "essai-15",
  "date": "2026-12-29",
- "nouveautes": "Trente-trois cartes de plus, dont onze plantes d'eau, et un nouveau groupe dans l'arbre des familles.",
+ "nouveautes": "Vingt-sept herbes, laîches et joncs : toutes les plantes communes de Toulouse ont leur carte.",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -226,6 +226,44 @@
    "anecdote": "La tequila vient d'une cousine de l'asperge : l'agave bleu."
   },
   {
+   "nom": "Joncacées",
+   "latin": "Juncaceae",
+   "groupe": "mono",
+   "signe": "Des tiges rondes sans nœud, et de petites fleurs brunes à six pièces.",
+   "surnom": "Les joncs et les luzules",
+   "dessin": "six",
+   "nombre": "environ 450",
+   "texte": "Elles ressemblent à des herbes, mais leurs fleurs racontent une autre histoire : six pièces brunes, comme un lis miniature et sec.",
+   "signes": [
+    "Une tige ronde, sans nœud",
+    "De petites fleurs brunes à six pièces",
+    "Une capsule à trois loges"
+   ],
+   "celebres": "Jonc, luzule",
+   "prudence": "Rien à manger. Plusieurs joncs sont toxiques pour le bétail.",
+   "anecdote": "La moelle du jonc, séchée et trempée dans la graisse, servait de mèche aux lampes des pauvres.",
+   "guide": "herbes"
+  },
+  {
+   "nom": "Cypéracées",
+   "latin": "Cyperaceae",
+   "groupe": "mono",
+   "signe": "Une tige pleine, souvent à trois angles.",
+   "surnom": "Les laîches et les souchets",
+   "dessin": "epi",
+   "nombre": "environ 5 500",
+   "texte": "Des fausses herbes, surtout dans les endroits humides. Fais rouler leur tige entre tes doigts : tu sentiras trois angles.",
+   "signes": [
+    "Une tige pleine, souvent triangulaire",
+    "Des feuilles sur trois rangs",
+    "Des épis bruns ou verts, sans pétales"
+   ],
+   "celebres": "Papyrus, souchet comestible, laîche",
+   "prudence": "Le souchet comestible donne une boisson espagnole, la horchata. Les nôtres ne se mangent pas.",
+   "anecdote": "Les Égyptiens ont écrit pendant trois mille ans sur une cousine de nos souchets : le papyrus.",
+   "guide": "herbes"
+  },
+  {
    "nom": "Poacées",
    "latin": "Poaceae",
    "groupe": "mono",
@@ -240,7 +278,7 @@
     "Des épillets verts ou violets, sans pétales"
    ],
    "celebres": "Blé, riz, maïs, orge, avoine, canne à sucre, bambou",
-   "prudence": "Leurs graines nourrissent le monde, mais nos herbes de trottoir ne se cuisinent pas. Leur pollen donne le rhume des foins.",
+   "prudence": "Leurs graines nourrissent le monde. Quelques herbes sauvages donnent aussi de petits grains, à manger cuits. Jamais de grain noir et long : c'est l'ergot, très toxique.",
    "anecdote": "À elles trois, le riz, le blé et le maïs fournissent près de la moitié des calories de l'humanité.",
    "ancien": "Graminées",
    "guide": "herbes"
@@ -19479,6 +19517,2020 @@
     598,
     900
    ]
+  },
+  {
+   "id": "arrhenaterum-elatius",
+   "n": 235,
+   "nom": "Fromental",
+   "alias": [
+    "Avoine élevée",
+    "Avoine française"
+   ],
+   "latin": "Arrhenatherum elatius",
+   "famille": "Poacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Grande herbe à grappe étroite, brillante et argentée.",
+    "Une seule arête coudée par épillet.",
+    "Feuilles souples, à base souvent jaunâtre."
+   ],
+   "sosies": [
+    {
+     "nom": "Folle avoine",
+     "toxique": false,
+     "texte": "Gros épillets pendants, à deux ou trois arêtes."
+    },
+    {
+     "nom": "Dactyle aggloméré",
+     "toxique": false,
+     "texte": "Fleurs en gros paquets, sans arêtes."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne le dit comestible.",
+    "Son pollen compte parmi les coupables du rhume des foins."
+   ],
+   "anecdote": "C'est la reine des prairies de fauche. Les botanistes appellent même « arrhénathéraies » les prés où elle domine. Essaie de le dire trois fois de suite.",
+   "guide": "herbes",
+   "fleur": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    6,
+    7
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert",
+    "blanc"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Rond-point Henri-Verdier (avril 2019)",
+    "Canal du Midi, entre Saint-Sauveur et les Demoiselles (juin 2007)",
+    "Talus du périphérique, au pont-canal (mars 2008)"
+   ],
+   "sources": [],
+   "cadre": [
+    598,
+    900
+   ]
+  },
+  {
+   "id": "botriochloa-barbinodis",
+   "n": 236,
+   "nom": "Barbon andropogon",
+   "alias": [
+    "Barbon d'Amérique"
+   ],
+   "latin": "Bothriochloa barbinodis",
+   "famille": "Poacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Plumeaux blancs et soyeux, en éventail.",
+    "Nœuds de la tige entourés d'une barbe.",
+    "Prend une teinte paille rosée en automne."
+   ],
+   "sosies": [
+    {
+     "nom": "Cheveux d'ange",
+     "toxique": false,
+     "texte": "Fines comme des cheveux, sans plumeaux."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne le dit comestible."
+   ],
+   "anecdote": "Il vient des terres sèches du Mexique et du Texas. Les bords de route de Toulouse, brûlants et caillouteux, lui rappellent sûrement la maison.",
+   "guide": "ailleurs",
+   "fleur": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    9,
+    10,
+    11
+   ],
+   "recolte": [],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "blanc"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir"
+   ],
+   "lieux": [
+    "Écluse Saint-Michel, sous le pont (juillet 2008)",
+    "Avenue Yves-Brunaud, bord de route (octobre 2020)"
+   ],
+   "sources": [],
+   "repere": "Regarde les plumeaux blancs.",
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "bromus-racemosus",
+   "n": 237,
+   "nom": "Brome en grappe",
+   "alias": [
+    "Brome à grappe"
+   ],
+   "latin": "Bromus racemosus",
+   "famille": "Poacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Grappe étroite et dressée, presque sans branches.",
+    "Épillets lisses et luisants, un par rameau.",
+    "Arêtes droites, aussi longues que les écailles."
+   ],
+   "sosies": [
+    {
+     "nom": "Brome mou",
+     "toxique": false,
+     "texte": "Tout poilu, à grappe courte et serrée."
+    },
+    {
+     "nom": "Brome stérile",
+     "toxique": false,
+     "texte": "Grands rameaux pendants, à longues arêtes."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne le dit comestible."
+   ],
+   "anecdote": "Il aime les prés humides, qu'on draine et qu'on remplace par des immeubles. En trouver un est un petit signe que la terre a de la mémoire.",
+   "guide": "herbes",
+   "fleur": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    6,
+    7
+   ],
+   "recolte": [],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "pelouse"
+   ],
+   "lieux": [
+    "Parc de la Grande Plaine (juin 2014)",
+    "Rue Michel-Ange (mars 2009)"
+   ],
+   "sources": [],
+   "sansphoto": true
+  },
+  {
+   "id": "bromus-hordeaceus",
+   "n": 238,
+   "nom": "Brome mou",
+   "alias": [
+    "Brome mollet"
+   ],
+   "latin": "Bromus hordeaceus",
+   "famille": "Poacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Herbe gris-vert, douce comme du velours.",
+    "Épillets ovales et poilus, dressés en bouquet serré.",
+    "Arêtes courtes, droites."
+   ],
+   "sosies": [
+    {
+     "nom": "Brome en grappe",
+     "toxique": false,
+     "texte": "Lisse et luisant, à grappe étroite."
+    },
+    {
+     "nom": "Orge des rats",
+     "toxique": false,
+     "texte": "Un seul épi, à longues barbes raides."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne le dit comestible."
+   ],
+   "anecdote": "Caresse ses feuilles de haut en bas. Peu d'herbes sont aussi douces, d'où son nom. Elle meurt en juin, et la pelouse devient paille en une semaine.",
+   "guide": "vies",
+   "fleur": [
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    5,
+    6,
+    7
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Prairies de Pech-David (mai 2007)",
+    "Rive droite du canal du Midi, à la cale sèche (mai 2017)"
+   ],
+   "sources": [],
+   "sansphoto": true
+  },
+  {
+   "id": "carex-divulsa",
+   "n": 239,
+   "nom": "Laîche écartée",
+   "alias": [
+    "Carex écarté"
+   ],
+   "latin": "Carex divulsa",
+   "famille": "Cypéracées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Petites boules vertes, bien espacées sur la tige.",
+    "Tige fine à trois angles, qui se penche.",
+    "Touffe verte toute l'année, au pied des arbres."
+   ],
+   "sosies": [
+    {
+     "nom": "Laîche des renards",
+     "toxique": false,
+     "texte": "Un gros épi brun et serré."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible."
+   ],
+   "anecdote": "« Divulsa » veut dire « arrachée » en latin : ses épis semblent avoir été tirés un par un vers le haut. C'est l'une des laîches les plus faciles à croiser en ville.",
+   "guide": "herbes",
+   "fleur": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "fruit": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "sous-bois"
+   ],
+   "lieux": [
+    "Trottoir de la rue Frizac (août 2019)",
+    "Trottoir de la rue du Sergent-Nicoleau (octobre 2020)",
+    "Bois de l'île du Ramier (avril 2016)"
+   ],
+   "sources": [],
+   "sansphoto": true
+  },
+  {
+   "id": "catapodium-rigidum",
+   "n": 240,
+   "nom": "Catapode rigide",
+   "alias": [
+    "Pâturin rigide",
+    "Desmazérie rigide"
+   ],
+   "latin": "Catapodium rigidum",
+   "wiki": "Catapodium",
+   "famille": "Poacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "mur",
+   "signes": [
+    "Petite herbe raide comme du fil de fer.",
+    "Grappe plate, toute tournée du même côté.",
+    "Souvent rougeâtre, dans les fentes au soleil."
+   ],
+   "sosies": [
+    {
+     "nom": "Pâturin annuel",
+     "toxique": false,
+     "texte": "Souple et vert tendre, à grappe en triangle."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne le dit comestible."
+   ],
+   "anecdote": "Il mesure dix centimètres et ne vit que quelques mois. Tout son plan tient en trois mots : pousser, semer, sécher.",
+   "guide": "trottoir",
+   "fleur": [
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    5,
+    6,
+    7
+   ],
+   "recolte": [],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "couleurs": [
+    "vert",
+    "rouge"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "mur",
+    "trottoir"
+   ],
+   "lieux": [
+    "Partout sur les trottoirs et les murs (mai 2005)",
+    "Jardin de la rue Raspail (juin 2008)",
+    "Friche du boulevard Escande (mars 2008)"
+   ],
+   "sources": [],
+   "sansphoto": true
+  },
+  {
+   "id": "nassella-tenuissima",
+   "n": 241,
+   "nom": "Cheveux d'ange",
+   "alias": [
+    "Stipe du Mexique"
+   ],
+   "latin": "Nassella tenuissima",
+   "wiki": "Nassella",
+   "famille": "Poacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Touffe de fils souples, fins comme des cheveux.",
+    "Vert tendre, puis blonde en été.",
+    "Ondule au moindre souffle."
+   ],
+   "sosies": [
+    {
+     "nom": "Barbon andropogon",
+     "toxique": false,
+     "texte": "De vrais plumeaux blancs en éventail."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible."
+   ],
+   "anecdote": "Les jardiniers l'ont plantée pour sa chevelure. Elle s'est ressemée toute seule dans les fentes du trottoir. Son vrai coiffeur, c'est le vent d'autan.",
+   "guide": "ailleurs",
+   "fleur": [
+    5,
+    6,
+    7
+   ],
+   "fruit": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert",
+    "jaune"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir"
+   ],
+   "lieux": [
+    "Trottoir de la rue Georges-Clemenceau (juillet 2019)",
+    "Trottoir de l'avenue Jean-Rieux (octobre 2020)",
+    "Rue Picot (août 2019)"
+   ],
+   "sources": [],
+   "repere": "Regarde la touffe, au pied du poteau.",
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "elytrigia-repens",
+   "n": 242,
+   "nom": "Chiendent rampant",
+   "alias": [
+    "Chiendent officinal",
+    "Petit chiendent"
+   ],
+   "latin": "Elytrigia repens",
+   "wiki": "Elymus repens",
+   "famille": "Poacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Épi plat, épillets collés par leur côté large.",
+    "Longues tiges blanches et pointues sous la terre.",
+    "Feuilles vert mat, un peu rêches dessus."
+   ],
+   "sosies": [
+    {
+     "nom": "Ray-grass",
+     "toxique": false,
+     "texte": "Épillets collés par la tranche."
+    },
+    {
+     "nom": "Chiendent pied-de-poule",
+     "toxique": false,
+     "texte": "Quatre ou cinq doigts au bout de la tige."
+    }
+   ],
+   "usage": [
+    "Rhizomes lavés, séchés et moulus : une farine de temps de famine.",
+    "En ville, le sol est trop sale pour les manger."
+   ],
+   "anecdote": "Son nom vient des chiens, qui le mâchent quand ils ont mal au ventre. Coupe son rhizome en dix, tu auras dix chiendents. Les jardiniers en pleurent.",
+   "guide": "clones",
+   "fleur": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "fruit": [
+    7,
+    8,
+    9
+   ],
+   "recolte": [
+    1,
+    2,
+    10,
+    11,
+    12
+   ],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Pied des platanes, allées des Demoiselles (avril 2012)",
+    "Partout dans la ville (mai 2005)"
+   ],
+   "sources": [
+    "PFAF, Elytrigia repens",
+    "Archives des plantes sauvages mangées en Pologne en 1948 (2008)"
+   ],
+   "sansphoto": true
+  },
+  {
+   "id": "elytrigia-pungens",
+   "n": 243,
+   "nom": "Chiendent piquant",
+   "alias": [
+    "Chiendent des champs"
+   ],
+   "latin": "Elytrigia pungens",
+   "wiki": "Elymus",
+   "famille": "Poacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Tout est gris bleuté, et raide.",
+    "Feuilles enroulées, au bout piquant.",
+    "Épi long et étroit."
+   ],
+   "sosies": [
+    {
+     "nom": "Chiendent rampant",
+     "toxique": false,
+     "texte": "Vert mat, à feuilles plates et souples."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne le dit comestible."
+   ],
+   "anecdote": "Il ressemble beaucoup à ses cousins des bords de mer, qui retiennent les dunes. Ici, il retient les berges du canal. Même métier, autre plage.",
+   "guide": "sol",
+   "fleur": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert",
+    "bleu"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "eau",
+    "pelouse"
+   ],
+   "lieux": [
+    "Berge droite du canal du Midi, aux Minimes (avril 2009)"
+   ],
+   "sources": [],
+   "sansphoto": true
+  },
+  {
+   "id": "echinochloa-crus-galli",
+   "n": 244,
+   "nom": "Pied-de-coq",
+   "alias": [
+    "Panic pied-de-coq",
+    "Millet du Japon"
+   ],
+   "latin": "Echinochloa crus-galli",
+   "famille": "Poacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Grappes épaisses et hérissées, souvent violettes.",
+    "Aucune languette à la base des feuilles.",
+    "Tige plate et rougeâtre en bas."
+   ],
+   "sosies": [
+    {
+     "nom": "Digitaire sanguine",
+     "toxique": false,
+     "texte": "Des doigts fins, et des feuilles poilues."
+    }
+   ],
+   "usage": [
+    "Graines cuites en bouillie, ou moulues en farine.",
+    "Jamais de grain noir et long : c'est l'ergot, un champignon très toxique."
+   ],
+   "anecdote": "En Chine, à force de désherber les rizières à la main, on a laissé survivre les pieds qui ressemblaient le plus au riz. L'herbe s'est déguisée, sans le vouloir.",
+   "guide": "herbes",
+   "fleur": [
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [
+    8,
+    9,
+    10
+   ],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "vert",
+    "violet"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "eau",
+    "trottoir"
+   ],
+   "lieux": [
+    "Écluse, pointe nord de l'île du Ramier (août 2007)",
+    "Pont Saint-Michel (août 2011)",
+    "Rizière du Muséum, à la Maourine (septembre 2009)"
+   ],
+   "sources": [
+    "PFAF, Echinochloa crus-galli",
+    "Université Purdue, Famine Foods, Panicum crus-galli"
+   ],
+   "sansphoto": true
+  },
+  {
+   "id": "eleusine-indica",
+   "n": 245,
+   "nom": "Éleusine des Indes",
+   "alias": [
+    "Pied-de-poule d'Inde"
+   ],
+   "latin": "Eleusine indica",
+   "famille": "Poacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Doigts larges et plats, au bout de la tige.",
+    "Souvent un doigt de plus, un peu en dessous.",
+    "Touffe écrasée, blanchâtre à la base."
+   ],
+   "sosies": [
+    {
+     "nom": "Chiendent pied-de-poule",
+     "toxique": false,
+     "texte": "Doigts fins, et tiges qui rampent."
+    },
+    {
+     "nom": "Digitaire sanguine",
+     "toxique": false,
+     "texte": "Doigts fins, et feuilles poilues."
+    }
+   ],
+   "usage": [
+    "Graines cuites, en bouillie ou en farine.",
+    "Jamais de grain noir et long : c'est l'ergot, un champignon très toxique."
+   ],
+   "anecdote": "Une cousine d'Afrique, l'éleusine cultivée, nourrit des millions de gens. Celle des trottoirs préfère nous résister : arrache-la, tu verras, elle tient comme un clou.",
+   "guide": "carbone",
+   "fleur": [
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [
+    8,
+    9,
+    10
+   ],
+   "visible": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir"
+   ],
+   "lieux": [
+    "Trottoir de la rue du Sergent-Nicoleau (octobre 2020)",
+    "Trottoirs du pont Pierre-de-Coubertin (juillet 2008)",
+    "Place Roger-Arnaud (août 2009)"
+   ],
+   "sources": [
+    "PFAF, Eleusine indica",
+    "Université Purdue, Famine Foods, Eleusine indica"
+   ],
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "cortaderia-selloana",
+   "n": 246,
+   "nom": "Herbe de la Pampa",
+   "alias": [
+    "Gynérium"
+   ],
+   "latin": "Cortaderia selloana",
+   "famille": "Poacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Plumeaux géants, blancs ou rosés.",
+    "Énorme touffe, plus haute que toi.",
+    "Feuilles coupantes comme une scie."
+   ],
+   "sosies": [
+    {
+     "nom": "Roseau",
+     "toxique": false,
+     "texte": "Au bord de l'eau, à plumeaux bruns et tiges feuillées."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible.",
+    "Ses feuilles entaillent les doigts : on ne tire pas dessus."
+   ],
+   "anecdote": "Un seul plumeau peut contenir plus de cent mille graines, que le vent emporte à des kilomètres. En France, il est interdit de la vendre et de la planter depuis 2023.",
+   "guide": "ailleurs",
+   "fleur": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "blanc"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "pelouse",
+    "eau"
+   ],
+   "lieux": [
+    "Berge de l'Hers, au Palays (février 2016)",
+    "Friche du boulevard Richard-Wagner (octobre 2020)",
+    "Ancien aérodrome de Montaudran (août 2010)"
+   ],
+   "sources": [],
+   "cadre": [
+    598,
+    900
+   ]
+  },
+  {
+   "id": "lolium-perenne",
+   "n": 247,
+   "nom": "Ray-grass",
+   "alias": [
+    "Ivraie vivace",
+    "Gazon anglais"
+   ],
+   "latin": "Lolium perenne",
+   "famille": "Poacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Épi plat, épillets collés par la tranche.",
+    "Feuilles vert foncé, très brillantes dessous.",
+    "Base de la tige souvent rouge."
+   ],
+   "sosies": [
+    {
+     "nom": "Chiendent rampant",
+     "toxique": false,
+     "texte": "Épillets collés par leur côté large."
+    }
+   ],
+   "usage": [
+    "Ce n'est pas une céréale. On n'en mange pas.",
+    "Jamais de grain noir et long : c'est l'ergot, un champignon très toxique."
+   ],
+   "anecdote": "C'est l'herbe des stades et des pelouses. Sa cousine, l'ivraie enivrante, rendait le pain toxique. C'est elle qu'il faut « séparer du bon grain ».",
+   "guide": "meristeme",
+   "fleur": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Friche de la piste des Géants, à Montaudran (juin 2020)",
+    "Rue Louis-Vitet, à la passerelle (avril 2007)"
+   ],
+   "sources": [
+    "PFAF, Lolium perenne"
+   ],
+   "sansphoto": true
+  },
+  {
+   "id": "juncus-effusus",
+   "n": 248,
+   "nom": "Jonc épars",
+   "alias": [
+    "Jonc ample",
+    "Jonc diffus"
+   ],
+   "latin": "Juncus effusus",
+   "famille": "Joncacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Touffe de tiges rondes et lisses, vert vif.",
+    "Bouquet brun, qui semble sortir du flanc de la tige.",
+    "Moelle blanche et continue, comme du polystyrène."
+   ],
+   "sosies": [
+    {
+     "nom": "Jonc glauque",
+     "toxique": true,
+     "texte": "Gris bleuté et rayé, à moelle en échelle."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne le dit comestible.",
+    "Il est peut-être toxique pour le bétail."
+   ],
+   "anecdote": "Au Japon, on tresse ses tiges pour faire les tatamis. Il faut plusieurs milliers de brins pour un seul tapis, et la pièce sent le foin frais pendant des mois.",
+   "guide": "herbes",
+   "fleur": [
+    1,
+    5,
+    6,
+    7,
+    8
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "aucune",
+   "milieux": [
+    "eau"
+   ],
+   "lieux": [
+    "Source du rond-point de Ginestous (janvier 2007)"
+   ],
+   "sources": [
+    "PFAF, Juncus effusus"
+   ],
+   "sansphoto": true
+  },
+  {
+   "id": "juncus-glaucus",
+   "n": 249,
+   "nom": "Jonc glauque",
+   "alias": [
+    "Jonc courbé",
+    "Jonc des jardiniers"
+   ],
+   "latin": "Juncus glaucus",
+   "wiki": "Juncus inflexus",
+   "famille": "Joncacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Tiges gris bleuté, avec de fines côtes en relief.",
+    "Moelle en échelle, coupée de vides.",
+    "Bouquet brun et lâche, sur le côté de la tige."
+   ],
+   "sosies": [
+    {
+     "nom": "Jonc épars",
+     "toxique": false,
+     "texte": "Vert vif et lisse, à moelle continue."
+    }
+   ],
+   "usage": [
+    "Toxique pour le bétail. On ne le mange pas."
+   ],
+   "anecdote": "Les jardiniers s'en servaient de ficelle, pour attacher la vigne et les salades. Il est si solide qu'on n'arrive pas à le casser d'un coup sec.",
+   "guide": "herbes",
+   "fleur": [
+    6,
+    7,
+    8
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert",
+    "bleu"
+   ],
+   "feuille": "aucune",
+   "milieux": [
+    "eau"
+   ],
+   "lieux": [
+    "Digue de la Garonne, en aval du pont des Catalans (septembre 2009)"
+   ],
+   "sources": [
+    "PFAF, Juncus inflexus"
+   ],
+   "sansphoto": true
+  },
+  {
+   "id": "rostraria-cristata",
+   "n": 250,
+   "nom": "Fausse fléole",
+   "alias": [
+    "Koelérie à crêtes"
+   ],
+   "latin": "Rostraria cristata",
+   "wiki": "Koeleria",
+   "famille": "Poacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Épi dense et brillant, doux entre les doigts.",
+    "Épi souvent découpé en petits lobes.",
+    "Petite annuelle poilue, des endroits secs."
+   ],
+   "sosies": [
+    {
+     "nom": "Orge des rats",
+     "toxique": false,
+     "texte": "Épi à longues barbes raides."
+    },
+    {
+     "nom": "Sétaire verte",
+     "toxique": false,
+     "texte": "Épi hérissé de longues soies, en été."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible."
+   ],
+   "anecdote": "Elle pousse en rangs serrés dans tous les endroits secs. En mai, elle luit au soleil. En juin, elle a déjà disparu, ses graines rangées dans le goudron.",
+   "guide": "trottoir",
+   "fleur": [
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    5,
+    6
+   ],
+   "recolte": [],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "mur"
+   ],
+   "lieux": [
+    "Rempart de l'écluse de Brienne (avril 2009)",
+    "Voie ferrée, rue Pierre-Cazeneuve (mai 2011)",
+    "Galets de l'écluse Saint-Michel (mai 2010)"
+   ],
+   "sources": [],
+   "repere": "Regarde la petite herbe, au pied du mur.",
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "carex-pendula",
+   "n": 251,
+   "nom": "Laîche à épis pendants",
+   "alias": [
+    "Grande laîche",
+    "Laîche géante"
+   ],
+   "latin": "Carex pendula",
+   "famille": "Cypéracées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Longs épis pendants, comme des chatons.",
+    "Énorme touffe de feuilles larges et luisantes.",
+    "Grande tige à trois angles, qui se courbe."
+   ],
+   "sosies": [
+    {
+     "nom": "Laîche glauque",
+     "toxique": false,
+     "texte": "Bien plus petite, à feuilles bleutées."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible."
+   ],
+   "anecdote": "Une touffe peut dépasser un mètre cinquante. Elle marque souvent l'endroit où une source affleure. Dans un bois, suis-la : tu trouveras de l'eau.",
+   "guide": "sol",
+   "fleur": [
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    6,
+    7,
+    8
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "sous-bois",
+    "eau"
+   ],
+   "lieux": [
+    "Bois de la Garonne, quartier Croix-de-Pierre (avril 2008)",
+    "Berges du Roussimort, domaine de Candie (mai 2014)"
+   ],
+   "sources": [],
+   "sansphoto": true
+  },
+  {
+   "id": "carex-vulpina",
+   "n": 252,
+   "nom": "Laîche des renards",
+   "alias": [
+    "Carex des renards"
+   ],
+   "latin": "Carex vulpina",
+   "famille": "Cypéracées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Gros épi brun et serré, hérissé de pointes.",
+    "Tige épaisse à trois angles tranchants.",
+    "Dans la vase, au bord de l'eau."
+   ],
+   "sosies": [
+    {
+     "nom": "Laîche écartée",
+     "toxique": false,
+     "texte": "Fine, à petites boules espacées."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible."
+   ],
+   "anecdote": "Son épi roux et touffu rappelait une queue de renard. Fais rouler sa tige entre deux doigts, mais doucement : les angles coupent.",
+   "guide": "herbes",
+   "fleur": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    6,
+    7,
+    8
+   ],
+   "recolte": [],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "eau"
+   ],
+   "lieux": [
+    "Écluse du pont Saint-Michel (juin 2009)",
+    "Étang du port de l'Embouchure (mars 2014)"
+   ],
+   "sources": [],
+   "sansphoto": true
+  },
+  {
+   "id": "carex-flacca",
+   "n": 253,
+   "nom": "Laîche glauque",
+   "alias": [
+    "Langue-de-pic"
+   ],
+   "latin": "Carex flacca",
+   "famille": "Cypéracées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Feuilles bleutées dessous, vertes dessus.",
+    "Un épi brun dressé, puis des épis sombres qui pendent.",
+    "Petites tiges à trois angles, en tapis."
+   ],
+   "sosies": [
+    {
+     "nom": "Laîche à épis pendants",
+     "toxique": false,
+     "texte": "Géante, à très longs épis verts."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible."
+   ],
+   "anecdote": "Sur la même tige, l'épi du haut est mâle, ceux du bas sont femelles. Le vent se charge des présentations.",
+   "guide": "soi",
+   "fleur": [
+    3,
+    4,
+    5
+   ],
+   "fruit": [
+    5,
+    6,
+    7
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert",
+    "noir"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "pelouse",
+    "eau"
+   ],
+   "lieux": [
+    "Rive droite du canal du Midi (avril 2019)",
+    "Bassins de radoub, allées des Demoiselles (mars 2010)",
+    "Ancienne piste de Montaudran (avril 2007)"
+   ],
+   "sources": [],
+   "sansphoto": true
+  },
+  {
+   "id": "luzula-campestris",
+   "n": 254,
+   "nom": "Luzule des champs",
+   "alias": [
+    "Luzule champêtre"
+   ],
+   "latin": "Luzula campestris",
+   "famille": "Joncacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Longs poils blancs au bord des feuilles.",
+    "Petites étoiles brunes, à étamines jaunes.",
+    "Une des premières fleurs des pelouses maigres."
+   ],
+   "sosies": [
+    {
+     "nom": "Pâturin annuel",
+     "toxique": false,
+     "texte": "Feuilles sans poils, et grappe verte en triangle."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible."
+   ],
+   "anecdote": "Regarde ses minuscules fleurs à la loupe : six pièces, six étamines, un pistil. C'est le plan exact d'un lis, en brun et en miniature.",
+   "guide": "ovaire",
+   "fleur": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "fruit": [
+    4,
+    5,
+    6
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "noir",
+    "jaune"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "pelouse"
+   ],
+   "lieux": [
+    "Rive droite du canal du Midi, anciens terrains de sport (février 2016)"
+   ],
+   "sources": [],
+   "sansphoto": true
+  },
+  {
+   "id": "paspalum-dilatatum",
+   "n": 255,
+   "nom": "Paspale dilaté",
+   "alias": [
+    "Herbe de Dallis",
+    "Millet bâtard"
+   ],
+   "latin": "Paspalum dilatatum",
+   "famille": "Poacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Trois à sept épis penchés, d'un seul côté.",
+    "Graines rondes et plates, frangées de soies.",
+    "Petits stigmates noirs qui pendent."
+   ],
+   "sosies": [
+    {
+     "nom": "Pied-de-coq",
+     "toxique": false,
+     "texte": "Grappes épaisses, souvent violettes et hérissées."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne le dit comestible.",
+    "Un champignon toxique, un ergot, colle souvent à ses graines."
+   ],
+   "anecdote": "Il vient d'Amérique du Sud, invité comme fourrage. En août, quand le gazon anglais jaunit, c'est l'une des rares herbes encore vertes sur les berges.",
+   "guide": "carbone",
+   "fleur": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert",
+    "noir"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "eau",
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Rive droite de la Garonne, au pont des Catalans (août 2012)",
+    "Berge du canal du Midi, à Compans (novembre 2006)"
+   ],
+   "sources": [],
+   "sansphoto": true
+  },
+  {
+   "id": "poa-trivialis",
+   "n": 256,
+   "nom": "Pâturin commun",
+   "alias": [
+    "Gazon d'Angleterre"
+   ],
+   "latin": "Poa trivialis",
+   "famille": "Poacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Grappe légère en forme de sapin.",
+    "Longue languette blanche et pointue à la feuille.",
+    "Tige un peu rêche sous l'épi."
+   ],
+   "sosies": [
+    {
+     "nom": "Pâturin annuel",
+     "toxique": false,
+     "texte": "Plus petit, tout lisse, à languette courte."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne le dit comestible."
+   ],
+   "anecdote": "« Trivialis » veut dire « des carrefours » en latin, là où trois chemins se croisent. C'est aussi l'origine du mot trivial : ce qu'on raconte au coin de la rue.",
+   "guide": "noms",
+   "fleur": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "pelouse",
+    "trottoir",
+    "eau"
+   ],
+   "lieux": [
+    "Devant le Muséum (mars 2014)",
+    "Canal du Midi, boulevard de la Méditerranée (avril 2010)"
+   ],
+   "sources": [],
+   "sansphoto": true
+  },
+  {
+   "id": "phragmites-australis",
+   "n": 257,
+   "nom": "Roseau",
+   "alias": [
+    "Roseau commun",
+    "Sagne"
+   ],
+   "latin": "Phragmites australis",
+   "famille": "Poacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Grands plumeaux brun violacé, penchés par le vent.",
+    "Tiges creuses de deux à quatre mètres.",
+    "Une couronne de poils à la base des feuilles."
+   ],
+   "sosies": [
+    {
+     "nom": "Herbe de la Pampa",
+     "toxique": false,
+     "texte": "Plumeaux blancs, et touffe de feuilles coupantes."
+    }
+   ],
+   "usage": [
+    "Une seule source le dit comestible. On attend une confirmation.",
+    "Et l'eau des villes ne se goûte pas."
+   ],
+   "anecdote": "Sous l'eau, ses racines nettoient : des villages entiers épurent leurs eaux sales avec un simple champ de roseaux. Et la sagne couvre encore les cabanes de Camargue.",
+   "guide": "racines",
+   "fleur": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "violet"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "eau"
+   ],
+   "lieux": [
+    "Étang de la Maourine (juin 2010)",
+    "Bord du canal du Midi, au pont-canal (juin 2010)"
+   ],
+   "sources": [
+    "PFAF, Phragmites australis"
+   ],
+   "repere": "Regarde les plumeaux, au bord de l'eau.",
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "setaria-verticillata",
+   "n": 258,
+   "nom": "Sétaire rugueuse",
+   "alias": [
+    "Panic rude"
+   ],
+   "latin": "Setaria verticillata",
+   "famille": "Poacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Épi étroit qui accroche quand on le remonte.",
+    "Les épis se collent entre eux et aux vêtements.",
+    "Soies courtes, souvent violacées."
+   ],
+   "sosies": [
+    {
+     "nom": "Sétaire verte",
+     "toxique": false,
+     "texte": "Épi doux, qui n'accroche pas."
+    }
+   ],
+   "usage": [
+    "Graines cuites, comme du millet.",
+    "Jamais de grain noir et long : c'est l'ergot, un champignon très toxique."
+   ],
+   "anecdote": "Frotte l'épi vers le haut, puis vers le bas. Dans un sens il glisse, dans l'autre il mord : ses soies portent de minuscules crochets tournés vers le bas.",
+   "guide": "voyages",
+   "fleur": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [
+    8,
+    9,
+    10
+   ],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "vert",
+    "violet"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir"
+   ],
+   "lieux": [
+    "Trottoir de la rue du Midi (septembre 2020)",
+    "Trottoir de la rue du Colonel-Toussaint (septembre 2020)",
+    "Boulevard de Suisse (juin 2008)"
+   ],
+   "sources": [
+    "Université Purdue, Famine Foods, Setaria verticillata",
+    "Université d'Arizona, les Setaria mangées par les humains"
+   ],
+   "sansphoto": true
+  },
+  {
+   "id": "setaria-viridis",
+   "n": 259,
+   "nom": "Sétaire verte",
+   "alias": [
+    "Panic vert",
+    "Millet sauvage"
+   ],
+   "latin": "Setaria viridis",
+   "famille": "Poacées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Épi en queue de chat, doux et penché.",
+    "Longues soies vertes ou dorées.",
+    "Languette de la feuille faite de poils."
+   ],
+   "sosies": [
+    {
+     "nom": "Sétaire rugueuse",
+     "toxique": false,
+     "texte": "Épi qui accroche quand on le remonte."
+    },
+    {
+     "nom": "Fausse fléole",
+     "toxique": false,
+     "texte": "Au printemps, sans longues soies."
+    }
+   ],
+   "usage": [
+    "Graines cuites, comme du millet.",
+    "Jamais de grain noir et long : c'est l'ergot, un champignon très toxique."
+   ],
+   "anecdote": "C'est la mère du millet des oiseaux. En Chine, on l'a domestiquée il y a environ huit mille ans, et ce fut longtemps la céréale du nord, avant le blé.",
+   "guide": "ancetres",
+   "fleur": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [
+    8,
+    9,
+    10
+   ],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir"
+   ],
+   "lieux": [
+    "Trottoir de la rue de Giroussens (octobre 2020)",
+    "Trottoirs du pont Pierre-de-Coubertin (juillet 2008)",
+    "Friche du chemin Lapujade (août 2009)"
+   ],
+   "sources": [
+    "PFAF, Setaria viridis",
+    "Université d'Arizona, les Setaria mangées par les humains"
+   ],
+   "cadre": [
+    598,
+    900
+   ]
+  },
+  {
+   "id": "cyperus-eragrostis",
+   "n": 260,
+   "nom": "Souchet vigoureux",
+   "alias": [
+    "Souchet robuste",
+    "Souchet fausse éragrostide"
+   ],
+   "latin": "Cyperus eragrostis",
+   "famille": "Cypéracées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Boules vert clair, faites d'épillets plats.",
+    "Longues feuilles en parasol sous les fleurs.",
+    "Tige pleine, à trois angles."
+   ],
+   "sosies": [
+    {
+     "nom": "Souchet long",
+     "toxique": false,
+     "texte": "Épillets brun-rouge, fins et espacés."
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne le dit comestible."
+   ],
+   "anecdote": "Avec son parasol de feuilles, on dirait un petit papyrus. Ce n'est pas un hasard : le papyrus est un souchet, lui aussi. Celui-ci vient d'Amérique du Sud.",
+   "guide": "herbes",
+   "fleur": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "eau",
+    "trottoir"
+   ],
+   "lieux": [
+    "Caniveau de la rue Fontenay (octobre 2020)",
+    "Berge de la Garonne, quai de Tounis (novembre 2006)",
+    "Écluse, pointe nord de l'île du Ramier (août 2007)"
+   ],
+   "sources": [],
+   "repere": "Regarde la touffe, au bord de l'eau.",
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "cyperus-longus",
+   "n": 261,
+   "nom": "Souchet long",
+   "alias": [
+    "Souchet odorant"
+   ],
+   "latin": "Cyperus longus",
+   "famille": "Cypéracées",
+   "rarete": "C",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Épillets brun-rouge, fins comme des aiguilles.",
+    "Trois à six longues feuilles sous le bouquet.",
+    "Rhizome parfumé, à odeur de violette."
+   ],
+   "sosies": [
+    {
+     "nom": "Souchet vigoureux",
+     "toxique": false,
+     "texte": "Boules vert clair et serrées."
+    }
+   ],
+   "usage": [
+    "Une seule source le dit comestible. On attend une confirmation."
+   ],
+   "anecdote": "Son rhizome sent la violette et le bois. Séché, il a longtemps servi aux parfumeurs, et à parfumer le linge.",
+   "guide": "grimoires",
+   "fleur": [
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "rouge"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "eau"
+   ],
+   "lieux": [
+    "Garonne, entre le Pont-Neuf et le quai de Tounis (juillet 2005)",
+    "Jardin des plantes (octobre 2013)"
+   ],
+   "sources": [
+    "PFAF, Cyperus longus"
+   ],
+   "sansphoto": true
   }
  ],
  "guides": [

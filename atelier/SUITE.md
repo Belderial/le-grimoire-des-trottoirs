@@ -4,8 +4,8 @@ Notes de travail pour Claude, à lire avant d'ajouter des cartes.
 
 ## Où on en est
 
-- Première vague : 262 plantes communes, sans les arbres. 234 cartes sont faites : les 73 très communes et 161 communes.
-- Restent les 27 herbes, laîches et joncs communs, à lister avec `python3 atelier/outils/reste.py C`.
+- Première vague terminée le 29 décembre 2026 : 261 cartes, soit les 73 plantes très communes et les 188 communes de l'inventaire, sans les arbres.
+- Deuxième vague : 239 plantes peu communes, à lister avec `python3 atelier/outils/reste.py PC`. Puis les rares (`R`, `RR`), les champignons et les arbres, si elle le demande.
 - Après : les peu communes (`PC`), les rares (`R`, `RR`), puis les champignons, puis les arbres.
 - Prévu plus tard : des cartes d'avertissement pour les sosies dangereux.
 
@@ -51,7 +51,7 @@ Deux recueils, choisis en haut de la page : `partie: livre` (Le petit livre des 
 1. Choisir une quarantaine de plantes avec `reste.py`.
 2. `python3 atelier/outils/releves.py liste.txt 4 80 photos` donne les relevés et range les photos du Muséum.
 3. Chercher la comestibilité, la toxicité et les sosies dangereux.
-4. Dessiner dans un nouveau fichier `atelier/plantes11.py`, qui commence par `from plantes10 import *` et remplace `RECETTES`. Le lancer, puis regarder `python3 atelier/outils/planche.py id1 id2`.
+4. Dessiner dans un nouveau fichier `atelier/plantes13.py`, qui commence par `from plantes12 import *` et remplace `RECETTES`. Le lancer, puis regarder `python3 atelier/outils/planche.py id1 id2`.
 5. Ajouter les textes dans `contenu.json`, les nouvelles familles à leur place dans l'arbre, puis changer `version` et `nouveautes`.
 6. `python3 atelier/construire.py`.
 7. Essais : `essai_complet.py`, `essai_photo.py`, et des captures avec `vues.py`.
