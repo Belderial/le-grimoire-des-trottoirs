@@ -78,7 +78,9 @@ Les outils demandent `cairocffi`, `opencv-python-headless`, `pillow`, `numpy` et
 - `jeux.json` : les tris de L'averse, écrits par `atelier/tris.py`. Un tri par chapitre quand le chapitre s'y prête.
 - Images : `atelier/jardin.py` (ciels, tuiles, clients, affiches) et `atelier/pousses.py` (les plantes sans décor).
 - **Pour chaque nouvelle carte** : ajouter le champ `vie` (annuelle, bisannuelle, vivace, ligneuse) et lancer `python3 atelier/pousses.py`. `construire.py` refuse sinon.
-- Équilibre : `node atelier/outils/economie.js 4 27 12` simule deux mois. À garder : l'eau achetée reste sous 15 pièces par jour, même avec 40 tuiles.
+- Équilibre voulu par elle : l'entretien demande environ 20 minutes de mini-jeux par jour, quelle que soit la taille du jardin. L'eau fait presque tout : `PART` (ce que rapporte une plante) plus une part de `FIXE`, partagé entre les plantes. `node atelier/outils/economie.js 20 21 30` donne les minutes d'entretien par taille, et la progression. L'hypothèse est de 21 pièces par minute de jeu : `JA.jour` note ses vraies minutes et ses vraies pièces, affichées dans la page Mini-jeux. Lui demander ces chiffres avant de retoucher les prix.
+- Rotation : dix parties du même jeu au plein tarif (`LIBRE`), puis dix pour cent de moins par partie, jamais sous 40 %. Une partie d'un autre jeu ou une heure repose d'une partie.
+- Soins (`SOINS`) : purin d'ortie, compost, coccinelles, ruche, voile d'hivernage. Un seul parasite, le puceron. Les tuiles voisines comptent (`autour`), donc la largeur du jardin (`COL`, cinq) ne doit plus changer.
 - Essai : `python3 atelier/outils/essai_jardin.py`.
-- Avant de coder un mini-jeu qui n'est pas dans sa liste, elle veut valider l'idée. Sa liste : mots croisés, memory (normal, et cartes coupées en deux), snake, le faussaire d'herbiers, deux planches de six photos, plante à construire, plante cachée à dévoiler. Déjà faits : L'averse, L'échoppe, Le carré secret.
+- Avant de coder un mini-jeu qui n'est pas dans sa liste, elle veut valider l'idée. Restent dans sa liste : mots croisés (lent, écarté), memory (normal, et cartes coupées en deux), snake (peu de botanique), plante à construire (trop de dessins), plante cachée à dévoiler. Déjà faits : L'averse, L'échoppe, Le carré secret, Les jumelles (deux planches), Le faussaire.
 - Plus tard, peut-être : un côté RPG au jardin.

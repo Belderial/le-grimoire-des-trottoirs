@@ -158,6 +158,48 @@ def affiches():
         if i in(0,2,5,9): d=ImageDraw.Draw(q); d.rounded_rectangle((2,2,109,121),12,outline='#f0c56b',width=7)
         colle(im,q,x,y)
     im.convert('RGB').save(D+'affiche-carre.webp',quality=78,method=6)
-T={'ciel':lambda:[ciel('aube','aube',(250,300)),ciel('jour','ete',(800,190)),ciel('soir','crepuscule',(300,330)),ciel('nuit','nuit',(790,190),80)],'butte':lambda:[butte('a','#4f8088',.3),butte('b','#40707c',2.1),butte('c','#335f70',4.0)],'tuile':lambda:[tuile(n) for n in('trottoir','pelouse','mur','haie','sous-bois','eau')],'client':lambda:garde('clients',np.hstack([client(i) for i in range(6)]),80),'panier':panier,'nuage':nuage,'auvent':auvent,'rideau':rideau,'affiche':affiches}
+# --- soins et amenagements : 200 x 200 chacun, dans une bande ; la ruche a aussi sa grande image ---
+def arr(P,n=2):
+    P=np.asarray(P,float)
+    for _ in range(n): Q=np.roll(P,-1,0); P=np.stack([P*.75+Q*.25,P*.25+Q*.75],1).reshape(-1,2)
+    return P
+def paille(c,cx,by,l,h,n,ca,cb):
+    for k in range(n):
+        t=k/(n-1); w=l*math.sqrt(max(.05,1-(t*.94)**2.6)); y=by-h*t*.93; e=h/n*1.12; c.fill(arr(rec(cx-w/2,y-e,w,e),2),(ca,cb)[k%2])
+def ruche_(cx,by,k): return [lambda c:c.fill(arr(rec(cx-78*k,by-10*k,156*k,20*k),2),'#8a5a3e'),lambda c:paille(c,cx,by-8*k,132*k,128*k,8,'#e8b850','#d09a38'),lambda c:(c.circ((cx,by-30*k),17*k,'#4a3040'),c.fill(rec(cx-17*k,by-30*k,34*k,22*k),'#4a3040')),
+    lambda c:[(c.fill([(x+12*k*math.cos(a)*(1 if j<30 else 1),y+7.5*k*math.sin(a)) for j,a in enumerate(np.linspace(0,2*math.pi,40))],'#f0c56b'),[c.line([(x+d*k,y-6.5*k),(x+d*k,y+6.5*k)],'#3a2438',3.2*k) for d in(-3,3)],c.fill([(x+(-3+8*math.cos(a))*k,y+(-10+6*math.sin(a))*k) for a in np.linspace(0,2*math.pi,24)],'#f6f0ff',.9)) for x,y in ((cx-66*k,by-104*k),(cx+72*k,by-70*k))]]
+def soins():
+    def flacon():
+        return [lambda c:(c.fill(rec(84,28,32,30),'#c98d4e'),c.fill(arr([(82,50),(118,50),(118,76),(150,104),(150,180),(50,180),(50,104),(82,76)],2),'#8fbf9a')),lambda c:c.fill(arr([(58,112),(142,112),(142,174),(58,174)],2),'#3f7a4a'),lambda c:c.fill(arr(rec(64,112,72,54),1),'#fff0d8'),lambda c:[feu(c,100,160,a,l,9,'#4f8a58','#79b070') for a,l in((-90,40),(-140,26),(-40,26),(-160,18),(-20,18))]]
+    def sac():
+        return [lambda c:c.fill(arr([(40,86),(160,86),(172,184),(28,184)],2),'#c9a070'),lambda c:(c.fill(arr([(44,92),(62,66),(100,54),(138,66),(156,92),(100,104)],3),'#5a3f38'),[c.circ((x,y),r,'#7a5a4a') for x,y,r in((70,82,5),(96,70,6),(124,80,5),(110,92,4),(84,94,4))]),lambda c:c.fill(arr(rec(36,88,128,16),2),'#dcb888'),lambda c:(c.line([(100,66),(100,40)],'#5f8f4a',6),feu(c,100,46,-150,34,10,'#6fa85a','#94c470'),feu(c,100,44,-30,34,10,'#5f9a4e','#86bb64')),lambda c:[c.circ((x,144),13,'#8a5f3a',1,5) for x in(100,)]+[feu(c,100,152,-90,22,7,'#6f9a5a','#94c470')]]
+    def cocc():
+        t=np.linspace(math.pi,2*math.pi,40); return [lambda c:feu(c,22,150,-8,160,44,'#5f9a4e','#86bb64'),lambda c:c.circ((146,104),23,'#2a2035'),lambda c:(c.fill(np.vstack([[(94+58*math.cos(a),124+62*math.sin(a)) for a in t],[(152,124),(36,124)]]),'#d8483c'),c.line([(94,63),(94,122)],'#2a2035',5)),lambda c:[c.circ((x,y),r,'#2a2035') for x,y,r in((68,96,10),(118,92,10),(76,116,6),(114,114,6),(92,76,5))]+[c.circ((153,96),4,'#ffffff')]+[c.line([(156,86),(170,70)],'#2a2035',4),c.line([(146,82),(150,64)],'#2a2035',4)]]
+    def voile():
+        return [lambda c:c.circ((146,50),26,'#fff0b8'),lambda c:c.circ((136,44),22,'#54407a'),lambda c:(c.fill(np.vstack([[(100+82*math.cos(a),172+96*math.sin(a)) for a in np.linspace(math.pi,2*math.pi,50)],[(182,178),(18,178)]]),'#dfe6f6'),),lambda c:[c.line([(100+(82-d)*math.cos(a),172+(96-d*.1)*math.sin(a)) for a in np.linspace(math.pi,2*math.pi,40)],'#a9b6dc',4) for d in(4,34,62)],lambda c:[c.line([(x+9*math.cos(a),y+9*math.sin(a)),(x-9*math.cos(a),y-9*math.sin(a))],'#ffffff',3) for x,y in((40,60),(74,36),(178,92)) for a in(0,1.05,2.1)]+[c.fill(arr(rec(10,172,180,12),1),'#7a5a4a')]]
+    garde('soins',np.hstack([compo(200,200,l,None,.40,5,6) for l in(flacon(),sac(),cocc(),ruche_(100,178,.98),voile())]),80); garde('ruche',compo(210,281,ruche_(105,262,1.0),None,.40,5,6),80)
+def filou():
+    cx=120; pe='#e8bfa0'
+    def cape(c): c.fill([(18,246),(34,180),(84,158),(120,176),(156,158),(206,180),(222,246)],'#33234f'); c.fill([(60,176),(84,112),(104,176)],'#5b437c'); c.fill([(180,176),(156,112),(136,176)],'#5b437c')
+    def tete(c): x=np.linspace(0,2*math.pi,80); c.fill(np.stack([cx+42*np.sin(x),112+50*np.cos(x)],1),pe); [c.circ((cx+s*43,114),8,pe) for s in(-1,1)]
+    def masq(c): c.fill(arr([(74,96),(98,90),(120,98),(142,90),(166,96),(160,118),(140,122),(120,112),(100,122),(80,118)],2),'#2a2035'); [c.fill([(cx+s*20+10*math.cos(a),106+6*math.sin(a)) for a in np.linspace(0,2*math.pi,24)],'#fff6e4') for s in(-1,1)]; [c.circ((cx+s*20+4,106),3.6,'#2a2035') for s in(-1,1)]
+    def mous(c): [c.fill(taper(bez3(np.array([cx,134]),np.array([cx+s*18,130]),np.array([cx+s*34,148]),np.array([cx+s*46,126]),np.linspace(0,1,24)),11,1.5),'#4a3038') for s in(-1,1)]; c.line([(cx-9,146),(cx+2,150),(cx+13,144)],'#8a3040',3.5); c.fill([(cx-1,112),(cx+7,126),(cx-4,127)],mix(pe,'#7a3a3a',.3))
+    def chap(c): c.fill([(cx+76*math.cos(a),74+12*math.sin(a)) for a in np.linspace(0,2*math.pi,50)],'#2a2035'); c.fill([(cx-44,76),(cx-50,8),(cx+50,8),(cx+44,76)],'#33234f'); c.fill([(cx-45,72),(cx-46.5,54),(cx+46.5,54),(cx+45,72)],'#a33a63')
+    def plume(c): c.fill(taper(bez(np.array([204,232]),np.array([196,170]),np.array([226,120]),np.linspace(0,1,20)),4,2),'#f0c56b'); feu(c,204,196,-72,78,13,'#f6e8d0','#ffffff')
+    garde('faussaire',compo(240,240,[cape,tete,mous,masq,chap,plume],None,.38,5,6),80)
+def photo(k,t,rot):
+    im=Image.open(f'img/photos/{k}.webp').convert('RGB'); s=min(im.size); im=im.crop(((im.width-s)//2,(im.height-s)//2,(im.width+s)//2,(im.height+s)//2)).resize((t,t),Image.LANCZOS); f=Image.new('RGBA',(t+14,t+14),'#fff6e4'); f.paste(im,(7,7)); return f.rotate(rot,expand=True,resample=Image.BICUBIC)
+def affiches2():
+    from PIL import ImageDraw,ImageFont; import io; from fontTools.ttLib import TTFont
+    ouvre=lambda n:Image.open(D+n+'.webp').convert('RGBA'); W_,H_=900,400; b=io.BytesIO(); f=TTFont([os.path.join('polices',x) for x in os.listdir('polices') if 'acondo' in x][0]); f.flavor=None; f.save(b); po=lambda t:(b.seek(0),ImageFont.truetype(b,t))[1]
+    def base(c1,c2): g1,g2=gr(W_,H_); y=np.linspace(0,1,H_)[:,None,None]; a=np.array(h2b(c1))*(1-y)+np.array(h2b(c2))*y; a=np.clip(a*(1+.07*g1[...,None]+.08*g2[...,None]),0,255).astype(np.uint8); return Image.fromarray(a[...,::-1]).convert('RGBA')
+    im=base('#8a4a6a','#c98a94')
+    for i,(k,r) in enumerate((('ranunculus-ficaria',-4),('malva-sylvestris',3),('umbilicus-rupestris',-3),('trifolium-pratense',4),('veronica-persica',-5),('viola-odorata',2))): colle(im,photo(k,140,r),22+(i%3)*142,36+(i//3)*166)
+    for i,(k,r) in enumerate((('hedera-helix',3),('trifolium-pratense',-4),('papaver-rhoeas',2),('bellis-perennis',-3),('urtica-dioica',4),('convolvulus-arvensis',-2))): colle(im,carte(k,186,r),492+(i%3)*132,8+(i//3)*192)
+    d=ImageDraw.Draw(im); [d.ellipse((x-w,y-w,x+w,y+w),outline='#ffe27a',width=8) for x,y,w in((106,284,88),(680,102,96))]; im.convert('RGB').save(D+'affiche-jumelles.webp',quality=78,method=6)
+    im=base('#3a4a7a','#8c9bd0'); fe=Image.new('RGBA',(560,340),'#fbe9d0'); d=ImageDraw.Draw(fe); [d.line((250,70+i*66,536,70+i*66),fill='#d9c09a',width=3) for i in range(4)]
+    v=Image.open('img/vignettes/taraxacum-officinale.webp').convert('RGBA').resize((192,330)).crop((0,6,192,288)); fe.alpha_composite(v,(24,24)); [d.text((252,28+i*66),t,font=po(34),fill='#33234f') for i,t in enumerate(('Astéracée','Fleurs bleues','Pleure du lait','Vivace'))]
+    st=Image.new('RGBA',(210,84),(0,0,0,0)); e=ImageDraw.Draw(st); e.rounded_rectangle((4,4,205,79),12,outline='#c22a4a',width=7); e.text((105,42),'FAUX',font=po(56),fill='#c22a4a',anchor='mm'); fe.alpha_composite(st.rotate(9,expand=True,resample=Image.BICUBIC),(352,74)); colle(im,fe.rotate(-3,expand=True,resample=Image.BICUBIC),18,14); colle(im,ouvre('faussaire').resize((330,330)),580,76); im.convert('RGB').save(D+'affiche-faussaire.webp',quality=78,method=6)
+T={'ciel':lambda:[ciel('aube','aube',(250,300)),ciel('jour','ete',(800,190)),ciel('soir','crepuscule',(300,330)),ciel('nuit','nuit',(790,190),80)],'butte':lambda:[butte('a','#4f8088',.3),butte('b','#40707c',2.1),butte('c','#335f70',4.0)],'tuile':lambda:[tuile(n) for n in('trottoir','pelouse','mur','haie','sous-bois','eau')],'client':lambda:garde('clients',np.hstack([client(i) for i in range(6)]),80),'panier':panier,'nuage':nuage,'auvent':auvent,'rideau':rideau,'affiche':affiches,'soins':soins,'faussaire':filou,'affiche2':affiches2}
 if __name__=='__main__':
     for k in sys.argv[1:] or T: T[k](); print(k)
