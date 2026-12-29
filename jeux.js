@@ -134,7 +134,7 @@ function demande(){
 }
 function arrivee(){const S=PJ,d=demande();if(!d){S.der=[];if(!S.clients.length){S.etal=melange(S.B).slice(0,12);etaler()}return}let v;do v=Math.random()*6|0;while(S.clients.some(c=>c.v===v));const c={id:S.arrives++,v,d,r:S.pat*(d.double?1.25:1)};S.clients.push(c);if(S.clients.length===1)S.actif=0;fileJ()}
 function fileJ(){
-  const S=PJ;S.actif=Math.min(S.actif,Math.max(0,S.clients.length-1));$('.file').innerHTML=S.clients.map((c,i)=>`<button class="client ${i===S.actif?'actif':''}" data-client="${c.id}" style="--r:${Math.max(0,c.r/S.pat)}" aria-label="Client : ${esc(c.d.dit)}"><i class="tete" style="background-position:${c.v*20}% 0"></i><i class="temps"></i></button>`).join('')+`<span class="reste">${S.total-S.servis-S.clients.length>0?`encore ${S.total-S.arrives}`:''}</span>`;
+  const S=PJ;S.actif=Math.min(S.actif,Math.max(0,S.clients.length-1));$('.file').innerHTML=S.clients.map((c,i)=>`<button class="client ${i===S.actif?'actif':''}" data-client="${c.id}" style="--r:${Math.max(0,c.r/S.pat)}" aria-label="Client : ${esc(c.d.dit)}"><i class="bobine" style="background-position:${c.v*20}% 0"></i><i class="temps"></i></button>`).join('')+`<span class="reste">${S.total-S.servis-S.clients.length>0?`encore ${S.total-S.arrives}`:''}</span>`;
   const c=S.clients[S.actif];$('.parole').innerHTML=c?`<span>${typo(`« Je cherche ${c.d.dit}. »`)}</span>`:'';document.querySelectorAll('.etal .hors').forEach(x=>x.classList.remove('hors'));if(c?.aide)trier(c);
 }
 const trier=c=>document.querySelectorAll('[data-plante]').forEach((x,i)=>x.classList.toggle('hors',!c.aide.includes(PJ.etal[i].id)));

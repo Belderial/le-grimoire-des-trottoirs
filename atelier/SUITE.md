@@ -35,6 +35,16 @@ Deux recueils, choisis en haut de la page : `partie: livre` (Le petit livre des 
 - Regarder chaque photo avant de la garder : Commons contient des erreurs de nom.
 - Essai : `atelier/outils/essai_pile.py`.
 
+## Identifier
+
+- Tout est dans `identifier.js` et `identifier.css`. Route `#/identifier` (l'ancienne `#/indices` y mène encore).
+- Les caractères de la recherche avancée viennent d'`atelier/caracteres.py`, qui les écrit dans le champ `car` de chaque plante. Toute nouvelle plante doit y avoir sa ligne, puis `caracteres.py`, puis `construire.py`. Le script signale les signes de la carte qui le contredisent : beaucoup sont de fausses alertes, les relire.
+- Les mots, définitions et dessins sont dans `CAR` (`identifier.js`). Un caractère absent d'une plante ne l'écarte pas, sauf dans `STRICTS`.
+- Album : tiroir `album` de la base, version 4. Une photo ne quitte l'album qu'après l'enregistrement de la carte. L'album est dans la sauvegarde.
+- Pl@ntNet : `navigator.share` avec la photo (Pl@ntNet accepte les images partagées sur Android, voir son journal des versions), sinon copie dans les téléchargements. Le lien d'ouverture est un `intent:` ; si Android ne l'ouvre pas, il mène à la page du Play Store.
+- Essai : `atelier/outils/essai_identifier.py [commit]`.
+- Chaque feuille de style a ses propres noms de classe : un nom partagé entre `style.css` et `jeu.css` avait cassé le quiz et les familles. Tout nouveau fichier js ou css s'ajoute à la liste de `construire.py`.
+
 ## Ce qui ne change jamais
 
 - L'adresse du site, la base `grimoire-trottoirs` et l'`id` des plantes : la progression y est attachée.

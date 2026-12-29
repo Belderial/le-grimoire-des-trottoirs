@@ -23,7 +23,7 @@ with sync_playwright() as p:
     for i in ('hedera-helix','bellis-perennis'):
         g.goto(B+'#/carte/'+i); g.wait_for_timeout(200); g.click('[data-trouver]'); g.set_input_files('dialog input[type=file]',R+f'/img/photos/{i}.webp'); g.wait_for_function("!document.querySelector('[value=ok]').disabled"); g.click('[value=ok]'); g.wait_for_timeout(2500)
     g.reload(); g.goto(B+'#/'); g.wait_for_selector('.carte'); print('apres rechargement hors ligne, trouvees:',g.locator('.carte.trouvee').count()); g.wait_for_timeout(400); S('7')
-    for n,r in (('8','indices'),('9','familles'),('10','quetes'),('11','sauvegarde'),('12','guide/cueillir')): g.goto(B+'#/'+r); g.wait_for_timeout(350); print(r,'debord',ov()); S(n)
+    for n,r in (('8','identifier'),('9','familles'),('10','quetes'),('11','sauvegarde'),('12','guide/cueillir')): g.goto(B+'#/'+r); g.wait_for_timeout(350); print(r,'debord',ov()); S(n)
     c.set_offline(False)
     g.goto(B+'#/sauvegarde'); g.wait_for_timeout(200)
     with g.expect_download() as d: g.click('[data-sauver]')

@@ -9,6 +9,7 @@ Adresse : https://belderial.github.io/le-grimoire-des-trottoirs/ (à ne jamais c
 - `atelier/planches.py` à `atelier/planches5.py` : les planches du petit livre des plantes.
 - `quiz.js` et `questions.json` : le quiz, écrit depuis `atelier/questions.py`.
 - `jardin.js`, `jeux.js`, `jeu.css`, `jeux.json` : Petit Jardin et ses mini-jeux. Images dessinées par `atelier/jardin.py` et `atelier/pousses.py`, tris écrits dans `atelier/tris.py`.
+- `identifier.js`, `identifier.css` : l'onglet Identifier et l'album des photos à identifier plus tard. Caractères botaniques écrits dans `atelier/caracteres.py`.
 - `atelier/construire.py` : à lancer après chaque changement, avant de déposer.
 - `atelier/SUITE.md` : où en est le projet et comment ajouter un lot de cartes. `atelier/outils` : les essais et les relevés du Muséum.
 - La progression (photos, dates, notes) reste sur le téléphone, dans la base `grimoire-trottoirs`. Rien n'est envoyé ici.
