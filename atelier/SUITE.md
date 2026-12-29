@@ -90,6 +90,16 @@ Les outils demandent `cairocffi`, `opencv-python-headless`, `pillow`, `numpy` et
 - `#defile` est l'onglet doré ; `reperes()` lui donne les noms à afficher. `.rang` et `.colle` sont les catégories qui restent en haut.
 - `atelier/outils/essai_place.py` vérifie tout cela. À lancer après chaque changement de `app.js`.
 
+## Le personnage (depuis essai-20)
+
+- `perso.js`, `perso.css` (classes en `pz-`). Tout est dans JA, avec le jardin : `perso` (nom, voie, look, porte), `xp`, `pts`, `badges`, `objets`, `quiz`, `merle`. L'onglet Personnage a trois volets : personnage, jardin (`#/jardin`), quêtes (`#/quetes`).
+- Cinq talents, vingt au plus. Une récolte nourrit le talent de sa plante (`talentDe`), quinze crans au plus par cette voie. Une médaille donne 1, 2, 3 ou 5 points à placer. Le nom d'une quête sert de clé à sa médaille : ne jamais le changer.
+- Un objet : une entrée dans `OBJETS`, avec son dessin dans le cadre commun de 200 x 290. Les effets spéciaux passent par `porte('id')`.
+- Quiz du jour (son idée) : une séance ne rapporte rien, un jour sauté coûte 12 % des pièces, entre 20 et 100, trois jours au plus. Rien si rien n'était à réviser, ni sous le voile d'hivernage. Une séance finie ou dix questions suffisent.
+- Préparation : `preparer(id)` tire la partie avant le départ, `ficheJ` la présente, `jouer` l'utilise. Un nouveau jeu doit avoir les deux.
+- Corrections : `corriger()` arrête le jeu jusqu'à « Continuer ». Bilan : adresse `#/bilan`, gardé le temps de la session.
+- Essai : `atelier/outils/essai_perso.py [commit]`.
+
 ## Petit Jardin et les mini-jeux (depuis essai-16)
 
 - `jardin.js` : le jardin. Tout l'état est dans un objet, JA, rangé dans le tiroir `jeu` de la base (id `jardin`). On ajoute des champs dans `neufJ()`, on n'en retire jamais. Le temps se calcule à partir des heures notées, rien ne tourne en arrière-plan.

@@ -13,7 +13,7 @@ for x in c['plantes']:
     if os.path.exists(f): x['cadre']=cadre(f)
 for x in c['plantes']: assert x.get('vie') in('annuelle','bisannuelle','vivace','ligneuse') and os.path.exists(f"img/pousses/{x['id']}.webp"),('Petit Jardin a besoin du champ vie et de atelier/pousses.py',x['id'])
 json.dump(c,open('contenu.json','w'),ensure_ascii=False,indent=1)
-L=['index.html','style.css','app.js','quiz.js','jardin.js','jeux.js','jeu.css','identifier.js','identifier.css','dessins.js','contenu.json','questions.json','jeux.json','manifest.webmanifest']+sorted(os.path.join(d,f) for r in('img','polices') for d,_,fs in os.walk(r) for f in fs)
+L=['index.html','style.css','app.js','quiz.js','jardin.js','jeux.js','jeu.css','identifier.js','identifier.css','perso.js','perso.css','dessins.js','contenu.json','questions.json','jeux.json','manifest.webmanifest']+sorted(os.path.join(d,f) for r in('img','polices') for d,_,fs in os.walk(r) for f in fs)
 for f in re.findall(r'(?:src|href)="([\w.-]+\.(?:js|css|webmanifest))"',open('index.html').read()): assert f in L,('absent du mode hors-ligne',f)
 for x in c['plantes']: assert x.get('car'),('lancer atelier/caracteres.py',x['id'])
 F={p:hashlib.sha1(open(p,'rb').read()).hexdigest()[:10] for p in L}; v=hashlib.sha1(json.dumps(F,sort_keys=True).encode()).hexdigest()[:10]

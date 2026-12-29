@@ -68,14 +68,14 @@ function classer(g){
   const S=SE,id=S.it.id,juste=g!==1;
   if(!S.rates.has(id)){const e=RV.get(id),m=memoire(e,g,S.J),d=delai(e,g,S.J),x={id,p:e?.p??S.J,d:S.J+(d<3?d:Math.max(2,Math.round(d*(.95+Math.random()*.1)))),s:m.s,f:m.f,n:(e?.n||0)+1,e:(e?.e||0)+(juste?0:1),der:S.J,vu:Date.now(),h:((e?.h||'')+g).slice(-24)};
     RV.set(id,x);tx('revisions','readwrite',s=>s.put(x)).catch(()=>mot('Cette réponse n\'a pas pu être enregistrée. Libère un peu de place.'));if(juste)S.justes++}
-  if(juste)S.faits++;else{S.rates.add(id);S.file.splice(Math.min(4,S.file.length),0,S.it)}
-  suivante();
+  const premier=!S.rates.has(id);if(juste)S.faits++;else{S.rates.add(id);S.file.splice(Math.min(4,S.file.length),0,S.it)}
+  suivante();if(premier||S.fin)compterQuiz(S.fin);
 }
 function repondre(k){SE.rep={k,juste:k===null?null:SE.ch[k]===SE.c.r}}
 /* --- les pages --- */
 function vueQuiz(d){
   if(!PAQ[d]){if(SE?.fin)SE=null;
-    return `<h1 class="titre">Quiz</h1><p class="intro">Quelques questions par jour. Celles que tu sais reviennent de moins en moins souvent, les autres insistent.</p>
+    return `<h1 class="titre">Quiz</h1><p class="intro">Quelques questions par jour. Celles que tu sais reviennent de moins en moins souvent, les autres insistent.</p>${ligneQuiz()}
     ${Object.entries(PAQ).map(([k,q])=>{const e=etatPaquet(k),n=e.dus.length+e.auj.length,cours=SE&&SE.d===k&&!SE.fin&&SE.J===e.J;
       return `<section class="feuille paquet"><div class="tete">${I(q.icone,'i gros')}<div><h2>${q.titre}</h2><p>${typo(q.texte)}</p></div></div>
       ${!e.I.length?`<p class="petit">${typo(q.vide)}</p><div><a class="bouton doux" href="${q.ou[0]}">${q.ou[1]}</a></div>`:`<ul class="lunes">${e.lunes.map((x,i)=>`<li>${LSVG(i)}<b>${x}</b><span>${LUNES[i]}${x>1&&i!==2?'s':''}</span></li>`).join('')}</ul>
