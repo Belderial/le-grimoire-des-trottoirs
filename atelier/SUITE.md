@@ -6,7 +6,6 @@ Notes de travail pour Claude, à lire avant d'ajouter des cartes.
 
 - Première vague terminée le 29 décembre 2026 : 261 cartes, soit les 73 plantes très communes et les 188 communes de l'inventaire, sans les arbres.
 - Deuxième vague : 239 plantes peu communes, à lister avec `python3 atelier/outils/reste.py PC`. Puis les rares (`R`, `RR`), les champignons et les arbres, si elle le demande.
-- Après : les peu communes (`PC`), les rares (`R`, `RR`), puis les champignons, puis les arbres.
 - Prévu plus tard : des cartes d'avertissement pour les sosies dangereux.
 
 ## Les guides
