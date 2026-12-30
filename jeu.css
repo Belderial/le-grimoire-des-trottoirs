@@ -9,11 +9,10 @@
 .scene-j{position:relative;margin:0 -16px;padding-top:min(47vw,280px);background-size:100% auto;background-repeat:no-repeat;background-color:#335f70;overflow:hidden;isolation:isolate}
 .rideau{position:absolute;inset:0 0 auto;width:100%;height:auto;z-index:20;pointer-events:none}
 .tuile{position:relative;display:block;border:0;background:none;padding:0;height:min(24.5vw,150px);min-width:0;-webkit-tap-highlight-color:transparent}
-.tuile .plant,.pot .plant{position:absolute;left:50%;bottom:37%;width:112%;aspect-ratio:210/281;margin-left:-56%;background-size:200% 100%;transform:scale(var(--k));transform-origin:50% 100%;transition:transform .5s,filter .5s;filter:drop-shadow(0 2px 2px rgba(20,8,35,.35))}
-.tuile .germe,.pot .germe{position:absolute;left:50%;bottom:34%;width:46%;margin-left:-23%;overflow:visible;filter:drop-shadow(0 2px 1px rgba(20,8,35,.3))}
+.tuile .plant,.pot .plant{position:absolute;left:50%;bottom:37%;width:112%;aspect-ratio:210/281;margin-left:-56%;background-size:200% 100%;background-position:100% 100%;transform:scale(var(--k));transform-origin:50% 100%;transition:transform .5s,filter .5s;filter:drop-shadow(0 2px 2px rgba(20,8,35,.35))}
 .mure .plant{animation:danse 3.6s ease-in-out infinite;transform-origin:50% 100%}@keyframes danse{0%,100%{transform:scale(var(--k)) rotate(-1.300deg)}50%{transform:scale(var(--k)) rotate(1.300deg)}}
-.seche .plant,.seche .germe{filter:saturate(.45) sepia(.35) brightness(.92);transform:scale(var(--k,1)) rotate(7deg) scaleY(.88)}
-.morte .plant,.morte .germe{filter:grayscale(.7) sepia(.85) brightness(.62);transform:scale(var(--k,1)) rotate(16deg) scaleY(.7)}
+.seche .plant{filter:saturate(.45) sepia(.35) brightness(.92);transform:scale(var(--k,1)) rotate(7deg) scaleY(.88)}
+.morte .plant{filter:grayscale(.7) sepia(.85) brightness(.62);transform:scale(var(--k,1)) rotate(16deg) scaleY(.7)}
 .plus{position:absolute;left:50%;bottom:29%;width:29px;height:29px;margin-left:-14.500px;border-radius:50%;background:rgba(255,240,216,.88);color:#4a3448;font:24px/28px Macondo;text-align:center;box-shadow:0 2px 4px rgba(20,8,35,.4)}
 .badge{position:absolute;right:3%;bottom:35%;width:26px;height:26px;border-radius:50%;background:var(--or);color:#2c1c49;display:grid;place-items:center;box-shadow:0 2px 5px rgba(20,8,35,.5);animation:saute 1.6s ease-in-out infinite;z-index:2}.badge svg{width:17px;height:17px}.badge.puc{right:auto;left:3%;background:#f3ffe6}.badge.soif{background:#eaf6ff}@keyframes saute{0%,100%{transform:none}50%{transform:translateY(-3px)}}
 .envol{position:absolute;left:50%;top:6%;transform:translateX(-50%);display:flex;align-items:center;gap:3px;font:21px/1 Macondo;color:#fff4d6;text-shadow:0 1px 3px #1d1230,0 0 6px #1d1230;white-space:nowrap;animation:envole 1.250s ease-out forwards;pointer-events:none;z-index:9}.envol svg{width:22px;height:22px}@keyframes envole{0%{opacity:0;translate:0 14px}18%{opacity:1}100%{opacity:0;translate:0 -46px}}
@@ -73,3 +72,15 @@ a.pilule{text-decoration:none}.item{display:block;width:74px;height:74px;backgro
 .faussaire .table{display:grid;grid-template-rows:auto auto minmax(0,1fr);background:linear-gradient(#3a4a7a,#7d8bc0);padding:0 12px calc(12px + env(safe-area-inset-bottom));overflow:auto}.filou{display:grid;grid-template-columns:min(30vw,130px) 1fr;align-items:center;gap:6px}.filou img{width:100%;height:auto;display:block}.filou .parole{padding:0;min-height:0;place-items:center start}.filou.pris img{animation:aie .35s 2}
 .fiche-f{display:grid;grid-template-rows:minmax(110px,.8fr) auto;gap:10px;background:var(--papier);color:var(--encre);padding:12px;border-radius:4px;box-shadow:var(--ombre);min-height:0;align-self:start;height:100%;max-height:560px}.herbier{display:grid;grid-template-columns:minmax(0,36%) 1fr;gap:14px;align-items:center;min-height:0}.herbier img{width:100%;height:100%;min-height:0;object-fit:cover;object-position:50% 24%;border-radius:6px;box-shadow:0 2px 5px rgba(20,8,35,.35)}.herbier>*{min-height:0;max-height:100%}.herbier h2{font-size:26px;color:#6b3f8f}.herbier p{font-style:italic;color:#5d4a70}.herbier small{color:#5d4a70}
 .etiqs{display:grid;gap:8px;position:relative}.etiqs button{position:relative;min-height:50px;border:1.500px solid #d9c09a;border-radius:8px;background:#fffaf0;color:var(--encre);font:20px/1.1 Macondo;text-align:left;padding:8px 14px}.etiqs .vrai-e{background:#dcefd8;border-color:#5f9a4e}.etiqs .faux-e{border-color:#c22a4a;text-decoration:line-through 2px #c22a4a}.tampon{position:absolute;right:10px;top:50%;border:3px solid #c22a4a;color:#c22a4a;border-radius:7px;padding:2px 11px 3px;font:23px/1 Macondo;text-transform:uppercase;background:rgba(255,250,240,.9);animation:tampon .22s ease-out both}@keyframes tampon{from{transform:translateY(-50%) rotate(-9deg) scale(2.2);opacity:0}to{transform:translateY(-50%) rotate(-9deg);opacity:1}}.verite{position:absolute;left:0;right:0;bottom:100%;margin-bottom:8px;background:#33234f;color:var(--creme);padding:10px 14px;border-radius:8px;font:19px/1.2 Macondo;box-shadow:var(--ombre)}
+/* Le rayon Eau et les nouveaux soins */
+.j-accessoire{background-position:center;background-size:contain;background-repeat:no-repeat}
+.j-fut .pot{height:150px}.j-fut{align-items:center}
+.j-machine-titre{display:grid;grid-template-columns:74px 1fr;gap:12px;align-items:center}
+.j-machine-titre p{margin:5px 0 0}.j-eau .actions{margin:0;justify-content:start}
+.j-bilan{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.j-bilan div{border-radius:8px;padding:8px 4px;color:#43325d;background:#ecd6bb;text-align:center;font-size:15px}
+.j-bilan b{display:flex;align-items:center;justify-content:center;gap:4px;font:23px/1.2 Macondo}
+.j-bilan div+div{background:#c9e6dd;color:#1f5f63}.j-bilan svg.i{width:20px;height:20px}
+.j-eau strong{color:#1f5f63}
+.soins:has(button:nth-child(4)){grid-auto-flow:row;grid-template-columns:repeat(2,1fr)}
+.soins button{min-width:0}.soins b{overflow-wrap:anywhere}

@@ -27,11 +27,15 @@ def essai(p):
     print('arrosees    ',etat(g),'pieces',g.evaluate('JA.pieces')); saut(g,30); g.evaluate("JA.ton.eau=200"); g.locator('[data-arroser]').click(); g.wait_for_timeout(300); saut(g,30); print('+3,5 jours  ',etat(g)); vue(g,'mure')
     n=g.evaluate("JA.tuiles.filter(t=>t.p&&etat(t).mure).length"); a=g.evaluate('JA.pieces'); g.locator('[data-recolter]').click(); g.wait_for_timeout(800); print('recoltes    ',n,'pieces',a,'->',g.evaluate('JA.pieces'),etat(g))
     # pucerons, voisine aromatique, ruche, engrais
-    print('regles      ',g.evaluate("""()=>{const n=Date.now(),mk=(id,g=.5)=>({id,seme:n,t:n,g,eau:n+30*HEURE,n:0,soif:0,puc:n+99*JOUR});JA.tuiles=[{s:'pelouse',p:mk('trifolium-repens')},{s:'pelouse',p:null},{s:'pelouse',p:mk('trifolium-repens')},{s:'pelouse',p:mk('trifolium-repens')},{s:'pelouse',p:null}];JA.tuiles.forEach((t,i)=>{t.x=i;t.y=0});const T=JA.tuiles,p=P['trifolium-repens'],o={};
+    regles=g.evaluate("""()=>{const n=Date.now(),mk=(id,g=.5)=>({id,seme:n,t:n,g,eau:n+30*HEURE,n:0,soif:0,puc:n+99*JOUR});JA.tuiles=[{s:'pelouse',p:mk('trifolium-repens')},{s:'pelouse',p:null},{s:'pelouse',p:mk('trifolium-repens')},{s:'pelouse',p:mk('trifolium-repens')},{s:'pelouse',p:null}];JA.tuiles.forEach((t,i)=>{t.x=i;t.y=0});const T=JA.tuiles,p=P['trifolium-repens'],o={};
       T[0].p.inf=n;const a={s:'pelouse',p:{...T[0].p}},b={s:'pelouse',p:{...T[0].p,inf:0}};avancer(a,n+20*HEURE,0);avancer(b,n+20*HEURE,0);o.puceron_moitie=+((a.p.g-.5)/(b.p.g-.5)).toFixed(2);
       T[0].p.inf=0;T[0].p.puc=n-1;T[1].p=mk('mentha-suaveolens');avancer(T[0],n+HEURE,0);o.protegee=!T[0].p.inf;T[1].p=null;T[0].p.puc=n-1;avancer(T[0],n+2*HEURE,0);o.attaquee=!!T[0].p.inf;
-      const v=valeur(p,T[2].p,2);T[1].r='ruche';o.ruche=[v,valeur(p,T[2].p,2),valeur(p,T[3].p,3)];T[2].p.comp=1;o.compost=valeur(p,T[2].p,2);const g0=T[3].p.g;soin('purin',3);o.purin_h=Math.round((T[3].p.g-g0)*pousseMs(p)/HEURE);o.vent=[parVent(P['urtica-dioica']),parVent(P['bellis-perennis'])];
-      const e=JSON.stringify(T.map(t=>t.p&&t.p.g)),h=T.map(t=>t.p&&humide(t).toFixed(3)).join();JA.voile=Date.now();return o}"""))
+      const v=valeur(p,T[2].p,2);T[1].r='ruche';o.ruche=[v,valeur(p,T[2].p,2),valeur(p,T[3].p,3)];soin('vers',2);o.vers=valeur(p,T[2].p,2);const g0=T[3].p.g;soin('purin',3);o.purin_h=Math.round((T[3].p.g-g0)*pousseMs(p)/HEURE);o.vent=[parVent(P['urtica-dioica']),parVent(P['bellis-perennis'])];
+      const e=JSON.stringify(T.map(t=>t.p&&t.p.g)),h=T.map(t=>t.p&&humide(t).toFixed(3)).join();JA.voile=Date.now();return o}""")
+    print('regles      ',regles)
+    assert regles['puceron_moitie']==.5 and regles['protegee'] and regles['attaquee']
+    a1,a2,a3=regles['ruche']
+    assert regles['purin_h']==0 and a1<a2==a3<regles['vers']
     e=etat(g); saut(g,24*12); g.evaluate('avancerTout()'); print('voile 12 j  ',etat(g)==e); g.evaluate("JA.voile=0;garderJ()"); aller(g,'#/marche'); aller(g,'#/jardin')
     # sauvegarde, puis dix jours d'oubli
     aller(g,'#/sauvegarde')

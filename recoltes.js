@@ -8,7 +8,7 @@ const foisX=p=>['R','RR','RRR'].includes(p.rarete)?2:3;
 /* Tout ce qui joue, avec ses points. Le hasard ajoute de 0 à 100, le plus souvent autour de 50. */
 function pointsQ(p,q,i){
   const o=portes().reduce((s,k)=>s+(OBJETS[k]?.qual||0),0),n=nFois(p.id);
-  return[[q.soif?0:6,'Jamais eu soif'],[q.inf?-15:0,'Pucerons'],[saison(p)?4:0,'De saison'],[q.comp?10:0,'Compost'],[q.fert?4:0,'Purin d\'ortie'],[pollinisee(p,i)?4:0,'Ruche'],[q.quiz||0,'Quiz du jour'],[Math.floor(talent('main')/2),'Main verte'],[Math.min(8,o),'Objets portés'],[Math.min(6,2*Math.max(0,n-1)),'Retrouvée dehors'],[-EXIGE[p.rarete],`${RARE[p.rarete]}`]].filter(x=>x[0]);
+  return[[q.soif?0:6,'Jamais eu soif'],[q.inf?-15:0,'Pucerons'],[saison(p)?4:0,'De saison'],[q.fert?4:0,'Purin d\'ortie'],[pollinisee(p,i)?4:0,'Ruche'],[q.quiz||0,'Quiz du jour'],[Math.floor(talent('main')/2),'Main verte'],[Math.min(8,o),'Objets portés'],[Math.min(6,2*Math.max(0,n-1)),'Retrouvée dehors'],[-EXIGE[p.rarete],`${RARE[p.rarete]}`]].filter(x=>x[0]);
 }
 const baseQ=(p,q,i)=>pointsQ(p,q,i).reduce((s,x)=>s+x[0],0);
 /* La part des tirages sous x, pour la moyenne de trois hasards de 0 à 1. */
@@ -37,8 +37,9 @@ function arbreR(L,n){
 }
 function panierR(){
   const T=[0,1,2,3].map(k=>Object.values(JA.panier).reduce((s,x)=>s+(x[k]||0),0)),tot=T.reduce((a,b)=>a+b,0),l=C.plantes.filter(p=>filtreQ<0?stockP(p):JA.panier[p.id]?.[filtreQ]).sort((a,b)=>a.nom.localeCompare(b.nom,'fr'));
-  if(!tot)return`<section class="feuille"><h2>Ton panier est vide</h2><p>${typo('Chaque plante récoltée au jardin se range ici, avec sa qualité.')}</p><div><a class="bouton" href="#/jardin">Aller au jardin</a></div></section>`;
-  return`<p class="intro haut">${typo(`${pl(tot,'plante rangée','plantes rangées')}. Rien ne se perd : elles attendent ici, pour de futures recettes peut-être.`)}</p><div class="rc-filtres" role="group" aria-label="Qualité à montrer">${[[-1,'Tout',tot],...QUAL.map((q,k)=>[k,q.nom,T[k]])].map(([k,t,x])=>`<button data-filtreq="${k}" aria-pressed="${filtreQ===k}">${k<0?'':pastilleQ(k)}<span>${t}</span><b>${x}</b></button>`).join('')}</div>
+  const dechets=`<section class="feuille"><h2>Déchets du jardin</h2><p>${typo(`${pl(JA.dechets,'déchet')} · ${JA.paillis} paillis en réserve. Chaque récolte donne un déchet en plus de la plante.`)}</p><button class="bouton doux" data-onglet="eau">Machine à paillis</button></section>`;
+  if(!tot)return`${dechets}<section class="feuille"><h2>Ton panier est vide</h2><p>${typo('Chaque plante récoltée au jardin se range ici, avec sa qualité.')}</p><div><a class="bouton" href="#/jardin">Aller au jardin</a></div></section>`;
+  return`${dechets}<p class="intro haut">${typo(`${pl(tot,'plante rangée','plantes rangées')}. Rien ne se perd : elles attendent ici, pour de futures recettes peut-être.`)}</p><div class="rc-filtres" role="group" aria-label="Qualité à montrer">${[[-1,'Tout',tot],...QUAL.map((q,k)=>[k,q.nom,T[k]])].map(([k,t,x])=>`<button data-filtreq="${k}" aria-pressed="${filtreQ===k}">${k<0?'':pastilleQ(k)}<span>${t}</span><b>${x}</b></button>`).join('')}</div>
   <section class="feuille rc-panier">${l.map(p=>`<button data-feuille="${p.id}"><img src="img/vignettes/${p.id}.webp" alt="" loading="lazy" width="44" height="52"><span><b>${esc(p.nom)}</b><small>${JA.panier[p.id].map((x,k)=>x?`<em>${pastilleQ(k)}${x}</em>`:'').join('')}</small></span><strong>${filtreQ<0?stockP(p):JA.panier[p.id][filtreQ]}</strong></button>`).join('')||'<p>Rien de cette qualité pour l\'instant.</p>'}</section>`;
 }
 function ficheR(id){

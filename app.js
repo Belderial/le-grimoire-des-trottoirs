@@ -337,9 +337,10 @@ let deja=false;addEventListener('hashchange',()=>{if(!C)return;if(deja)for(const
   let Z;[C,QS,Z]=await Promise.all(['contenu.json','questions.json','jeux.json'].map(async f=>(await fetch(f)).json()));TRIS=Z.tris;C.plantes.forEach(p=>P[p.id]=p);
   for(const e of await tx('trouvailles','readonly',s=>s.getAll()))D.set(e.id,e);
   for(const e of await tx('lus','readonly',s=>s.getAll()))LU.set(e.id,e);for(const e of await tx('revisions','readonly',s=>s.getAll()))RV.set(e.id,e);
-  for(const e of await tx('album','readonly',s=>s.getAll()))AL.set(e.id,e);reprendreE();await ouvrirJ();const v=reglage('version');
-  if(v&&v!==C.version){await tx('copies','readwrite',s=>s.put({quand:new Date().toISOString(),version:v,cartes:[...D.values()].map(sansPhotos),lus:[...LU.values()],revisions:[...RV.values()],jeu:[JA],album:[...AL.values()].map(({photos,...e})=>e)}));const vieux=(await tx('copies','readonly',s=>s.getAllKeys())).slice(0,-8);if(vieux.length)await tx('copies','readwrite',s=>vieux.map(k=>s.delete(k)).at(-1));setTimeout(()=>mot(C.nouveautes),700)}
-  reglage('version',C.version);history.scrollRestoration='manual';
+  for(const e of await tx('album','readonly',s=>s.getAll()))AL.set(e.id,e);reprendreE();const v=reglage('version');
+  /* La copie précède la migration du jardin, y compris les remboursements. */
+  if(v&&v!==C.version){const jardinAvant=await tx('jeu','readonly',s=>s.getAll());await tx('copies','readwrite',s=>s.put({quand:new Date().toISOString(),version:v,cartes:[...D.values()].map(sansPhotos),lus:[...LU.values()],revisions:[...RV.values()],jeu:jardinAvant,album:[...AL.values()].map(({photos,...e})=>e)}));const vieux=(await tx('copies','readonly',s=>s.getAllKeys())).slice(0,-8);if(vieux.length)await tx('copies','readwrite',s=>vieux.map(k=>s.delete(k)).at(-1));setTimeout(()=>mot(C.nouveautes),700)}
+  await ouvrirJ();reglage('version',C.version);history.scrollRestoration='manual';
   let br=null;try{br=JSON.parse(reglage('encours')||'null')}catch{}if(br&&P[br.id]&&Date.now()-br.quand<9e5){location.hash='#/carte/'+br.id;montrer();trouver(br.id,{...(br.k?{k:br.k}:{}),date:br.date,lieu:br.lieu,note:br.note});mot('Le téléphone a fermé l\'appli pendant le choix de la photo. Réessaie, ou utilise « Prendre une photo ».')}else montrer();reglage('encours','');
   if('serviceWorker' in navigator){let neuf=!!navigator.serviceWorker.controller;
     navigator.serviceWorker.addEventListener('controllerchange',()=>{if(neuf)location.reload();neuf=true});

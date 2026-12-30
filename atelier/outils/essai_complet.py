@@ -16,7 +16,16 @@ with sync_playwright() as p:
     g.goto(B); g.wait_for_selector('.carte'); g.wait_for_timeout(700); S('1')
     g.wait_for_function("navigator.serviceWorker.controller",timeout=20000); print('hors-ligne pret, requetes:',len(LOG))
     ov=lambda: g.evaluate("document.documentElement.scrollWidth-innerWidth")
-    c.set_offline(True); g.reload(); g.wait_for_selector('.carte'); g.goto(B+'#/carte/viola-odorata'); g.wait_for_timeout(500); print('hors ligne: image chargee',g.evaluate("[...document.images].every(i=>!i.complete||i.naturalWidth>0)"),'debord',ov()); S('2')
+    c.set_offline(True); g.reload(); g.wait_for_selector('.carte'); g.goto(B+'#/carte/viola-odorata'); g.wait_for_timeout(500); S('2')
+    # Les vignettes du bas de la carte ne reçoivent leur source qu'en approchant de l'écran.
+    for zone in ('.barre','.parents'):
+        g.locator(zone).first.scroll_into_view_if_needed()
+        g.wait_for_function("""zone=>{
+            const images=[...document.images].filter(i=>i.getBoundingClientRect().top<innerHeight && i.getBoundingClientRect().bottom>0 && i.width);
+            return images.length>0 && images.every(i=>i.complete&&i.naturalWidth>0) &&
+              (zone!=='.parents'||[...document.querySelectorAll('.parents img')].every(i=>i.complete&&i.naturalWidth>0))
+        }""",arg=zone,timeout=5000)
+    print('hors ligne: images visibles et plantes voisines chargées, debord',ov())
     g.evaluate("scrollTo(0,720)"); g.wait_for_timeout(300); S('3'); g.evaluate("scrollTo(0,0)")
     g.click('[data-trouver]'); g.set_input_files('dialog input[type=file]',R+'/img/photos/viola-odorata.webp'); g.wait_for_function("!document.querySelector('[value=ok]').disabled"); g.fill('[name=lieu]','Rue Henri Lanfant'); g.wait_for_timeout(200); S('4'); g.click('[value=ok]'); g.wait_for_timeout(2700); S('5')
     g.click('.barre [data-tourne]'); g.wait_for_timeout(900); g.goto(B+'#/carte/arum-italicum'); g.wait_for_timeout(400); S('2'); g.evaluate("document.querySelector('.mois').scrollIntoView({block:'center'})"); g.wait_for_timeout(300); S('3'); g.evaluate("document.querySelector('.parents').scrollIntoView({block:'end'})"); g.wait_for_timeout(300); S('6')

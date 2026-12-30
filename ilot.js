@@ -42,15 +42,15 @@ const parPlace=(a,b)=>a.y-b.y||a.x-b.x;
 const possede=()=>[...JA.tuiles,...(JA.reserve||[])];
 /* --- le dessin --- */
 const RACCORD={mur:1,eau:1};let E_={x0:0,y0:0,t:80,h:62};
-function fondSol(s,m,k){return RACCORD[s]?`background:url(img/jardin/sol-${s}.webp) ${(m%4)/3*100}% ${(m>>2)/3*100}%/400% 400%`:`background:url(img/jardin/sol-${s}.webp) ${k*50}% 0/300% 100%`}
+function fondSol(s,m,k){if(s==='tonneau')s='statue';return RACCORD[s]?`background:url(img/jardin/sol-${s}.webp) ${(m%4)/3*100}% ${(m>>2)/3*100}%/400% 400%`:`background:url(img/jardin/sol-${s}.webp) ${k*50}% 0/300% 100%`}
 const solSeul=(s,cl='')=>`<i class="sol ${cl}" style="${fondSol(s,s==='mur'?10:0,1)}"></i>`;
 const masque=(G,t)=>COTES.reduce((a,[i,j],n)=>a+(G.get(cle(t.x+i,t.y+j))?.s===t.s?1<<n:0),0);
 const place=(x,y)=>`left:${(x-E_.x0)*E_.t}px;top:${(y-E_.y0)*E_.h}px`;
 /* Une tuile endormie en réserve se montre telle qu'elle s'est endormie. */
 const reveil=t=>t.gel&&t.p?{...t,p:{...t.p,eau:t.p.eau+Date.now()-t.gel}}:t;
 function tuileH(a,G,attr,cl=''){
-  const t=reveil(a.t||a),q=t.p,e=q&&etat(t),p=q&&P[q.id],dit=t.st?`Statue des ${t.st}`:t.r?'Ruche':!q?`${SOLS[t.s].nom}, tuile libre`:`${p.nom}, ${q.mort?'morte':e.mure?'à récolter':q.inf?'a des pucerons':e.sec?'a très soif':e.soif?'a bientôt soif':'pousse'}`;
-  return`<button class="tuile t-${t.s} ${q?`e${e.stade}`:t.r||t.st?'':'vide'} ${q?.mort?'morte':e?.mure?'mure':''} ${e?.sec?'seche':''} ${cl}" ${attr} aria-label="${esc(dit)}" style="${place(a.x,a.y)};--z:${2*(a.y-E_.y0)+2}"><i class="sol" style="${fondSol(t.s,masque(G,a),((a.x*7+a.y*5)%3+3)%3)}"></i>${q?plante(t,e):t.st?statueH(t.st):t.r?'<span class="ruche"></span>':'<b class="plus">+</b>'}${q&&!q.mort&&q.inf?`<i class="badge puc">${I('puceron')}</i>`:''}${q&&!q.mort&&e.soif?`<i class="badge soif">${I('goutte')}</i>`:e?.mure?`<i class="badge">${I('panier')}</i>`:''}</button>`;
+  const t=reveil(a.t||a),q=t.p,e=q&&etat(t),p=q&&P[q.id],dit=t.st?`Statue des ${t.st}`:t.r?nomEquipement(t.r):!q?`${SOLS[t.s].nom}, tuile libre`:`${p.nom}, ${q.mort?'morte':e.mure?'à récolter':q.inf?'a des pucerons':e.sec?'a très soif':e.soif?'a bientôt soif':'pousse'}`;
+  return`<button class="tuile t-${t.s} ${q?`e${e.stade}`:t.r||t.st?'':'vide'} ${q?.mort?'morte':e?.mure?'mure':''} ${e?.sec?'seche':''} ${cl}" ${attr} aria-label="${esc(dit)}" style="${place(a.x,a.y)};--z:${2*(a.y-E_.y0)+2}"><i class="sol" style="${fondSol(t.s,masque(G,a),((a.x*7+a.y*5)%3+3)%3)}"></i>${q?plante(t):t.st?statueH(t.st):t.r?dessinEquipement(t.r):'<b class="plus">+</b>'}${q&&!q.mort&&q.inf?`<i class="badge puc">${I('puceron')}</i>`:''}${q&&!q.mort&&e.soif?`<i class="badge soif">${I('goutte')}</i>`:e?.mure?`<i class="badge">${I('panier')}</i>`:''}</button>`;
 }
 const loin=()=>reglage('vue-ile')==='loin';
 function mesurer(T,marge){
@@ -82,12 +82,12 @@ function sceneC(){
   if(CH.pris){const G=grille(T.filter(a=>a!==h)),vu=new Set();for(const u of G.values())for(const[i,j]of COTES){const x=u.x+i,y=u.y+j,k=cle(x,y);if(G.has(k)||vu.has(k)||h&&h.x===x&&h.y===y)continue;vu.add(k);const r=interdit(G,CH.pris.s,x,y);S+=`<button class="il-case ${r?'il-interdit':'il-permis'}" data-case="${k}" aria-label="${r?esc(r):'Poser ici'}" style="${place(x,y)}"><b>${r?'×':'+'}</b></button>`}}
   return ile(T,G=>T.map((a,i)=>tuileH(a,G,`data-pose="${i}"`,`${a===h?'il-prise':''} ${F.has(a)?'il-faute':''}`)).join(''),S);
 }
-const nomT=t=>t.p?P[t.p.id].nom:t.st?`Statue des ${t.st}`:t.r?'Ruche':SOLS[t.s].nom;
+const nomT=t=>t.p?P[t.p.id].nom:t.st?`Statue des ${t.st}`:t.r?nomEquipement(t.r):SOLS[t.s].nom;
 function outilsC(){
   const F=fautes(CH.T),h=CH.pris,G=new Map();for(const t of CH.R){const k=t.p||t.r||t.st?t:t.s;G.set(k,[...(G.get(k)||[]),t])}
   const L=[...G.values()].sort((a,b)=>(a[0].st?9:Object.keys(SOLS).indexOf(a[0].s))-(b[0].st?9:Object.keys(SOLS).indexOf(b[0].s)));
-  const m=h?`${h.p||h.r?`${SOLS[h.s].nom}, avec ${h.r?'sa ruche':`« ${nomT(h)} »`}`:nomT(h)} : touche une case verte${tenue()?', ou une autre tuile pour les échanger':''}.${REGLE[h.s]?' '+REGLE[h.s]:''}`:F.length?`${F.length>1?`${F.length} tuiles à régler. `:''}${SOLS[F[0][0].s].nom} : ${F[0][1][0].toLowerCase()+F[0][1].slice(1)}`:'Touche une tuile, puis sa nouvelle place.';
-  return`<p class="${F.length&&!h?'alerte-c':''}">${typo(m)}</p><div class="il-reserve" aria-label="Réserve">${L.map(l=>{const t=l[0];return`<button data-reserve="${CH.R.indexOf(t)}" class="${l.includes(h)?'il-tenue':''}" aria-label="${esc(nomT(t))}, ${l.length} en réserve">${solSeul(t.s)}${t.st?statueH(t.st):t.r?'<span class="ruche"></span>':t.p?`<img src="img/vignettes/${t.p.id}.webp" alt="">`:''}<small>${esc(nomT(t))}</small>${l.length>1?`<i class="nb">${l.length}</i>`:''}</button>`}).join('')}<button data-onglet="tuiles" class="il-achat"><b>+</b><small>Acheter</small></button></div>
+  const m=h?`${h.p||h.r&&h.s!=='tonneau'?`${SOLS[h.s].nom}, ${nomT(h)}`:nomT(h)} : touche une case verte${tenue()?', ou une autre tuile pour les échanger':''}.${REGLE[h.s]?' '+REGLE[h.s]:''}`:F.length?`${F.length>1?`${F.length} tuiles à régler. `:''}${SOLS[F[0][0].s].nom} : ${F[0][1][0].toLowerCase()+F[0][1].slice(1)}`:'Touche une tuile, puis sa nouvelle place.';
+  return`<p class="${F.length&&!h?'alerte-c':''}">${typo(m)}</p><div class="il-reserve" aria-label="Réserve">${L.map(l=>{const t=l[0];return`<button data-reserve="${CH.R.indexOf(t)}" class="${l.includes(h)?'il-tenue':''}" aria-label="${esc(nomT(t))}, ${l.length} en réserve">${solSeul(t.s)}${t.st?statueH(t.st):t.r?dessinEquipement(t.r):t.p?`<img src="img/vignettes/${t.p.id}.webp" alt="">`:''}<small>${esc(nomT(t))}</small>${l.length>1?`<i class="nb">${l.length}</i>`:''}</button>`}).join('')}<button data-onglet="tuiles" class="il-achat"><b>+</b><small>Acheter</small></button></div>
   <button class="bouton doux" data-defaire ${CH.hist.length?'':'disabled'}>Annuler</button><button class="bouton doux" data-ranger ${tenue()&&CH.T.length>1?'':'disabled'}>Ranger</button><button class="bouton" data-fini>Terminer</button>`;
 }
 function majC(){const r=$('.il-reserve')?.scrollLeft||0;redessiner();$('.joutils').innerHTML=outilsC();$('.il-reserve').scrollLeft=r}
@@ -113,7 +113,7 @@ function toucherC(i){
 }
 function gesteIlot(d){
   if('construire' in d){if(JA.voile)mot('Le jardin dort. Réveille-le d\'abord.');else{ouvrirC();location.hash='#/jardin/construire'}}
-  else if(d.placer){ouvrirC(JA.reserve.find(t=>t.st&&'statue:'+t.st===d.placer)||JA.reserve.find(t=>t.s===d.placer&&!t.p&&!t.r)||JA.reserve.find(t=>t.s===d.placer));location.hash='#/jardin/construire'}
+  else if(d.placer){if(JA.voile)return true;ouvrirC(JA.reserve.find(t=>t.st&&'statue:'+t.st===d.placer||t.s==='tonneau'&&'tonneau:'+t.r===d.placer)||JA.reserve.find(t=>t.s===d.placer&&!t.p&&!t.r)||JA.reserve.find(t=>t.s===d.placer));location.hash='#/jardin/construire'}
   else if('zoom' in d){reglage('vue-ile',loin()?'':'loin');redessiner();centrer();const b=$('[data-zoom]');b.setAttribute('aria-label',loin()?'Voir de près':'Voir tout l\'îlot');b.firstChild.textContent=loin()?'+':'−'}
   else if(!CH)return false;
   else if(d.case){const[x,y]=d.case.split(',').map(Number);poserC(x,y)}
