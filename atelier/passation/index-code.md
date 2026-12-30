@@ -1,0 +1,695 @@
+# Index du code
+
+Fonctions et constantes globales de chaque fichier, dans l'ordre, avec les commentaires du code. Écrit par `atelier/passation/fabriquer.py`.
+
+## testeur.js
+
+Mode testeur : une partie d'essai, dans une autre base et d'autres réglages. La vraie partie n'est ni lue ni écrite pendant ce temps. (ligne 2)
+
+`TEST`, `BASE_`
+
+La partie d'essai : tout trouvé, tout lu, des pièces, des graines, et une grande réserve de tuiles. (ligne 6)
+
+`partieTest(moi)`
+
+Des branches de toutes les couleurs, certaines à une plante près, et quatre statues à poser. (ligne 13)
+
+`entrerTest()`, `changerPartie(v)`, `boutonTest`, `gesteTest(d)`
+
+
+## dessins.js
+
+Petits dessins des fiches de famille et des guides, en repère 64 x 64. (ligne 2)
+
+`DESSINS`
+
+
+## quiz.js
+
+Le quiz. Deux paquets : les chapitres lus et les plantes trouvées. (ligne 2)
+
+`QS`, `PAQ`, `LUNES`, `jourN`, `melange`
+
+mémoire (ligne 10)
+
+`FS`, `memoire(e,g,J)`, `delai`, `duree`, `lune`, `LSVG`
+
+les questions (ligne 22)
+
+Planches interrogées par leurs numéros. L'ordre d'une légende ne change plus : la mémoire du quiz s'y rattache. (ligne 23)
+
+`PLQ`, `questionsDe(ch)`, `voisines(p)`
+
+Cache les mots du nom dans les signes, sinon la réponse se lit dans la question. (ligne 34)
+
+`nu`, `cacher(p,t)`, `questionsPlante(p)`, `RANG`, `paquet`, `actif_`, `aRevoir`, `parJour`
+
+une séance (ligne 52)
+
+`etatPaquet(d)`, `seance(d,plus)`, `suivante()`, `classer(g)`, `repondre(k)`
+
+les pages (ligne 75)
+
+`vueQuiz(d)`
+
+Les gestes du quiz ; renvoie vrai si le geste était pour lui. (ligne 97)
+
+`gesteQuiz(d)`
+
+chapitres lus (ligne 106)
+
+`guet`, `pied_`, `marquer(id,oui)`
+
+Un chapitre est lu quand sa fin reste un instant à l'écran. (ligne 113)
+
+`guetter(id)`
+
+
+## jardin.js
+
+Petit Jardin. Le temps passe pour de vrai : tout se calcule à partir des heures notées, même appli fermée. (ligne 2)
+
+`HEURE`
+
+seche : heures avant d'avoir soif. boit : appétit en eau, comparé au trottoir. (ligne 5)
+
+`SOLS`, `VIE`, `LENT`
+
+L'eau est le gros de l'entretien. Chaque plante boit PART pièces d'eau par jour, à peu près ce que rapporte sa récolte, (ligne 15)
+
+`GOUTTE`, `TONNEAU`, `SOINS`
+
+Menthe, origan, ail : au potager, on les plante pour éloigner les pucerons des voisines. (ligne 26)
+
+`GARDIENNE`, `NEUFS`, `neufJ`
+
+Les anciens jardins passent aux nouveaux prix, avec un petit cadeau. (ligne 30)
+
+`migrer(j)`
+
+Version 3 : les talents coûtent plus cher à faire monter, sans perdre un seul cran, et les récoltes d'avant entrent au panier en qualité normale. (ligne 32)
+
+Version 4 : le jardin devient un îlot. Chaque tuile garde sa plante et reçoit une place permise ; les murets qui manquent sont offerts. (ligne 34)
+
+`garderJ`
+
+les règles (ligne 37)
+
+`saison`, `dureeJ`, `pousseMs`, `repart`, `autour`, `parVent`, `pollinisee`, `protegee`, `valeur`, `prixTuile`, `prixGraine`, `ruches`, `prixSoin`, `vivantes`, `soifJ`, `boitJ`, `manque`, `pucerons`, `avancer(t,now=Date.now()`, `remplir(now=Date.now()`, `humide`, `etat(t)`
+
+Sous le voile, les heures notées glissent avec le temps : le jardin se réveille comme il s'est endormi. (ligne 69)
+
+`glisserT`, `glisserJ(j,d)`, `avancerTout()`
+
+Chaque plante trouvée dans la vraie vie offre un sachet, une seule fois. (ligne 73)
+
+`offrir()`, `aFaire`
+
+petits mots (ligne 76)
+
+`temps`, `enJours`, `sous`, `SOLEIL`, `jauges`
+
+Les deux premiers âges sont communs : la graine, puis le germe, à une ou deux feuilles. (ligne 82)
+
+`germe(p,st)`, `plante(t,e)`, `tuile`
+
+L'heure du ciel suit à peu près le soleil de Toulouse. (ligne 94)
+
+`ciel()`, `pilulePiece`, `bourse`
+
+Ce que chaque tuile libre peut recevoir, en variant les plantes autant que possible. (ligne 98)
+
+`semis()`, `outils()`
+
+la page du jardin (ligne 106)
+
+`conseil`, `vueJardin(a)`, `majJardin()`, `boiteJ`
+
+Une pièce qui s'envole, des gouttes qui tombent. (ligne 126)
+
+`envol(i,t,cl='')`, `gouttes(i)`, `assoiffees`
+
+L'eau va d'abord aux plus assoiffées. On ne paie que ce qui manque : arroser tôt ne gaspille rien. (ligne 130)
+
+`arroser(L)`
+
+Acheter de l'eau : jamais plus que la place du tonneau, sauf pour arroser tout de suite. (ligne 137)
+
+`acheterEau`, `recolter(i,seul=true)`
+
+Une graine arrive dans une terre à peine humide : il faut l'arroser. (ligne 148)
+
+`semer(i,id)`
+
+Un soin sort de la réserve, ou s'achète sur-le-champ. (ligne 153)
+
+`soin(k,i)`, `ligneGraine`, `boutonSoin`, `ouvrirTuile(i)`, `deplacer`, `changer(i)`
+
+Une autre nature de sol doit convenir aux voisines, et ne pas priver un trottoir de son muret. (ligne 188)
+
+le marché (ligne 191)
+
+`vueMarche()`, `aideJ`
+
+Les gestes du jardin ; renvoie vrai si le geste était pour lui. (ligne 206)
+
+`gesteJardin(d)`
+
+ouverture, sauvegarde (ligne 224)
+
+`ouvrirJ()`
+
+Un jardin restauré reprend là où il en était : le temps passé dans le fichier ne compte pas. (ligne 226)
+
+`rendreJ(l,quand)`
+
+
+## ilot.js
+
+L'îlot : où vont les tuiles, ce que chacune accepte pour voisine, et le mode construction. (ligne 2)
+
+`REGLE`, `COTES`, `autourDe`
+
+Seule source des règles : pourquoi une tuile `s` ne peut pas être en x, y. Rien si elle peut. (ligne 7)
+
+`interdit(G,s,x,y)`
+
+Ce qui cloche dans un plan entier : [tuile, raison]. (ligne 18)
+
+`fautes(T)`
+
+Range des tuiles sans place en un îlot permis. Sert une fois, pour les jardins d'avant l'îlot. Offre les murets qui manquent aux trottoirs. (ligne 26)
+
+`disposer(L)`, `parPlace`, `possede`
+
+le dessin (ligne 43)
+
+`RACCORD`, `fondSol(s,m,k)`, `solSeul`, `masque`, `place`
+
+Une tuile endormie en réserve se montre telle qu'elle s'est endormie. (ligne 49)
+
+`reveil`, `tuileH(a,G,attr,cl='')`, `loin`, `mesurer(T,marge)`, `ile(T,tuiles,plus='')`, `scene()`
+
+Redessine tout l'îlot sans que l'endroit regardé bouge. (ligne 68)
+
+`redessiner()`
+
+Une tuile qu'on tient reste sous les yeux ; sinon, l'îlot se centre. (ligne 73)
+
+`centrer`
+
+le mode construction (ligne 75)
+
+CH : le plan en cours. T, les tuiles posées ; R, la réserve ; pris, celle qu'on tient. Le jardin suit dès que le plan est permis. (ligne 76)
+
+`CH`, `ouvrirC`, `tenue`, `sceneC()`, `nomT`, `outilsC()`, `majC()`
+
+Le jardin prend le plan s'il est permis. Une plante rangée s'endort ; posée, elle reprend où elle en était. (ligne 94)
+
+`appliquer()`, `photoC`, `changerC(f)`, `poserC(x,y)`, `toucherC(i)`
+
+Sur une tuile posée : on échange les deux. Depuis la réserve, la tuile remplacée y retourne. (ligne 109)
+
+`gesteIlot(d)`
+
+
+## statues.js
+
+Les statues. Une branche de l'arbre des récoltes, c'est une famille. Quand toutes ses plantes ont été récoltées, sa statue s'achète au marché. (ligne 2)
+
+`METAL`, `plantesB`, `statueDe`, `imgStatue`
+
+Une branche complète, ou qui change de couleur : renvoie ce qu'il faut en dire. (ligne 10)
+
+`majBranche(n)`, `majBranches`, `statueH(n)`, `ouvrirStatue(i)`
+
+Ce qui reste à faire : une plante déjà trouvée dehors est plus près d'être récoltée. (ligne 21)
+
+`loinB`, `marcheStatues()`, `gesteStatues(d)`
+
+
+## quizjardin.js
+
+Le quiz d'une plante du jardin : cinq questions, toujours les mêmes, un seul essai par jour et par espèce. (ligne 2)
+
+`JOURQ`, `essaiQ`
+
+On connaît déjà son nom : les questions vont donc du nom vers la plante. (ligne 7)
+
+`questionsJ(p)`
+
+Toutes les plantes de l'espèce, au jardin, profitent des réponses du jour. (ligne 19)
+
+`nourrirQ`, `boutonQuizJ(q)`, `quizJ(i)`
+
+
+## jeux.js
+
+Les mini-jeux de Petit Jardin. Ils puisent dans les plantes trouvées et dans les chapitres lus, et paient en pièces. (ligne 2)
+
+`TRIS`, `JEUX`, `jx`
+
+La rotation des cultures. Dix parties d'affilée au plein tarif, puis la terre du jeu se fatigue. (ligne 13)
+
+`LIBRE`, `taux_`, `payer(id,brut,ms=0)`
+
+les plantes d'une partie : celles du deck, complétées par les prochaines à trouver (ligne 23)
+
+`bassin(min=20,ok=()`, `lu`, `groupeDe`, `ENTIERE`
+
+Des critères vrais ou faux pour une plante. ch : le chapitre qui ouvre le critère. (ligne 28)
+
+`DE`, `criteres()`
+
+le cadre commun (ligne 44)
+
+`barreJ`, `majBarre`, `vueJeux()`, `vueJeu(id)`
+
+La préparation : la partie est tirée au sort avant le départ, et sa fiche dit ce qu'il faut savoir. (ligne 58)
+
+`preparer(id)`, `cartesP`
+
+Ce qui distingue un panier de l'autre. (ligne 70)
+
+`motTri(t,k)`, `ficheJ(id,S)`, `stopJ()`, `dureeP`, `plusTard`, `jouer(id)`
+
+Une boucle qui s'arrête quand l'appli passe derrière. dt en secondes, jamais plus d'un dixième. (ligne 93)
+
+`boucle(f)`, `faute`
+
+La correction reste à l'écran jusqu'à ce qu'on ait lu. Le chrono attend. (ligne 97)
+
+`corriger(o,suite)`, `vignette`, `perdreVie()`
+
+parfait et gagne changent le niveau : le jeu suit la joueuse, dans les deux sens. (ligne 104)
+
+`finir(gagne,titre)`
+
+Le bilan a sa propre adresse : on y revient après avoir lu une fiche. (ligne 109)
+
+`garderB`, `vueBilan()`, `mini`
+
+L'averse (ligne 120)
+
+`FEM`, `lesTris()`
+
+Au moins un tri de plantes par partie ; les chapitres prennent le reste. (ligne 132)
+
+`averse()`, `manche()`, `tomber()`, `envoyer(k)`
+
+L'échoppe (ligne 163)
+
+`echoppe()`, `etaler`
+
+Une demande a toujours au moins une réponse à l'étal, et jamais plus de cinq. (ligne 173)
+
+`demande()`, `arrivee()`, `fileJ()`, `trier`, `partir(c,content)`
+
+Pourquoi cette plante ne convient pas, en deux mots. (ligne 188)
+
+`refusE`, `servir(i)`
+
+Le carré secret (ligne 197)
+
+`voisinsC(i,w,h)`
+
+Compte les solutions, deux au plus : une grille juste n'en a qu'une. (ligne 199)
+
+`solutions(w,h,nb,total)`, `T_C`, `themeC(n)`, `carre()`, `dessineC()`, `caseC(i)`, `raisonC`, `prendre(c,g)`
+
+Les jumelles et le faussaire : dix manches contre la montre (ligne 234)
+
+`MONTRE`, `chrono(rate)`, `prime`, `tourSuivant(f)`, `genre_`
+
+Les photos où la plante se voit bien : on en tire une au hasard à chaque manche. (ligne 240)
+
+`nettes`, `jumelles()`
+
+Au début, les autres plantes ne ressemblent pas à celle qu'on cherche. Deux espèces d'un même genre ne se font jamais face. (ligne 246)
+
+`tourJ()`, `jugerJ(id)`
+
+Les étiquettes d'une plante : la vraie, et une fausse quand elle est sans ambiguïté. (ligne 264)
+
+`FEUILLE`, `etiquettes(p)`, `faussaire()`, `RUSES`, `tourF()`, `jugerF(i)`
+
+les indices (ligne 296)
+
+`loupe()`
+
+Les gestes des mini-jeux ; renvoie vrai si le geste était pour eux. (ligne 306)
+
+`gesteJeux(d)`
+
+
+## perso.js
+
+Le personnage : son allure, ses cinq talents, ses objets, et la séance de quiz du jour. (ligne 2)
+
+les talents. Ils montent avec les récoltes et les points des médailles. Vingt au plus, objets compris. (ligne 4)
+
+`PMAX`, `virg`, `talentDe`
+
+Ce que chaque talent change dans le jeu : affiché avant le choix de la voie. (ligne 13)
+
+`VOIES`, `RANGS`
+
+Un cran demande 40 points d'expérience, puis 30 de plus à chaque fois. versPalier traduit l'ancienne échelle (15, puis 10 de plus) sans rien perdre. (ligne 16)
+
+`PAS0`, `versPalier`
+
+Placer un point de médaille se paie en pièces, de plus en plus cher. (ligne 19)
+
+`prixPoint`, `gagneP`, `talent`, `libresP`
+
+Les points qu'on peut placer tout de suite, avec les pièces qu'on a. (ligne 24)
+
+`placables`, `niveauP`
+
+Une récolte nourrit le talent de sa plante, d'autant plus qu'elle a été longue à pousser. (ligne 27)
+
+`xpDe`, `nourrir(p,f=1)`
+
+Les récoltes d'avant le personnage comptent aussi. (ligne 30)
+
+`demarrerP()`
+
+les médailles : une fois gagnée, une médaille et ses points restent (ligne 32)
+
+`POINTS`, `badges()`
+
+la séance de quiz du jour. Elle ne rapporte rien, mais la sauter coûte des pièces (ligne 38)
+
+`perteJour`
+
+Y avait-il quelque chose à réviser ce jour-là ? Sinon, rien à payer. (ligne 40)
+
+`quizDu(J)`
+
+Une page des guides encore jamais lue compte pour la lecture du jour. Quand tout est lu, plus rien à payer. (ligne 46)
+
+`resteALire`
+
+Les jours passés sans quiz ou sans lecture se paient à la première ouverture, trois jours au plus. (ligne 48)
+
+`verifierQuiz()`, `compterLecture()`, `ligneLecture()`
+
+Une séance finie compte, ou dix questions. (ligne 61)
+
+`compterQuiz(fini)`, `ligneQuiz()`
+
+dessiner. Tout tient dans un cadre de 200 x 290 : les objets se posent au même endroit, portés ou non (ligne 67)
+
+`teinter`, `zP`, `zF`, `PEAUX`
+
+Chaque coupe : ce qui passe derrière la tête, et devant. (ligne 72)
+
+`COUPES`, `TENUES`, `VISAGES`
+
+Les objets. t : place, x : prix, r : talent demandé, b : bonus, v : le cadre du dessin seul. (ligne 88)
+
+`PLACES`, `OBJETS`, `NEUF`
+
+couvre : une capuche ou un chapeau cache le dessus de la coiffure (ligne 115)
+
+`avatar(l,porteL={},cadre='0 -10 200 300',cl='')`, `objetSeul`, `moiAussi`
+
+les trois volets : personnage, jardin, quêtes (ligne 129)
+
+`VOLETS`, `voletsP`, `decor`, `BR`, `vuePerso(a)`
+
+créer son personnage (ligne 143)
+
+`creerP()`
+
+les objets (ligne 154)
+
+`effetO`, `ouvertO`, `ouvrirPlace(k)`
+
+Le merle dépose une graine par jour, d'une plante déjà trouvée. (ligne 163)
+
+`merleJ()`, `gestePerso(d)`
+
+
+## identifier.js
+
+L'onglet Identifier : la recherche simple (couleur, forme, endroit, mois), l'avancée (les mots des botanistes) (ligne 2)
+
+`Q`
+
+petits dessins, sur 48 x 48 (ligne 5)
+
+`V1`, `dF`, `dT`, `dR`, `dP`, `dC`, `dL`, `dG`
+
+une grande feuille : bord calculé par une fonction de l'angle (ligne 14)
+
+`dB`, `dE`
+
+les caractères. Pour chaque valeur : le mot, ce qu'il veut dire, un dessin (ligne 17)
+
+`CAR`, `dH(h)`, `dS(p)`, `dK(c)`, `dO(c)`, `dU(x)`, `LIMBE`
+
+Le titre complet, quand la rubrique n'est pas écrite au-dessus. (ligne 147)
+
+`LONG`, `COMMUNS`
+
+Ce qu'une plante montre pour un caractère. Rien : on ne sait pas, elle reste. (ligne 150)
+
+`montreP`, `accord`, `choixK`, `poses`, `ICO`, `options(k)`, `ORDRE`, `nomme`
+
+Le tri : toutes les cartes d'accord, puis celles qu'un seul détail écarte. (ligne 167)
+
+`fouille(sauf)`
+
+La question qui partage le mieux les cartes restantes. (ligne 174)
+
+`POIDS`, `aiguiller(l)`
+
+la page (ligne 180)
+
+`garderE`, `reprendreE()`, `PN`, `photoA`, `parDate`, `etude`, `vueIdentifier()`, `simple()`, `avance()`, `ligneConseil()`, `trouves()`
+
+La fenêtre d'un caractère : un dessin, le mot, ce qu'il veut dire, et combien de cartes il laisse. (ligne 218)
+
+`ouvrirCle(k)`
+
+Sur la fiche d'une plante : ses caractères, avec les mots de la recherche avancée. (ligne 225)
+
+`fiche`, `celle`
+
+l'album (ligne 228)
+
+`vuA`, `vueAlbum(id)`, `nomsA(e)`, `rangerA`, `rate`, `ajouterA(l,id)`
+
+Le téléphone ouvre sa fenêtre de partage : Pl@ntNet y reçoit la photo. (ligne 249)
+
+`partager(e)`, `copier`, `agrandir(e,i)`
+
+gestes (ligne 257)
+
+`gesteIdentifier(d)`
+
+
+## trouvailles.js
+
+Les trouvailles. Une plante peut être trouvée plusieurs fois, et chaque trouvaille porte jusqu'à six photos. (ligne 2)
+
+`FMAX`, `finds`, `nFois`
+
+Toutes ses photos, la trouvaille la plus récente d'abord. (ligne 9)
+
+`photosMoi`, `urlF`, `oublier`, `photoDos`, `url`, `poidsT`
+
+L'entrée à ranger. La photo du dos suit son image, même si les rangs changent. (ligne 16)
+
+`entree(id,L,dos)`, `garderT(id,L,dos=photoDos(D.get(id)`, `ouAu`, `enieme`
+
+sur la carte (ligne 24)
+
+`boutonsT`, `mesTrouvailles(id)`, `VUE_T`
+
+La photo montrée en ce moment dans « Mes trouvailles ». (ligne 33)
+
+`vueT`, `enregistrer(b,nom)`, `nomPhoto`
+
+le formulaire. o.k : la trouvaille à modifier ; sans elle, c'en est une nouvelle. (ligne 37)
+
+`trouver(id,o={})`
+
+de l'album à la carte (ligne 65)
+
+Toutes les photos passent d'un coup. Elles ne quittent l'album qu'une fois la trouvaille enregistrée. (ligne 66)
+
+`cestElle(id,de)`, `ranger1(e,gardees,id)`
+
+Depuis une photo : choisir sa carte dans la liste. (ligne 78)
+
+`choisirCarte(eid)`
+
+Depuis une carte : choisir une photo de l'album. (ligne 86)
+
+`choisirPhoto(id)`, `gesteTrouvailles(d)`
+
+sauvegarde : une image par fichier, et la même forme que dans le téléphone (ligne 99)
+
+`fichiersT`, `sansPhotos`, `versFichier`
+
+Restaurer réunit les trouvailles du fichier et celles du téléphone. (ligne 103)
+
+`rendreT(e,lire)`
+
+
+## recoltes.js
+
+Les récoltes : leur qualité, le panier où elles s'accumulent, et l'arbre qui garde la plus belle de chaque plante. (ligne 2)
+
+`QUAL`
+
+Une plante rare donne moins facilement une belle récolte. (ligne 5)
+
+`EXIGE`, `foisX`
+
+Tout ce qui joue, avec ses points. Le hasard ajoute de 0 à 100, le plus souvent autour de 50. (ligne 8)
+
+`pointsQ(p,q,i)`, `baseQ`
+
+La part des tirages sous x, pour la moyenne de trois hasards de 0 à 1. (ligne 14)
+
+`partQ`, `chancesQ(p,q,i)`
+
+Renvoie la qualité, et si une récolte extrême a été retenue faute de trouvailles. (ligne 17)
+
+`tirerQ(p,q,i)`, `rangerR(p,k)`, `barreQ`
+
+Dans la fenêtre d'une plante du jardin : ses chances, et ce qui les change. (ligne 21)
+
+`qualiteJ(p,q,i)`, `pastilleQ`
+
+la page (ligne 27)
+
+`filtreQ`, `stockP`, `vueRecoltes(a)`, `arbreR(L,n)`, `panierR()`, `ficheR(id)`, `gesteRecoltes(d)`
+
+
+## progres.js
+
+La progression : ce qu'on a trouvé, semaine par semaine ou mois par mois. Une plante compte comme nouvelle à sa première trouvaille, comme retrouvée ensuite. (ligne 2)
+
+`PG`, `isoJ`, `debutP`, `suivantP`, `trouvaillesP()`
+
+Les périodes, de la première trouvaille à aujourd'hui, quatre au moins. (ligne 11)
+
+`periodes(par,L=trouvaillesP()`, `nomP`, `voletsG`
+
+Où l'on en est, comparé à la période d'avant : au même jour d'abord, puis en tout. (ligne 19)
+
+`bilanP(R,par,auj)`, `vueProgression()`, `gesteProgres(d)`
+
+
+## app.js
+
+Le Grimoire des trottoirs. Le contenu (contenu.json) et la progression (base « grimoire-trottoirs ») sont separes : (ligne 2)
+
+`typo`
+
+Toutes les vraies photos d'une plante. La plus nette d'abord : une photo du Muséum où plusieurs plantes se mêlent (champ repere) passe après. (ligne 6)
+
+`photosDe`, `legende`
+
+Les tirages sont empilés. On passe à un autre du doigt ou avec les flèches : les photos échangent leur place, sans bouger de la pile. (ligne 9)
+
+`pile(p)`
+
+La forme des photos personnelles, retenue pour que la page ne bouge plus ensuite. (ligne 11)
+
+`FORMES`
+
+libre : une photo dont on ne connaît la forme qu'une fois chargée. ref garde la même pile d'un affichage à l'autre. (ligne 13)
+
+`tirages(L,nom,ref='',i0=0)`, `feuilleter(f,sens)`, `fin`, `I`, `MOIS`, `RARE`, `STAT`, `COUL`, `FORME`, `LIEU`
+
+base de donnees (ligne 41)
+
+`ouvrirB`, `tx`, `reglage`
+
+petits outils (ligne 46)
+
+`jour`, `aujourdhui`, `SVG`, `pl`, `attend`
+
+la carte (ligne 53)
+
+Loin de l'écran, une carte rend son image : la mémoire utilisée ne dépend pas du nombre de cartes. (ligne 54)
+
+`attente`, `charger`, `veilleur`, `carte(p,{lien=true,cl}={})`
+
+pages (ligne 62)
+
+`F`, `TRI`, `ranger(l)`
+
+La recherche ignore les accents, connait les autres noms, les noms latins et les familles. (ligne 74)
+
+`groupe`, `plat`, `chercher(q)`, `liste()`
+
+Un bloc de guide : texte, titre, liste, figures, sosie, cartes, numero d'urgence ou note. (ligne 90)
+
+`lien`, `sosie`, `secours`
+
+Une planche du petit livre : l'image porte des pastilles numérotées, la légende les explique. (ligne 94)
+
+`planche`, `bloc`
+
+Deux recueils : le petit livre des plantes (botanique) et le carnet de terrain. (ligne 97)
+
+`G`, `RAYONS`, `NIV`, `GUIDES`
+
+Le glossaire : un mot, sa définition, le chapitre qui en parle. (ligne 102)
+
+`GQ`, `lexique()`
+
+Les quêtes : difficulté, nom, énoncé, où l'on en est, but. Le nom sert de clé aux médailles : ne jamais le changer. (ligne 108)
+
+`listeQuetes()`
+
+L'arbre des familles : une feuille par plante. Il sert deux fois, pour les trouvailles et pour les récoltes. (ligne 121)
+
+`dessinArbre(o_)`, `teteG`, `V`, `MENU`
+
+Chaque page de l'historique garde sa place : la flèche retour ramène exactement où l'on était. (ligne 225)
+
+`hauts`, `noter`, `regarder`, `ongletActif`, `navigation(actif=ongletActif)`, `montrer(garde)`
+
+se repérer dans les longues pages : un onglet doré à faire glisser, et le nom de la catégorie (ligne 246)
+
+`defile`, `fond`, `placer()`, `reperes()`, `saisir(e)`, `glisser(e)`
+
+La bulle dit la catégorie, avec l'initiale des cartes quand la catégorie est longue. (ligne 266)
+
+`dire()`, `lacher`
+
+Toucher le titre d'une catégorie ouvre la liste des autres. (ligne 274)
+
+`filer(e,marge=0)`, `aller()`
+
+fenêtres de choix, aux couleurs du grimoire (ligne 281)
+
+`choisir(titre,options,actuel,fait,cl='')`, `demander(titre,texte,oui,non,fait)`, `calendrier(v,fait)`
+
+ajouter une trouvaille (ligne 293)
+
+`poser`, `reduire(f)`
+
+L'appareil photo s'ouvre dans l'appli. Passer par celui du telephone ferme l'appli quand la memoire manque, et la photo est perdue. (ligne 296)
+
+`viser()`, `rappel`, `bandeau(t,b,f)`
+
+sauvegarde : un .zip sans compression, lisible sur un ordinateur (ligne 310)
+
+`TC`, `zip(l)`, `dezip(f)`, `sauver()`, `restaurer()`
+
+gestes (ligne 317)
+
+`deja`
+
+Une fiche se ferme en la glissant vers le bas, à partir de son haut. (ligne 329)
+
+demarrage (ligne 335)
+

@@ -1,6 +1,6 @@
 # Pour continuer le grimoire
 
-Notes de travail pour Claude, à lire avant d'ajouter des cartes.
+Notes de travail détaillées, à lire après `AGENTS.md` et `atelier/passation/GUIDE.md`. À tenir à jour à chaque version, quel que soit l'agent.
 
 ## Où on en est
 
