@@ -4,7 +4,7 @@
 
 - Site : https://belderial.github.io/le-grimoire-des-trottoirs/
 - Dépôt : https://github.com/Belderial/le-grimoire-des-trottoirs (public, branche `main`, publiée par GitHub Pages en une minute environ)
-- Version à la passation : `essai-24`, 30 décembre 2026. 297 cartes, 62 familles, 75 guides, 149 mots de glossaire, 497 photos.
+- Version à la passation : `essai-25`, 30 décembre 2026. 307 cartes, 62 familles, 75 guides, 149 mots de glossaire, 507 photos.
 - Une seule utilisatrice, un seul téléphone Android, appli ajoutée à l'écran d'accueil, usage hors ligne.
 - Aucune dépendance : JavaScript, CSS et HTML écrits à la main. Pas de npm, pas de compilation. Les images sont dessinées par des scripts Python, sans IA générative.
 
@@ -35,6 +35,7 @@
 | essai-22 | 29 déc. | Plusieurs trouvailles par plante, récoltes, qualités, arbre des récoltes, lecture du jour. |
 | essai-23 | 30 déc. | Le jardin devient un îlot, mode construction, mode testeur. |
 | essai-24 | 30 déc. | Quiz d'une plante du jardin, statues des familles, page Progression, couleurs cachées dans les jeux. |
+| essai-25 | 30 déc. | 10 cartes peu communes (298 à 307), avec la seule photo du Muséum. |
 
 `git log` donne le détail. Il n'y a aucun travail en cours : tout est poussé et en ligne.
 
@@ -152,7 +153,7 @@ Polices : Macondo Swash Caps pour les titres et les boutons, Spectral pour le te
 
 # 8. Fabriquer des cartes et des images
 
-**Ne pas utiliser de générateur d'images.** Toutes les images de l'appli sortent de scripts, ce qui garde 297 cartes cohérentes. Une image générée se verrait tout de suite à côté.
+**Ne pas utiliser de générateur d'images.** Toutes les images de l'appli sortent de scripts, ce qui garde 307 cartes cohérentes. Une image générée se verrait tout de suite à côté.
 
 Outils : `cairocffi`, `opencv-python-headless`, `pillow`, `numpy`, `fonttools`. Lancer depuis la racine du dépôt.
 
@@ -194,12 +195,14 @@ def melilot():
 1. Choisir vingt à quarante plantes dans `cartes-restantes.md`, de préférence des sosies de cartes déjà faites.
 2. `python3 atelier/outils/releves.py liste.txt 4 80 photos` : relevés du Muséum et photos.
 3. Chercher statut, sosies et usages (sources plus bas). Noter les sources.
-4. Créer `atelier/plantes14.py` sur le modèle de `plantes13.py` : `from plantes13 import *`, les recettes, puis `RECETTES=plantes13.RECETTES; RECETTES.clear(); RECETTES.update({…})`. Lancer, regarder chaque image, corriger.
+4. Créer `atelier/plantes15.py` sur le modèle de `plantes14.py` : `import plantes14`, `from plantes14 import *`, les recettes, puis `RECETTES=plantes14.RECETTES; RECETTES.clear(); RECETTES.update({…})`. Lancer, regarder chaque image, corriger.
 5. Ajouter les plantes à la fin de `contenu.json`, numéros `n` à la suite, avec **tous** les champs de l'exemple plus bas. Nouvelle famille : une entrée dans `familles`, à sa place dans l'évolution, avec un `dessin` existant de `dessins.js`.
 6. Caractères dans `atelier/caracteres.py`, puis le lancer.
 7. `python3 atelier/pousses.py`. Si la famille est nouvelle : `python3 atelier/statues.py`.
 8. Photos de Wikimedia Commons en complément, une ou deux par plante.
 9. Version, `construire.py`, essais, captures, publication.
+
+**Le plus simple pour commencer** : les plantes qui ont déjà une photo du Muséum, listées en tête de `cartes-restantes.md`. Une plante sans photo du Muséum demande `sansphoto: true` et au moins une photo de Commons, donc un accès à Internet.
 
 **Une plante complète dans `contenu.json`** : voir l'annexe « Une fiche complète ». Champs : `id`, `n`, `nom`, `alias`, `latin`, `famille`, `rarete`, `type`, `statut`, `sosie`, `scene`, `signes` (trois, 68 caractères au plus), `sosies`, `usage`, `anecdote`, `guide`, `fleur`, `fruit`, `recolte`, `visible` (mois de 1 à 12), `couleurs`, `feuille`, `milieux`, `lieux`, `sources`, `vie`, `car`, `photos`, et au besoin `sansphoto`, `repere`, `pique`, `seve`, `wiki`, `lien`. `cadre` est écrit par `construire.py`.
 
@@ -218,7 +221,7 @@ def melilot():
 | `essai_identifier.py`, `essai_recoltes.py` | Identifier et album ; trouvailles, qualités, restauration |
 | `essai_jardin.py`, `essai_ilot.py` | Temps, eau, mort ; règles, construction, mode testeur |
 | `essai_perso.py`, `essai_statues.py` | Personnage ; quiz d'une plante, statues, progression |
-| `toutes_pages.py` | 452 pages à 360 px : rien ne déborde ni ne se superpose |
+| `toutes_pages.py` | 462 pages à 360 px : rien ne déborde ni ne se superpose |
 | `gagne_jeux.py` | Chaque mini-jeu peut se gagner |
 | `economie.js` (Node) | L'équilibre des pièces |
 
@@ -253,6 +256,7 @@ Colonnes d'une ligne de l'inventaire : nom latin, nom français, famille latine,
 - Un usage pour le panier : des recettes ou des potions.
 - Des guides de terrain : véroniques, vesces et gesses, ombelles jaunes, chardons, graminées des trottoirs, géraniums.
 - Mini-jeux de sa liste, pas encore faits : memory, plante à construire, plante cachée à dévoiler, snake, mots croisés.
+- Une deuxième photo, de Commons, pour les cartes 298 à 307, et une deuxième source pour leurs six statuts « inconnu ».
 - Des cartes d'avertissement pour les sosies dangereux.
 
 **À surveiller.** Elle joue depuis très peu de temps : l'équilibre des pièces repose sur une simulation. Lui demander ses vraies minutes et ses vraies pièces, affichées dans Mini-jeux, avant de toucher aux prix.

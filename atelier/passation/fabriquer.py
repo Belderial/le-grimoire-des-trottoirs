@@ -7,6 +7,9 @@ for f in C['familles']:
     if l:o.append(f"\n**{f['nom']}** ({len(l)}) : "+' ; '.join(f"{p['n']} {p['nom']} (*{p['latin']}*, {p['rarete']}, {p['statut']})" for p in l)+'.\n')
 open(D+'cartes-faites.md','w').write(''.join(o))
 o=['# Cartes restantes\n\nPlantes de l\'inventaire du Muséum sans carte, par rareté puis famille. Les arbres sont à part, sous « Arbres, plus tard ». Refaire la liste : `python3 atelier/outils/reste.py PC` (ou `R`, `RR`).\n']
+J=json.load(open('atelier/inventaire.json'))['lignes'];PH={x[0] for x in J if x[5]};o.append('\n## À faire en premier : celles qui ont une photo du Muséum\n\n')
+for k in('PC','R','RR'):
+    s=subprocess.run([sys.executable,'atelier/outils/reste.py',k],capture_output=True,text=True).stdout;l=[x for z in s.split('\n') if ' : ' in z and 'Arbres' not in z for x in z.split(' : ',1)[1].split(' ; ') if x.split(' (')[0] in PH];o.append(f'**{RA[k].capitalize()}** ({len(l)}) : '+' ; '.join(l)+'.\n\n')
 for k in('CC','C','PC','R','RR'):
     s=subprocess.run([sys.executable,'atelier/outils/reste.py',k],capture_output=True,text=True).stdout.strip();n=sum(int(x) for x in re.findall(r'\[(\d+)\] :',s));o.append(f"\n## {RA[k].capitalize()} : {n}\n\n"+'\n'.join('- '+l for l in s.split('\n') if ' : ' in l)+'\n');print(k,n)
 open(D+'cartes-restantes.md','w').write(''.join(o))

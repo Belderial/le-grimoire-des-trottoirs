@@ -16,4 +16,4 @@ Appli web personnelle, en français, d'une seule utilisatrice, sur son télépho
 
 ## Finir un travail
 
-Changer `version` (`essai-25`, puis la suite), `date` et `nouveautes` dans `contenu.json` ; `construire.py` ; lancer les essais du guide, chapitre 9 ; regarder des captures à 360 px de large ; mettre à jour `SUITE.md` ; committer et pousser sur `main` ; vérifier en ligne. Dire ensuite à l'utilisatrice, en français et en la tutoyant, ce qui change et ce qui n'a pas pu être vérifié.
+Changer `version` (`essai-26`, puis la suite), `date` et `nouveautes` dans `contenu.json` ; `construire.py` ; lancer les essais du guide, chapitre 9 ; regarder des captures à 360 px de large ; mettre à jour `SUITE.md` ; committer et pousser sur `main` ; vérifier en ligne. Dire ensuite à l'utilisatrice, en français et en la tutoyant, ce qui change et ce qui n'a pas pu être vérifié.
