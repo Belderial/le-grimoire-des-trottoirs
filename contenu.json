@@ -1,7 +1,7 @@
 {
- "version": "essai-22",
- "date": "2026-12-29",
- "nouveautes": "Trouve une plante plusieurs fois, avec plusieurs photos. Au jardin, chaque récolte a sa qualité, son panier et sa feuille sur l'arbre des récoltes.",
+ "version": "essai-23",
+ "date": "2026-12-30",
+ "nouveautes": "Ton jardin devient un îlot à construire, avec ses règles. Un mode testeur permet d'essayer sans toucher à ta partie.",
  "familles": [
   {
    "nom": "Équisétacées",

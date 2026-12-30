@@ -116,6 +116,18 @@ Les outils demandent `cairocffi`, `opencv-python-headless`, `pillow`, `numpy` et
 - `dessinArbre` (dans `app.js`) sert à l'arbre des familles et à celui des récoltes.
 - Essai : `atelier/outils/essai_recoltes.py [commit]`.
 
+## L'îlot et le mode testeur (depuis essai-23)
+
+- `ilot.js`, `ilot.css` (classes en `il-`). Chaque tuile a une place `x, y`. `JA.reserve` garde les tuiles non posées ; `gel` note l'heure où leur plante s'est endormie, `appliquer` la réveille. L'ordre de `JA.tuiles` change à chaque construction : ne jamais garder un index.
+- Règles, à un seul endroit : `interdit(G,s,x,y)` pour une case, `fautes(T)` pour un plan entier. Un muret ne forme jamais de carré de quatre. Un trottoir touche au moins un muret (lecture souple de sa demande). Un sous-bois ne touche ni muret ni trottoir. Seuls les côtés comptent, pas les coins.
+- Construction : `#/jardin/construire`. `CH` est le plan en cours, et le jardin ne le prend que s'il est permis. Retirer une tuile peut laisser une faute, montrée en rouge ; « Terminer » attend qu'elle soit réglée.
+- `disposer` a rangé les jardins d'avant (version 4 de JA) et offre les murets qui manquent. Ni arbres ni cailloux à casser pour agrandir : elle n'en veut pas.
+- Images : `atelier/ile.py`. Murets et mares ont seize raccords selon leurs voisines, les autres sols trois variantes.
+- `testeur.js` : la partie d'essai vit dans la base `grimoire-trottoirs-essai` et les réglages `grimoire-essai-*`. Toute donnée nouvelle doit passer par `tx` et `reglage`, sinon l'essai toucherait à la vraie partie.
+- Une fiche `#choix` se ferme en glissant vers le bas. Pas `#boite`, qui contient de la saisie.
+- `construire.py` refuse deux noms globaux identiques. Pour le CSS, vérifier à la main : une classe `.prise` en double a caché le déclencheur de l'appareil photo.
+- Essais : `atelier/outils/essai_ilot.py [commit]`, `toutes_pages.py`, `gagne_jeux.py`.
+
 ## Petit Jardin et les mini-jeux (depuis essai-16)
 
 - `jardin.js` : le jardin. Tout l'état est dans un objet, JA, rangé dans le tiroir `jeu` de la base (id `jardin`). On ajoute des champs dans `neufJ()`, on n'en retire jamais. Le temps se calcule à partir des heures notées, rien ne tourne en arrière-plan.

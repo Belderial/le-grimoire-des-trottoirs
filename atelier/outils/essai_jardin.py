@@ -21,13 +21,13 @@ def saut(g,h):
     g.wait_for_timeout(250)
 def essai(p):
     b,g=ouvrir(p); g.goto(B); g.wait_for_selector('.carte'); g.evaluate(SEME,IDS); aller(g,'#/jardin'); assert g.evaluate('JA.pieces')==100 and len(json.loads(g.evaluate('JSON.stringify(JA.graines)')))==12
-    g.evaluate("window.PUC=pucerons"); g.locator('[data-semer]').click(); g.wait_for_timeout(200); print('semees      ',etat(g)); g.locator('[data-arroser]').click(); g.wait_for_timeout(400); print('arrosees    ',etat(g),'eau',g.evaluate('Math.round(JA.ton.eau)'))
+    g.evaluate("window.PUC=pucerons"); g.locator('[data-semer]').click(); g.wait_for_timeout(200); print('semees      ',etat(g)); g.evaluate("JA.ton.eau=300"); g.locator('[data-arroser]').click(); g.wait_for_timeout(400); print('arrosees    ',etat(g),'eau',g.evaluate('Math.round(JA.ton.eau)'))
     g.evaluate("JA.tuiles.forEach(t=>t.p.puc=Date.now()+99*JOUR);JA.pieces=900;garderJ()"); saut(g,24); print('+1 jour     ',etat(g)); g.locator('[data-arroser]').click(); g.wait_for_timeout(400)
     if g.locator('[data-seau]').count(): print('il manque   ',g.locator('[data-seau]').inner_text()); g.locator('[data-seau]').click(); g.wait_for_timeout(300)
     print('arrosees    ',etat(g),'pieces',g.evaluate('JA.pieces')); saut(g,30); g.evaluate("JA.ton.eau=200"); g.locator('[data-arroser]').click(); g.wait_for_timeout(300); saut(g,30); print('+3,5 jours  ',etat(g)); vue(g,'mure')
     n=g.evaluate("JA.tuiles.filter(t=>t.p&&etat(t).mure).length"); a=g.evaluate('JA.pieces'); g.locator('[data-recolter]').click(); g.wait_for_timeout(800); print('recoltes    ',n,'pieces',a,'->',g.evaluate('JA.pieces'),etat(g))
     # pucerons, voisine aromatique, ruche, engrais
-    print('regles      ',g.evaluate("""()=>{const n=Date.now(),mk=(id,g=.5)=>({id,seme:n,t:n,g,eau:n+30*HEURE,n:0,soif:0,puc:n+99*JOUR});JA.tuiles=[{s:'pelouse',p:mk('trifolium-repens')},{s:'pelouse',p:null},{s:'pelouse',p:mk('trifolium-repens')},{s:'pelouse',p:mk('trifolium-repens')},{s:'pelouse',p:null}];const T=JA.tuiles,p=P['trifolium-repens'],o={};
+    print('regles      ',g.evaluate("""()=>{const n=Date.now(),mk=(id,g=.5)=>({id,seme:n,t:n,g,eau:n+30*HEURE,n:0,soif:0,puc:n+99*JOUR});JA.tuiles=[{s:'pelouse',p:mk('trifolium-repens')},{s:'pelouse',p:null},{s:'pelouse',p:mk('trifolium-repens')},{s:'pelouse',p:mk('trifolium-repens')},{s:'pelouse',p:null}];JA.tuiles.forEach((t,i)=>{t.x=i;t.y=0});const T=JA.tuiles,p=P['trifolium-repens'],o={};
       T[0].p.inf=n;const a={s:'pelouse',p:{...T[0].p}},b={s:'pelouse',p:{...T[0].p,inf:0}};avancer(a,n+20*HEURE,0);avancer(b,n+20*HEURE,0);o.puceron_moitie=+((a.p.g-.5)/(b.p.g-.5)).toFixed(2);
       T[0].p.inf=0;T[0].p.puc=n-1;T[1].p=mk('mentha-suaveolens');avancer(T[0],n+HEURE,0);o.protegee=!T[0].p.inf;T[1].p=null;T[0].p.puc=n-1;avancer(T[0],n+2*HEURE,0);o.attaquee=!!T[0].p.inf;
       const v=valeur(p,T[2].p,2);T[1].r='ruche';o.ruche=[v,valeur(p,T[2].p,2),valeur(p,T[3].p,3)];T[2].p.comp=1;o.compost=valeur(p,T[2].p,2);const g0=T[3].p.g;soin('purin',3);o.purin_h=Math.round((T[3].p.g-g0)*pousseMs(p)/HEURE);o.vent=[parVent(P['urtica-dioica']),parVent(P['bellis-perennis'])];
