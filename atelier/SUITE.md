@@ -119,7 +119,7 @@ Les outils demandent `cairocffi`, `opencv-python-headless`, `pillow`, `numpy` et
 ## L'îlot et le mode testeur (depuis essai-23)
 
 - `ilot.js`, `ilot.css` (classes en `il-`). Chaque tuile a une place `x, y`. `JA.reserve` garde les tuiles non posées ; `gel` note l'heure où leur plante s'est endormie, `appliquer` la réveille. L'ordre de `JA.tuiles` change à chaque construction : ne jamais garder un index.
-- Règles, à un seul endroit : `interdit(G,s,x,y)` pour une case, `fautes(T)` pour un plan entier. Un muret ne forme jamais de carré de quatre. Un trottoir touche au moins un muret (lecture souple de sa demande). Un sous-bois ne touche ni muret ni trottoir. Seuls les côtés comptent, pas les coins.
+- Règles, à un seul endroit : `interdit(G,s,x,y)` pour une case, `fautes(T)` pour un plan entier. Un muret ne forme jamais de carré de quatre. Un trottoir a au moins un muret dans les huit cases autour de lui. Un sous-bois ne touche ni muret ni trottoir. Sauf pour lui, seuls les côtés comptent.
 - Construction : `#/jardin/construire`. `CH` est le plan en cours, et le jardin ne le prend que s'il est permis. Retirer une tuile peut laisser une faute, montrée en rouge ; « Terminer » attend qu'elle soit réglée.
 - `disposer` a rangé les jardins d'avant (version 4 de JA) et offre les murets qui manquent. Ni arbres ni cailloux à casser pour agrandir : elle n'en veut pas.
 - Images : `atelier/ile.py`. Murets et mares ont seize raccords selon leurs voisines, les autres sols trois variantes.
@@ -127,6 +127,16 @@ Les outils demandent `cairocffi`, `opencv-python-headless`, `pillow`, `numpy` et
 - Une fiche `#choix` se ferme en glissant vers le bas. Pas `#boite`, qui contient de la saisie.
 - `construire.py` refuse deux noms globaux identiques. Pour le CSS, vérifier à la main : une classe `.prise` en double a caché le déclencheur de l'appareil photo.
 - Essais : `atelier/outils/essai_ilot.py [commit]`, `toutes_pages.py`, `gagne_jeux.py`.
+
+## Quiz des plantes, statues, progression (depuis essai-24)
+
+- `quizjardin.js` (classes `qj-`, dans `progres.css`) : cinq questions fixes par espèce, un essai par jour, noté réponse par réponse dans `JA.quizP`. Une journée sans faute vaut 2 points de qualité, 6 au plus par récolte (`t.p.quiz`). Elle veut que ce bonus reste petit.
+- `statues.js` (classes `st-`, dans `ilot.css`) : une branche est une famille. `JA.branches` garde la plus belle couleur atteinte et ne redescend jamais : ajouter des cartes à une famille ne lui reprend donc rien. La tuile `s:'statue', st:famille` est hors de `SOLS` (propriété cachée) et des quarante tuiles (`nbTuiles`).
+- Images : `atelier/statues.py`, une plante par famille en métal gris, teintée par l'appli. **À relancer si une nouvelle famille arrive.**
+- `progres.js` (classes `pg-`) : page `#/progression`, semaines du lundi au dimanche. Une plante est nouvelle à sa première trouvaille, retrouvée ensuite. La période en cours se compare au même jour de la précédente.
+- Trottoir : un muret dans les huit cases autour, coins compris.
+- Mini-jeux : quand une question porte sur la couleur des fleurs, l'image se cache (échoppe, averse, faussaire). À garder pour tout nouveau jeu.
+- Essai : `atelier/outils/essai_statues.py [commit]`.
 
 ## Petit Jardin et les mini-jeux (depuis essai-16)
 

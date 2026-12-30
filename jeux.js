@@ -5,7 +5,7 @@ let TRIS=[],PJ=null,BILAN=null;const PREP={};
 try{BILAN=JSON.parse(sessionStorage.getItem('grimoire-bilan')||'null')}catch{}
 const JEUX={
   averse:{nom:'L\'averse',texte:'Des cartes tombent du ciel. Envoie-les dans le bon panier.',genre:'Réflexes',regle:['Touche la gauche ou la droite pour envoyer la carte dans ce panier.','Trois tris, huit cartes chacun au plus. Trois erreurs, et l\'averse s\'arrête.','La loupe montre le bon panier, mais la carte ne rapporte rien.']},
-  echoppe:{nom:'L\'échoppe',texte:'Des clients pressés, douze plantes à l\'étal. Sers-les avant qu\'ils partent.',genre:'Vitesse',regle:['Le client entouré d\'or parle : touche la plante qu\'il demande.','Touche un autre client pour le servir avant.','La loupe garde trois plantes possibles, mais il paie moitié prix.']},
+  echoppe:{nom:'L\'échoppe',texte:'Des clients pressés, douze plantes à l\'étal. Sers-les avant qu\'ils partent.',genre:'Vitesse',regle:['Le client entouré d\'or parle : touche la plante qu\'il demande.','Touche un autre client pour le servir avant.','Quand il parle de couleur, les images se cachent : il reste les noms.','La loupe garde trois plantes possibles, mais il paie moitié prix.']},
   carre:{nom:'Le carré secret',texte:'Un démineur d\'herbes : retrouve toutes les plantes d\'une même famille.',genre:'Déduction',regle:['Un chiffre compte les plantes cherchées dans les huit cases autour de lui.','Touche une plante pour la cueillir. Avec « Écarter », tu notes celles que tu élimines.','La loupe révèle une case, contre deux pièces.']},
   jumelles:{nom:'Les jumelles',texte:'Deux planches de six plantes. Une seule est sur les deux.',genre:'Coup d\'œil',regle:['En haut, de vraies photos, qui changent d\'une fois à l\'autre. En bas, les cartes du grimoire.','Une seule plante est sur les deux planches : touche-la, en haut ou en bas.','La loupe écarte deux plantes sur chaque planche.']},
   faussaire:{nom:'Le faussaire',texte:'Il a glissé un mensonge dans chaque fiche d\'herbier. Démasque-le.',genre:'Savoir',regle:['Chaque fiche porte quatre étiquettes. Une seule est fausse : touche-la.','Dix fiches, et le temps file un peu.','La loupe valide deux étiquettes vraies.']}};
@@ -147,7 +147,7 @@ function manche(){
   $('.table').insertAdjacentHTML('beforeend',`<button class="rideau-m" data-lever><small>Tri ${S.m+1} sur ${S.tris.length}</small><span><b>${typo(t.a)}</b><i>ou</i><b>${typo(t.b)}</b></span><em>C'est parti</em></button>`);
 }
 function tomber(){
-  const S=PJ,x=S.file.shift();if(!x)return manche();S.it=x;S.aide=false;S.total++;const T=$('.table'),mot_=typeof x[0]==='string',d=document.createElement('div');d.className='chute'+(mot_?' fiche-m':'');d.innerHTML=mot_?`<b>${typo(x[0])}</b>`:mini(x[0]);T.append(d);S.c=d;
+  const S=PJ,x=S.file.shift();if(!x)return manche();S.it=x;S.aide=false;S.total++;const T=$('.table'),mot_=typeof x[0]==='string',d=document.createElement('div');d.className='chute'+(mot_?' fiche-m':S.t.t==='c'?' sans-image':'');d.innerHTML=mot_?`<b>${typo(x[0])}</b>`:mini(x[0]);T.append(d);S.c=d;
   S.H=$('.paniers').offsetTop-d.offsetHeight*.62;S.y=d.offsetHeight*(mot_?.7:.12);S.v=1/(Math.max(2.6,(7.4-S.niv*.55)*(1-S.total*.012))*S.lest);
 }
 function envoyer(k){
@@ -180,7 +180,7 @@ function demande(){
 function arrivee(){const S=PJ,d=demande();if(!d){S.der=[];if(!S.clients.length){S.etal=melange(S.B).slice(0,12);etaler()}return}let v;do v=Math.random()*6|0;while(S.clients.some(c=>c.v===v));const c={id:S.arrives++,v,d,r:S.pat*(d.double?1.25:1)};S.clients.push(c);if(S.clients.length===1)S.actif=0;fileJ()}
 function fileJ(){
   const S=PJ;S.actif=Math.min(S.actif,Math.max(0,S.clients.length-1));$('.file').innerHTML=S.clients.map((c,i)=>`<button class="client ${i===S.actif?'actif':''}" data-client="${c.id}" style="--r:${Math.max(0,c.r/S.pat)}" aria-label="Client : ${esc(c.d.dit)}"><i class="bobine" style="background-position:${c.v*20}% 0"></i><i class="temps"></i></button>`).join('')+`<span class="reste">${S.total-S.servis-S.clients.length>0?`encore ${S.total-S.arrives}`:''}</span>`;
-  const c=S.clients[S.actif];$('.parole').innerHTML=c?`<span>${typo(`« Je cherche ${c.d.dit}. »`)}</span>`:'';document.querySelectorAll('.etal .hors').forEach(x=>x.classList.remove('hors'));if(c?.aide)trier(c);
+  const c=S.clients[S.actif];$('.parole').innerHTML=c?`<span>${typo(`« Je cherche ${c.d.dit}. »`)}</span>`:'';$('.etal').classList.toggle('sans-image',!!c&&c.d.k.includes('c:'));/* la couleur se lirait sur l'image */document.querySelectorAll('.etal .hors').forEach(x=>x.classList.remove('hors'));if(c?.aide)trier(c);
 }
 const trier=c=>document.querySelectorAll('[data-plante]').forEach((x,i)=>x.classList.toggle('hors',!c.aide.includes(PJ.etal[i].id)));
 function partir(c,content){const S=PJ;S.clients.splice(S.clients.indexOf(c),1);S.servis++;S.fait=S.servis/S.total;if(!content){const p=S.etal.find(c.d.ok);if(p)faute(p.nom,`convenait à « ${c.d.dit} ».`,'#/carte/'+p.id)}const suite=()=>{fileJ();if(S.servis>=S.total){S.bloc=true;plusTard(()=>finir(true),350)}else if(!S.clients.length)S.att=Math.min(S.att,.5)};if(content)return suite();
@@ -283,12 +283,12 @@ function faussaire(){
 }
 const RUSES=['« Tout est vrai, je le jure. »','« Une erreur ? Chez moi ? »','« Signé, tamponné, authentique. »','« Mon meilleur travail. »','« Demande à n\'importe quel botaniste. »','« Tu ne trouveras rien. »'],AVEUX=['« Zut ! »','« Quel œil… »','« Je m\'en souviendrai. »','« Rends-moi ma plume. »'];
 function tourF(){
-  const S=PJ,p=S.sac.pop()||au(S.B);if(!S.sac.length)S.sac=melange(S.B.filter(x=>x!==p));const E=etiquettes(p),faux=E.filter(e=>e.f&&!(S.niv>2&&e.k==='coul')),frais=faux.filter(e=>!S.der.includes(e.k)),m=au(frais.length?frais:faux),V=melange(E.filter(e=>e!==m&&e.v)).slice(0,3);
-  S.der=[m.k,...S.der].slice(0,3);S.p=p;S.m=m;S.et=melange([{t:m.f,faux:1},...V.map(e=>({t:e.v}))]);S.bloc=false;S.r=S.tps;
-  $('.filou').classList.remove('pris');$('.filou span').innerHTML=typo(au(RUSES));$('.fiche-f').innerHTML=`<div class="herbier"><img src="img/vignettes/${p.id}.webp" alt=""><div><h2>${typo(p.nom)}</h2><p>${esc(p.latin)}</p><small>Fiche ${S.n+1} sur ${S.total}</small></div></div><div class="etiqs">${S.et.map((e,i)=>`<button data-fait="${i}">${typo(e.t)}</button>`).join('')}</div>`;majBarre();
+  const S=PJ,p=S.sac.pop()||au(S.B);if(!S.sac.length)S.sac=melange(S.B.filter(x=>x!==p));const E=etiquettes(p),faux=E.filter(e=>e.f),frais=faux.filter(e=>!S.der.includes(e.k)),m=au(frais.length?frais:faux),V=melange(E.filter(e=>e!==m&&e.v)).slice(0,3);
+  S.der=[m.k,...S.der].slice(0,3);S.p=p;S.m=m;S.et=melange([{t:m.f,faux:1,k:m.k},...V.map(e=>({t:e.v,k:e.k}))]);S.bloc=false;S.r=S.tps;
+  $('.filou').classList.remove('pris');$('.filou span').innerHTML=typo(au(RUSES));$('.fiche-f').innerHTML=`<div class="herbier">${S.et.some(e=>e.k==='coul')?'<span class="cachee" aria-label="Image cachée">?</span>':`<img src="img/vignettes/${p.id}.webp" alt="">`}<div><h2>${typo(p.nom)}</h2><p>${esc(p.latin)}</p><small>Fiche ${S.n+1} sur ${S.total}</small></div></div><div class="etiqs">${S.et.map((e,i)=>`<button data-fait="${i}">${typo(e.t)}</button>`).join('')}</div>`;majBarre();
 }
 function jugerF(i){
-  const S=PJ,juste=i!==null&&S.et[i].faux,B=document.querySelectorAll('[data-fait]');if(juste){S.brut+=S.aide===S.p.id?1:prime();navigator.vibrate?.(10);$('.filou').classList.add('pris');$('.filou span').innerHTML=typo(au(AVEUX))}S.r=undefined;S.bloc=true;
+  const S=PJ,juste=i!==null&&S.et[i].faux,B=document.querySelectorAll('[data-fait]');if(juste){S.brut+=S.aide===S.p.id?1:prime();navigator.vibrate?.(10);$('.filou').classList.add('pris');$('.filou span').innerHTML=typo(au(AVEUX))}S.r=undefined;S.bloc=true;const ca=$('.herbier .cachee');if(ca)ca.outerHTML=`<img src="img/vignettes/${S.p.id}.webp" alt="">`;
   S.et.forEach((e,k)=>{B[k].disabled=true;if(e.faux){B[k].classList.add('faux-e');B[k].insertAdjacentHTML('beforeend','<i class="tampon">Faux</i>')}else if(k===i)B[k].classList.add('vrai-e')});
   $('.etiqs').insertAdjacentHTML('beforeend',`<p class="verite">${typo(`${S.p.nom} ${S.m.x}`)}</p>`);if(!juste){faute(S.p.nom,S.m.x,'#/carte/'+S.p.id);perdreVie()}else majBarre();
   if(juste)plusTard(()=>tourSuivant(tourF),1700);else{S.lit=Date.now();S.suite=()=>tourSuivant(tourF);$('.verite').insertAdjacentHTML('beforeend',`${S.sauf?`<span class="pz-sauf" style="color:inherit">${I('coeur')}Ta vigueur t'a protégée.</span>`:''}<button class="bouton" data-suite>Continuer</button>`)}

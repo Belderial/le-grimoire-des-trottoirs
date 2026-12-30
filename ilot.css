@@ -30,3 +30,10 @@ html:has(dialog[open]){overflow:hidden;overscroll-behavior:none}dialog{overscrol
 .te-bas{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0 8px}.te-bas .puce{margin:0}
 #te-bande{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;height:44px;padding:0 8px 0 16px;background:#c9455f;color:#fff;font:18px/1 Macondo}#te-bande button{border:0;border-radius:16px;min-height:34px;padding:4px 14px;background:var(--creme);color:var(--nuit);font:17px/1 Macondo}
 .te-essai :is(.barre,.colle,.etude,.pz-apercu){top:44px}
+/* statues */
+.st-statue{position:absolute;left:50%;bottom:24%;width:92%;margin-left:-46%;aspect-ratio:210/281;z-index:calc(var(--z) + 1);filter:drop-shadow(0 3px 3px rgba(20,8,35,.35))}.st-statue>*{position:absolute;inset:0;width:100%;height:100%}.pot .st-statue{bottom:18px;width:90%;margin-left:-45%;z-index:1}.il-reserve .st-statue{width:44px;margin-left:-22px;bottom:24px;z-index:1}
+.st-offre{align-items:center}.st-offre .pot{height:150px;width:104px}.st-pose{display:flex;align-items:center;gap:6px;color:#2a6a4a;font-weight:600}.st-pose svg{width:20px;height:20px}
+.st-ligne{display:grid;grid-template-columns:1fr auto;gap:5px 10px;padding:8px 0;border-bottom:1.500px solid #e6cfae}.st-ligne:last-child{border:0}.st-ligne>b{font:20px/1.1 Macondo}.st-ligne .jauge,.st-ligne p{grid-column:1/-1}
+.bascule.il-cinq button{padding:0;font-size:15.500px}
+.il-reserve .st-statue img{inset:0;left:0;top:0;width:100%;height:100%;border:0;border-radius:0;object-fit:fill}
+.te-essai:has(.il-chantier) #mot{top:52px}

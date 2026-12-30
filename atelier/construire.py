@@ -13,9 +13,11 @@ for x in c['plantes']:
     if os.path.exists(f): x['cadre']=cadre(f)
 for x in c['plantes']: assert x.get('vie') in('annuelle','bisannuelle','vivace','ligneuse') and os.path.exists(f"img/pousses/{x['id']}.webp"),('Petit Jardin a besoin du champ vie et de atelier/pousses.py',x['id'])
 json.dump(c,open('contenu.json','w'),ensure_ascii=False,indent=1)
-L=['index.html','style.css','app.js','quiz.js','testeur.js','jardin.js','ilot.js','ilot.css','jeux.js','jeu.css','identifier.js','identifier.css','perso.js','perso.css','trouvailles.js','recoltes.js','recoltes.css','dessins.js','contenu.json','questions.json','jeux.json','manifest.webmanifest']+sorted(os.path.join(d,f) for r in('img','polices') for d,_,fs in os.walk(r) for f in fs)
+L=['index.html','style.css','app.js','quiz.js','testeur.js','jardin.js','ilot.js','ilot.css','statues.js','quizjardin.js','progres.js','progres.css','jeux.js','jeu.css','identifier.js','identifier.css','perso.js','perso.css','trouvailles.js','recoltes.js','recoltes.css','dessins.js','contenu.json','questions.json','jeux.json','manifest.webmanifest']+sorted(os.path.join(d,f) for r in('img','polices') for d,_,fs in os.walk(r) for f in fs)
 for f in re.findall(r'(?:src|href)="([\w.-]+\.(?:js|css|webmanifest))"',open('index.html').read()): assert f in L,('absent du mode hors-ligne',f)
 for x in c['plantes']: assert x.get('car'),('lancer atelier/caracteres.py',x['id'])
+import unicodedata
+for n in {x['famille'] for x in c['plantes']}: q='img/statues/'+''.join(k for k in unicodedata.normalize('NFD',n) if k.isascii()).lower()+'.webp'; assert os.path.exists(q),('lancer atelier/statues.py',q)
 import subprocess,shutil # deux fichiers qui declarent le meme nom : l'appli ne demarre plus
 if shutil.which('node'): r=subprocess.run(['node','--check','-'],input='\n'.join(open(f).read() for f in re.findall(r'src="([\w.-]+\.js)"',open('index.html').read())),text=True,capture_output=True); assert not r.returncode,r.stderr[:400]
 _f=[x for f in re.findall(r'src="([\w.-]+\.js)"',open('index.html').read()) for x in re.findall(r'^(?:async )?function (\w+)',open(f).read(),re.M)]; assert len(_f)==len(set(_f)),('fonction declaree deux fois',{x for x in _f if _f.count(x)>1})

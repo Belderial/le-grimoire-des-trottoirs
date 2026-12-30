@@ -114,7 +114,7 @@ function listeQuetes(){
       [2,'Main verte d\'hiver','Trouve cinq plantes entre décembre et février.',mois(12,1,2),5],[2,'Arc-en-ciel','Réunis cinq couleurs de fleurs ou de fruits.',div(p=>p.couleurs),5],[2,'Aïe !','Trouve quatre plantes qui piquent.',n(p=>p.pique),4],[2,'Tige carrée','Trouve quatre Lamiacées, les cousines de la menthe.',fam('Lamiacées'),4],[2,'Vol de grues','Trouve trois Géraniacées, les plantes à bec.',fam('Géraniacées'),3],[2,'Brins d\'herbe','Trouve cinq graminées, les herbes à épillets.',fam('Poacées'),5],[2,'Or d\'automne','Trouve cinq plantes entre septembre et novembre.',mois(9,10,11),5],[2,'Rat de bibliothèque','Lis douze chapitres ou pages des guides.',LU.size,12],[2,'Bonne mémoire','Ancre vingt questions du quiz.',ancres,20],[2,'Salade sauvage','Trouve huit plantes comestibles.',st('comestible'),8],
       [3,'Face à face','Trouve une plante comestible et son sosie toxique : les deux sureaux, par exemple.',duel,2],[3,'Quatre saisons','Trouve au moins une plante à chaque saison.',div(p=>quand(p).map(m=>Math.floor(m%12/3))),4],[3,'Réveil du printemps','Trouve dix plantes entre mars et mai.',mois(3,4,5),10],[3,'Soleil d\'été','Trouve dix plantes entre juin et août.',mois(6,7,8),10],[3,'Grand herbier','Trouve des plantes de douze familles.',div(p=>p.famille),12],[3,'Armoire à poisons','Trouve douze plantes toxiques.',st('toxique'),12],[3,'Grimoire d\'hiver','Trouve les douze premières plantes du grimoire.',n(p=>p.n<=12),12],[3,'Deuxième cercle','Trouve les plantes 13 à 26 du grimoire.',n(p=>p.n>12&&p.n<=26),14],
       [4,'Douze lunes','Trouve au moins une plante chaque mois de l\'année.',div(quand),12],[4,'Festin de sorcière','Trouve trente plantes comestibles.',st('comestible'),30],[4,'Troisième cercle','Trouve les plantes 27 à 66 du grimoire.',n(p=>p.n>26&&p.n<=66),40],[4,'Maîtresse des trottoirs','Trouve les 73 plantes très communes de Toulouse.',n(p=>p.rarete==='CC'),73],[3,'Mémoire d\'éléphante','Ancre cent questions du quiz.',ancres,100],[4,'Botaniste','Lis quarante chapitres du petit livre des plantes.',C.guides.filter(g=>g.partie==='livre'&&LU.has(g.id)).length,40],[4,'Centenaire','Trouve cent plantes.',T.length,100],
-      [1,'Premier panier','Récolte une plante de ton jardin.',recoltes,1],[2,'Panier varié','Récolte dix espèces différentes.',Object.keys(JA.recoltes).length,10],[3,'Cent paniers','Fais cent récoltes au jardin.',recoltes,100],[4,'Domaine','Agrandis ton jardin jusqu\'à quarante tuiles.',possede().length,40],
+      [1,'Premier panier','Récolte une plante de ton jardin.',recoltes,1],[2,'Panier varié','Récolte dix espèces différentes.',Object.keys(JA.recoltes).length,10],[3,'Cent paniers','Fais cent récoltes au jardin.',recoltes,100],[4,'Domaine','Agrandis ton jardin jusqu\'à quarante tuiles.',nbTuiles(),40],
       [2,'Retrouvailles','Trouve trois fois la même plante.',Math.max(0,...T.map(p=>nFois(p.id))),3],[3,'Vieilles connaissances','Trouve dix plantes au moins deux fois.',n(p=>nFois(p.id)>1),10],[2,'Belle récolte','Récolte cinq espèces en qualité haute ou mieux.',Object.values(JA.meill).filter(q=>q>1).length,5],[3,'Doigts d\'or','Récolte une plante de qualité extrême.',Object.values(JA.meill).filter(q=>q>2).length,1],[4,'Rameau d\'argent','Récolte toutes les plantes d\'une famille d\'au moins cinq cartes en qualité haute ou mieux.',Math.max(...C.familles.map(f=>C.plantes.filter(p=>p.famille===f.nom)).filter(l=>l.length>4).map(l=>l.every(p=>JA.meill[p.id]>1)?1:0)),1]];
   return l;
 }
@@ -134,10 +134,12 @@ function dessinArbre(o_){
     return `<svg id="arbre" viewBox="0 ${y-20} 360 ${H-y-10}">
     <path d="M168 ${H}C172 ${H-130} 174 ${y+120} 178 ${y+36}L183 ${y+36}C187 ${y+120} 189 ${H-130} 194 ${H}C214 ${H+4} 230 ${H+8} 240 ${H+14}H120C132 ${H+8} 150 ${H+4} 168 ${H}z" fill="#8a5a6c"/>${s}</svg>`;
 }
+const teteG=()=>`<header class="une"><h1>Le Grimoire des trottoirs</h1><a class="rond coffre" href="#/sauvegarde" aria-label="Sauvegarde et réglages">${I('coffre')}</a></header>`;
 const V={
+  progression:()=>vueProgression(),
   grimoire(){
     const n=C.plantes.filter(p=>D.has(p.id)).length;
-    return `<header class="une"><h1>Le Grimoire des trottoirs</h1><a class="rond coffre" href="#/sauvegarde" aria-label="Sauvegarde et réglages">${I('coffre')}</a></header>
+    return `${teteG()}${voletsG('')}
     <div class="avance"><span class="t">${pl(n,'trouvée')} sur ${C.plantes.length}</span><div class="jauge"><i style="width:${100*n/C.plantes.length}%"></i></div></div>
     <label class="cherche">${I('indice')}<input type="search" id="q" value="${esc(F.q)}" placeholder="Une plante, une famille" aria-label="Chercher une plante ou une famille" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label>
     <div id="liste">${liste()}</div>`;
@@ -235,7 +237,7 @@ function montrer(garde){
   if(!history.state?.k)history.replaceState({k:Date.now().toString(36)+Math.random().toString(36).slice(2,5),p:ici?ici.p+1:0},'');
   ici=history.state;
   $('#vue').innerHTML=V[n](decodeURIComponent(a));regarder();
-  const actif={grimoire:'',carte:'',sauvegarde:'',guide:'guides',glossaire:'guides',famille:'familles',groupe:'familles',jardin:'perso',quetes:'perso',bilan:'perso',marche:'perso',jeux:'perso',jeu:'perso',recoltes:'perso',indices:'identifier',album:'identifier'}[n]??n;
+  const actif={grimoire:'',progression:'',carte:'',sauvegarde:'',guide:'guides',glossaire:'guides',famille:'familles',groupe:'familles',jardin:'perso',quetes:'perso',bilan:'perso',marche:'perso',jeux:'perso',jeu:'perso',recoltes:'perso',indices:'identifier',album:'identifier'}[n]??n;
   if(!garde&&['perso','jardin','quetes'].includes(n)&&!a)reglage('volet',n);if(n!=='perso')BR=null;navigation(actif);
   if(la?.v)$('.tourne')?.classList.add('verso');
   scrollTo(0,garde?y:la?la.y:ONGLETS.includes(n)&&!(n==='quiz'&&a)?hauts[n]||0:0);avant=n;placer();if(n==='guide')guetter(decodeURIComponent(a));
@@ -315,7 +317,7 @@ function restaurer(){if(TEST)return mot('Reviens à ta partie pour la restaurer'
 /* --- gestes --- */
 document.addEventListener('click',e=>{const o=e.target.closest('#menu a');if(o&&o.getAttribute('href')===(location.hash||'#/')){e.preventDefault();return scrollTo({top:0,behavior:scrollY<4000?'smooth':'auto'})}
   const t=e.target.closest('button,[data-retour]');if(!t)return;const d=t.dataset;
-  if(gesteTest(d)||gesteJeux(d)||gesteJardin(d)||gesteQuiz(d)||gesteIdentifier(d)||gesteTrouvailles(d)||gestePerso(d))return;if(d.lu)marquer(d.lu,!LU.has(d.lu));else if(d.filtre){F.filtre=d.filtre;montrer(true)}else if(d.partie){G=d.partie;reglage('partie',G);montrer(true)}else if('now' in d){F.now=!F.now;montrer(true)}
+  if(gesteTest(d)||gesteProgres(d)||gesteJeux(d)||gesteJardin(d)||gesteQuiz(d)||gesteIdentifier(d)||gesteTrouvailles(d)||gestePerso(d))return;if(d.lu)marquer(d.lu,!LU.has(d.lu));else if(d.filtre){F.filtre=d.filtre;montrer(true)}else if(d.partie){G=d.partie;reglage('partie',G);montrer(true)}else if('now' in d){F.now=!F.now;montrer(true)}
   else if('efface' in d){F.q='';montrer(true);$('#q').focus()}
   else if('tri' in d)choisir('Trier par',Object.entries(TRI).map(([k,[t,s]])=>[k,t,s]),F.tri,v=>{F.tri=v;montrer(true)});else if('aller' in d)aller();
   else if('tourne' in d)$('.tourne').classList.toggle('verso');else if('sauver' in d)sauver();else if('restaurer' in d)restaurer();

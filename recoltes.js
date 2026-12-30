@@ -8,7 +8,7 @@ const foisX=p=>['R','RR','RRR'].includes(p.rarete)?2:3;
 /* Tout ce qui joue, avec ses points. Le hasard ajoute de 0 à 100, le plus souvent autour de 50. */
 function pointsQ(p,q,i){
   const o=portes().reduce((s,k)=>s+(OBJETS[k]?.qual||0),0),n=nFois(p.id);
-  return[[q.soif?0:6,'Jamais eu soif'],[q.inf?-15:0,'Pucerons'],[saison(p)?4:0,'De saison'],[q.comp?10:0,'Compost'],[q.fert?4:0,'Purin d\'ortie'],[pollinisee(p,i)?4:0,'Ruche'],[Math.floor(talent('main')/2),'Main verte'],[Math.min(8,o),'Objets portés'],[Math.min(6,2*Math.max(0,n-1)),'Retrouvée dehors'],[-EXIGE[p.rarete],`${RARE[p.rarete]}`]].filter(x=>x[0]);
+  return[[q.soif?0:6,'Jamais eu soif'],[q.inf?-15:0,'Pucerons'],[saison(p)?4:0,'De saison'],[q.comp?10:0,'Compost'],[q.fert?4:0,'Purin d\'ortie'],[pollinisee(p,i)?4:0,'Ruche'],[q.quiz||0,'Quiz du jour'],[Math.floor(talent('main')/2),'Main verte'],[Math.min(8,o),'Objets portés'],[Math.min(6,2*Math.max(0,n-1)),'Retrouvée dehors'],[-EXIGE[p.rarete],`${RARE[p.rarete]}`]].filter(x=>x[0]);
 }
 const baseQ=(p,q,i)=>pointsQ(p,q,i).reduce((s,x)=>s+x[0],0);
 /* La part des tirages sous x, pour la moyenne de trois hasards de 0 à 1. */
@@ -21,7 +21,7 @@ const barreQ=c=>`<div class="rc-barre" role="img" aria-label="${c.map((x,k)=>`${
 /* Dans la fenêtre d'une plante du jardin : ses chances, et ce qui les change. */
 function qualiteJ(p,q,i){
   const c=chancesQ(p,q,i),n=nFois(p.id),m=foisX(p);
-  return`<details class="rc-chances"><summary><span>Qualité</span>${barreQ(c)}${I('bas')}</summary><ul class="rc-l">${c.map((x,k)=>`<li>${pastilleQ(k)}${QUAL[k].nom}<b>${x>0&&x<.01?'moins de 1':Math.round(x*100)} %</b></li>`).join('')}</ul><ul class="rc-plus">${pointsQ(p,q,i).map(([x,t])=>`<li>${typo(t)}<b>${x>0?'+':'−'}${Math.abs(x)}</b></li>`).join('')}</ul>${n<m?`<p class="petit">${typo(`Pour une récolte extrême, trouve-la ${m} fois dehors. Tu en es à ${n}.`)}</p>`:''}</details>`;
+  return`<details class="rc-chances"><summary><span>Qualité</span>${barreQ(c)}${I('bas')}</summary><ul class="rc-l">${c.map((x,k)=>`<li>${pastilleQ(k)}${QUAL[k].nom}<b>${x>0&&x<.01?'moins de 1':Math.round(x*100)} %</b></li>`).join('')}</ul><ul class="rc-plus">${pointsQ(p,q,i).map(([x,t])=>`<li>${typo(t)}<b>${x>0?'+':'−'}${signeQ(x)}</b></li>`).join('')}</ul>${n<m?`<p class="petit">${typo(`Pour une récolte extrême, trouve-la ${m} fois dehors. Tu en es à ${n}.`)}</p>`:''}</details>`;
 }
 const pastilleQ=k=>`<i class="rc-p" style="--a:${QUAL[k].c[0]};--b:${QUAL[k].c[1]}"></i>`;
 /* --- la page --- */

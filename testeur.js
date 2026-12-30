@@ -9,7 +9,9 @@ function partieTest(moi){
   const j={...neufJ(),pieces:99999,gagnees:99999,ton:{niv:3,eau:900,t:n},reserve:[],soins:{purin:20,compost:20,coccinelle:20,ruche:4},graines:{},offerts:C.plantes.map(p=>p.id),xpInit:1,vu:n,
     tuiles:T.map(([s,x,y,id,g])=>({s,x,y,p:id?{id,seme:n-3*JOUR,t:n,g,eau:n+30*HEURE,n:0,soif:0,puc:n+9*JOUR}:null})),objets:Object.keys(OBJETS),quiz:{vu:J,fait:J,n:0,j:J},lect:{vu:J,fait:J}};
   for(const s in SOLS)for(let k=0;k<20;k++)j.reserve.push({s,p:null,gel:n});
-  for(const p of C.plantes){j.graines[p.id]=20;j.recoltes[p.id]=8;j.panier[p.id]=[2,3,2,1];j.meill[p.id]=3}
+  for(const p of C.plantes){j.graines[p.id]=20;j.recoltes[p.id]=8;j.panier[p.id]=[2,3,2,1];const f=C.familles.findIndex(x=>x.nom===p.famille);if(f%6===5&&plantesB(p.famille)[0]===p)continue;j.meill[p.id]=f%4}
+  /* Des branches de toutes les couleurs, certaines à une plante près, et quatre statues à poser. */
+  for(const f of C.familles.filter((f,i)=>i%6!==5&&plantesB(f.nom).length).slice(8,12)){j.reserve.push({s:'statue',st:f.nom,p:null,gel:n})}
   for(const k in TALENTS){j.xp[k]=2000;j.pts[k]=3}
   j.badges=[{t:'Mode testeur',p:80,q:n}];
   j.perso=moi?JSON.parse(JSON.stringify(moi)):{nom:'Testeuse',voie:'main',look:NEUF(),porte:{},cree:n};
