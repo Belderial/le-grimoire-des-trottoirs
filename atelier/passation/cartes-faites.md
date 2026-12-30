@@ -1,4 +1,4 @@
-# Cartes déjà faites (297)
+# Cartes déjà faites (307)
 
 Numéro, nom, nom latin, rareté, statut.
 
@@ -32,9 +32,9 @@ Numéro, nom, nom latin, rareté, statut.
 
 **Poacées** (29) : 67 Avoine barbue (*Avena barbata*, CC, inconnu) ; 68 Folle avoine (*Avena fatua*, CC, inconnu) ; 69 Brome dressé (*Bromus erectus*, CC, inconnu) ; 70 Brome stérile (*Bromus sterilis*, CC, inconnu) ; 71 Chiendent pied-de-poule (*Cynodon dactylon*, CC, inconnu) ; 72 Dactyle aggloméré (*Dactylis glomerata*, CC, inconnu) ; 73 Digitaire sanguine (*Digitaria sanguinalis*, CC, inconnu) ; 74 Orge des rats (*Hordeum murinum*, CC, inconnu) ; 75 Pâturin annuel (*Poa annua*, CC, inconnu) ; 76 Sorgho d'Alep (*Sorghum halepense*, CC, toxique) ; 77 Sporobole tenace (*Sporobolus indicus*, CC, inconnu) ; 235 Fromental (*Arrhenatherum elatius*, C, inconnu) ; 236 Barbon andropogon (*Bothriochloa barbinodis*, C, inconnu) ; 237 Brome en grappe (*Bromus racemosus*, C, inconnu) ; 238 Brome mou (*Bromus hordeaceus*, C, inconnu) ; 240 Catapode rigide (*Catapodium rigidum*, C, inconnu) ; 241 Cheveux d'ange (*Nassella tenuissima*, C, inconnu) ; 242 Chiendent rampant (*Elytrigia repens*, C, comestible) ; 243 Chiendent piquant (*Elytrigia pungens*, C, inconnu) ; 244 Pied-de-coq (*Echinochloa crus-galli*, C, comestible) ; 245 Éleusine des Indes (*Eleusine indica*, C, comestible) ; 246 Herbe de la Pampa (*Cortaderia selloana*, C, inconnu) ; 247 Ray-grass (*Lolium perenne*, C, inconnu) ; 250 Fausse fléole (*Rostraria cristata*, C, inconnu) ; 255 Paspale dilaté (*Paspalum dilatatum*, C, inconnu) ; 256 Pâturin commun (*Poa trivialis*, C, inconnu) ; 257 Roseau (*Phragmites australis*, C, inconnu) ; 258 Sétaire rugueuse (*Setaria verticillata*, C, comestible) ; 259 Sétaire verte (*Setaria viridis*, C, comestible).
 
-**Renonculacées** (7) : 13 Ficaire (*Ficaria verna*, CC, toxique) ; 57 Renoncule bulbeuse (*Ranunculus bulbosus*, CC, toxique) ; 101 Clématite des haies (*Clematis vitalba*, C, toxique) ; 107 Renoncule rampante (*Ranunculus repens*, C, toxique) ; 140 Renoncule âcre (*Ranunculus acris*, C, toxique) ; 227 Renoncule à petites fleurs (*Ranunculus parviflorus*, C, toxique) ; 228 Renoncule aquatique (*Ranunculus aquatilis*, C, toxique).
+**Renonculacées** (8) : 13 Ficaire (*Ficaria verna*, CC, toxique) ; 57 Renoncule bulbeuse (*Ranunculus bulbosus*, CC, toxique) ; 101 Clématite des haies (*Clematis vitalba*, C, toxique) ; 107 Renoncule rampante (*Ranunculus repens*, C, toxique) ; 140 Renoncule âcre (*Ranunculus acris*, C, toxique) ; 227 Renoncule à petites fleurs (*Ranunculus parviflorus*, C, toxique) ; 228 Renoncule aquatique (*Ranunculus aquatilis*, C, toxique) ; 304 Renoncule scélérate (*Ranunculus sceleratus*, PC, toxique).
 
-**Papavéracées** (4) : 25 Chélidoine (*Chelidonium majus*, CC, toxique) ; 80 Coquelicot (*Papaver rhoeas*, C, comestible) ; 146 Fumeterre (*Fumaria officinalis*, C, inconnu) ; 192 Fumeterre grimpante (*Fumaria capreolata*, C, inconnu).
+**Papavéracées** (5) : 25 Chélidoine (*Chelidonium majus*, CC, toxique) ; 80 Coquelicot (*Papaver rhoeas*, C, comestible) ; 146 Fumeterre (*Fumaria officinalis*, C, inconnu) ; 192 Fumeterre grimpante (*Fumaria capreolata*, C, inconnu) ; 299 Coquelicot douteux (*Papaver dubium*, PC, toxique).
 
 **Saxifragacées** (1) : 59 Saxifrage à trois doigts (*Saxifraga tridactylites*, CC, inconnu).
 
@@ -44,7 +44,7 @@ Numéro, nom, nom latin, rareté, statut.
 
 **Vitacées** (2) : 50 Vigne vierge (*Parthenocissus quinquefolia*, CC, toxique) ; 142 Vigne vierge japonaise (*Parthenocissus tricuspidata*, C, toxique).
 
-**Fabacées** (15) : 47 Lotier corniculé (*Lotus corniculatus*, CC, toxique) ; 48 Luzerne polymorphe (*Medicago polymorpha*, CC, comestible) ; 62 Trèfle des prés (*Trifolium pratense*, CC, comestible) ; 63 Trèfle blanc (*Trifolium repens*, CC, comestible) ; 65 Vesce hirsute (*Vicia hirsuta*, CC, inconnu) ; 66 Vesce cultivée (*Vicia sativa*, CC, inconnu) ; 112 Galéga (*Galega officinalis*, C, toxique) ; 141 Genêt d'Espagne (*Spartium junceum*, C, toxique) ; 171 Trèfle des champs (*Trifolium campestre*, C, inconnu) ; 172 Minette (*Medicago lupulina*, C, inconnu) ; 173 Luzerne d'Arabie (*Medicago arabica*, C, inconnu) ; 174 Luzerne cultivée (*Medicago sativa*, C, inconnu) ; 175 Gesse des prés (*Lathyrus pratensis*, C, inconnu) ; 176 Psoralée bitumineuse (*Psoralea bituminosa*, C, toxique) ; 281 Mélilot officinal (*Melilotus officinalis*, PC, toxique).
+**Fabacées** (17) : 47 Lotier corniculé (*Lotus corniculatus*, CC, toxique) ; 48 Luzerne polymorphe (*Medicago polymorpha*, CC, comestible) ; 62 Trèfle des prés (*Trifolium pratense*, CC, comestible) ; 63 Trèfle blanc (*Trifolium repens*, CC, comestible) ; 65 Vesce hirsute (*Vicia hirsuta*, CC, inconnu) ; 66 Vesce cultivée (*Vicia sativa*, CC, inconnu) ; 112 Galéga (*Galega officinalis*, C, toxique) ; 141 Genêt d'Espagne (*Spartium junceum*, C, toxique) ; 171 Trèfle des champs (*Trifolium campestre*, C, inconnu) ; 172 Minette (*Medicago lupulina*, C, inconnu) ; 173 Luzerne d'Arabie (*Medicago arabica*, C, inconnu) ; 174 Luzerne cultivée (*Medicago sativa*, C, inconnu) ; 175 Gesse des prés (*Lathyrus pratensis*, C, inconnu) ; 176 Psoralée bitumineuse (*Psoralea bituminosa*, C, toxique) ; 281 Mélilot officinal (*Melilotus officinalis*, PC, toxique) ; 302 Gesse à larges feuilles (*Lathyrus latifolius*, PC, toxique) ; 303 Vesce craque (*Vicia cracca*, PC, inconnu).
 
 **Rosacées** (11) : 39 Fraisier des Indes (*Potentilla indica*, CC, inconnu) ; 56 Potentille rampante (*Potentilla reptans*, CC, inconnu) ; 58 Petite pimprenelle (*Sanguisorba minor*, CC, comestible) ; 79 Ronce (*Rubus fruticosus*, C, comestible) ; 95 Prunellier (*Prunus spinosa*, C, comestible) ; 137 Ronce bleuâtre (*Rubus caesius*, C, comestible) ; 143 Buisson ardent (*Pyracantha coccinea*, C, toxique) ; 229 Aphanes des champs (*Aphanes arvensis*, C, inconnu) ; 286 Aubépine (*Crataegus monogyna*, PC, comestible) ; 287 Églantier (*Rosa canina*, PC, comestible) ; 291 Benoîte commune (*Geum urbanum*, PC, comestible).
 
@@ -66,7 +66,7 @@ Numéro, nom, nom latin, rareté, statut.
 
 **Géraniacées** (6) : 16 Herbe-à-Robert (*Geranium robertianum*, CC, inconnu) ; 41 Bec-de-grue (*Erodium cicutarium*, CC, comestible) ; 42 Érodium musqué (*Erodium moschatum*, CC, inconnu) ; 168 Géranium à feuilles rondes (*Geranium rotundifolium*, C, inconnu) ; 169 Géranium découpé (*Geranium dissectum*, C, inconnu) ; 170 Géranium mou (*Geranium molle*, C, inconnu).
 
-**Onagracées** (4) : 157 Onagre à grandes fleurs (*Oenothera glazioviana*, C, inconnu) ; 190 Épilobe tétragone (*Epilobium tetragonum*, C, inconnu) ; 222 Jussie à grandes fleurs (*Ludwigia grandiflora*, C, inconnu) ; 223 Petite jussie (*Ludwigia peploides*, C, inconnu).
+**Onagracées** (5) : 157 Onagre à grandes fleurs (*Oenothera glazioviana*, C, inconnu) ; 190 Épilobe tétragone (*Epilobium tetragonum*, C, inconnu) ; 222 Jussie à grandes fleurs (*Ludwigia grandiflora*, C, inconnu) ; 223 Petite jussie (*Ludwigia peploides*, C, inconnu) ; 300 Épilobe hérissé (*Epilobium hirsutum*, PC, inconnu).
 
 **Lythracées** (1) : 296 Salicaire (*Lythrum salicaria*, PC, inconnu).
 
@@ -92,13 +92,13 @@ Numéro, nom, nom latin, rareté, statut.
 
 **Primulacées** (1) : 262 Mouron rouge (*Anagallis arvensis*, PC, toxique).
 
-**Rubiacées** (3) : 21 Gaillet gratteron (*Galium aparine*, CC, comestible) ; 195 Shérardie des champs (*Sherardia arvensis*, C, inconnu) ; 230 Gaillet de Paris (*Galium parisiense*, C, inconnu).
+**Rubiacées** (4) : 21 Gaillet gratteron (*Galium aparine*, CC, comestible) ; 195 Shérardie des champs (*Sherardia arvensis*, C, inconnu) ; 230 Gaillet de Paris (*Galium parisiense*, C, inconnu) ; 306 Gaillet jaune (*Galium verum*, PC, inconnu).
 
 **Gentianacées** (1) : 217 Chlore perfoliée (*Blackstonia perfoliata*, C, inconnu).
 
 **Apocynacées** (1) : 279 Grande pervenche (*Vinca major*, PC, toxique).
 
-**Boraginacées** (6) : 155 Myosotis des champs (*Myosotis arvensis*, C, inconnu) ; 206 Buglosse des champs (*Anchusa arvensis*, C, inconnu) ; 207 Myosotis raide (*Myosotis stricta*, C, inconnu) ; 208 Myosotis très rameux (*Myosotis ramosissima*, C, inconnu) ; 265 Bourrache (*Borago officinalis*, PC, comestible) ; 266 Vipérine commune (*Echium vulgare*, PC, toxique).
+**Boraginacées** (7) : 155 Myosotis des champs (*Myosotis arvensis*, C, inconnu) ; 206 Buglosse des champs (*Anchusa arvensis*, C, inconnu) ; 207 Myosotis raide (*Myosotis stricta*, C, inconnu) ; 208 Myosotis très rameux (*Myosotis ramosissima*, C, inconnu) ; 265 Bourrache (*Borago officinalis*, PC, comestible) ; 266 Vipérine commune (*Echium vulgare*, PC, toxique) ; 298 Vipérine à feuilles de plantain (*Echium plantagineum*, PC, toxique).
 
 **Solanacées** (7) : 37 Datura (*Datura stramonium*, CC, toxique) ; 61 Morelle noire (*Solanum nigrum*, CC, toxique) ; 102 Douce-amère (*Solanum dulcamara*, C, toxique) ; 110 Pommier d'amour (*Solanum pseudocapsicum*, C, toxique) ; 138 Tomate (*Solanum lycopersicum*, C, comestible) ; 139 Lyciet (*Lycium barbarum*, C, comestible) ; 234 Morelle grêle (*Solanum chenopodioides*, C, toxique).
 
@@ -110,7 +110,7 @@ Numéro, nom, nom latin, rareté, statut.
 
 **Verbénacées** (1) : 150 Verveine officinale (*Verbena officinalis*, C, inconnu).
 
-**Lamiacées** (15) : 11 Lamier pourpre (*Lamium purpureum*, CC, comestible) ; 90 Menthe à feuilles rondes (*Mentha suaveolens*, C, comestible) ; 91 Origan (*Origanum vulgare*, C, comestible) ; 92 Brunelle (*Prunella vulgaris*, C, comestible) ; 93 Lamier amplexicaule (*Lamium amplexicaule*, C, inconnu) ; 131 Menthe aquatique (*Mentha aquatica*, C, comestible) ; 132 Calament népéta (*Clinopodium nepeta*, C, comestible) ; 152 Bugle rampante (*Ajuga reptans*, C, inconnu) ; 186 Ballote fétide (*Ballota nigra*, C, inconnu) ; 187 Lycope d'Europe (*Lycopus europaeus*, C, inconnu) ; 188 Sauge verveine (*Salvia verbenaca*, C, inconnu) ; 189 Scutellaire à casque (*Scutellaria galericulata*, C, inconnu) ; 267 Lierre terrestre (*Glechoma hederacea*, PC, inconnu) ; 268 Mélisse (*Melissa officinalis*, PC, comestible) ; 269 Lamier tacheté (*Lamium maculatum*, PC, inconnu).
+**Lamiacées** (17) : 11 Lamier pourpre (*Lamium purpureum*, CC, comestible) ; 90 Menthe à feuilles rondes (*Mentha suaveolens*, C, comestible) ; 91 Origan (*Origanum vulgare*, C, comestible) ; 92 Brunelle (*Prunella vulgaris*, C, comestible) ; 93 Lamier amplexicaule (*Lamium amplexicaule*, C, inconnu) ; 131 Menthe aquatique (*Mentha aquatica*, C, comestible) ; 132 Calament népéta (*Clinopodium nepeta*, C, comestible) ; 152 Bugle rampante (*Ajuga reptans*, C, inconnu) ; 186 Ballote fétide (*Ballota nigra*, C, inconnu) ; 187 Lycope d'Europe (*Lycopus europaeus*, C, inconnu) ; 188 Sauge verveine (*Salvia verbenaca*, C, inconnu) ; 189 Scutellaire à casque (*Scutellaria galericulata*, C, inconnu) ; 267 Lierre terrestre (*Glechoma hederacea*, PC, inconnu) ; 268 Mélisse (*Melissa officinalis*, PC, comestible) ; 269 Lamier tacheté (*Lamium maculatum*, PC, inconnu) ; 301 Sauge des prés (*Salvia pratensis*, PC, inconnu) ; 307 Épiaire des marais (*Stachys palustris*, PC, inconnu).
 
 **Orobanchacées** (1) : 115 Orobanche du lierre (*Orobanche hederae*, C, inconnu).
 
@@ -120,7 +120,7 @@ Numéro, nom, nom latin, rareté, statut.
 
 **Viburnacées** (3) : 10 Laurier-tin (*Viburnum tinus*, C, toxique) ; 94 Sureau noir (*Sambucus nigra*, C, comestible) ; 99 Sureau hièble (*Sambucus ebulus*, C, toxique).
 
-**Caprifoliacées** (6) : 23 Mâche sauvage (*Valerianella locusta*, CC, comestible) ; 97 Centranthe rouge (*Centranthus ruber*, C, comestible) ; 116 Cardère (*Dipsacus fullonum*, C, inconnu) ; 151 Valériane officinale (*Valeriana officinalis*, C, inconnu) ; 156 Knautie des champs (*Knautia arvensis*, C, inconnu) ; 289 Chèvrefeuille des bois (*Lonicera periclymenum*, PC, toxique).
+**Caprifoliacées** (7) : 23 Mâche sauvage (*Valerianella locusta*, CC, comestible) ; 97 Centranthe rouge (*Centranthus ruber*, C, comestible) ; 116 Cardère (*Dipsacus fullonum*, C, inconnu) ; 151 Valériane officinale (*Valeriana officinalis*, C, inconnu) ; 156 Knautie des champs (*Knautia arvensis*, C, inconnu) ; 289 Chèvrefeuille des bois (*Lonicera periclymenum*, PC, toxique) ; 305 Scabieuse colombaire (*Scabiosa columbaria*, PC, inconnu).
 
 **Campanulacées** (1) : 297 Raiponce (*Campanula rapunculus*, PC, comestible).
 

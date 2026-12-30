@@ -1,7 +1,7 @@
 {
- "version": "essai-24",
+ "version": "essai-25",
  "date": "2026-12-30",
- "nouveautes": "Un quiz par plante au jardin, des statues à gagner, et ta progression semaine après semaine dans le Grimoire.",
+ "nouveautes": "Dix nouvelles cartes peu communes : coquelicot orange, sauge des prés, renoncule scélérate, scabieuse et sept autres",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -43100,6 +43100,1264 @@
      "bu"
     ]
    }
+  },
+  {
+   "id": "echium-plantagineum",
+   "n": 298,
+   "nom": "Vipérine à feuilles de plantain",
+   "alias": [],
+   "latin": "Echium plantagineum",
+   "famille": "Boraginacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "possible",
+   "scene": "canal",
+   "signes": [
+    "Grandes fleurs violettes en trompette, au bord ouvert.",
+    "Seulement deux étamines dépassent de la fleur.",
+    "Rosette de feuilles larges, à nervures bien marquées."
+   ],
+   "sosies": [
+    {
+     "nom": "Vipérine",
+     "toxique": true,
+     "texte": "Fleurs plus étroites et bleues, quatre ou cinq étamines qui dépassent."
+    },
+    {
+     "nom": "Bourrache",
+     "toxique": false,
+     "texte": "Fleurs bleues en étoile, bien ouvertes."
+    }
+   ],
+   "usage": [
+    "Elle contient des alcaloïdes qui abîment le foie.",
+    "Même en petite quantité, on ne la goûte pas."
+   ],
+   "anecdote": "En Australie, elle a envahi des millions d'hectares. On l'y appelle « la malédiction de Paterson », du nom d'une famille qui l'aurait plantée dans son jardin.",
+   "fleur": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "fruit": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "couleurs": [
+    "violet",
+    "rose"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Entre voie ferrée et caserne Niel, rue Saint-Roch (août 2019)",
+    "Friche du chemin Azaïs (juin 2007)",
+    "Déversoir du canal latéral, près du Stade toulousain (août 2010)"
+   ],
+   "sources": [
+    "Alcaloïdes pyrrolizidiniques, connus chez les Echium"
+   ],
+   "vie": "bisannuelle",
+   "guide": "rugueuses",
+   "car": {
+    "p": [
+     "dr",
+     "ro"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al",
+     "ba"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "se"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "bi"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "sc",
+     "ep"
+    ],
+    "f": [
+     "te"
+    ]
+   },
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "papaver-dubium",
+   "n": 299,
+   "nom": "Coquelicot douteux",
+   "alias": [
+    "Petit coquelicot"
+   ],
+   "latin": "Papaver dubium",
+   "famille": "Papavéracées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "possible",
+   "scene": "ville",
+   "signes": [
+    "Pétales orange pâle, souvent sans tache noire.",
+    "Capsule lisse et très allongée, en forme de massue.",
+    "Poils couchés contre le haut de la tige."
+   ],
+   "sosies": [
+    {
+     "nom": "Coquelicot",
+     "toxique": false,
+     "texte": "Rouge vif, capsule courte et ronde."
+    }
+   ],
+   "usage": [
+    "Elle est un peu toxique : on la laisse pousser.",
+    "Ses feuilles contiennent des alcaloïdes, comme chez beaucoup de pavots."
+   ],
+   "anecdote": "Son nom veut dire « pavot douteux » : les botanistes hésitaient à en faire une autre espèce que le coquelicot. Sa capsule longue a fini par les décider.",
+   "fleur": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    5,
+    6,
+    7
+   ],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "couleurs": [
+    "orange",
+    "rouge"
+   ],
+   "feuille": "decoupee",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Entre le pont des Demoiselles et la voie ferrée (mars 2012)",
+    "Parking du Stade toulousain, aux Sept Deniers (avril 2013)",
+    "Toit de parking, avenue de Lauragais (mars 2007)"
+   ],
+   "sources": [
+    "PFAF, Papaver dubium"
+   ],
+   "vie": "annuelle",
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si",
+     "pe"
+    ],
+    "b": [
+     "dc",
+     "lo"
+    ],
+    "a": [
+     "pe"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "4"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "so"
+    ],
+    "f": [
+     "cp"
+    ]
+   },
+   "cadre": [
+    602,
+    900
+   ]
+  },
+  {
+   "id": "epilobium-hirsutum",
+   "n": 300,
+   "nom": "Épilobe hérissé",
+   "alias": [
+    "Épilobe à grandes fleurs"
+   ],
+   "latin": "Epilobium hirsutum",
+   "famille": "Onagracées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Grandes fleurs roses à quatre pétales échancrés.",
+    "Une petite croix crème au milieu de la fleur.",
+    "Plante haute et velue, douce au toucher."
+   ],
+   "sosies": [
+    {
+     "nom": "Épilobe à tige carrée",
+     "toxique": false,
+     "texte": "Fleurs minuscules, tige presque sans poils."
+    }
+   ],
+   "usage": [
+    "Des textes la disent toxique, d'autres en font une tisane.",
+    "Sans accord entre les sources, on ne la mange pas."
+   ],
+   "anecdote": "Ses graines voyagent avec des aigrettes de soie. Quand le long fruit s'ouvre en quatre lanières, le bord du canal se couvre de duvet.",
+   "fleur": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "rose"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "eau"
+   ],
+   "lieux": [
+    "Canal du Midi, pont des Demoiselles (juillet 2006)",
+    "Canal du Midi, passerelle Saint-Sauveur (juin 2007)",
+    "Canal du Midi, au pont-canal (août 2006)"
+   ],
+   "sources": [
+    "PFAF, Epilobium hirsutum"
+   ],
+   "vie": "vivace",
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "3",
+     "4"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "op",
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "de"
+    ],
+    "a": [
+     "se",
+     "em"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "4"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "gr"
+    ],
+    "f": [
+     "cp",
+     "ai"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "salvia-pratensis",
+   "n": 301,
+   "nom": "Sauge des prés",
+   "alias": [],
+   "latin": "Salvia pratensis",
+   "famille": "Lamiacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Grandes fleurs bleu violet, en forme de faucille.",
+    "Rosette de feuilles gaufrées, posée au sol.",
+    "Tige carrée, presque sans feuilles."
+   ],
+   "sosies": [
+    {
+     "nom": "Sauge verveine",
+     "toxique": false,
+     "texte": "Fleurs bien plus petites, à peine ouvertes."
+    }
+   ],
+   "usage": [
+    "Son goût fort et amer a parfumé des bières et des vins.",
+    "Une seule source le dit : on se contente de la sentir."
+   ],
+   "anecdote": "Appuie doucement au fond de la fleur avec un brin d'herbe : deux étamines s'abaissent. C'est ainsi qu'elle poudre le dos des abeilles.",
+   "fleur": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "fruit": [
+    6,
+    7,
+    8
+   ],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "couleurs": [
+    "bleu",
+    "violet"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "pelouse"
+   ],
+   "lieux": [
+    "Pech David, coteau sud (mai 2004)",
+    "Friche de l'ancien aérodrome de Montaudran (avril 2005)",
+    "Cour d'immeubles, rue Pierre-Cazeneuve (mai 2005)"
+   ],
+   "sources": [
+    "PFAF, Salvia pratensis"
+   ],
+   "vie": "vivace",
+   "car": {
+    "p": [
+     "dr",
+     "ro"
+    ],
+    "h": [
+     "2"
+    ],
+    "t": [
+     "ca"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "op",
+     "ba"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "cr",
+     "de"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "bi"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "ep",
+     "ve"
+    ],
+    "f": [
+     "te"
+    ],
+    "o": [
+     "ar"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "lathyrus-latifolius",
+   "n": 302,
+   "nom": "Gesse à larges feuilles",
+   "alias": [
+    "Pois vivace"
+   ],
+   "latin": "Lathyrus latifolius",
+   "famille": "Fabacées",
+   "rarete": "PC",
+   "type": "grimpante",
+   "statut": "toxique",
+   "sosie": "danger",
+   "scene": "mur",
+   "signes": [
+    "Bouquets de grandes fleurs rose vif, sans parfum.",
+    "Tige bordée de deux larges ailes vertes.",
+    "Deux folioles seulement, puis une vrille."
+   ],
+   "sosies": [
+    {
+     "nom": "Pois cultivé",
+     "toxique": false,
+     "texte": "Tige ronde, sans ailes, et grandes oreillettes à la base des feuilles."
+    },
+    {
+     "nom": "Gesse des prés",
+     "toxique": false,
+     "texte": "Fleurs jaunes, plante plus petite."
+    }
+   ],
+   "usage": [
+    "Ses gousses ressemblent à des petits pois : on n'y touche pas.",
+    "Chez plusieurs gesses, les graines attaquent les nerfs."
+   ],
+   "anecdote": "On l'appelle pois vivace. Elle ressemble au pois de senteur des jardins, mais elle revient chaque année et n'a pas d'odeur.",
+   "fleur": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "rose"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "haie",
+    "pelouse"
+   ],
+   "lieux": [
+    "Voie ferrée, vers la route de Seysses (juillet 2008)",
+    "Canal du Midi, en haut de la rive droite (août 2009)"
+   ],
+   "sources": [
+    "PFAF, Lathyrus latifolius",
+    "classée toxique par prudence, comme les autres gesses"
+   ],
+   "vie": "vivace",
+   "car": {
+    "p": [
+     "gr"
+    ],
+    "h": [
+     "3",
+     "4"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "pe"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pa",
+     "pn"
+    ],
+    "y": [
+     "bi"
+    ],
+    "q": [
+     "5"
+    ],
+    "i": [
+     "gr"
+    ],
+    "f": [
+     "go"
+    ],
+    "x": [
+     "sp",
+     "vr"
+    ]
+   },
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "vicia-cracca",
+   "n": 303,
+   "nom": "Vesce craque",
+   "alias": [
+    "Vesce des haies",
+    "Jarosse"
+   ],
+   "latin": "Vicia cracca",
+   "famille": "Fabacées",
+   "rarete": "PC",
+   "type": "grimpante",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "canal",
+   "signes": [
+    "Longues grappes serrées, tournées d'un seul côté.",
+    "De dix à quarante petites fleurs bleu violet.",
+    "Feuilles en plume, à vrille ramifiée."
+   ],
+   "sosies": [
+    {
+     "nom": "Vesce cultivée",
+     "toxique": false,
+     "texte": "Une ou deux fleurs roses, sans grappe."
+    }
+   ],
+   "usage": [
+    "Graines et jeunes pousses auraient été mangées cuites.",
+    "D'autres vesces sont toxiques : on la laisse aux bourdons."
+   ],
+   "anecdote": "Elle n'a pas de tige solide. Ses vrilles s'accrochent aux voisines, et toute la haie finit par la porter.",
+   "fleur": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "fruit": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "couleurs": [
+    "violet",
+    "bleu"
+   ],
+   "feuille": "plume",
+   "milieux": [
+    "haie",
+    "pelouse",
+    "eau"
+   ],
+   "lieux": [
+    "Garonne, rive droite, après le pont des Catalans (août 2010)",
+    "Talus du périphérique, vers le canal du Midi (mars 2008)"
+   ],
+   "sources": [
+    "PFAF, Vicia cracca"
+   ],
+   "vie": "vivace",
+   "car": {
+    "p": [
+     "gr"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve",
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "pe"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "y": [
+     "bi"
+    ],
+    "q": [
+     "5"
+    ],
+    "i": [
+     "gr"
+    ],
+    "f": [
+     "go"
+    ],
+    "x": [
+     "sp",
+     "vr"
+    ]
+   },
+   "cadre": [
+    675,
+    900
+   ]
+  },
+  {
+   "id": "ranunculus-sceleratus",
+   "n": 304,
+   "nom": "Renoncule scélérate",
+   "alias": [
+    "Herbe sardonique"
+   ],
+   "latin": "Ranunculus sceleratus",
+   "famille": "Renonculacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Fleurs jaunes minuscules, moins d'un centimètre.",
+    "Au centre, un long cône vert plein de graines.",
+    "Tige grosse et creuse, feuilles luisantes."
+   ],
+   "sosies": [
+    {
+     "nom": "Bouton-d'or",
+     "toxique": true,
+     "texte": "Grandes fleurs vernies, tige fine et poilue."
+    },
+    {
+     "nom": "Renoncule rampante",
+     "toxique": true,
+     "texte": "Grandes fleurs, tiges couchées au sol."
+    }
+   ],
+   "usage": [
+    "Toute la plante fraîche est toxique.",
+    "Son jus fait des cloques sur la peau : on ne la cueille pas à mains nues."
+   ],
+   "anecdote": "On raconte que des mendiants s'en frottaient la peau pour se faire des plaies et attirer la pitié. D'où son nom de scélérate.",
+   "fleur": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "recolte": [],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "main",
+   "milieux": [
+    "eau"
+   ],
+   "lieux": [
+    "Île du Ramier, près de l'usine hydroélectrique (mai 2005)",
+    "Domaine de Candie, bord du ruisseau (juin 2017)",
+    "Déversoir du canal latéral, près du Stade toulousain (août 2010)"
+   ],
+   "sources": [
+    "PFAF, Ranunculus sceleratus"
+   ],
+   "vie": "annuelle",
+   "guide": "boutons",
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "1",
+     "2"
+    ],
+    "t": [
+     "cn"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al",
+     "ba"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "lo"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pm"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "so",
+     "cy"
+    ],
+    "f": [
+     "ak"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "scabiosa-columbaria",
+   "n": 305,
+   "nom": "Scabieuse colombaire",
+   "alias": [
+    "Œil-de-perdrix"
+   ],
+   "latin": "Scabiosa columbaria",
+   "famille": "Caprifoliacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Coussin de fleurs lilas, plus grandes au bord.",
+    "Des soies noires pointent entre les fleurs.",
+    "Feuilles du haut découpées en fines lanières."
+   ],
+   "sosies": [
+    {
+     "nom": "Knautie des champs",
+     "toxique": false,
+     "texte": "Pas de soies noires, feuilles du haut plus larges."
+    }
+   ],
+   "usage": [
+    "Une seule source parle de ses feuilles, sans détail.",
+    "On la laisse aux papillons, qui l'adorent."
+   ],
+   "anecdote": "Son nom vient de la gale, « scabies » en latin. On croyait autrefois que les scabieuses la guérissaient.",
+   "fleur": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "violet",
+    "bleu"
+   ],
+   "feuille": "decoupee",
+   "milieux": [
+    "pelouse"
+   ],
+   "lieux": [
+    "Friche de Montaudran, piste des Géants (juin 2020)",
+    "Allées de Brienne, vers l'Embouchure (mars 2019)",
+    "Entre le pont-canal et l'université (juillet 2006)"
+   ],
+   "sources": [
+    "PFAF, Scabiosa columbaria"
+   ],
+   "vie": "vivace",
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "op"
+    ],
+    "c": [
+     "si",
+     "pe"
+    ],
+    "b": [
+     "dc",
+     "lo"
+    ],
+    "a": [
+     "se",
+     "pe"
+    ],
+    "y": [
+     "ra",
+     "bi"
+    ],
+    "q": [
+     "5",
+     "+"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "ca"
+    ],
+    "f": [
+     "ak"
+    ]
+   },
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "galium-verum",
+   "n": 306,
+   "nom": "Gaillet jaune",
+   "alias": [
+    "Caille-lait jaune"
+   ],
+   "latin": "Galium verum",
+   "famille": "Rubiacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Nuage de fleurs jaunes en croix, minuscules.",
+    "Feuilles fines comme des aiguilles, en étoiles.",
+    "Odeur de miel en fleur, de foin en séchant."
+   ],
+   "sosies": [
+    {
+     "nom": "Gaillet gratteron",
+     "toxique": false,
+     "texte": "Fleurs blanches, et la plante s'accroche aux habits."
+    }
+   ],
+   "usage": [
+    "Il a servi à colorer des fromages en jaune.",
+    "Une seule source le dit mangeable : on le sent, c'est tout."
+   ],
+   "anecdote": "On l'appelle aussi caille-lait : on disait que ses fleurs faisaient tourner le lait en fromage. Sa racine, elle, teint en rouge.",
+   "fleur": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "pelouse"
+   ],
+   "lieux": [
+    "Canal latéral, près du club d'aviron de Lalande (juin 2013)",
+    "Prairie du domaine de Candie (juin 2017)",
+    "Friche de la rue Cervantès (août 2006)"
+   ],
+   "sources": [
+    "PFAF, Galium verum"
+   ],
+   "vie": "vivace",
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2"
+    ],
+    "t": [
+     "ro",
+     "ca"
+    ],
+    "s": [
+     "gl",
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "ve"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "se"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "4"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "pa",
+     "cy"
+    ],
+    "f": [
+     "di"
+    ],
+    "o": [
+     "ar"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "stachys-palustris",
+   "n": 307,
+   "nom": "Épiaire des marais",
+   "alias": [],
+   "latin": "Stachys palustris",
+   "famille": "Lamiacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Épis de fleurs roses, tachetées de blanc.",
+    "Feuilles longues et étroites, presque sans queue.",
+    "Tige carrée et velue, au bord de l'eau."
+   ],
+   "sosies": [
+    {
+     "nom": "Salicaire",
+     "toxique": false,
+     "texte": "Fleurs à six pétales, sans lèvres."
+    }
+   ],
+   "usage": [
+    "Ses tubercules ont nourri des gens dans les années de faim.",
+    "Une seule source le confirme, et déterrer une sauvage la tue."
+   ],
+   "anecdote": "Le crosne, ce petit légume tout en bourrelets, est son cousin : c'est aussi le tubercule d'une épiaire, venue d'Asie.",
+   "fleur": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "rose"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "eau"
+   ],
+   "lieux": [
+    "Garonne, sous le pont des Catalans (août 2005)",
+    "Garonne, devant le conseil régional (juin 2007)",
+    "Garonne, en aval du pont des Catalans (octobre 2007)"
+   ],
+   "sources": [
+    "PFAF, Stachys palustris"
+   ],
+   "vie": "vivace",
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "ca"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "op"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "de"
+    ],
+    "a": [
+     "se"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "bi"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "ep",
+     "ve"
+    ],
+    "f": [
+     "te"
+    ],
+    "x": [
+     "rh"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
   }
  ],
  "guides": [

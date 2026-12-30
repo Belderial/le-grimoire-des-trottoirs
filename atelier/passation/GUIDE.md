@@ -222,7 +222,7 @@ def melilot():
 | `gagne_jeux.py` | Chaque mini-jeu peut se gagner |
 | `economie.js` (Node) | L'équilibre des pièces |
 
-Un essai réussi finit par `erreurs []`. Plusieurs acceptent un commit : ils installent cette ancienne version, y créent une progression, mettent à jour vers les fichiers actuels et comparent. **Faire toujours ce test avant de publier** : `python3 atelier/outils/essai_ilot.py <commit précédent>`.
+Un essai réussi finit par `erreurs []`. Plusieurs acceptent un commit : ils installent cette ancienne version, y créent une progression, mettent à jour vers les fichiers actuels et comparent. **Faire toujours ce test avant de publier** : `python3 atelier/outils/essai_statues.py <commit précédent>` (`essai_ilot.py` se lance sans argument : il part d'avant l'îlot).
 
 **Publier** : committer sur `main`, pousser, attendre une minute. L'appli propose alors « Mettre à jour » au prochain démarrage avec du réseau. Elle ne télécharge que les fichiers modifiés. L'utilisatrice a peu de données mobiles : garder les mises à jour légères et lui dire leur taille.
 

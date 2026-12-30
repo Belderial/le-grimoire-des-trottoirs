@@ -91,11 +91,13 @@ ranunculus-bulbosus p=dr h=1,2 t=cn c=tr,si b=lo,dc s=ve x=bu
 clematis-vitalba p=gr,li h=4 t=cn d=op c=pe b=en,de q=4 i=pa f=ai n=pn
 ranunculus-repens p=et h=1,2 c=tr,si b=lo,de s=ve x=st,ta
 ranunculus-acris p=dr h=2,3 b=dc,lo s=ve
+ranunculus-sceleratus p=dr h=1,2 t=cn b=lo s=gl
 ranunculus-parviflorus p=et h=1 b=lo,de s=ve
 ranunculus-aquatilis p=aq c=bi,si b=dc,lo i=so
 # Papavéracées d=al a=pe b=dc,lo
 chelidonium-majus p=dr h=2,3 c=pe,si y=ra q=4 u=li i=om f=cp,si s=ve o=fe e=or
 papaver-rhoeas p=dr h=2 c=si,pe y=ra q=4 u=li i=so f=cp s=ve
+papaver-dubium p=dr h=2 c=si,pe y=ra q=4 u=li i=so f=cp s=ve
 fumaria-officinalis p=dr,et h=1,2 c=bi b=dc y=bi i=gr f=ak s=gl x=ep
 fumaria-capreolata p=gr h=2,3 c=bi b=dc,lo y=bi i=gr f=ak s=gl x=ep
 # Saxifragacées
@@ -119,6 +121,7 @@ trifolium-pratense p=dr h=1,2 i=ca s=ve x=sp,ta
 trifolium-repens p=et h=1 i=ca s=gl b=de,en x=sp,st,ta
 vicia-hirsuta p=gr h=1,2 c=pe s=ve x=sp,vr
 vicia-sativa p=gr h=1,2 t=cn c=pe i=so x=sp,vr
+vicia-cracca p=gr h=2,3 c=pe s=ve,gl x=sp,vr
 galega-officinalis p=dr h=3 c=pe s=gl
 spartium-junceum p=li h=4 c=ab,si d=al,op a=se s=gl o=ar x=-
 trifolium-campestre p=dr,et h=1 b=de,en i=ca s=ve
@@ -126,6 +129,7 @@ medicago-lupulina p=et h=1,2 b=de i=ca,ep s=ve
 medicago-arabica p=et h=1,2 b=de i=ca,gr s=gl x=sp,ta
 medicago-sativa p=dr h=2,3 b=de
 lathyrus-pratensis p=gr h=2,3 t=cn,ca c=pe n=pa,pn x=sp,vr
+lathyrus-latifolius p=gr h=3,4 c=pe n=pa,pn s=gl x=sp,vr
 psoralea-bituminosa p=dr h=2,3 i=ca s=ve o=fe
 melilotus-officinalis p=dr h=2,3 b=de s=gl o=ar
 # Rosacées y=ra q=5 u=li x=sp d=al f=ak a=pe b=de
@@ -176,6 +180,7 @@ geranium-molle p=et h=1,2 d=op,ba b=lo,cr
 # Onagracées c=si y=ra u=li f=cp
 oenothera-glazioviana p=dr h=3,4 d=al,ba b=de a=se,pe q=4 i=ep,gr s=ve
 epilobium-tetragonum p=dr h=2,3 t=ca,cn d=op,al b=de a=se q=4 i=gr f=cp,ai
+epilobium-hirsutum p=dr h=3,4 t=ro d=op,al b=de a=se,em q=4 i=gr f=cp,ai s=ve
 ludwigia-grandiflora p=aq h=2,3 d=al b=en a=se,pe q=5 i=so s=ve
 ludwigia-peploides p=aq h=1,2 d=al b=en a=pe q=5 i=so s=gl
 # Malvacées d=al c=si b=lo,cr a=pe n=pm y=ra q=5 u=li i=gl,so f=ak,cp x=sp s=ve
@@ -230,6 +235,7 @@ portulaca-oleracea p=et h=1 d=al,op c=si b=en a=se s=gl y=ra q=5 u=li i=so,gl f=
 cornus-sanguinea p=li h=4 d=op c=si b=en a=pe n=pn y=ra q=4 u=li i=co,om f=dr,ba s=ve
 # Rubiacées t=ca d=ve c=si b=en a=se y=ra q=4 u=so s=ac i=cy f=di
 galium-aparine p=gr,et h=2,3
+galium-verum p=dr h=2 t=ro,ca s=gl,ve i=pa,cy o=ar
 sherardia-arvensis p=et h=1 i=ca,om
 galium-parisiense p=et,dr h=1,2 i=pa,cy
 # Gentianacées
@@ -241,6 +247,7 @@ myosotis-stricta p=dr h=1
 myosotis-ramosissima p=dr h=1
 borrago-officinalis p=dr h=2 b=en,cr a=pe,em,se n=pn
 echium-vulgare p=dr,ro h=2,3 y=bi i=sc,ep n=pn
+echium-plantagineum p=dr,ro h=2,3 y=bi i=sc,ep n=pn
 # Solanacées d=al c=si a=pe b=en y=ra q=5 u=so f=ba
 datura-stramonium p=dr h=2,3 b=de,lo i=so f=cp o=fe s=gl
 solanum-nigrum p=dr h=1,2 b=en,de i=om,cy
@@ -282,6 +289,8 @@ ajuga-reptans p=et,ro h=1 d=op,ba b=en,cr i=ep x=st
 ballota-nigra p=dr h=2,3 b=cr,de o=fe
 lycopus-europaeus p=dr h=2,3 b=dc,de a=pe,se y=bi,ra q=4
 salvia-verbenaca p=dr,ro h=2 d=op,ba b=lo,cr i=ep,ve o=ar
+stachys-palustris p=dr h=2,3 b=de a=se i=ep,ve x=rh
+salvia-pratensis p=dr,ro h=2 d=op,ba b=cr,de i=ep,ve o=ar
 scutellaria-galericulata p=dr h=2 b=cr,de i=so,gr
 glechoma-hederacea p=et h=1 b=cr n=pm o=ar x=st i=so,ve
 melissa-officinalis p=dr h=2,3 b=de,cr o=ar
@@ -311,6 +320,7 @@ centranthus-ruber p=dr h=2,3 c=si b=en a=se s=gl y=bi,ra q=5 i=co,pa f=ai x=ep
 dipsacus-fullonum p=dr h=3,4 t=cn c=si b=de,cr a=em,se s=ep y=ra,bi q=4 i=ca f=ak
 valeriana-officinalis p=dr h=3 t=cn c=pe b=de a=se,pe y=ra q=5 i=co,cy f=ai o=ar
 knautia-arvensis p=dr h=2,3 c=si,pe b=en,lo,dc a=se s=ve y=ra,bi q=4,5,+ i=ca f=ak
+scabiosa-columbaria p=dr h=2 c=si,pe b=dc,lo a=se,pe s=ve y=ra,bi q=5,+ i=ca f=ak
 lonicera-periclymenum p=li,gr h=4 c=si b=en a=pe,se y=bi q=5 i=ca,so f=ba o=ar
 # Astéracées d=al,ba c=si y=ra q=+ i=ca f=ai
 bellis-perennis p=ro h=1 d=ba b=cr,en,de a=pe s=ve k=mi f=ak
