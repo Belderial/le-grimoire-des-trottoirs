@@ -31,7 +31,7 @@ const ortieTrouvee=()=>[...D.keys()].some(id=>id.startsWith('urtica-'));
 /* Menthe, origan, ail : au potager, on les plante pour éloigner les pucerons des voisines. */
 const GARDIENNE=/^(mentha|origanum|clinopodium|allium|artemisia|salvia)-/,VENT_=/^(plantago|mercurialis|rumex|artemisia|sanguisorba|amaranthus|chenopodium|beta)-/,VENTF=['Poacées','Cypéracées','Joncacées','Urticacées','Typhacées','Cératophyllacées','Potamogétonacées'];
 const NEUFS=[],TIRES=[];let JA=null,horloge=0,onglet='graines';
-const neufJ=()=>({id:'jardin',v:5,dechets:0,broyeur:false,paillis:0,pailleFin:0,cree:Date.now(),pieces:100,gagnees:0,ton:{niv:0,eau:200,t:Date.now()},tuiles:[['mur',0,0],['trottoir',1,0],['pelouse',0,1],['pelouse',1,1]].map(([s,x,y])=>({s,p:null,x,y})),reserve:[],graines:{},offerts:[],recoltes:{},panier:{},meill:{},jeux:{},soins:{},voile:0,perso:null,xp:{},xpInit:0,pts:{},badges:[],objets:[],quiz:null,lect:null,quizP:{},branches:{},merle:''});
+const neufJ=()=>({id:'jardin',v:6,dechets:0,broyeur:false,paillis:0,pailleFin:0,cree:Date.now(),pieces:100,gagnees:0,ton:{niv:0,eau:200,t:Date.now()},tuiles:[['mur',0,0],['trottoir',1,0],['pelouse',0,1],['pelouse',1,1]].map(([s,x,y])=>({s,p:null,x,y})),reserve:[],graines:{},offerts:[],recoltes:{},panier:{},meill:{},jeux:{},soins:{},voile:0,perso:null,xp:{},xpInit:0,pts:{},badges:[],objets:[],quiz:null,lect:null,quizP:{},branches:{},merle:''});
 /* Les anciens jardins passent aux nouveaux prix, avec un petit cadeau. */
 function migrer(j){if(!(j.v>=2)){j.v=2;j.ton.eau=Math.min([200,350,500,900][j.ton.niv],j.ton.eau*34);j.pieces+=60}
   /* Version 3 : les talents coûtent plus cher à faire monter, sans perdre un seul cran, et les récoltes d'avant entrent au panier en qualité normale. */
@@ -46,6 +46,15 @@ function migrer(j){if(!(j.v>=2)){j.v=2;j.ton.eau=Math.min([200,350,500,900][j.to
     if(j.soins?.compost)j.soins.compost=0;
     for(const t of tuiles)if(t.p?.comp)t.p.comp=0;
     j.v=5;
+  }
+  /* Les longs délais de l'ancien tirage repartent au nouveau rythme.
+     Une attaque proche ou en cours garde sa date, même sous le voile. */
+  if(j.v<6){
+    for(const t of [...j.tuiles,...(j.reserve||[])]){
+      const debut=t.gel||j.voile||Date.now(),q=t.p;
+      if(q&&!q.inf&&!q.mort&&q.puc>debut+36*HEURE)q.puc=debut+pucerons()
+    }
+    j.v=6;
   }
   return{...neufJ(),...j}
 }
@@ -73,12 +82,12 @@ const placeEau=()=>Math.max(0,Math.floor(capaciteJ()-JA.ton.eau));
 const pailleJ=()=>JA.pailleFin>(JA.voile||Date.now());
 const boitJ=t=>SOIF*SOLS[t.s].boit*(porte('cuivre')?.9:1)*(pailleJ()?.75:1);
 const manque=t=>t.p&&!t.p.mort?boitJ(t)*SOLS[t.s].seche/24*(1-humide(t)):0;
-const pucerons=()=>(.5-Math.log(1-Math.random())*2.5)*JOUR*(porte('herisson')?2:1);/* trois jours en moyenne */
+const pucerons=()=>(12+24*Math.random())*HEURE;
 function avancer(t,now=Date.now(),i=JA.tuiles.indexOf(t)){
   const q=t.p;if(!q||q.mort)return;const p=P[q.id];if(!p){t.p=null;return}
   q.eau=Math.min(q.eau,now+SOLS[t.s].seche*HEURE);if(q.puc===undefined)q.puc=now+pucerons();if(now<=q.t){q.t=now;return}
   const fin=Math.min(now,q.eau);let ms=Math.max(0,fin-q.t);
-  if(!q.inf&&now>=q.puc){if(q.g>=1||protegee(i))q.puc=now+pucerons();else q.inf=Math.max(q.puc,q.t)}
+  if(!q.inf&&now>=q.puc){if(q.g>=1||protegee(i)||porte('herisson')&&Math.random()<.5)q.puc=now+pucerons();else q.inf=Math.max(q.puc,q.t)}
   if(q.inf){const sain=Math.max(0,Math.min(fin,q.inf)-q.t);ms=sain+(ms-sain)*.5}
   q.g=Math.min(1,q.g+ms/pousseMs(p));
   if(q.g<1&&now-q.eau>8*HEURE)q.soif=1;
@@ -110,7 +119,28 @@ function plante(t){
   const k=.3+.7*Math.max(0,Math.min(1,t.p.g));
   return `<span class="plant" style="background-image:url(img/pousses/${t.p.id}.webp);--k:${k.toFixed(4)}"></span>`;
 }
-const tuile=i=>tuileH(JA.tuiles[i],grille(JA.tuiles),`data-tuile="${i}"`);
+/* Dans le jardin, seule la plante se déplace. Construire garde la tuile entière. */
+let repiquage=null;
+const peutRecevoir=t=>!t.p&&!t.st&&!t.r&&P[repiquage.p.id].milieux.includes(t.s);
+const tuile=i=>{const t=JA.tuiles[i];return tuileH(t,grille(JA.tuiles),`data-tuile="${i}"`,!repiquage?'':t===repiquage?'il-prise':peutRecevoir(t)?'il-accueil':'il-indispo')};
+function choisirSol(t){
+  repiquage=t;
+  if(!JA.tuiles.some(peutRecevoir)){
+    repiquage=null;
+    return mot(`Il faut une tuile libre parmi ces sols. ${P[t.p.id].milieux.map(k=>SOLS[k].nom).join(', ')}.`)
+  }
+  majJardin()
+}
+function replanter(t){
+  const depart=repiquage;
+  avancerTout();
+  if(depart===t||!depart.p||depart.p.mort||JA.voile){repiquage=null;return majJardin()}
+  if(!peutRecevoir(t))return mot(t.p||t.st||t.r?'Cette tuile est occupée.':'Ce sol ne convient pas à cette plante.');
+  const q=depart.p,n=Date.now();
+  if(q.eau>n)q.eau=n+humide(depart,n)*SOLS[t.s].seche*HEURE;
+  depart.p=null;t.p=q;repiquage=null;
+  garderJ();majJardin();mot(`${P[q.id].nom} · ${SOLS[t.s].nom}`)
+}
 /* L'heure du ciel suit à peu près le soleil de Toulouse. */
 function ciel(){const d=new Date(),m=d.getMonth(),h=d.getHours()+d.getMinutes()/60,l=[8.4,7.9,7.1,7.1,6.5,6.2,6.5,7,7.6,8.1,7.8,8.3][m],c=[17.6,18.3,18.9,20.5,21.1,21.5,21.5,20.9,20,19,17.5,17.3][m];return h<l-.7||h>c+.8?'nuit':h<l+1.2?'aube':h>c-1.1?'soir':'jour'}
 const pilulePiece=()=>`<a class="pilule" href="#/jeux" aria-label="${pl(JA.pieces,'pièce')}, ouvrir les mini-jeux">${I('piece')}<b>${JA.pieces}</b></a>`,piluleEau=()=>`<button class="pilule" data-onglet="eau" aria-label="${Math.floor(JA.ton.eau)} gouttes sur ${capaciteJ()}, ouvrir le marché">${I('goutte')}<b>${Math.floor(JA.ton.eau)}</b></button>`;
@@ -119,6 +149,7 @@ const bourse=()=>pilulePiece()+piluleEau();
 function semis(){const G={...JA.graines},r=[];JA.tuiles.forEach((t,i)=>{if(t.p||t.r||t.st)return;const id=Object.keys(G).filter(id=>P[id]?.milieux.includes(t.s)).sort((a,b)=>G[b]-G[a]||JA.tuiles.filter(x=>x.p?.id===a).length-JA.tuiles.filter(x=>x.p?.id===b).length)[0];if(id){r.push([i,id]);if(!--G[id])delete G[id]}});return r}
 function outils(){
   if(CH)return outilsC();
+  if(repiquage)return `<p class="il-repiquer">${typo(P[repiquage.p.id].nom)} · Touche une tuile verte pour y mettre la plante.</p><button class="bouton doux" data-annuler-plante>Annuler</button>`;
   if(JA.voile)return`<p>${typo('Le jardin dort sous son voile. Rien ne pousse, rien ne meurt.')}</p><button class="bouton large" data-reveil>Réveiller le jardin</button>`;
   const s=assoiffees(),b=Math.ceil(s.reduce((a,i)=>a+manque(JA.tuiles[i]),0)),r=JA.tuiles.filter(t=>t.p&&etat(t).mure).length,g=semis().length;
   return`<button class="bouton doux" data-arroser ${s.length?'':'disabled'}>${I('goutte')}<span>Arroser<small class="${b>JA.ton.eau?'court':''}">${s.length?`${pl(b,'goutte')}`:'tout va bien'}</small></span></button><button class="bouton ${r?'':'doux'}" data-recolter ${r?'':'disabled'}>${I('panier')}<span>Récolter<small>${r?pl(r,'plante'):'rien de mûr'}</small></span></button><button class="bouton doux" data-semer ${g?'':'disabled'}>${I('graine')}<span>Semer<small>${g?pl(g,'tuile'):'rien à semer'}</small></span></button>`;
@@ -229,7 +260,7 @@ function ouvrirTuile(i){
     if('verse' in d){b.close();arroser([i])}
     else if('quizj' in d)quizJ(i);
     else if(d.soin){b.close();soin(d.soin,i)}
-    else if('bouge' in d){b.close();deplacer(i)}
+    else if('bouge' in d){b.close();choisirSol(t)}
     else if('arrache' in d){const f=()=>{remplir();t.p=null;garderJ();majJardin()};b.close();if(q.mort)f();else demander(`Arracher « ${p.nom} » ?`,'La plante sera perdue, sans récolte.','Arracher','La garder',f)}
     else b.close()});
 }
@@ -292,10 +323,11 @@ function vueMarche(){
   else h=marcheSoins(n);
   return`<div class="barre"><a class="rond" href="#/jardin" data-retour aria-label="Retour">${I('retour')}</a><div class="jbourse">${pilulePiece()}<span class="pilule">${I('goutte')}<b>${Math.floor(JA.ton.eau)}</b></span></div></div><h1 class="titre">Marché</h1><div class="bascule trois il-cinq" role="group" aria-label="Rayons">${Object.entries(L).map(([k,t])=>`<button data-rayon="${k}" aria-pressed="${k===onglet}">${t}</button>`).join('')}</div>${JA.remboursement?`<section class="feuille"><h2>Achats remboursés</h2><p>${typo(`Tu as récupéré ${JA.remboursement} pièces pour les anciens agrandissements de la réserve ou le compost restant. Ton eau est conservée.`)}</p><button class="bouton doux" data-creditvu>Compris</button></section>`:''}${h}`;
 }
-const aideJ=()=>boiteJ(`<h2 id="choixt">Comment ça pousse ?</h2><ul class="aide-l">${['Touche une tuile libre pour semer. Une plante ne pousse que là où elle vit dans la nature.','Il lui faut plusieurs jours. Elle pousse un peu plus vite à sa saison.','Sans eau, elle s\'arrête, puis fane. Après plusieurs jours à sec, elle meurt. Les vivaces tiennent plus longtemps.','Mûre, elle rapporte des pièces, et parfois des graines. Si elle n\'a jamais eu soif, la récolte est plus belle.','Chaque récolte a une qualité : faible, normale, haute ou extrême. Touche une plante qui pousse pour voir ses chances. Les soins, ton talent et tes objets les améliorent. Les plantes rares sont plus exigeantes.','Une récolte extrême demande d\'avoir trouvé la plante plusieurs fois dehors.','Chaque jour, le quiz d\'une plante qui pousse améliore un peu sa qualité. Un seul essai par jour, pour toutes celles de la même espèce.',"Chaque plante boit selon son sol. Achète l’eau au marché ou pose des tonneaux. Seuls les tonneaux de l’îlot recueillent de la pluie.","Dans Marché, puis Eau, la machine transforme 5 déchets en un paillis. Étale-le sur tout le jardin pour utiliser 25 % d’eau en moins pendant 24 h.","Les vers de terre augmentent les pièces de la prochaine récolte. Le purin améliore sa qualité. Trouve une ortie dehors pour en acheter.","Les coccinelles mangent les pucerons. Un hôtel à insectes protège des nouvelles attaques à deux cases, même en diagonale. Les menthes, l’origan ou l’ail protègent leurs voisines immédiates.","Une ruche aide les plantes pollinisées par les insectes à deux cases. Deux ruches côte à côte ne doublent pas le bonus.",'« Construire » déplace, échange ou range les tuiles. Les plantes voyagent avec elles. En réserve, elles dorment : rien ne pousse, rien ne meurt.','Un trottoir va dans les huit cases autour d\'un muret. Les murets font des lignes ou des enclos, jamais de blocs. Un sous-bois ne touche ni trottoir ni muret.'].map(x=>`<li>${typo(x)}</li>`).join('')}</ul><button class="bouton" data-fermer>Compris</button>`,()=>{});
+const aideJ=()=>boiteJ(`<h2 id="choixt">Comment ça pousse ?</h2><ul class="aide-l">${['Touche une tuile libre pour semer. Une plante ne pousse que là où elle vit dans la nature.','Il lui faut plusieurs jours. Elle pousse un peu plus vite à sa saison.','Sans eau, elle s\'arrête, puis fane. Après plusieurs jours à sec, elle meurt. Les vivaces tiennent plus longtemps.','Mûre, elle rapporte des pièces, et parfois des graines. Si elle n\'a jamais eu soif, la récolte est plus belle.','Chaque récolte a une qualité : faible, normale, haute ou extrême. Touche une plante qui pousse pour voir ses chances. Les soins, ton talent et tes objets les améliorent. Les plantes rares sont plus exigeantes.','Une récolte extrême demande d\'avoir trouvé la plante plusieurs fois dehors.','Chaque jour, le quiz d\'une plante qui pousse améliore un peu sa qualité. Un seul essai par jour, pour toutes celles de la même espèce.',"Chaque plante boit selon son sol. Achète l’eau au marché ou pose des tonneaux. Seuls les tonneaux de l’îlot recueillent de la pluie.","Dans Marché, puis Eau, la machine transforme 5 déchets en un paillis. Étale-le sur tout le jardin pour utiliser 25 % d’eau en moins pendant 24 h.","Les vers de terre augmentent les pièces de la prochaine récolte. Le purin améliore sa qualité. Trouve une ortie dehors pour en acheter.","Les pucerons peuvent arriver après 12 à 36 h. Les coccinelles les mangent. Un hôtel à insectes protège des nouvelles attaques à deux cases, même en diagonale. Les menthes, l’origan ou l’ail protègent leurs voisines immédiates.","Une ruche aide les plantes pollinisées par les insectes à deux cases. Deux ruches côte à côte ne doublent pas le bonus.",'« Déplacer » sur la fiche d’une plante change seulement sa place. « Construire » déplace, échange ou range les tuiles. Les plantes voyagent avec elles. En réserve, elles dorment : rien ne pousse, rien ne meurt.','Un trottoir va dans les huit cases autour d\'un muret. Les murets font des lignes ou des enclos, jamais de blocs. Un sous-bois ne touche ni trottoir ni muret.'].map(x=>`<li>${typo(x)}</li>`).join('')}</ul><button class="bouton" data-fermer>Compris</button>`,()=>{});
 /* Les gestes du jardin ; renvoie vrai si le geste était pour lui. */
 function gesteJardin(d){
-  if(gesteIlot(d)||gesteStatues(d))return true;if(d.tuile!==undefined)ouvrirTuile(+d.tuile);
+  if(gesteIlot(d)||gesteStatues(d))return true;if('annulerPlante' in d){repiquage=null;majJardin()}
+  else if(d.tuile!==undefined){if(repiquage)replanter(JA.tuiles[+d.tuile]);else ouvrirTuile(+d.tuile)}
   else if('semer' in d){const l=semis();l.forEach(([i,id])=>semer(i,id));if(l.length){majJardin();mot(`${pl(l.length,'graine semée','graines semées')}. Pense à les arroser.`)}}
   else if('reveil' in d){avancerTout();JA.voile=0;garderJ();montrer(true);mot('Le jardin se réveille, comme tu l\'avais laissé')}
   else if(d.achat==='voile')demander('Endormir le jardin ?','Le voile se pose tout de suite, et s\'use au réveil. Aucune plante ne poussera jusque-là.','Endormir','Pas maintenant',()=>{if(JA.voile||JA.pieces<SOINS.voile.prix)return;avancerTout();JA.pieces-=SOINS.voile.prix;JA.voile=Date.now();garderJ();location.hash='#/jardin'})
@@ -305,11 +337,11 @@ function gesteJardin(d){
   else if(d.onglet){onglet=d.onglet;location.hash='#/marche'}
   else if(d.rayon){onglet=d.rayon;montrer(true);scrollTo(0,0)}
   else if(d.graine){const p=P[d.graine],x=prixGraine(p);if(JA.pieces<x)return true;JA.pieces-=x;JA.graines[p.id]=(JA.graines[p.id]||0)+1;garderJ();montrer(true);mot(`Un sachet de graines : ${p.nom}`)}
-  else if(d.tuileneuve){const x=prixTuile(d.tuileneuve);if(JA.pieces<x||nbTuiles()>=MAXT)return true;JA.pieces-=x;JA.reserve.push({s:d.tuileneuve,p:null,gel:Date.now()});garderJ();montrer(true);mot(`${SOLS[d.tuileneuve].nom} : une de plus dans ta réserve`)}
+  else if(d.tuileneuve){const x=prixTuile(d.tuileneuve);if(JA.pieces<x||nbTuiles()>=MAXT)return true;JA.pieces-=x;ajouterReserve({s:d.tuileneuve,p:null,gel:Date.now()});garderJ();montrer(true);mot(`${SOLS[d.tuileneuve].nom} : une de plus dans ta réserve`)}
   else if('eau' in d){if(acheterEau(+d.eau))montrer(true)}
   else if(d.tonneau){
     const f=FUTS[d.tonneau];if(!f||JA.pieces<f.prix)return true;
-    JA.pieces-=f.prix;JA.reserve.push({s:'tonneau',r:d.tonneau,p:null,gel:Date.now()});
+    JA.pieces-=f.prix;ajouterReserve({s:'tonneau',r:d.tonneau,p:null,gel:Date.now()});
     garderJ();montrer(true);mot(`${f.nom} en réserve. Touche « Placer » pour recueillir la pluie.`)
   }
   else if('creditvu' in d){JA.remboursement=0;garderJ();montrer(true)}

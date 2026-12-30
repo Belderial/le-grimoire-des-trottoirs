@@ -127,8 +127,8 @@ function avatar(l,porteL={},cadre='0 -10 200 300',cl=''){
 const objetSeul=id=>{const o=OBJETS[id];return`<svg class="pz-ob" viewBox="${o.v}" aria-hidden="true">${zL(o.f()+(o.g?.()||''))}</svg>`};
 const moiAussi=(cadre,cl)=>JA?.perso?avatar(JA.perso.look,JA.perso.porte,cadre,cl):'';
 /* --- les trois volets : personnage, jardin, quêtes --- */
-const VOLETS=[['perso','Personnage'],['jardin','Jardin'],['quetes','Quêtes']];
-const voletsP=k=>`<nav class="pz-volets" aria-label="Personnage">${VOLETS.map(([v,t])=>{const n=v==='jardin'?aFaire():v==='perso'?placables():0;return`<a href="#/${v}" ${v===k?'aria-current="page"':''}>${t}${n?`<i>${n>99?'99':n}</i>`:''}</a>`}).join('')}</nav>`;
+const VOLETS=[['perso','RPG'],['jardin','Jardin'],['quetes','Quêtes']];
+const voletsP=k=>`<nav class="pz-volets" aria-label="RPG">${VOLETS.map(([v,t])=>{const n=v==='jardin'?aFaire():v==='perso'?placables():0;return`<a href="#/${v}" ${v===k?'aria-current="page"':''}>${t}${n?`<i>${n>99?'99':n}</i>`:''}</a>`}).join('')}</nav>`;
 const decor=h=>`<div class="pz-scene" style="background-image:url(img/jardin/ciel-${ciel()}.webp)"><img class="pz-butte" src="img/jardin/butte-a.webp" alt="">${h}<img class="pz-rideau" src="img/jardin/rideau.webp" alt=""></div>`;
 let BR=null;
 function vuePerso(a){

@@ -60,7 +60,7 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     g.wait_for_selector('#bandeau .bouton:visible',timeout=90000)
     with g.expect_navigation(wait_until='load'): g.click('#bandeau .bouton')
     g.wait_for_selector('.carte')
-    assert E('JA.v===5 && JA.pieces===9825 && JA.ton.eau===900 && JA.jeux.averse.n===17 && JA.panier["bellis-perennis"][2]===1')
+    assert E('JA.v===6 && JA.pieces===9825 && JA.ton.eau===900 && JA.jeux.averse.n===17 && JA.panier["bellis-perennis"][2]===1')
     assert E("JA.tuiles[2].p.g===.6 && !JA.tuiles[2].p.comp && JA.reserve[0].p.g===.6 && JA.meill['bellis-perennis']===2")
     assert E("D.size===1 && photosMoi(D.get('hedera-helix')).length===1")
     assert E("async()=>{const j=(await tx('copies','readonly',s=>s.getAll())).at(-1).jeu[0];return j.v===4&&j.soins.compost===3&&j.ton.niv===3}")

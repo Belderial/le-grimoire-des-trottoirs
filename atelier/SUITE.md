@@ -4,10 +4,12 @@ Notes de travail détaillées, à lire après `AGENTS.md` et `atelier/passation/
 
 ## Où on en est
 
-- Essai-26 du 30 décembre 2026. Toujours 307 cartes. Petit Jardin passe à la version 5 avec la pluie, le paillis et les nouveaux soins. Les règles ci-dessous remplacent celles de l’essai-25 pour l’eau et le compost.
+- Essai-27 du 30 décembre 2026. 347 cartes, 62 familles, 75 guides et 587 photos. Les listes de `passation` et l’index du code sont à jour. Les captures et le guide de passation décrivent encore l’essai-25.
+- Le jardin est à la version 6. Les règles ci-dessous tiennent compte de la pluie, du paillis et des soins de l’essai-26, puis de la séparation des déplacements de plantes et de tuiles dans l’essai-27. Le dernier onglet s’appelle désormais RPG. Les adresses des pages et la base restent les mêmes.
 
 - Première vague terminée le 29 décembre 2026 : 261 cartes, soit les 73 plantes très communes et les 188 communes de l'inventaire, sans les arbres.
-- Deuxième vague, les peu communes : 46 cartes faites (262 à 297, `plantes13.py` ; 298 à 307, `plantes14.py`), à peu près 190 à faire. Celles du dernier lot n'ont que la photo du Muséum. `python3 atelier/outils/reste.py PC` les liste. Puis les rares (`R`, `RR`), les champignons et les arbres, si elle le demande.
+- Deuxième vague, 86 peu communes faites. Cartes 262 à 297 dans `plantes13.py`, 298 à 307 dans `plantes14.py` et 308 à 347 dans `plantes15.py`. Chacune des 40 dernières a une photo du Muséum et une de Commons. Le quiz ajoute 169 questions à mesure des trouvailles et le jardin en propose 200, cinq par espèce. Les chapitres ne changent pas.
+- `python3 atelier/outils/reste.py PC` donne encore 152 plantes hors arbres, dont 38 avec photo du Muséum. Ne pas doubler le Jonc glauque, n° 249. `reste.py` regroupe Juncus inflexus avec [Juncus glaucus, synonyme selon Kew](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77242800-1). La carte garde son identifiant. Après les peu communes viendront les rares (`R`, `RR`), les champignons et les arbres, sur demande.
 - Prévu plus tard : des cartes d'avertissement pour les sosies dangereux.
 
 ## Les guides
@@ -75,9 +77,9 @@ Deux recueils, choisis en haut de la page : `partie: livre` (Le petit livre des 
 1. Choisir une quarantaine de plantes avec `reste.py`.
 2. `python3 atelier/outils/releves.py liste.txt 4 80 photos` donne les relevés et range les photos du Muséum.
 3. Chercher la comestibilité, la toxicité et les sosies dangereux.
-4. Dessiner dans un nouveau fichier `atelier/plantes15.py`, qui commence par `from plantes14 import *` et remplace `RECETTES`. Le lancer, puis regarder `python3 atelier/outils/planche.py id1 id2`.
+4. Dessiner dans un nouveau fichier `atelier/plantes16.py`, qui commence par `from plantes15 import *` et remplace `RECETTES`. Le lancer, puis regarder `python3 atelier/outils/planche.py id1 id2`.
 5. Ajouter les textes dans `contenu.json`, les nouvelles familles à leur place dans l'arbre, puis changer `version` et `nouveautes`.
-6. `python3 atelier/construire.py`.
+6. Compléter `atelier/caracteres.py`. Lancer `python3 atelier/caracteres.py`, relire les avertissements, lancer `python3 atelier/pousses.py` puis `python3 atelier/construire.py`. Pour les listes et l’index, `python3 atelier/passation/fabriquer.py` sans argument.
 7. Essais : `essai_complet.py`, `essai_photo.py`, et des captures avec `vues.py`.
 8. Déposer sur `main`. Le site change en une minute environ, puis l'appli propose la mise à jour.
 
@@ -98,7 +100,7 @@ Les outils demandent `cairocffi`, `opencv-python-headless`, `pillow`, `numpy` et
 
 ## Le personnage (depuis essai-20)
 
-- `perso.js`, `perso.css` (classes en `pz-`). Tout est dans JA, avec le jardin : `perso` (nom, voie, look, porte), `xp`, `pts`, `badges`, `objets`, `quiz`, `merle`. L'onglet Personnage a trois volets : personnage, jardin (`#/jardin`), quêtes (`#/quetes`).
+- `perso.js`, `perso.css` (classes en `pz-`). Tout est dans JA, avec le jardin : `perso` (nom, voie, look, porte), `xp`, `pts`, `badges`, `objets`, `quiz`, `merle`. L'onglet RPG a trois volets : RPG, jardin (`#/jardin`), quêtes (`#/quetes`).
 - Cinq talents, vingt au plus. Une récolte nourrit le talent de sa plante (`talentDe`), quinze crans au plus par cette voie. Une médaille donne 1, 2, 3 ou 5 points à placer. Le nom d'une quête sert de clé à sa médaille : ne jamais le changer.
 - Un objet : une entrée dans `OBJETS`, avec son dessin dans le cadre commun de 200 x 290. Les effets spéciaux passent par `porte('id')`.
 - Quiz du jour (son idée) : une séance ne rapporte rien, un jour sauté coûte 12 % des pièces, entre 20 et 100, trois jours au plus. Rien si rien n'était à réviser, ni sous le voile d'hivernage. Une séance finie ou dix questions suffisent.
@@ -123,6 +125,8 @@ Les outils demandent `cairocffi`, `opencv-python-headless`, `pillow`, `numpy` et
 - `ilot.js`, `ilot.css` (classes en `il-`). Chaque tuile a une place `x, y`. `JA.reserve` garde les tuiles non posées ; `gel` note l'heure où leur plante s'est endormie, `appliquer` la réveille. L'ordre de `JA.tuiles` change à chaque construction : ne jamais garder un index.
 - Règles, à un seul endroit : `interdit(G,s,x,y)` pour une case, `fautes(T)` pour un plan entier. Un muret ne forme jamais de carré de quatre. Un trottoir a au moins un muret dans les huit cases autour de lui. Un sous-bois ne touche ni muret ni trottoir. Sauf pour lui, seuls les côtés comptent.
 - Construction : `#/jardin/construire`. `CH` est le plan en cours, et le jardin ne le prend que s'il est permis. Retirer une tuile peut laisser une faute, montrée en rouge ; « Terminer » attend qu'elle soit réglée.
+- En construction, `ajouterReserve` ajoute les achats au jardin, au plan courant et à tous les plans d’annulation. Toute nouvelle voie d’achat doit passer par cette fonction. Construire déplace les tuiles entières.
+- Sur la fiche d’une plante, « Déplacer » met `repiquage` sur sa tuile d’origine. Une case verte libre dont le sol figure dans `milieux` accueille la plante. Elle garde sa croissance, ses soins, son taux d’humidité ou sa date de début de sécheresse. Un mauvais sol ne consomme rien.
 - `disposer` a rangé les jardins d'avant (version 4 de JA) et offre les murets qui manquent. Ni arbres ni cailloux à casser pour agrandir : elle n'en veut pas.
 - Images : `atelier/ile.py`. Murets et mares ont seize raccords selon leurs voisines, les autres sols trois variantes.
 - `testeur.js` : la partie d'essai vit dans la base `grimoire-trottoirs-essai` et les réglages `grimoire-essai-*`. Toute donnée nouvelle doit passer par `tx` et `reglage`, sinon l'essai toucherait à la vraie partie.
@@ -154,8 +158,9 @@ Les outils demandent `cairocffi`, `opencv-python-headless`, `pillow`, `numpy` et
 - Lancer `node atelier/outils/economie.js 20 21 30` (20 minutes par jour, 21 pièces par minute, 30 plantes trouvées). Simulation reproductible avec et sans grands tonneaux et partie de 120 jours. Sur 12 sols, deux grands tonneaux ramènent la dépense d’eau moyenne de 384 à 64 pièces par jour. `JA.jour` reste disponible dans Mini-jeux pour comparer.
 - Rotation : dix parties du même jeu au plein tarif (`LIBRE`), puis dix pour cent de moins par partie, jamais sous 40 %. Une partie d'un autre jeu ou une heure repose d'une partie.
 - `SOINS`. Les achats de purin, même depuis une plante, demandent une ortie trouvée dehors (`urtica-dioica` ou `urtica-urens`). Une dose par récolte, +4 en qualité uniquement. Les vers (`q.vers`, 8 pièces) augmentent de 50 % la valeur de la prochaine récolte, hors prime de première récolte. Réinitialiser les deux effets quand la plante repart.
-- Pucerons après trois jours en moyenne par plante sans protection. Les coccinelles guérissent une attaque en cours. L’hôtel à insectes (520 pièces) prévient les nouvelles attaques. Hôtel et ruche portent à deux cases, soit 24 voisines, diagonales comprises (`autour(i,2)`). Le vent exclut toujours le bonus de la ruche. Les plantes aromatiques gardent une portée de un.
+- Pour chaque plante en croissance, tirage uniforme entre 12 et 36 heures avant une tentative des pucerons. Le hérisson en évite une sur deux. La migration v6 ramène les anciens délais supérieurs à 36 heures dans cette plage. Elle respecte le voile, la réserve et les attaques proches ou en cours. Les coccinelles guérissent une attaque en cours. L’hôtel à insectes (520 pièces) prévient les nouvelles attaques. Hôtel et ruche portent à deux cases, soit 24 voisines, diagonales comprises (`autour(i,2)`). Le vent exclut toujours le bonus de la ruche. Les plantes aromatiques gardent une portée de un.
 - `app.js` fait la copie interne avant `ouvrirJ`. `migrer` rembourse une fois les anciens niveaux de réserve (0, 150, 500 ou 1 200 pièces en tout) et les sacs de compost restants ou déjà appliqués (25 chacun, réserve comprise). `ton.niv` reste dans les sauvegardes sans effet. `JA.remboursement` affiche le montant au marché jusqu’à « Compris ».
 - Essais du jardin avec `python3 atelier/outils/essai_jardin.py 360` et `python3 atelier/outils/essai_pluie.py 35646d5`. Le second ouvre une partie de l’essai-25, la met à jour, joue hors ligne, vérifie la copie, les remboursements et les soins, les deux tonneaux et les arrosages puis restaure le fichier ZIP. Les captures sont dans le dossier temporaire annoncé au départ.
+- `python3 atelier/outils/essai_repiquage.py 1f64f8e` démarre sur l’essai-26. Il vérifie la mise à jour, la copie automatique, la photo, une révision, la statue des Orchidacées malgré quatre nouvelles espèces, la réserve et l’annulation, le lierre, les délais des pucerons, les images des 40 cartes et les deux quiz hors ligne.
 - Avant de coder un mini-jeu qui n'est pas dans sa liste, elle veut valider l'idée. Restent dans sa liste : mots croisés (lent, écarté), memory (normal, et cartes coupées en deux), snake (peu de botanique), plante à construire (trop de dessins), plante cachée à dévoiler. Déjà faits : L'averse, L'échoppe, Le carré secret, Les jumelles (deux planches), Le faussaire.
 - Plus tard, peut-être : un côté RPG au jardin.

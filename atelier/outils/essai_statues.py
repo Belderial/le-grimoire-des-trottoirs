@@ -14,7 +14,7 @@ with sync_playwright() as p:
     def va(h):
         E(f"location.hash='{h}'");att(500);d=E("document.documentElement.scrollWidth-innerWidth");assert d<=0,(h,d)
     g.goto(B);g.wait_for_selector('.carte')
-    E("""async()=>{const n=Date.now(),mk=(id,g)=>({id,seme:n,t:n,g,eau:n+30*HEURE,n:0,soif:0,puc:n+99*JOUR,comp:0});const j=k=>new Date(n-k*864e5).toISOString().slice(0,10);let i=0;
+    E("""async()=>{const n=Date.now(),mk=(id,g)=>({id,seme:n,t:n,g,eau:n+30*HEURE,n:0,soif:0,puc:n+30*HEURE,comp:0});const j=k=>new Date(n-k*864e5).toISOString().slice(0,10);let i=0;
       for(const p of C.plantes.slice(0,34)){const e={id:p.id,date:j([0,1,1,3,8,9,9,10,12,15,16,18,24,25,33,34,36,41,44,50,58,61,63,64,70,71,72,73,80,81,82,90,95,99][i]),lieu:'',note:'',photo:null,maj:1};if(i%7==3)e.fois=[{k:'a'+i,date:j(i%2?0:7),lieu:'',note:'',photos:[]}];i++;await tx('trouvailles','readwrite',s=>s.put(e));D.set(p.id,e)}
       offrir();JA.pieces=3000;JA.tuiles[0].p=mk('viola-odorata',.4);JA.tuiles[1].p=mk('hedera-helix',1);JA.tuiles[2].p=mk('viola-odorata',.6);JA.meill={'arum-italicum':2};JA.recoltes={'arum-italicum':1};JA.panier={'arum-italicum':[0,0,1,0]};await garderJ()}""")
     X="JSON.stringify([JA.pieces,JA.tuiles,JA.meill,JA.graines,D.size,JA.recoltes].map(x=>x))";av=E(X)

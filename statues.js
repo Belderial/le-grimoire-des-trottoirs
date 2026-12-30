@@ -29,5 +29,5 @@ function marcheStatues(){
 }
 function gesteStatues(d){
   if(!d.statue)return false;const n=d.statue,x=prixStatue(n);if(JA.pieces<x||JA.branches[n]===undefined||statueDe(n))return true;
-  JA.pieces-=x;JA.reserve.push({s:'statue',st:n,p:null,gel:Date.now()});garderJ();montrer(true);mot(`Statue des ${n} : dans ta réserve, avec sa tuile`);return true;
+  JA.pieces-=x;ajouterReserve({s:'statue',st:n,p:null,gel:Date.now()});garderJ();montrer(true);mot(`Statue des ${n} : dans ta réserve, avec sa tuile`);return true;
 }

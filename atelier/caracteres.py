@@ -375,6 +375,71 @@ anagallis-arvensis p=et h=1,2 t=ca d=op c=si b=en a=se s=gl y=ra q=5 u=so i=so f
 vinca-major p=et h=1,2 d=op c=si b=en a=pe s=gl y=ra q=5 u=so i=so f=fo x=st
 # Campanulacées
 campanula-rapunculus p=dr,ro h=2,3 t=cn,ro d=al,ba c=si b=en,cr a=se,pe s=ve,gl y=ra q=5 u=so i=gr,pa f=cp x=bu
+# Amaranthacées
+amaranthus-albus p=dr,et h=1,2 s=gl d=al c=si b=en a=pe y=nu q=0 i=gl f=cp
+# Aspléniacées
+asplenium-ruta-muraria p=to h=1 d=ba a=pe c=bi b=de y=nu q=0 f=sp
+# Amaryllidacées
+allium-vineale p=dr h=2,3 d=al,ba c=si b=en n=pa a=ga s=gl y=ra q=6 i=om f=cp o=ai x=bu
+# Apiacées
+ammi-majus p=dr h=2,3 t=cn s=gl d=al c=bi b=de,dc a=ga,pe y=ra q=5 u=li i=om f=di
+# Astéracées p=dr d=al c=si y=ra q=+ i=ca f=ai
+bidens-frondosa h=1,2,3 d=op c=pe,tr b=de a=pe s=gl k=tu,mi q=0,+ f=ak x=cr
+eupatorium-cannabinum h=2,3,4 d=op c=pa,si b=de,dc a=pe s=ve i=ca,co k=tu q=0,+
+dittrichia-graveolens h=2,3 b=en,de a=se s=ve,ac k=mi o=ar i=ca,pa
+sonchus-tenerrimus h=2,3 b=dc,de a=em s=gl k=li e=bl
+pulicaria-dysenterica h=2,3 b=en,de a=em,se s=ve,to k=mi i=ca,co
+scolymus-hispanicus h=2,3,4 b=ep,dc,lo a=dk,se t=cn s=ep k=li d=al,ba
+# Boraginacées
+heliotropium-europaeum p=dr,et h=1,2 s=ve d=al c=si b=en a=pe y=ra q=5 u=so i=sc f=te
+pulmonaria-affinis p=dr,ro h=1,2 d=ba,al c=si b=en a=pe,se s=ve,ac y=ra q=5 u=so i=sc,cy f=te x=ta
+# Brassicacées y=ra q=4 u=li i=gr c=si
+brassica-napus p=dr h=2,3,4 d=al,ba b=lo,de,en a=se,em,pe s=gl f=si
+lobularia-maritima p=et,to h=1,2 d=al b=en s=ve a=se f=sl o=ar
+rorippa-palustris p=dr,aq h=1,2 d=al,ba b=dc,lo,de a=pe,em s=gl f=sl,si
+# Caryophyllacées
+spergularia-rubra p=et h=1,2 d=op c=si b=en a=se s=ve,gl y=ra q=5 u=li i=cy f=cp x=sp
+# Crassulacées
+sedum-rubens p=dr h=1 d=al c=si b=en a=se s=ve y=ra q=5 u=li i=cy f=fo x=ch
+# Caprifoliacées
+dipsacus-laciniatus p=dr h=3,4 d=op,ba c=si b=dc,lo a=em,se t=cn s=ep q=+ i=ca f=ak
+# Équisétacées
+equisetum-telmateia p=dr h=2,3,4 t=cn s=gl,ac c=ab d=ve y=nu q=0 i=ep f=sp x=rh
+# Fabacées
+onobrychis-viciifolia p=dr h=2,3 d=al c=pe b=en a=pe s=ve y=bi q=5 i=gr f=go x=sp
+# Poacées p=to,dr d=al c=si b=en a=ga n=pa y=nu q=0 f=cy i=pa l=m
+holcus-lanatus h=2,3 s=ve,to r=0,1
+vulpia-myuros h=1,2 s=gl,ac r=1 i=pa,ep
+# Aracées
+lemna-minor p=aq h=1 c=ab,si s=gl b=en y=nu q=0 i=sp
+# Asparagacées
+muscari-neglectum p=ro,to h=1,2 d=ba c=si b=en n=pa a=ga s=gl y=ra q=6 u=so i=gr f=cp x=bu
+# Malvacées d=al c=si b=lo,cr,de a=pe n=pm y=ra q=5 u=li f=ak,cp x=sp
+althaea-officinalis p=dr h=2,3 s=to,ve i=gl,gr
+alcea-rosea p=dr h=3,4 s=ve,ac i=gr,ep
+# Orchidacées p=dr c=si b=en n=pa y=bi i=ep f=cp x=bu a=ga,em d=al,ba s=gl
+ophrys-apifera h=2
+himantoglossum-hircinum h=2,3 o=fe x=bu,ep
+orchis-purpurea h=2,3 x=bu,ep
+spiranthes-spiralis h=1,2 s=ve
+# Papavéracées
+fumaria-densiflora p=dr,et h=1,2 d=al,ba c=bi b=dc a=pe y=bi i=gr f=ak s=gl x=ep
+# Polygonacées
+fallopia-convolvulus p=gr,et h=2,3,4 t=cn d=al c=si b=en a=pe y=ra q=5 i=gl,ep f=ak x=oc
+# Primulacées
+lysimachia-vulgaris p=dr h=2,3 d=op,ve c=si b=en a=se,pe s=ve y=ra q=5 u=so i=pa f=cp x=rh
+# Orobanchacées
+lathraea-clandestina p=et h=1 c=ab y=bi u=so i=gl,so f=cp x=rh
+parentucellia-viscosa p=dr h=1,2,3 t=ca d=op c=si b=de a=se s=ve,ac y=bi u=so i=ep,gr f=cp
+# Plantaginacées
+antirrhinum-majus p=dr h=2,3 d=op,al c=si b=en a=pe,se s=ve,gl y=bi u=so i=gr f=cp
+# Scrophulariacées
+scrophularia-auriculata p=dr,aq h=2,3,4 t=ca d=op c=si b=de,cr a=pe s=gl y=bi u=so i=pa,cy f=cp o=fe
+# Plantaginacées
+veronica-beccabunga p=et,aq h=1,2 d=op c=si b=de,en a=pe s=gl y=bi,ra q=4 u=so i=gr f=cp x=ch
+veronica-cymbalaria p=et h=1,2 d=al,op c=si b=lo a=pe n=pm s=ve y=bi,ra q=4 u=so i=so f=cp
+# Violacées
+viola-tricolor p=dr,et h=1,2 d=al c=si b=cr,de a=pe y=bi q=5 u=li i=so f=cp x=sp,ep
 '''
 def lire(m):return {k:v.split(',') for k,v in (x.split('=') for x in m)}
 CAR={};com={}

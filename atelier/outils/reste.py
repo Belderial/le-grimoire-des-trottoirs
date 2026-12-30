@@ -3,7 +3,7 @@ import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file_
 import json,re,sys
 from collections import Counter,OrderedDict
 ARBRES='Alnus,Robinia,Quercus,Ficus,Morus,Fraxinus,Platanus,Prunus domestica,Populus,Salix,Acer,Ailanthus,Celtis,Ulmus,Paulownia,Ligustrum lucidum'.split(','); HERBES=('Poaceae','Cyperaceae','Juncaceae')
-AUTRES={'taraxacum-gr-officinale':'taraxacum-officinale','portulacca-oleracea':'portulaca-oleracea','euphorbia-helioscopa':'euphorbia-helioscopia','crepis-sancta-ssp-nemausensis':'crepis-sancta','ranunculus-bulbosus-ssp-aleae':'ranunculus-bulbosus','crepis-vesicaria-ssp-taraxacifolia':'crepis-vesicaria','euphorbia-flavicoma-ssp-verrucosa':'euphorbia-flavicoma','carex-divulsa-ssp-divulsa':'carex-divulsa','setaria-verticillata-ssp-adhaerens':'setaria-verticillata'}
+AUTRES={'juncus-inflexus':'juncus-glaucus','taraxacum-gr-officinale':'taraxacum-officinale','portulacca-oleracea':'portulaca-oleracea','euphorbia-helioscopa':'euphorbia-helioscopia','crepis-sancta-ssp-nemausensis':'crepis-sancta','ranunculus-bulbosus-ssp-aleae':'ranunculus-bulbosus','crepis-vesicaria-ssp-taraxacifolia':'crepis-vesicaria','euphorbia-flavicoma-ssp-verrucosa':'euphorbia-flavicoma','carex-divulsa-ssp-divulsa':'carex-divulsa','setaria-verticillata-ssp-adhaerens':'setaria-verticillata'}
 rang=(sys.argv[1:] or ['C'])[0]; ids={p['id'] for p in json.load(open(R+'/contenu.json'))['plantes']}; g=OrderedDict()
 for x in json.load(open(R+'/atelier/inventaire.json'))['lignes']: g.setdefault(x[0],[]).append(x)
 def sl(s): i=re.sub(r'[^a-z0-9]+','-',s.lower()).strip('-'); return AUTRES.get(i,i)

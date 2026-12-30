@@ -76,6 +76,12 @@ const centrer=()=>{const c=$('.il-cadre');if(!c)return;const h=CH&&tenue();c.scr
 /* CH : le plan en cours. T, les tuiles posées ; R, la réserve ; pris, celle qu'on tient. Le jardin suit dès que le plan est permis. */
 let CH=null;
 const ouvrirC=pris=>{avancerTout();CH={T:JA.tuiles.map(t=>({t,s:t.s,x:t.x,y:t.y})),R:[...JA.reserve],pris:pris||null,hist:[]}};
+/* Le marché reste accessible pendant les travaux. Annuler un déplacement
+   ne doit jamais annuler un achat effectué depuis. */
+function ajouterReserve(t){
+  JA.reserve.push(t);
+  if(CH){CH.R.push(t);for(const plan of CH.hist)plan.R.push(t)}
+}
 const tenue=()=>CH.pris&&CH.T.find(a=>a.t===CH.pris);
 function sceneC(){
   const T=CH.T,h=tenue(),F=new Map(fautes(T));mesurer(T,1);let S='';
@@ -113,7 +119,7 @@ function toucherC(i){
 }
 function gesteIlot(d){
   if('construire' in d){if(JA.voile)mot('Le jardin dort. Réveille-le d\'abord.');else{ouvrirC();location.hash='#/jardin/construire'}}
-  else if(d.placer){if(JA.voile)return true;ouvrirC(JA.reserve.find(t=>t.st&&'statue:'+t.st===d.placer||t.s==='tonneau'&&'tonneau:'+t.r===d.placer)||JA.reserve.find(t=>t.s===d.placer&&!t.p&&!t.r)||JA.reserve.find(t=>t.s===d.placer));location.hash='#/jardin/construire'}
+  else if(d.placer){if(JA.voile)return true;if(!CH)ouvrirC();CH.pris=CH.R.find(t=>t.st&&'statue:'+t.st===d.placer||t.s==='tonneau'&&'tonneau:'+t.r===d.placer)||CH.R.find(t=>t.s===d.placer&&!t.p&&!t.r)||CH.R.find(t=>t.s===d.placer)||null;location.hash='#/jardin/construire'}
   else if('zoom' in d){reglage('vue-ile',loin()?'':'loin');redessiner();centrer();const b=$('[data-zoom]');b.setAttribute('aria-label',loin()?'Voir de près':'Voir tout l\'îlot');b.firstChild.textContent=loin()?'+':'−'}
   else if(!CH)return false;
   else if(d.case){const[x,y]=d.case.split(',').map(Number);poserC(x,y)}

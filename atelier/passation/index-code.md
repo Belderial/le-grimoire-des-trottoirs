@@ -75,91 +75,99 @@ seche : heures avant d'avoir soif. boit : appétit en eau, comparé au trottoir.
 
 `SOLS`, `VIE`, `LENT`
 
-L'eau est le gros de l'entretien. Chaque plante boit PART pièces d'eau par jour, à peu près ce que rapporte sa récolte, (ligne 15)
+La pluie vient uniquement des tonneaux posés. La réserve d'eau est commune à l'îlot. (ligne 15)
 
-`GOUTTE`, `TONNEAU`, `SOINS`
+`GOUTTE`, `FUTS`, `BROYEUR`, `SOINS`, `ortieTrouvee`
 
-Menthe, origan, ail : au potager, on les plante pour éloigner les pucerons des voisines. (ligne 26)
+Menthe, origan, ail : au potager, on les plante pour éloigner les pucerons des voisines. (ligne 31)
 
 `GARDIENNE`, `NEUFS`, `neufJ`
 
-Les anciens jardins passent aux nouveaux prix, avec un petit cadeau. (ligne 30)
+Les anciens jardins passent aux nouveaux prix, avec un petit cadeau. (ligne 35)
 
 `migrer(j)`
 
-Version 3 : les talents coûtent plus cher à faire monter, sans perdre un seul cran, et les récoltes d'avant entrent au panier en qualité normale. (ligne 32)
+Version 3 : les talents coûtent plus cher à faire monter, sans perdre un seul cran, et les récoltes d'avant entrent au panier en qualité normale. (ligne 37)
 
-Version 4 : le jardin devient un îlot. Chaque tuile garde sa plante et reçoit une place permise ; les murets qui manquent sont offerts. (ligne 34)
+Version 4 : le jardin devient un îlot. Chaque tuile garde sa plante et reçoit une place permise ; les murets qui manquent sont offerts. (ligne 39)
+
+Version 5 : rembourser les achats retirés une seule fois. Ne jamais écrêter l'eau déjà gagnée. (ligne 41)
+
+Les longs délais de l'ancien tirage repartent au nouveau rythme. (ligne 50)
 
 `garderJ`
 
-les règles (ligne 37)
+les règles (ligne 62)
 
-`saison`, `dureeJ`, `pousseMs`, `repart`, `autour`, `parVent`, `pollinisee`, `protegee`, `valeur`, `prixTuile`, `prixGraine`, `ruches`, `prixSoin`, `vivantes`, `soifJ`, `boitJ`, `manque`, `pucerons`, `avancer(t,now=Date.now()`, `remplir(now=Date.now()`, `humide`, `etat(t)`
+`saison`, `dureeJ`, `pousseMs`, `repart`, `autour`, `parVent`, `pollinisee`, `sousHotel`, `protegee`, `valeur`, `prixTuile`, `prixGraine`, `ruches`, `prixSoin`, `vivantes`, `futsPoses`, `pluieJ`, `capaciteJ`, `placeEau`, `pailleJ`, `boitJ`, `manque`, `pucerons`, `avancer(t,now=Date.now()`, `remplir(now=Date.now()`, `humide`, `etat(t)`
 
-Sous le voile, les heures notées glissent avec le temps : le jardin se réveille comme il s'est endormi. (ligne 69)
+Sous le voile, les heures notées glissent avec le temps : le jardin se réveille comme il s'est endormi. (ligne 104)
 
 `glisserT`, `glisserJ(j,d)`, `avancerTout()`
 
-Chaque plante trouvée dans la vraie vie offre un sachet, une seule fois. (ligne 73)
+Chaque plante trouvée dans la vraie vie offre un sachet, une seule fois. (ligne 108)
 
 `offrir()`, `aFaire`
 
-petits mots (ligne 76)
+petits mots (ligne 111)
 
 `temps`, `enJours`, `sous`, `SOLEIL`, `jauges`
 
-Les deux premiers âges sont communs : la graine, puis le germe, à une ou deux feuilles. (ligne 82)
+La moitié droite de chaque dessin contient la plante adulte. Seule son échelle varie. (ligne 117)
 
-`germe(p,st)`, `plante(t,e)`, `tuile`
+`plante(t)`
 
-L'heure du ciel suit à peu près le soleil de Toulouse. (ligne 94)
+Dans le jardin, seule la plante se déplace. Construire garde la tuile entière. (ligne 122)
+
+`repiquage`, `peutRecevoir`, `tuile`, `choisirSol(t)`, `replanter(t)`
+
+L'heure du ciel suit à peu près le soleil de Toulouse. (ligne 144)
 
 `ciel()`, `pilulePiece`, `bourse`
 
-Ce que chaque tuile libre peut recevoir, en variant les plantes autant que possible. (ligne 98)
+Ce que chaque tuile libre peut recevoir, en variant les plantes autant que possible. (ligne 148)
 
 `semis()`, `outils()`
 
-la page du jardin (ligne 106)
+la page du jardin (ligne 157)
 
-`conseil`, `vueJardin(a)`, `majJardin()`, `boiteJ`
+`tempsPaillis`, `etatPaillis`, `conseil`, `vueJardin(a)`, `majJardin()`, `boiteJ`
 
-Une pièce qui s'envole, des gouttes qui tombent. (ligne 126)
+Une pièce qui s'envole, des gouttes qui tombent. (ligne 179)
 
 `envol(i,t,cl='')`, `gouttes(i)`, `assoiffees`
 
-L'eau va d'abord aux plus assoiffées. On ne paie que ce qui manque : arroser tôt ne gaspille rien. (ligne 130)
+L'eau va d'abord aux plus assoiffées. On ne paie que ce qui manque : arroser tôt ne gaspille rien. (ligne 183)
 
 `arroser(L)`
 
-Acheter de l'eau : jamais plus que la place du tonneau, sauf pour arroser tout de suite. (ligne 137)
+Recalculer la place après la pluie, même si le marché est resté ouvert. (ligne 190)
 
-`acheterEau`, `recolter(i,seul=true)`
+`acheterEau(n)`, `recolter(i,seul=true)`
 
-Une graine arrive dans une terre à peine humide : il faut l'arroser. (ligne 148)
+Une graine arrive dans une terre à peine humide : il faut l'arroser. (ligne 206)
 
 `semer(i,id)`
 
-Un soin sort de la réserve, ou s'achète sur-le-champ. (ligne 153)
+Un soin sort de la réserve, ou s'achète sur-le-champ. (ligne 211)
 
-`soin(k,i)`, `ligneGraine`, `boutonSoin`, `ouvrirTuile(i)`, `deplacer`, `changer(i)`
+`soin(k,i)`, `ligneGraine`, `iconeSoin`, `boutonSoin`, `nomEquipement`, `dessinEquipement`, `ouvrirEquipement(i)`, `ouvrirTuile(i)`, `deplacer`, `changer(i)`
 
-Une autre nature de sol doit convenir aux voisines, et ne pas priver un trottoir de son muret. (ligne 188)
+Une autre nature de sol doit convenir aux voisines, et ne pas priver un trottoir de son muret. (ligne 269)
 
-le marché (ligne 191)
+le marché (ligne 272)
 
-`vueMarche()`, `aideJ`
+`marchePaillis()`, `marcheEau(n)`, `marcheSoins(n)`, `vueMarche()`, `aideJ`
 
-Les gestes du jardin ; renvoie vrai si le geste était pour lui. (ligne 206)
+Les gestes du jardin ; renvoie vrai si le geste était pour lui. (ligne 327)
 
 `gesteJardin(d)`
 
-ouverture, sauvegarde (ligne 224)
+ouverture, sauvegarde (ligne 364)
 
 `ouvrirJ()`
 
-Un jardin restauré reprend là où il en était : le temps passé dans le fichier ne compte pas. (ligne 226)
+Un jardin restauré reprend là où il en était : le temps passé dans le fichier ne compte pas. (ligne 366)
 
 `rendreJ(l,quand)`
 
@@ -202,13 +210,17 @@ le mode construction (ligne 75)
 
 CH : le plan en cours. T, les tuiles posées ; R, la réserve ; pris, celle qu'on tient. Le jardin suit dès que le plan est permis. (ligne 76)
 
-`CH`, `ouvrirC`, `tenue`, `sceneC()`, `nomT`, `outilsC()`, `majC()`
+`CH`, `ouvrirC`
 
-Le jardin prend le plan s'il est permis. Une plante rangée s'endort ; posée, elle reprend où elle en était. (ligne 94)
+Le marché reste accessible pendant les travaux. Annuler un déplacement (ligne 79)
+
+`ajouterReserve(t)`, `tenue`, `sceneC()`, `nomT`, `outilsC()`, `majC()`
+
+Le jardin prend le plan s'il est permis. Une plante rangée s'endort ; posée, elle reprend où elle en était. (ligne 100)
 
 `appliquer()`, `photoC`, `changerC(f)`, `poserC(x,y)`, `toucherC(i)`
 
-Sur une tuile posée : on échange les deux. Depuis la réserve, la tuile remplacée y retourne. (ligne 109)
+Sur une tuile posée : on échange les deux. Depuis la réserve, la tuile remplacée y retourne. (ligne 115)
 
 `gesteIlot(d)`
 
@@ -657,39 +669,41 @@ Chaque page de l'historique garde sa place : la flèche retour ramène exactemen
 
 `hauts`, `noter`, `regarder`, `ongletActif`, `navigation(actif=ongletActif)`, `montrer(garde)`
 
-se repérer dans les longues pages : un onglet doré à faire glisser, et le nom de la catégorie (ligne 246)
+se repérer dans les longues pages : un onglet doré à faire glisser, et le nom de la catégorie (ligne 247)
 
 `defile`, `fond`, `placer()`, `reperes()`, `saisir(e)`, `glisser(e)`
 
-La bulle dit la catégorie, avec l'initiale des cartes quand la catégorie est longue. (ligne 266)
+La bulle dit la catégorie, avec l'initiale des cartes quand la catégorie est longue. (ligne 267)
 
 `dire()`, `lacher`
 
-Toucher le titre d'une catégorie ouvre la liste des autres. (ligne 274)
+Toucher le titre d'une catégorie ouvre la liste des autres. (ligne 275)
 
 `filer(e,marge=0)`, `aller()`
 
-fenêtres de choix, aux couleurs du grimoire (ligne 281)
+fenêtres de choix, aux couleurs du grimoire (ligne 282)
 
 `choisir(titre,options,actuel,fait,cl='')`, `demander(titre,texte,oui,non,fait)`, `calendrier(v,fait)`
 
-ajouter une trouvaille (ligne 293)
+ajouter une trouvaille (ligne 294)
 
 `poser`, `reduire(f)`
 
-L'appareil photo s'ouvre dans l'appli. Passer par celui du telephone ferme l'appli quand la memoire manque, et la photo est perdue. (ligne 296)
+L'appareil photo s'ouvre dans l'appli. Passer par celui du telephone ferme l'appli quand la memoire manque, et la photo est perdue. (ligne 297)
 
 `viser()`, `rappel`, `bandeau(t,b,f)`
 
-sauvegarde : un .zip sans compression, lisible sur un ordinateur (ligne 310)
+sauvegarde : un .zip sans compression, lisible sur un ordinateur (ligne 311)
 
 `TC`, `zip(l)`, `dezip(f)`, `sauver()`, `restaurer()`
 
-gestes (ligne 317)
+gestes (ligne 318)
 
 `deja`
 
-Une fiche se ferme en la glissant vers le bas, à partir de son haut. (ligne 329)
+Une fiche se ferme en la glissant vers le bas, à partir de son haut. (ligne 330)
 
-demarrage (ligne 335)
+demarrage (ligne 336)
+
+La copie précède la migration du jardin, y compris les remboursements. (ligne 342)
 

@@ -156,7 +156,7 @@ const V={
     ${celle(id)}${boutonsT(id)}
     ${mesTrouvailles(id)}
     <div class="statut ${p.statut}">${I(ic)}<span>${st}<small>${typo(sc)}</small></span></div>
-    <section class="feuille"><h2>La reconnaître</h2><ol>${p.signes.map(s=>`<li>${typo(s)}</li>`).join('')}</ol>${pile(p)}${p.alias?`<p class="petit">Autres noms : ${p.alias.map(typo).join(', ')}.</p>`:''}</section>
+    <section class="feuille"><h2>La reconnaître</h2><ol>${p.signes.map(s=>`<li>${typo(s)}</li>`).join('')}</ol>${pile(p)}${p.alias?.length?`<p class="petit">Autres noms : ${p.alias.map(typo).join(', ')}.</p>`:''}</section>
     ${fiche(p)}
     <section class="feuille"><h2>Ses sosies</h2>${p.sosies.length?p.sosies.map(x=>sosie(x.nom,x.toxique,x.texte)).join(''):'<p>Pas de sosie courant à Toulouse.</p>'}${gu?`<p class="petit">À lire : <a href="#/guide/${gu.id}">${typo(gu.titre)}</a></p>`:''}</section>
     <section class="feuille"><h2>${p.statut==='comestible'?'Au chaudron':p.statut==='toxique'?'Pourquoi l\'éviter':'Se mange-t-elle ?'}</h2><ul>${p.usage.map(s=>`<li>${typo(s)}</li>`).join('')}</ul>${p.statut==='comestible'?'<p class="petit">Un seul signe qui manque, et on ne la mange pas. Ne cueille jamais au bord d\'une route ou là où passent les chiens. <a href="#/guide/cueillir">Cueillir en ville</a></p>':''}</section>
@@ -218,10 +218,10 @@ const V={
     return `<div class="barre"><a class="rond" href="#/" data-retour aria-label="Retour">${I('retour')}</a></div><section class="feuille"><h2>Ta sauvegarde</h2><p>${n?`${pl(n,'carte trouvée','cartes trouvées')}, ${(ph/1048576).toFixed(1).replace('.',',')} Mo de photos.`:LU.size||RV.size||AL.size?'Aucune carte trouvée pour l\'instant.':'Rien à sauvegarder pour l\'instant.'} ${LU.size||RV.size?`${pl(LU.size,'chapitre lu','chapitres lus')}, ${pl(RV.size,'question vue','questions vues')} au quiz. `:''}${AL.size?`${pl(AL.size,'plante')} à identifier. `:''}${der?`Dernière sauvegarde le ${jour(der.slice(0,10))}.`:n?'Aucune sauvegarde pour l\'instant.':''}</p><p>Un seul fichier contient ton deck, tes photos, ton album à identifier, tes lectures, ton quiz, ton jardin et ton personnage. Range-le ailleurs que sur ce téléphone, dans tes e-mails ou sur un ordinateur.</p><div class="deux"><button class="bouton" data-sauver ${n||LU.size||RV.size||AL.size?'':'disabled'}>Sauvegarder</button><button class="bouton doux" data-restaurer>Restaurer</button></div><p class="petit">Restaurer ajoute ce que contient le fichier à ce que tu as déjà. Rien n'est effacé.</p></section>
     <section class="feuille"><h2>Mode testeur</h2><p>${typo(TEST?'Tu es dans la partie d\'essai. Ta vraie partie t\'attend, intacte.':'Une partie d\'essai avec plein de pièces, de graines, de cartes et de tuiles, pour essayer sans risque. Ta vraie partie reste à part. Chaque entrée repart d\'une partie d\'essai neuve.')}</p><div><button class="bouton doux" data-testeur>${TEST?'Revenir à ma partie':'Tester'}</button></div></section>
     <section class="feuille"><h2>Mises à jour</h2><p id="etat">Version ${esc(C.version)}, du ${jour(C.date)}. ${typo(C.nouveautes)}</p><div><button class="bouton doux" data-verifier>Chercher une mise à jour</button></div><p class="petit" id="stock"></p></section>
-    <section class="feuille"><h2>Crédits</h2><p class="petit">Illustrations, textes et code : Claude. Photos et relevés : Boris Presseq, Muséum de Toulouse, inventaire de la flore sauvage de Toulouse Métropole, Licence Ouverte 2.0. Les autres photos viennent de Wikimedia Commons : le nom de l\'auteur ou de l\'autrice et la licence sont écrits sous chacune, avec un lien vers l\'original ; elles ont été réduites. Polices Macondo et Spectral, licence OFL.</p></section>`;
+    <section class="feuille"><h2>Crédits</h2><p class="petit">Illustrations, textes et code par Claude et Codex. Photos et relevés : Boris Presseq, Muséum de Toulouse, inventaire de la flore sauvage de Toulouse Métropole, Licence Ouverte 2.0. Les autres photos viennent de Wikimedia Commons : le nom de l\'auteur ou de l\'autrice et la licence sont écrits sous chacune, avec un lien vers l\'original ; elles ont été réduites. Polices Macondo et Spectral, licence OFL.</p></section>`;
   }
 };
-const MENU=[['','livre','Grimoire'],['identifier','indice','Identifier'],['familles','arbre','Familles'],['guides','lanterne','Guides'],['quiz','boule','Quiz'],['perso','chapeau','Personnage']];
+const MENU=[['','livre','Grimoire'],['identifier','indice','Identifier'],['familles','arbre','Familles'],['guides','lanterne','Guides'],['quiz','boule','Quiz'],['perso','chapeau','RPG']];
 /* Chaque page de l'historique garde sa place : la flèche retour ramène exactement où l'on était.
    Un onglet du menu garde aussi la sienne. */
 const hauts={},ONGLETS=['grimoire','identifier','familles','guides','quiz','perso','jardin','quetes'];let avant='',ici=null,places={};
@@ -236,6 +236,7 @@ function montrer(garde){
   const la=!garde&&history.state?.k?places[history.state.k]:null;
   if(!history.state?.k)history.replaceState({k:Date.now().toString(36)+Math.random().toString(36).slice(2,5),p:ici?ici.p+1:0},'');
   ici=history.state;
+  if(n!=='jardin'||a)repiquage=null;
   $('#vue').innerHTML=V[n](decodeURIComponent(a));regarder();
   const actif={grimoire:'',progression:'',carte:'',sauvegarde:'',guide:'guides',glossaire:'guides',famille:'familles',groupe:'familles',jardin:'perso',quetes:'perso',bilan:'perso',marche:'perso',jeux:'perso',jeu:'perso',recoltes:'perso',indices:'identifier',album:'identifier'}[n]??n;
   if(!garde&&['perso','jardin','quetes'].includes(n)&&!a)reglage('volet',n);if(n!=='perso')BR=null;navigation(actif);
