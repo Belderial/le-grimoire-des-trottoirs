@@ -1,4 +1,4 @@
-# Cartes déjà faites (437)
+# Cartes déjà faites (447)
 
 Numéro, nom, nom latin, rareté, statut.
 
@@ -90,7 +90,7 @@ Numéro, nom, nom latin, rareté, statut.
 
 **Caryophyllacées** (16) : 3 Mouron des oiseaux (*Stellaria media*, CC, comestible) ; 52 Polycarpon à quatre feuilles (*Polycarpon tetraphyllum*, CC, inconnu) ; 149 Compagnon blanc (*Silene latifolia*, C, inconnu) ; 162 Stellaire holostée (*Stellaria holostea*, C, inconnu) ; 163 Céraiste aggloméré (*Cerastium glomeratum*, C, inconnu) ; 164 Silène de France (*Silene gallica*, C, inconnu) ; 165 Œillet prolifère (*Petrorhagia prolifera*, C, inconnu) ; 166 Sabline à feuilles de serpolet (*Arenaria serpyllifolia*, C, inconnu) ; 167 Sagine apétale (*Sagina apetala*, C, inconnu) ; 277 Saponaire (*Saponaria officinalis*, PC, toxique) ; 278 Silène enflé (*Silene vulgaris*, PC, comestible) ; 323 Spergulaire rouge (*Spergularia rubra*, PC, inconnu) ; 369 Œillet arméria (*Dianthus armeria*, PC, toxique) ; 370 Fleur de coucou (*Lychnis flos-cuculi*, PC, toxique) ; 371 Œillet des Chartreux (*Dianthus carthusianorum*, PC, inconnu) ; 403 Céraiste commun (*Cerastium fontanum*, PC, comestible).
 
-**Amaranthacées** (5) : 30 Bette sauvage (*Beta vulgaris*, CC, comestible) ; 31 Chénopode blanc (*Chenopodium album*, CC, comestible) ; 121 Grande amarante (*Amaranthus retroflexus*, C, comestible) ; 202 Amarante penchée (*Amaranthus deflexus*, C, inconnu) ; 308 Amarante blanche (*Amaranthus albus*, PC, inconnu).
+**Amaranthacées** (15) : 30 Bette sauvage (*Beta vulgaris*, CC, comestible) ; 31 Chénopode blanc (*Chenopodium album*, CC, comestible) ; 121 Grande amarante (*Amaranthus retroflexus*, C, comestible) ; 202 Amarante penchée (*Amaranthus deflexus*, C, inconnu) ; 308 Amarante blanche (*Amaranthus albus*, PC, inconnu) ; 438 Amarante fausse blette (*Amaranthus blitoides*, RR, toxique) ; 439 Amarante rouge (*Amaranthus cruentus*, R, comestible) ; 440 Amarante hybride (*Amaranthus hybridus*, PC, toxique) ; 441 Arroche étalée (*Atriplex patula*, RR, inconnu) ; 442 Arroche couchée (*Atriplex prostrata*, R, inconnu) ; 443 Chénopode à feuilles d’obier (*Chenopodium opulifolium*, R, inconnu) ; 444 Chénopode des murs (*Chenopodium murale*, PC, toxique) ; 445 Chénopode polysperme (*Chenopodium polyspermum*, R, inconnu) ; 446 Chénopode fétide (*Chenopodium vulvaria*, R, inconnu) ; 447 Chénopode aromatique (*Dysphania ambrosioides*, R, toxique).
 
 **Phytolaccacées** (1) : 51 Raisin d'Amérique (*Phytolacca americana*, CC, toxique).
 

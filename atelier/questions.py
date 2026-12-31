@@ -2,6 +2,11 @@
 Une cle ne change jamais et ne resert jamais : la memoire du quiz s'y rattache. Lancer ce fichier ecrit questions.json."""
 import json,os
 Q={
+'amarantes':[
+('a',"Où se trouve l’aisselle d’une feuille ?","À la jonction de la feuille et de la tige",["À la pointe du limbe","Au centre de la racine","Tout au bout de l’épi"],"C’est un bon endroit où chercher de petits bouquets de fleurs."),
+('b',"Que désigne le port d’une plante ?","Sa silhouette et la direction de ses tiges",["La couleur de sa fleur","La forme de ses graines","Le nombre de ses pétales"],"Pour le photographier, recule assez pour montrer la plante du sol à la pointe."),
+('c',"Que protègent les deux bractéoles de l’arroche après la floraison ?","Le fruit",["La racine","La base de la tige","La queue d’une feuille"],"Elles se referment comme deux petits volets."),
+('d',"Que laisse-t-on de côté pour mesurer la longueur du limbe ?","Le pétiole",["La pointe du limbe","La nervure centrale","Le bord du limbe"],"Le pétiole est la queue qui relie le limbe à la tige.")],
 'parties':[
 ('a',"La pomme de terre, c'est quelle partie de la plante ?","Une tige gonflée",["Une racine gonflée","Un fruit souterrain","Une graine géante"],"Ses yeux sont des bourgeons, et une racine n'en porte jamais."),
 ('b',"Un oignon est surtout fait de quoi ?","De feuilles gonflées",["De racines gonflées","D'une tige enroulée","De pétales serrés"],"Chaque pelure est la base d'une feuille."),

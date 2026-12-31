@@ -4,11 +4,11 @@ Notes de travail détaillées, à lire après `AGENTS.md` et `atelier/passation/
 
 ## Où on en est
 
-- Essai-35 du 31 décembre 2026. 437 cartes, 68 familles, 75 guides, 150 mots de glossaire et 704 photos. Les listes de `passation` et l’index du code sont à jour. Les captures et le guide de passation décrivent encore l’essai-25.
+- Essai-36 du 31 décembre 2026. 447 cartes, 68 familles, 76 guides (plus les deux pages de terrain intégrées), 150 mots de glossaire et 724 photos. Les listes de `passation` et l’index du code sont à jour. Les captures et le guide de passation décrivent encore l’essai-25.
 - Le jardin reste à la version 7. La migration de l’essai-28 remet uniquement la fatigue des jeux à zéro. Elle garde les records, les niveaux et les statistiques. Les règles ci-dessous tiennent compte de la pluie, du paillis et des soins de l’essai-26, puis de la séparation des déplacements de plantes et de tuiles dans l’essai-27. Le dernier onglet s’appelle désormais RPG. Les adresses des pages et la base restent les mêmes.
 
 - Première vague terminée le 29 décembre 2026 : 261 cartes, soit les 73 plantes très communes et les 188 communes de l'inventaire, sans les arbres.
-- Deuxième vague, 176 peu communes faites. Cartes 262 à 297 dans `plantes13.py`, 298 à 307 dans `plantes14.py` et 308 à 347 dans `plantes15.py`. Chacune des 40 cartes de l’essai-27 a une photo du Muséum et une de Commons. Depuis le retrait des questions de sosies, ces 40 cartes ajoutent 160 questions à mesure des trouvailles et le jardin en propose 200, cinq par espèce. Les chapitres ne changent pas.
+- Deuxième vague, 178 peu communes faites. Cartes 262 à 297 dans `plantes13.py`, 298 à 307 dans `plantes14.py` et 308 à 347 dans `plantes15.py`. Chacune des 40 cartes de l’essai-27 a une photo du Muséum et une de Commons. Depuis le retrait des questions de sosies, ces 40 cartes ajoutent 160 questions à mesure des trouvailles et le jardin en propose 200, cinq par espèce. Les chapitres ne changent pas.
 - Essai-30, cartes 348 à 377 dans `plantes16.py`. 30 espèces du Muséum, 16 photos de Boris Presseq et 30 photos de Commons. Six espèces n’ont qu’un seul relevé. Le Trèfle pied-de-lièvre (*Trifolium arvense*) est distinct du Trèfle des champs (*T. campestre*) déjà présent. Le lien du Lamier hybride pointe vers le genre, faute de page française à son nom.
 - Deux familles et leurs statues. Pour les effectifs approximatifs, voir [VicFlora, Linaceae](https://vicflora.rbg.vic.gov.au/flora/taxon/51396cf8-7a7f-412d-8b9a-e60953b3deb5) et [Flora of China, Resedaceae](https://www.iplant.cn/foc/pdf/Resedaceae.pdf). Les fiches donnent les références par espèce. Les quatre statuts comestibles du lot ont deux sources au moins. Les alertes concernant les animaux ou une partie particulière sont précisées dans les usages.
 - Test depuis `7011132` avec partie en cours et redémarrage hors ligne. Les 30 cartes ajoutent automatiquement 120 questions à mesure des trouvailles et 150 au jardin. Les caractères de l’identification sont dans `caracteres.py`. Aucun changement du code de jeu ni de la sauvegarde.
@@ -18,7 +18,9 @@ Notes de travail détaillées, à lire après `AGENTS.md` et `atelier/passation/
 - Essai-34, cartes 398 à 437 dans `plantes18.py`. Ces 40 plantes peu communes appartiennent à des familles déjà présentes. Les 44 photos comprennent un cliché du Muséum (Faux millet) et 43 de Wikimedia Commons. Six fiches n’ont qu’un seul lieu. Le deuxième relevé de Sisymbre officinal ne précise pas l’année.
 - `reste.py` regroupe [Ophrys aranifera et Ophrys sphegodes selon Kew](https://powo.science.kew.org/taxon/647758-1) sur la carte 398. Les deux noms permettent de la retrouver. Les fiches donnent les références pour les quatre plantes classées comestibles.
 - Mise à jour depuis `4dc8252` avec une partie en cours et redémarrage hors ligne. Les 397 fiches précédentes restent identiques. Les 40 nouvelles apportent 160 questions de révision au fil des découvertes et 200 questions au jardin. Caractères d’identification dans `caracteres.py`.
-- `python3 atelier/outils/reste.py PC` donne encore 61 plantes hors arbres, dont 15 avec photo du Muséum. Ne pas doubler le Jonc glauque, n° 249. `reste.py` regroupe Juncus inflexus avec [Juncus glaucus, synonyme selon Kew](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77242800-1). La carte garde son identifiant. Après les peu communes viendront les rares (`R`, `RR`), les champignons et les arbres, sur demande.
+- Essai-36, cartes 438 à 447, `plantes19.py`. Les 15 taxons de l’inventaire sous Amaranthaceae, Chenopodiaceae et Chenopodiacées ont leur carte. 2 PC, 6 R et 2 RR ajoutées. 3 photos du Muséum et 17 de Wikimedia Commons. Un seul relevé pour quatre espèces. L’identifiant 443 reprend le nom de l’inventaire et le nom affiché suit [Kew](https://powo.science.kew.org/taxon/77401500-1). L’article de Wikipédia existe en anglais. La feuille de l’amarante penchée est corrigée selon [Flora Helvetica](https://www.infoflora.ch/fr/flore/amaranthus-deflexus.html).
+- Les dix cartes apportent 40 questions de révision et 50 au jardin. Mise à jour depuis `913d2a7` avec partie en cours. Les identifiants précédents restent inchangés.
+- `python3 atelier/outils/reste.py PC` donne encore 59 plantes hors arbres, dont 15 avec photo du Muséum. Ne pas doubler le Jonc glauque, n° 249. `reste.py` regroupe Juncus inflexus avec [Juncus glaucus, synonyme selon Kew](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77242800-1). La carte garde son identifiant. Après les peu communes viendront les rares (`R`, `RR`), les champignons et les arbres, sur demande.
 - Prévu plus tard : des cartes d'avertissement pour les sosies dangereux.
 
 ## Les guides
@@ -31,9 +33,10 @@ Deux recueils, choisis en haut de la page : `partie: livre` (Le petit livre des 
 - Le petit livre a 52 chapitres et il est complet pour les plantes : 8 Graine (facile), 21 Pousse (moyen), 12 Fleur (difficile), 11 Fruit (avancé). Mousses, champignons et arbres auront leurs propres chapitres avec leurs vagues de cartes.
 - Glossaire : `glossaire` dans `contenu.json`, `[mot, définition, chapitre]`, page `#/glossaire`.
 - Un chapitre : une intro, une planche numérotée avec sa légende (`p`), deux ou trois parties courtes (`h`, texte ou liste `l`), « À toi de jouer » (`e`), « À retenir » (`r`), des cartes (`c`).
-- Planches : `atelier/planches.py` à `planches5.py`, 1000 x 700, vignette comprise. Les polices de l'appli doivent être installées sur la machine (convertir les `.woff2` de `polices` en `.ttf` avec fontTools).
+- Planches : `atelier/planches.py` à `planches6.py`, 1000 x 700, vignette comprise. Les polices de l'appli doivent être installées sur la machine (convertir les `.woff2` de `polices` en `.ttf` avec fontTools).
 
-- Le carnet de terrain a 25 pages, rangées par `rayon` : `base` (bien commencer), `duels` (ne pas confondre), `sorties`, `cuisine`. L'ordre des rayons est dans `RAYONS` (`app.js`). Elle aime beaucoup les duels : en ajouter quand des cartes qui se ressemblent arrivent.
+- Essai-36. Le guide de terrain `amarantes` relie les 15 cartes. Quatre planches numérotées dans `planches6.py` reprennent les contours des feuilles de `plantes19.py`. Le bloc `vues` dans `app.js` renvoie à des photos existantes avec leurs crédits. Chaque entrée précise l’identifiant, l’indice dans `photosDe` et le détail à regarder. Si une pile change d’ordre, vérifier ses légendes. Les quatre questions du guide portent sur le vocabulaire et les gestes d’observation.
+- Le carnet de terrain a 26 pages, rangées par `rayon` : `base` (bien commencer), `duels` (ne pas confondre), `sorties`, `cuisine`. L'ordre des rayons est dans `RAYONS` (`app.js`). Elle aime beaucoup les duels : en ajouter quand des cartes qui se ressemblent arrivent.
 - Une page de terrain a aussi ses questions (`questions.py`), et un tri de L'averse (`tris.py`) quand elle s'y prête. Penser au champ `guide` des cartes concernées.
 - Idées restantes : véroniques, vesces et gesses, ombelles jaunes, chardons, graminées des trottoirs, géraniums à la loupe.
 
@@ -63,6 +66,8 @@ Deux recueils, choisis en haut de la page : `partie: livre` (Le petit livre des 
 - Essai : `atelier/outils/essai_pile.py`.
 
 ## Identifier
+
+- Essai-36. Le mois reste vide au démarrage, à la reprise d’une ancienne enquête et en venant de l’album. Un mois choisi à la main vaut pour la recherche en cours. Les autres critères continuent à se restaurer.
 
 - Tout est dans `identifier.js` et `identifier.css`. Route `#/identifier` (l'ancienne `#/indices` y mène encore).
 - Essai-32. Recherche avancée en liste libre. Plus de conseil automatique ni de bouton pour passer la suggestion.
@@ -100,7 +105,7 @@ Deux recueils, choisis en haut de la page : `partie: livre` (Le petit livre des 
 1. Choisir une quarantaine de plantes avec `reste.py`.
 2. `python3 atelier/outils/releves.py liste.txt 4 80 photos` donne les relevés et range les photos du Muséum.
 3. Chercher la comestibilité, la toxicité et les sosies dangereux.
-4. Dessiner dans un nouveau fichier `atelier/plantes19.py`, qui commence par `from plantes18 import *` et remplace `RECETTES`. Le lancer, puis regarder `python3 atelier/outils/planche.py id1 id2`.
+4. Dessiner dans un nouveau fichier `atelier/plantes20.py`, qui commence par `from plantes19 import *` et remplace `RECETTES`. Le lancer, puis regarder `python3 atelier/outils/planche.py id1 id2`.
 5. Ajouter les textes dans `contenu.json`, les nouvelles familles à leur place dans l'arbre, puis changer `version` et `nouveautes`.
 6. Compléter `atelier/caracteres.py`. Lancer `python3 atelier/caracteres.py`, relire les avertissements, lancer `python3 atelier/pousses.py` puis `python3 atelier/construire.py`. Pour les listes et l’index, `python3 atelier/passation/fabriquer.py` sans argument.
 7. Essais : `essai_complet.py`, `essai_photo.py`, et des captures avec `vues.py`.

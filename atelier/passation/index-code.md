@@ -673,67 +673,71 @@ Un bloc de guide : texte, titre, liste, figures, sosie, cartes, numero d'urgence
 
 Une planche du petit livre : l'image porte des pastilles numérotées, la légende les explique. (ligne 94)
 
-`planche`, `bloc`
+`planche`
 
-Deux recueils : le petit livre des plantes (botanique) et le carnet de terrain. (ligne 97)
+Planches de terrain : reprendre les photos et crédits des cartes. (ligne 96)
+
+`vuesTerrain(l)`, `bloc`
+
+Deux recueils : le petit livre des plantes (botanique) et le carnet de terrain. (ligne 105)
 
 `G`, `RAYONS`, `NIV`, `GUIDES`
 
-Chaque recueil garde sa recherche quand on passe de l'un à l'autre. (ligne 102)
+Chaque recueil garde sa recherche quand on passe de l'un à l'autre. (ligne 110)
 
 `filtresG`, `motsG`, `texteGuide(g)`, `ligneGuide(g,n)`, `listeGuides()`, `actualiserGuides()`
 
-Le glossaire : un mot, sa définition, le chapitre qui en parle. (ligne 147)
+Le glossaire : un mot, sa définition, le chapitre qui en parle. (ligne 155)
 
 `GQ`, `lexique()`
 
-Les quêtes : difficulté, nom, énoncé, où l'on en est, but. Le nom sert de clé aux médailles : ne jamais le changer. (ligne 153)
+Les quêtes : difficulté, nom, énoncé, où l'on en est, but. Le nom sert de clé aux médailles : ne jamais le changer. (ligne 161)
 
 `listeQuetes()`
 
-L'arbre des familles : une feuille par plante. Il sert deux fois, pour les trouvailles et pour les récoltes. (ligne 166)
+L'arbre des familles : une feuille par plante. Il sert deux fois, pour les trouvailles et pour les récoltes. (ligne 174)
 
 `dessinArbre(o_)`, `teteG`, `V`, `MENU`
 
-Chaque page de l'historique garde sa place : la flèche retour ramène exactement où l'on était. (ligne 274)
+Chaque page de l'historique garde sa place : la flèche retour ramène exactement où l'on était. (ligne 282)
 
 `hauts`, `noter`, `regarder`, `ongletActif`, `navigation(actif=ongletActif)`, `montrer(garde)`
 
-se repérer dans les longues pages : un onglet doré à faire glisser, et le nom de la catégorie (ligne 297)
+se repérer dans les longues pages : un onglet doré à faire glisser, et le nom de la catégorie (ligne 305)
 
 `defile`, `fond`, `placer()`, `reperes()`, `saisir(e)`, `glisser(e)`
 
-La bulle dit la catégorie, avec l'initiale des cartes quand la catégorie est longue. (ligne 317)
+La bulle dit la catégorie, avec l'initiale des cartes quand la catégorie est longue. (ligne 325)
 
 `dire()`, `lacher`
 
-Toucher le titre d'une catégorie ouvre la liste des autres. (ligne 325)
+Toucher le titre d'une catégorie ouvre la liste des autres. (ligne 333)
 
 `filer(e,marge=0)`, `aller()`
 
-fenêtres de choix, aux couleurs du grimoire (ligne 332)
+fenêtres de choix, aux couleurs du grimoire (ligne 340)
 
 `choisir(titre,options,actuel,fait,cl='')`, `demander(titre,texte,oui,non,fait)`, `calendrier(v,fait)`
 
-ajouter une trouvaille (ligne 344)
+ajouter une trouvaille (ligne 352)
 
 `poser`, `reduire(f)`
 
-L'appareil photo s'ouvre dans l'appli. Passer par celui du telephone ferme l'appli quand la memoire manque, et la photo est perdue. (ligne 347)
+L'appareil photo s'ouvre dans l'appli. Passer par celui du telephone ferme l'appli quand la memoire manque, et la photo est perdue. (ligne 355)
 
 `viser()`, `rappel`, `bandeau(t,b,f)`
 
-sauvegarde : un .zip sans compression, lisible sur un ordinateur (ligne 361)
+sauvegarde : un .zip sans compression, lisible sur un ordinateur (ligne 369)
 
 `TC`, `zip(l)`, `dezip(f)`, `sauver()`, `restaurer()`
 
-gestes (ligne 368)
+gestes (ligne 376)
 
 `deja`
 
-Une fiche se ferme en la glissant vers le bas, à partir de son haut. (ligne 384)
+Une fiche se ferme en la glissant vers le bas, à partir de son haut. (ligne 392)
 
-demarrage (ligne 390)
+demarrage (ligne 398)
 
-La copie précède la migration du jardin, y compris les remboursements. (ligne 397)
+La copie précède la migration du jardin, y compris les remboursements. (ligne 405)
 

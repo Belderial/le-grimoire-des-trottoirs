@@ -225,6 +225,16 @@ beta-vulgaris p=dr,ro h=2,3 t=cn d=al,ba b=en s=gl
 chenopodium-album p=dr h=2,3 t=cn b=de,en,lo s=gl
 amaranthus-retroflexus p=dr h=2,3 b=en f=ak,cp s=ve
 amaranthus-deflexus p=et h=1,2 b=en
+amaranthus-blitoides p=et h=1 s=gl b=en i=gl f=cp
+amaranthus-cruentus p=dr h=2,3,4 t=cn,ro b=en i=ep,pa f=cp
+amaranthus-hybridus p=dr h=2,3 t=cn,ro b=en s=gl,ve i=ep,pa f=cp
+atriplex-patula p=dr,et h=2,3 d=al,op t=cn b=en,lo,de s=gl
+atriplex-prostrata p=dr,et h=1,2,3 d=al,op t=cn b=en,de,lo s=gl
+chenopodium-album-ssp-opulifolium p=dr h=2,3 t=cn b=de,lo s=gl i=gl,pa
+chenopodium-murale p=dr,et h=1,2,3 t=cn b=de s=gl
+chenopodium-polyspermum p=dr,et h=1,2,3 t=cn b=en s=gl i=gl,gr,ep
+chenopodium-vulvaria p=et h=1,2 b=en,de t=cn,ro s=gl o=fe
+dysphania-ambrosioides p=dr h=2,3,4 b=de,lo,en t=cn s=gl,ve o=ar,fe
 # Phytolaccacées
 phytolacca-americana p=dr h=3,4 d=al c=si b=en a=pe s=gl y=ra q=5 u=li i=gr f=ba
 # Nyctaginacées

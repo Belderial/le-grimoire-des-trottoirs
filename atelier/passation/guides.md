@@ -1,4 +1,4 @@
-# Guides déjà écrits (75)
+# Guides déjà écrits (76)
 
 ## Le petit livre des plantes (52)
 
@@ -55,7 +55,7 @@
 - `genomes` : Croiser et doubler
 - `especes` : Pourquoi les familles changent
 
-## Le carnet de terrain (23)
+## Le carnet de terrain (24)
 
 - `assiette` : Du panier à l'assiette
 - `trefles` : Trèfle ou pas trèfle ?
@@ -80,3 +80,4 @@
 - `toucher` : Regarder sans toucher
 - `promenades` : Où herboriser à Toulouse
 - `calendrier` : Le calendrier de la promeneuse
+- `amarantes` : Amarantes, chénopodes et arroches

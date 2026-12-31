@@ -93,7 +93,15 @@ const sosie=(nom,tox,t)=>{const q=C.plantes.find(x=>x.nom===nom);return `<div cl
 const secours=`<h3>En cas de malaise</h3><p>Centre antipoison de Toulouse, jour et nuit</p><div><a class="bouton mal" href="tel:+33561777447">05 61 77 74 47</a></div><p>Malaise grave : <a href="tel:15">appelle le 15</a>.</p>`;
 /* Une planche du petit livre : l'image porte des pastilles numérotées, la légende les explique. */
 const planche=(i,alt='',leg=[])=>`<figure class="planche"><img src="img/planches/${i}.webp" alt="${esc(alt)}" width="1000" height="700">${leg.length?`<ol>${leg.map(([t,x])=>`<li><b>${typo(t)}</b>${x?` ${lien(x)}`:''}</li>`).join('')}</ol>`:''}</figure>`;
-const bloc=b=>typeof b==='string'?`<p>${lien(b)}</p>`:b.h?`<h3>${typo(b.h)}</h3>`:b.l?`<ul>${b.l.map(x=>`<li>${lien(x)}</li>`).join('')}</ul>`:b.s?sosie(...b.s):b.f?`<div class="figs">${b.f.map(([d,t,x,f])=>{const h=`${SVG(d)}<b>${typo(t)}</b><span>${typo(x)}</span>`;return f?`<a class="fig" href="#/famille/${encodeURIComponent(f)}">${h}</a>`:`<div class="fig ${DESSINS[d].v?'large':''}">${h}</div>`}).join('')}</div>`:b.c?`<div class="parents">${b.c.filter(x=>P[x]).map(x=>carte(P[x])).join('')}</div>`:b.p?planche(...b.p):b.r?`<div class="retenir"><h3>À retenir</h3><ul>${b.r.map(x=>`<li>${lien(x)}</li>`).join('')}</ul></div>`:b.e?`<div class="essaie"><h3>À toi de jouer</h3><p>${lien(b.e)}</p></div>`:b.tel?secours:b.n?`<p class="petit">${typo(b.n)}</p>`:'';
+/* Planches de terrain : reprendre les photos et crédits des cartes. */
+function vuesTerrain(l){
+  const vues=l.map(([id,i,detail])=>{
+    const p=P[id],x=photosDe(p)[i];
+    return {img:x.img,cadre:x.cadre,leg:`<a href="#/carte/${id}"><b>${typo(p.nom)}</b></a> · ${typo(detail)}<br>${legende(x)}`}
+  });
+  return tirages(vues,'Observations de terrain')
+}
+const bloc=b=>typeof b==='string'?`<p>${lien(b)}</p>`:b.h?`<h3>${typo(b.h)}</h3>`:b.l?`<ul>${b.l.map(x=>`<li>${lien(x)}</li>`).join('')}</ul>`:b.s?sosie(...b.s):b.f?`<div class="figs">${b.f.map(([d,t,x,f])=>{const h=`${SVG(d)}<b>${typo(t)}</b><span>${typo(x)}</span>`;return f?`<a class="fig" href="#/famille/${encodeURIComponent(f)}">${h}</a>`:`<div class="fig ${DESSINS[d].v?'large':''}">${h}</div>`}).join('')}</div>`:b.c?`<div class="parents">${b.c.filter(x=>P[x]).map(x=>carte(P[x])).join('')}</div>`:b.vues?vuesTerrain(b.vues):b.p?planche(...b.p):b.r?`<div class="retenir"><h3>À retenir</h3><ul>${b.r.map(x=>`<li>${lien(x)}</li>`).join('')}</ul></div>`:b.e?`<div class="essaie"><h3>À toi de jouer</h3><p>${lien(b.e)}</p></div>`:b.tel?secours:b.n?`<p class="petit">${typo(b.n)}</p>`:'';
 /* Deux recueils : le petit livre des plantes (botanique) et le carnet de terrain. */
 let G=reglage('partie')||'livre';
 const RAYONS={base:['lanterne','Bien commencer'],duels:['masque','Ne pas confondre'],sorties:['soleil','En promenade'],cuisine:['chaudron','Cuisine et croyances']},rayonG=g=>g.rayon||'base',rangG=g=>g.partie==='terrain'?Object.keys(RAYONS).indexOf(rayonG(g))*10+g.niveau:g.niveau;
@@ -211,7 +219,7 @@ const V={
     <section class="feuille"><h2>Où la chercher</h2><ul>${p.lieux.map(s=>`<li>${typo(s)}</li>`).join('')}</ul><p class="petit">Relevés du Muséum de Toulouse. Ce sont des pistes : la plante a pu disparaître depuis.</p></section>
     <section class="feuille"><h2>On raconte</h2><p>${typo(p.anecdote)}</p></section>
     <section class="feuille"><h2>Sa famille, les ${esc(p.famille)}</h2><p>${typo(f.signe)}</p><div><a class="bouton" href="#/famille/${encodeURIComponent(f.nom)}">Voir la famille</a></div><p class="petit">${fou?'':'Plantes à fleurs, '}<a href="#/groupe/${gr.id}">${fou?gr.court:gr.court.toLowerCase()}</a> (${gr.surnom.toLowerCase()}), ${esc(f.latin)}, ${esc(p.latin)}</p><div class="parents">${C.plantes.filter(x=>x.famille===p.famille&&x.id!==id).slice(0,8).map(x=>carte(x)).join('')}</div></section>
-    <section class="feuille"><h2>Pour aller plus loin</h2><div class="liens"><a href="https://fr.wikipedia.org/wiki/${encodeURIComponent((p.wiki||p.latin).replace(/ /g,'_'))}" target="_blank" rel="noopener">Wikipédia</a>${p.lien?`<a href="${esc(p.lien)}" target="_blank" rel="noopener">Cuisine sauvage</a>`:''}</div>${p.sources.length?`<p class="petit">Sources de la carte : ${p.sources.map(typo).join(' ; ')}.</p>`:''}</section>`;
+    <section class="feuille"><h2>Pour aller plus loin</h2><div class="liens"><a href="https://${p.wikiEn?'en':'fr'}.wikipedia.org/wiki/${encodeURIComponent((p.wiki||p.latin).replace(/ /g,'_'))}" target="_blank" rel="noopener">Wikipédia${p.wikiEn?' (anglais)':''}</a>${p.lien?`<a href="${esc(p.lien)}" target="_blank" rel="noopener">Cuisine sauvage</a>`:''}</div>${p.sources.length?`<p class="petit">Sources de la carte : ${p.sources.map(typo).join(' ; ')}.</p>`:''}</section>`;
   },
   identifier:()=>vueIdentifier(),indices:()=>vueIdentifier(),album:id=>vueAlbum(id),
   familles(){

@@ -1,7 +1,7 @@
 {
- "version": "essai-35",
+ "version": "essai-36",
  "date": "2026-12-31",
- "nouveautes": "Cherche un mot dans les guides, enregistre tes chapitres et choisis ceux du quiz. Dans l’album, épingle une photo pour la comparer aux fiches.",
+ "nouveautes": "10 nouvelles cartes et un guide de terrain pour distinguer les amarantes, les chénopodes et les arroches. Dans Identifier, le mois reste libre tant que tu ne le choisis pas.",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -820,16 +820,17 @@
    "surnom": "Les épinards et les betteraves",
    "dessin": "epi",
    "nombre": "environ 2 000",
-   "texte": "Des fleurs vertes minuscules en épis serrés, et des feuilles souvent poudrées de blanc. On y a rangé les anciennes Chénopodiacées.",
+   "texte": "Regarde de près les tout petits bouquets. On y voit rarement des pétales voyants. Les anciennes Chénopodiacées font partie des Amaranthacées, aux côtés des amarantes.",
    "signes": [
-    "Des épis de petites fleurs sans pétales",
-    "Des feuilles souvent farineuses",
-    "Des graines noires et brillantes"
+    "Fleurs minuscules, souvent verdâtres, parfois rouges",
+    "Petits groupes serrés au creux des feuilles ou en épis",
+    "Feuilles simples, parfois couvertes d’une poudre claire"
    ],
    "celebres": "Épinard, betterave, blette, quinoa, amarante",
-   "prudence": "Beaucoup de légumes. Cuits et sans excès, car ils contiennent de l'acide oxalique.",
+   "prudence": "Cette famille comprend des légumes et des plantes toxiques. Ne goûte pas une plante pour la reconnaître.",
    "anecdote": "Le quinoa est un chénopode des Andes, proche parent de celui de nos trottoirs.",
-   "ancien": "Chénopodiacées"
+   "ancien": "Chénopodiacées",
+   "guide": "amarantes"
   },
   {
    "nom": "Phytolaccacées",
@@ -5804,6 +5805,7 @@
      ]
     }
    ],
+   "guide": "amarantes",
    "cadre": [
     900,
     675
@@ -5841,6 +5843,11 @@
      "nom": "Datura",
      "toxique": true,
      "texte": "Feuilles plus grandes, à dents pointues, sans poudre et à mauvaise odeur. Mortel."
+    },
+    {
+     "nom": "Chénopode des murs",
+     "toxique": true,
+     "texte": "Ses grandes dents irrégulières et le dessus luisant des feuilles sont de bons indices."
     }
    ],
    "usage": [
@@ -5890,7 +5897,8 @@
    ],
    "sources": [
     "Cuisine sauvage, fiche du chénopode blanc",
-    "PFAF, Chenopodium album"
+    "PFAF, Chenopodium album",
+    "InfoFlora, Flora Helvetica 2018, Chenopodium album et Chenopodium murale"
    ],
    "sansphoto": true,
    "vie": "annuelle",
@@ -5963,7 +5971,8 @@
       466
      ]
     }
-   ]
+   ],
+   "guide": "amarantes"
   },
   {
    "id": "cichorium-intybus",
@@ -18988,6 +18997,11 @@
      "nom": "Chénopode blanc",
      "toxique": false,
      "texte": "Une poudre blanche sur les jeunes feuilles."
+    },
+    {
+     "nom": "Amarante hybride",
+     "toxique": true,
+     "texte": "Ses épis sont souvent moins massifs. Examine à la loupe les pièces pointues des fleurs femelles."
     }
    ],
    "usage": [
@@ -18995,7 +19009,7 @@
     "Elle stocke les nitrates des terres trop riches : évite les bords de champs."
    ],
    "anecdote": "Un seul pied peut donner plus de cent mille graines. Les Aztèques mêlaient les graines de ses cousines à du miel pour modeler des statues de dieux.",
-   "guide": "carbone",
+   "guide": "amarantes",
    "fleur": [
     7,
     8,
@@ -19035,7 +19049,8 @@
    "sources": [
     "PFAF, Amaranthus retroflexus",
     "Étude sur les plantes sauvages de la cuisine sicilienne (2007)",
-    "Étude sur les légumes sauvages de Sicile (2018)"
+    "Étude sur les légumes sauvages de Sicile (2018)",
+    "InfoFlora, Flora Helvetica 2018, Amaranthus retroflexus et Amaranthus hybridus aggr."
    ],
    "vie": "annuelle",
    "car": {
@@ -30407,7 +30422,7 @@
    "signes": [
     "Tiges rougeâtres, couchées puis redressées.",
     "Épis courts, brun rosé, au bout des tiges.",
-    "Petites feuilles en losange, au bout échancré."
+    "Petites feuilles à pointe émoussée ou aiguë, sans encoche."
    ],
    "sosies": [
     {
@@ -30417,11 +30432,10 @@
     }
    ],
    "usage": [
-    "Aucune source fiable ne la dit comestible.",
-    "Sa grande cousine, elle, se mange cuite."
+    "Usage alimentaire non confirmé ici. Ne la cueille pas."
    ],
    "anecdote": "Amarante vient du grec et veut dire « qui ne se fane pas ». Coupés en été, ses épis gardent leur couleur tout l'hiver dans un vase.",
-   "guide": "carbone",
+   "guide": "amarantes",
    "fleur": [
     5,
     6,
@@ -30455,7 +30469,10 @@
     "Trottoir du passage Nemirovsky (août 2012)",
     "Rue de la Chaussée (mai 2005)"
    ],
-   "sources": [],
+   "sources": [
+    "InfoFlora, Flora Helvetica 2018, Amaranthus deflexus",
+    "INRAE, Hypp, Amaranthus deflexus"
+   ],
    "vie": "vivace",
    "car": {
     "p": [
@@ -44787,7 +44804,7 @@
    "rarete": "PC",
    "type": "herbe",
    "statut": "inconnu",
-   "sosie": "aucun",
+   "sosie": "danger",
    "scene": "ville",
    "signes": [
     "Tiges pâles ramifiées dès la base.",
@@ -44799,13 +44816,18 @@
      "nom": "Grande amarante",
      "toxique": false,
      "texte": "Elle porte un gros épi dressé au sommet."
+    },
+    {
+     "nom": "Amarante fausse blette",
+     "toxique": true,
+     "texte": "Elle forme un tapis au sol. Ses petites fleurs n’ont pas les longues pointes raides de l’amarante blanche."
     }
    ],
    "usage": [
     "Ses feuilles peuvent accumuler des nitrates. Garde-la en photo."
    ],
    "anecdote": "Quand le pied sec se détache, le vent peut rouler toute la boule de rameaux et disperser ses graines.",
-   "guide": "voyages",
+   "guide": "amarantes",
    "fleur": [
     7,
     8,
@@ -63187,6 +63209,1450 @@
     900,
     598
    ]
+  },
+  {
+   "id": "amaranthus-blitoides",
+   "n": 438,
+   "nom": "Amarante fausse blette",
+   "alias": [
+    "Amarante étalée",
+    "Amarante prostrée"
+   ],
+   "latin": "Amaranthus blitoides",
+   "plantnet": "Amaranthus blitoides S.Watson",
+   "famille": "Amaranthacées",
+   "rarete": "RR",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "possible",
+   "scene": "mur",
+   "signes": [
+    "Tiges couchées en étoile, souvent pâles ou rosées.",
+    "Feuilles en petite cuillère, bordées d’un fin liseré blanc.",
+    "Fleurs à la base des feuilles, sans épi au sommet."
+   ],
+   "sosies": [
+    {
+     "nom": "Amarante blanche",
+     "texte": "Elle forme souvent un buisson pâle. Les petites pointes de ses bouquets dépassent nettement les fleurs.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Un risque a été signalé chez des moutons au pâturage. Par prudence, ne la consomme pas."
+   ],
+   "anecdote": "Son fruit s’ouvre en travers. Le haut se détache comme le couvercle d’une petite boîte.",
+   "guide": "amarantes",
+   "fleur": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "spatule",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Friche près des terrains de foot de l’université Paul-Sabatier, rive droite du canal du Midi (juillet 2008)"
+   ],
+   "sources": [
+    "InfoFlora, Flora Helvetica 2018, Amaranthus blitoides",
+    "PFAF, Amaranthus blitoides",
+    "Polioencephalomalacia in adult sheep grazing pastures with prostrate pigweed, PMC1082858"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "amaranthus-blitoides-c1",
+     "par": "Robert Flogaus-Faust",
+     "lic": "CC BY 4.0",
+     "src": "Amaranthus blitoides RF.jpg",
+     "cadre": [
+      900,
+      675
+     ]
+    },
+    {
+     "f": "amaranthus-blitoides-c2",
+     "par": "SB Johnny",
+     "lic": "CC BY-SA 3.0",
+     "src": "Amaranthus blitoides flowers 8601.JPG",
+     "cadre": [
+      900,
+      600
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "et"
+    ],
+    "h": [
+     "1"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "i": [
+     "gl"
+    ],
+    "f": [
+     "cp"
+    ]
+   },
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "amaranthus-cruentus",
+   "n": 439,
+   "nom": "Amarante rouge",
+   "alias": [
+    "Amarante sanglante"
+   ],
+   "latin": "Amaranthus cruentus",
+   "plantnet": "Amaranthus cruentus L.",
+   "famille": "Amaranthacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "danger",
+   "scene": "ville",
+   "signes": [
+    "Longues grappes dressées, souvent rouge profond.",
+    "Plusieurs épis serrés forment un grand panache ramifié.",
+    "Larges feuilles ovales à bord peu ondulé."
+   ],
+   "sosies": [
+    {
+     "nom": "Amarante hybride",
+     "texte": "Les rameaux fleuris sont souvent plus écartés. La couleur varie chez les deux espèces. Une loupe peut être nécessaire.",
+     "toxique": true
+    }
+   ],
+   "usage": [
+    "Les jeunes feuilles de l’amarante rouge cultivée se mangent cuites. Ne cueille pas une amarante de rue pour la cuisine."
+   ],
+   "anecdote": "On la cultive à la fois pour ses feuilles et pour ses graines. Une plante échappée de culture peut apparaître jusque dans un caniveau.",
+   "guide": "amarantes",
+   "fleur": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "recolte": [
+    6,
+    7,
+    8
+   ],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "rouge",
+    "vert"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Caniveau de la rue du Midi (septembre 2015)",
+    "Entre le talus et la vigne haute du domaine de Candie (août 2014)",
+    "Rue Floquet (septembre 2006)"
+   ],
+   "sources": [
+    "InfoFlora, Flora Helvetica 2018, Amaranthus cruentus",
+    "InfoFlora, Amaranthus hybridus aggr.",
+    "PFAF, Amaranthus cruentus",
+    "PROTA, Plant Resources of Tropical Africa, Amaranthus cruentus"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "amaranthus-cruentus-c1",
+     "par": "Kurt Stüber",
+     "lic": "CC BY-SA 3.0",
+     "src": "Amaranthus cruentus1.jpg",
+     "cadre": [
+      640,
+      480
+     ]
+    },
+    {
+     "f": "amaranthus-cruentus-c2",
+     "par": "Kurt Stüber",
+     "lic": "CC BY-SA 3.0",
+     "src": "Amaranthus cruentus0.jpg",
+     "cadre": [
+      640,
+      480
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2",
+     "3",
+     "4"
+    ],
+    "t": [
+     "cn",
+     "ro"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "i": [
+     "ep",
+     "pa"
+    ],
+    "f": [
+     "cp"
+    ]
+   }
+  },
+  {
+   "id": "amaranthus-hybridus",
+   "n": 440,
+   "nom": "Amarante hybride",
+   "alias": [
+    "Amarante verte hybride"
+   ],
+   "latin": "Amaranthus hybridus",
+   "plantnet": "Amaranthus hybridus L.",
+   "famille": "Amaranthacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "possible",
+   "scene": "colline",
+   "signes": [
+    "Panache vert ramifié en nombreux petits épis écartés.",
+    "Tige lisse ou finement velue surtout en haut.",
+    "À la loupe, les pièces de la fleur femelle finissent en pointe."
+   ],
+   "sosies": [
+    {
+     "nom": "Grande amarante",
+     "texte": "Chez elle, le haut de la tige est très velu. Les épis sont trapus et les pièces de la fleur femelle se terminent en spatule.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Des intoxications rénales sont décrites chez des bovins. Ne la consomme pas."
+   ],
+   "anecdote": "De loin, le panache a l’air fait de quelques épis. En photo rapprochée, tu verras que chaque rameau en porte à son tour de plus courts.",
+   "guide": "amarantes",
+   "fleur": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "vert",
+    "rouge"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Entre le talus et la vigne haute du domaine de Candie (août 2014)"
+   ],
+   "sources": [
+    "InfoFlora, Flora Helvetica 2018, Amaranthus hybridus",
+    "InfoFlora, Amaranthus hybridus aggr.",
+    "VicFlora, Amaranthus hybridus",
+    "Amaranthus hybridus (syn. quitensis) intoxication in cattle in Argentina, PMID 38013055"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "amaranthus-hybridus-c1",
+     "par": "Bouba (Wikipédia en français)",
+     "lic": "CC BY-SA 3.0",
+     "src": "Amaranthus hybridus.jpg",
+     "cadre": [
+      719,
+      900
+     ]
+    },
+    {
+     "f": "amaranthus-hybridus-c2",
+     "par": "Pancrat",
+     "lic": "CC BY-SA 3.0",
+     "src": "Amaranthus hybridus fleurs femelles.jpg",
+     "cadre": [
+      699,
+      524
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "cn",
+     "ro"
+    ],
+    "s": [
+     "gl",
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "i": [
+     "ep",
+     "pa"
+    ],
+    "f": [
+     "cp"
+    ]
+   }
+  },
+  {
+   "id": "atriplex-patula",
+   "n": 441,
+   "nom": "Arroche étalée",
+   "alias": [],
+   "latin": "Atriplex patula",
+   "plantnet": "Atriplex patula L.",
+   "famille": "Amaranthacées",
+   "rarete": "RR",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "canal",
+   "signes": [
+    "Feuilles du bas en fer de lance, rétrécies vers la queue.",
+    "Feuilles du haut étroites et souvent sans dents.",
+    "Deux petites pièces triangulaires enveloppent le fruit."
+   ],
+   "sosies": [
+    {
+     "nom": "Arroche couchée",
+     "texte": "Ses feuilles basses sont plus larges. Leur base est droite ou un peu creusée à l’endroit où arrive la queue.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "La forme des feuilles varie beaucoup le long de la tige. Garde cette observation en photo, sans cueillette."
+   ],
+   "anecdote": "Les deux pièces qui se referment autour du fruit s’appellent des bractéoles. Sur la plante sèche, elles sont souvent plus faciles à repérer que les fleurs.",
+   "guide": "amarantes",
+   "fleur": [
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "fleche",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Pied d’une pile du pont Saint-Michel, côté Croix-de-Pierre, en bord de Garonne (août 2019)"
+   ],
+   "sources": [
+    "InfoFlora, Flora Helvetica 2018, Atriplex patula",
+    "PFAF, Atriplex patula"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "atriplex-patula-c1",
+     "par": "Matt Lavin from Bozeman, Montana, USA",
+     "lic": "CC BY-SA 2.0",
+     "src": "Atriplex patula (5129939806).jpg",
+     "cadre": [
+      900,
+      563
+     ]
+    },
+    {
+     "f": "atriplex-patula-c2",
+     "par": "Matt Lavin from Bozeman, Montana, USA",
+     "lic": "CC BY-SA 2.0",
+     "src": "Atriplex patula (5129938978).jpg",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "dr",
+     "et"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "cn"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al",
+     "op"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en",
+     "lo",
+     "de"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "i": [
+     "gl",
+     "ep"
+    ],
+    "f": [
+     "ak"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "atriplex-prostrata",
+   "n": 442,
+   "nom": "Arroche couchée",
+   "alias": [
+    "Arroche hastée"
+   ],
+   "latin": "Atriplex prostrata",
+   "plantnet": "Atriplex prostrata Boucher ex DC.",
+   "famille": "Amaranthacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "canal",
+   "signes": [
+    "Feuilles du bas largement triangulaires, à deux pointes latérales.",
+    "Base droite ou un peu en cœur, près de la queue.",
+    "Petits fruits serrés entre deux pièces en losange ou en triangle."
+   ],
+   "sosies": [
+    {
+     "nom": "Arroche étalée",
+     "texte": "Entre les pointes latérales et la queue, la feuille se rétrécit en coin. Regarde plusieurs feuilles basses.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Aucun usage alimentaire retenu pour cette carte. Ne te fie pas à son air d’épinard."
+   ],
+   "anecdote": "Son nom suggère une plante plaquée au sol. Pour la reconnaître, la base des grandes feuilles est bien plus utile que la hauteur des tiges.",
+   "guide": "amarantes",
+   "fleur": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "recolte": [],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "fleche",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Bas de la digue de Croix-de-Pierre, rive gauche de la Garonne (octobre 2013)",
+    "Décombres du chemin de Fenouillet (septembre 2013)"
+   ],
+   "sources": [
+    "InfoFlora, Flora Helvetica 2018, Atriplex prostrata",
+    "Go Botany, Native Plant Trust, Atriplex prostrata"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "atriplex-prostrata-c1",
+     "par": "Salicyna",
+     "lic": "CC BY-SA 4.0",
+     "src": "Atriplex prostrata 2017-09-16 4066.jpg",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "dr",
+     "et"
+    ],
+    "h": [
+     "1",
+     "2",
+     "3"
+    ],
+    "t": [
+     "cn"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al",
+     "op"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en",
+     "de",
+     "lo"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "i": [
+     "gl",
+     "ep"
+    ],
+    "f": [
+     "ak"
+    ]
+   }
+  },
+  {
+   "id": "chenopodium-album-ssp-opulifolium",
+   "n": 443,
+   "nom": "Chénopode à feuilles d’obier",
+   "alias": [
+    "Ansérine à feuilles d’obier",
+    "Chenopodium album subsp. opulifolium"
+   ],
+   "latin": "Chenopodium opulifolium",
+   "plantnet": "Chenopodium opulifolium Schrad. ex W.D.J.Koch & Ziz",
+   "famille": "Amaranthacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "ville",
+   "signes": [
+    "Feuilles presque aussi larges que longues, un peu charnues.",
+    "Trois lobes souvent visibles, dents aux bouts émoussés.",
+    "Longs rameaux latéraux presque horizontaux."
+   ],
+   "sosies": [
+    {
+     "nom": "Chénopode blanc",
+     "texte": "Ses grandes feuilles sont généralement plus allongées. Sur une jeune plante, la distinction peut rester incertaine.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Les feuilles seules ne suffisent pas à confirmer son nom. Pas de cueillette."
+   ],
+   "anecdote": "Dans l’inventaire toulousain, il est rangé sous le chénopode blanc. Les botanistes de Kew le reconnaissent aujourd’hui comme une espèce à part entière.",
+   "guide": "amarantes",
+   "fleur": [
+    7,
+    8,
+    9,
+    12
+   ],
+   "fruit": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "recolte": [],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert",
+    "blanc"
+   ],
+   "feuille": "lobee",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Rue Lamarck, contre le presbytère (août 2020)",
+    "Petite friche rue Jules-Verne, près du boulevard Silvio-Trentin (décembre 2006)",
+    "Bord de voie ferrée, chemin de Payssat (juillet 2008)"
+   ],
+   "sources": [
+    "InfoFlora, Flora Helvetica 2018, Chenopodium opulifolium",
+    "INRAE, Hypp, Chenopodium opulifolium",
+    "Kew, Plants of the World Online, Chenopodium album subsp. opulifolium, 77401500-1",
+    "PFAF, Chenopodium opulifolium"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "chenopodium-album-ssp-opulifolium-c1",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Chenopodium opulifolium sl40.jpg",
+     "cadre": [
+      675,
+      900
+     ]
+    },
+    {
+     "f": "chenopodium-album-ssp-opulifolium-c2",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Chenopodium opulifolium sl90.jpg",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "wikiEn": true,
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "cn"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "de",
+     "lo"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "i": [
+     "gl",
+     "pa"
+    ],
+    "f": [
+     "ak"
+    ]
+   }
+  },
+  {
+   "id": "chenopodium-murale",
+   "n": 444,
+   "nom": "Chénopode des murs",
+   "alias": [
+    "Ansérine des murs",
+    "Chenopodiastrum murale"
+   ],
+   "latin": "Chenopodium murale",
+   "plantnet": "Chenopodiastrum murale (L.) S.Fuentes, Uotila & Borsch",
+   "famille": "Amaranthacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "possible",
+   "scene": "mur",
+   "signes": [
+    "Grandes dents irrégulières souvent tournées vers la pointe.",
+    "Dessus de la feuille luisant, les deux faces bien vertes.",
+    "Petits bouquets verts dépassant à peine les feuilles."
+   ],
+   "sosies": [
+    {
+     "nom": "Chénopode blanc",
+     "texte": "Ses jeunes pousses portent souvent beaucoup plus de poudre claire. Le bord des feuilles est très variable.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Cette plante peut accumuler des quantités toxiques d’oxalates. Ne la consomme pas."
+   ],
+   "anecdote": "Regarde le contour de la feuille à contre-jour. Les dents ressemblent à celles d’une scie dont on aurait cassé quelques pointes.",
+   "guide": "amarantes",
+   "fleur": [
+    3,
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "trottoir",
+    "mur"
+   ],
+   "lieux": [
+    "Trottoir de la rue Pautard (septembre 2012)",
+    "Terre-plein avenue de Lavaur (octobre 2020)",
+    "Parking entre Jules-Julien et le périphérique (mars 2007)"
+   ],
+   "sources": [
+    "InfoFlora, Flora Helvetica 2018, Chenopodium murale",
+    "University of California, Statewide IPM Program, Nettleleaf Goosefoot",
+    "PFAF, Chenopodium murale"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "chenopodium-murale-c1",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Chenopodium murale sl69.jpg",
+     "cadre": [
+      900,
+      675
+     ]
+    },
+    {
+     "f": "chenopodium-murale-c2",
+     "par": "Forest & Kim Starr",
+     "lic": "CC BY 3.0",
+     "src": "Starr 030202-0092 Chenopodium murale.jpg",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "dr",
+     "et"
+    ],
+    "h": [
+     "1",
+     "2",
+     "3"
+    ],
+    "t": [
+     "cn"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "de"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "i": [
+     "gl",
+     "ep"
+    ],
+    "f": [
+     "ak"
+    ]
+   }
+  },
+  {
+   "id": "chenopodium-polyspermum",
+   "n": 445,
+   "nom": "Chénopode polysperme",
+   "alias": [
+    "Chénopode à plusieurs graines",
+    "Lipandra polysperma"
+   ],
+   "latin": "Chenopodium polyspermum",
+   "plantnet": "Lipandra polysperma (L.) S.Fuentes, Uotila & Borsch",
+   "famille": "Amaranthacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "colline",
+   "signes": [
+    "Feuilles ovales, à bord lisse et sans poudre blanche.",
+    "Longues branches étalées, parfois pendantes.",
+    "Fines grappes feuillées presque jusqu’à la pointe."
+   ],
+   "sosies": [
+    {
+     "nom": "Chénopode blanc",
+     "texte": "Les jeunes feuilles de celui-ci sont souvent poudrées. Celles du polysperme gardent un bord entier jusque sur les branches basses.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "La couleur rougeâtre des tiges ne dit rien sur la comestibilité. Garde-le en photo."
+   ],
+   "anecdote": "Polysperme signifie « à nombreuses graines ». Pour comprendre ce nom, regarde combien de petits fruits s’alignent sur un seul rameau.",
+   "guide": "amarantes",
+   "fleur": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "vert",
+    "rouge"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Grands pots du jardin botanique Henri-Gaussen (octobre 2012)",
+    "Terre-pleins des allées Jules-Guesde (juillet 2011)"
+   ],
+   "sources": [
+    "InfoFlora, Flora Helvetica 2018, Chenopodium polyspermum",
+    "PFAF, Chenopodium polyspermum"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "chenopodium-polyspermum-c1",
+     "par": "Antti Bilund",
+     "lic": "CC BY-SA 3.0",
+     "src": "Chenopodium polyspermum leaves and flowers 1 AB.jpg",
+     "cadre": [
+      673,
+      900
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "dr",
+     "et"
+    ],
+    "h": [
+     "1",
+     "2",
+     "3"
+    ],
+    "t": [
+     "cn"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "i": [
+     "gl",
+     "gr",
+     "ep"
+    ],
+    "f": [
+     "ak"
+    ]
+   }
+  },
+  {
+   "id": "chenopodium-vulvaria",
+   "n": 446,
+   "nom": "Chénopode fétide",
+   "alias": [
+    "Ansérine fétide",
+    "Arroche puante"
+   ],
+   "latin": "Chenopodium vulvaria",
+   "plantnet": "Chenopodium vulvaria L.",
+   "famille": "Amaranthacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "canal",
+   "signes": [
+    "Tiges basses et étalées, très ramifiées.",
+    "Petites feuilles en losange, rarement dentées.",
+    "Poudre gris blanc sur la plante entière, odeur désagréable."
+   ],
+   "sosies": [
+    {
+     "nom": "Chénopode blanc",
+     "texte": "Il se redresse davantage et porte souvent des feuilles plus grandes, avec des dents ou des lobes.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "L’odeur est parfois perceptible à proximité. Inutile de froisser la plante ou de la goûter."
+   ],
+   "anecdote": "On l’appelle aussi « arroche puante ». Ce nom populaire est trompeur, car c’est bien un chénopode.",
+   "guide": "amarantes",
+   "fleur": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "vert",
+    "blanc"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Talus du nouveau pont sur le canal du Midi, près du pont-canal (juin 2008)"
+   ],
+   "sources": [
+    "InfoFlora, Flora Helvetica 2018, Chenopodium vulvaria",
+    "PFAF, Chenopodium vulvaria"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "chenopodium-vulvaria-c1",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Chenopodium vulvaria sl34.jpg",
+     "cadre": [
+      900,
+      857
+     ]
+    },
+    {
+     "f": "chenopodium-vulvaria-c2",
+     "par": "Alex Lockton",
+     "lic": "CC BY-SA 4.0",
+     "src": "Chenopodium vulvaria plant.jpg",
+     "cadre": [
+      900,
+      667
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "et"
+    ],
+    "h": [
+     "1",
+     "2"
+    ],
+    "t": [
+     "cn",
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en",
+     "de"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "i": [
+     "gl",
+     "ep"
+    ],
+    "f": [
+     "ak"
+    ],
+    "o": [
+     "fe"
+    ]
+   }
+  },
+  {
+   "id": "dysphania-ambrosioides",
+   "n": 447,
+   "nom": "Chénopode aromatique",
+   "alias": [
+    "Ansérine fausse ambrosie",
+    "Thé du Mexique",
+    "Épazote",
+    "Chenopodium ambrosioides"
+   ],
+   "latin": "Dysphania ambrosioides",
+   "plantnet": "Dysphania ambrosioides (L.) Mosyakin & Clemants",
+   "famille": "Amaranthacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "danger",
+   "scene": "canal",
+   "signes": [
+    "Feuilles allongées, irrégulièrement dentées ou lobées.",
+    "Épis minces ponctués de toutes petites feuilles.",
+    "Odeur forte que dégagent de minuscules glandes."
+   ],
+   "sosies": [
+    {
+     "nom": "Chénopode des murs",
+     "texte": "Il a des feuilles plus larges et brillantes, en losange, avec de grosses dents.",
+     "toxique": true
+    }
+   ],
+   "usage": [
+    "Son huile essentielle peut provoquer de graves intoxications. Malgré son nom de thé du Mexique, ne prépare pas d’infusion avec cette plante."
+   ],
+   "anecdote": "Des glandes minuscules sur les feuilles et les tiges produisent son huile odorante. On peut les chercher avec le mode macro du téléphone.",
+   "guide": "amarantes",
+   "fleur": [
+    2,
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "recolte": [],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "mur"
+   ],
+   "lieux": [
+    "Tablier du pont des Minimes, sur le canal du Midi (juillet 2020)",
+    "En haut d’un mur rue Saint-Louis, vers Bonnefoy (février 2019)",
+    "Murets de l’écluse du Nord, île du Ramier (août 2007)"
+   ],
+   "sources": [
+    "North Carolina State University, Extension Gardener Plant Toolbox, Dysphania ambrosioides",
+    "Native Plant Trust, Go Botany, Dysphania ambrosioides",
+    "PFAF, Chenopodium ambrosioides"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "dysphania-ambrosioides-c1",
+     "par": "Alex Abair",
+     "lic": "CC BY 4.0",
+     "src": "Dysphania ambrosioides 717594901.jpg",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
+   "repere": "La haute touffe verte au pied du garde-corps bleu.",
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2",
+     "3",
+     "4"
+    ],
+    "t": [
+     "cn"
+    ],
+    "s": [
+     "gl",
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "de",
+     "lo",
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "i": [
+     "gl",
+     "ep"
+    ],
+    "f": [
+     "ak"
+    ],
+    "o": [
+     "ar",
+     "fe"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
   }
  ],
  "guides": [
@@ -69047,6 +70513,315 @@
    "niveau": 1,
    "rayon": "sorties",
    "icone": "soleil"
+  },
+  {
+   "id": "amarantes",
+   "titre": "Amarantes, chénopodes et arroches",
+   "resume": "Quinze plantes de Toulouse à comparer, de la feuille au fruit.",
+   "partie": "terrain",
+   "niveau": 2,
+   "rayon": "duels",
+   "image": "amarantes",
+   "blocs": [
+    "Amaranthacées ou Chénopodiacées ? Les deux noms peuvent convenir à la même plante. Les chénopodes, les arroches et la bette formaient autrefois une famille à part. On les range aujourd’hui avec les amarantes, dans les Amaranthacées.",
+    {
+     "h": "Trois photos pour commencer"
+    },
+    {
+     "l": [
+      "Recule pour montrer la plante entière. Où les tiges partent-elles du sol ?",
+      "Prends une grande feuille du bas avec sa queue, le pétiole, puis son revers. Les petites feuilles de la pointe sont souvent très différentes.",
+      "Approche-toi de l’endroit où la feuille rejoint la tige, son aisselle. Cadre aussi l’extrémité du rameau si elle porte des fleurs ou des fruits."
+     ]
+    },
+    "Dans l’album, touche « Épingler la photo ». Tu peux la déplacer sur cette page. Fais défiler les photos sous chaque dessin pour comparer les détails.",
+    {
+     "h": "Où regarder ensuite ?"
+    },
+    {
+     "l": [
+      "De gros épis serrés au sommet ? Commence par les grandes amarantes.",
+      "Une plante basse, ou des bouquets cachés à l’aisselle des feuilles ? Regarde les petites amarantes.",
+      "Deux petites pièces plates serrées autour du fruit ? Passe aux arroches.",
+      "Des bouquets de petites billes, parfois comme saupoudrées de farine ? Examine les chénopodes.",
+      "De grandes feuilles ondulées en rosette avec de grosses côtes ? Vérifie la bette à la fin du guide."
+     ]
+    },
+    "Ces pistes valent pour les quinze plantes de l’inventaire toulousain. Si aucune ne convient, garde la photo sans lui donner de nom.",
+    {
+     "h": "Les grandes amarantes"
+    },
+    {
+     "p": [
+      "amarantes",
+      "Trois panaches et, en médaillon, les pièces florales élargies ou pointues.",
+      [
+       [
+        "Grande amarante.",
+        "Cherche les poils en haut de la tige et le gros épi vert compact. À la loupe, les pièces qui entourent le fruit, les tépales, ont un bout élargi comme une spatule."
+       ],
+       [
+        "Amarante hybride.",
+        "Les épis s’écartent et la tige est moins velue. Les tépales de la fleur femelle se rétrécissent en pointe. Compare les deux médaillons."
+       ],
+       [
+        "Amarante rouge.",
+        "Un grand panache souvent pourpre, dressé et fourni. La couleur seule ne suffit pas. Des formes vertes existent aussi."
+       ]
+      ]
+     ]
+    },
+    {
+     "vues": [
+      [
+       "amaranthus-retroflexus",
+       1,
+       "Épi épais de près."
+      ],
+      [
+       "amaranthus-hybridus",
+       0,
+       "Épis latéraux écartés."
+      ],
+      [
+       "amaranthus-hybridus",
+       1,
+       "Fleur femelle en gros plan."
+      ],
+      [
+       "amaranthus-cruentus",
+       0,
+       "Panaches dressés."
+      ],
+      [
+       "amaranthus-cruentus",
+       1,
+       "Détail des épis."
+      ]
+     ]
+    },
+    "Pour les deux dernières, une photo d’ensemble donne une piste. Une détermination sûre peut demander de mesurer les toutes petites pièces pointues à la base des fleurs, les bractéoles. Si tu ne les vois pas, reste à « amarante ».",
+    {
+     "h": "Les petites amarantes"
+    },
+    {
+     "p": [
+      "petites-amarantes",
+      "Tapis au sol, tiges qui se relèvent et petit buisson. Détails des bouquets en dessous.",
+      [
+       [
+        "Amarante fausse blette.",
+        "Elle s’étale en tapis. Cherche les petits bouquets à la base des feuilles en cuillère. Pas d’épi terminal."
+       ],
+       [
+        "Amarante penchée.",
+        "Suis une tige couchée jusqu’au bout. Elle se relève et porte un petit épi, souvent rosé en vieillissant. Le haut de la tige est velu."
+       ],
+       [
+        "Amarante blanche.",
+        "Les tiges pâles forment souvent un buisson. Les petits bouquets ont de longues pointes raides. Regarde-les de côté, sans les presser."
+       ]
+      ]
+     ]
+    },
+    {
+     "vues": [
+      [
+       "amaranthus-blitoides",
+       1,
+       "Tiges qui rayonnent au sol."
+      ],
+      [
+       "amaranthus-blitoides",
+       2,
+       "Bouquets à la base des feuilles."
+      ],
+      [
+       "amaranthus-deflexus",
+       0,
+       "Bouts des tiges relevés."
+      ],
+      [
+       "amaranthus-albus",
+       0,
+       "Bouquets aux aisselles."
+      ],
+      [
+       "amaranthus-albus",
+       1,
+       "Petit buisson pâle."
+      ]
+     ]
+    },
+    {
+     "h": "Les arroches, du bas vers le haut"
+    },
+    {
+     "p": [
+      "arroches",
+      "Deux bases de feuille et une paire de bractéoles entrouvertes autour du fruit.",
+      [
+       [
+        "Arroche étalée.",
+        "Suis les deux bords depuis les pointes latérales vers la queue. Ils se rapprochent en forme de coin."
+       ],
+       [
+        "Arroche couchée.",
+        "Le bord du bas est presque droit ou forme un petit creux. La feuille est souvent presque aussi large que longue."
+       ],
+       [
+        "Le fruit.",
+        "Le dessin écarte les deux bractéoles pour montrer le fruit entre elles. Sur la plante, elles ressemblent à deux petits volets fermés."
+       ]
+      ]
+     ]
+    },
+    {
+     "vues": [
+      [
+       "atriplex-patula",
+       0,
+       "Les feuilles supérieures étroites."
+      ],
+      [
+       "atriplex-patula",
+       1,
+       "Les deux enveloppes du fruit."
+      ],
+      [
+       "atriplex-patula",
+       2,
+       "Une feuille basse avec ses pointes latérales."
+      ],
+      [
+       "atriplex-prostrata",
+       0,
+       "Base large et presque droite."
+      ]
+     ]
+    },
+    "Le port, c’est la silhouette de la plante et la direction de ses tiges. Ce seul indice ne suffit pas. Si tu n’as que les feuilles du haut, cherche encore une grande feuille en bas, ou attends les fruits.",
+    {
+     "h": "Six chénopodes, six contours"
+    },
+    "Observe plusieurs feuilles adultes, sans compter la queue dans la longueur. La poudre claire se remarque surtout sur les jeunes pousses. Les feuilles dessinées sont agrandies à des échelles différentes.",
+    {
+     "p": [
+      "chenopodes",
+      "Six feuilles de chénopodes, vues de face avec la queue en bas.",
+      [
+       [
+        "Blanc.",
+        "Feuilles variables, souvent en losange plus long que large. Cherche la poudre blanche sur les jeunes feuilles."
+       ],
+       [
+        "À feuilles d’obier.",
+        "Presque aussi large que longue, la feuille dessine souvent trois lobes aux dents émoussées. Sur une jeune pousse, garde les deux possibilités."
+       ],
+       [
+        "Des murs.",
+        "Dents grossières irrégulières, dessus vert et luisant. Regarde les bouquets peu poudrés entre les feuilles."
+       ],
+       [
+        "Polysperme.",
+        "Feuilles ovales sans dents et sans farine. Les petites grappes gardent des feuilles presque jusqu’au sommet."
+       ],
+       [
+        "Fétide.",
+        "Feuilles en petits losanges de 1 à 2 cm, plante basse et blanchâtre. Une odeur désagréable peut se remarquer à proximité."
+       ],
+       [
+        "Aromatique.",
+        "Feuilles plus longues, à grandes dents irrégulières. Les petits épis sont mêlés de feuilles étroites. Inutile de les froisser."
+       ]
+      ]
+     ]
+    },
+    {
+     "vues": [
+      [
+       "chenopodium-album",
+       1,
+       "Poudre claire sur les jeunes parties."
+      ],
+      [
+       "chenopodium-album-ssp-opulifolium",
+       0,
+       "Observe la largeur des feuilles."
+      ],
+      [
+       "chenopodium-murale",
+       0,
+       "Dents inégales du chénopode des murs."
+      ],
+      [
+       "chenopodium-polyspermum",
+       0,
+       "Feuilles à bord entier."
+      ],
+      [
+       "chenopodium-vulvaria",
+       0,
+       "Petits losanges poudrés."
+      ],
+      [
+       "dysphania-ambrosioides",
+       0,
+       "Longues feuilles dentées."
+      ]
+     ]
+    },
+    {
+     "h": "Et la bette sauvage ?"
+    },
+    "Regarde au ras du sol. De grandes feuilles ondulées se rejoignent en rosette. La nervure centrale se prolonge en une côte épaisse. Plus tard, une haute tige porte de minuscules fleurs vertes regroupées en petits paquets espacés.",
+    {
+     "vues": [
+      [
+       "beta-vulgaris",
+       0,
+       "Rosette et nervures."
+      ],
+      [
+       "beta-vulgaris",
+       1,
+       "Grandes feuilles à bords ondulés."
+      ]
+     ]
+    },
+    {
+     "e": "Sur ta photo, suis une tige du sol à la pointe. Repère une grande feuille, puis un bouquet de fleurs. Si une pièce manque, tu sais quoi photographier lors de ton prochain passage."
+    },
+    {
+     "r": [
+      "Une tige rouge ou une feuille poudrée ne suffit pas à donner un nom.",
+      "Sans fleurs ni fruits, accepte de garder plusieurs pistes.",
+      "Ne goûte jamais une plante pour la reconnaître."
+     ]
+    },
+    {
+     "c": [
+      "amaranthus-retroflexus",
+      "amaranthus-hybridus",
+      "amaranthus-cruentus",
+      "amaranthus-blitoides",
+      "amaranthus-deflexus",
+      "amaranthus-albus",
+      "atriplex-patula",
+      "atriplex-prostrata",
+      "chenopodium-album",
+      "chenopodium-album-ssp-opulifolium",
+      "chenopodium-murale",
+      "chenopodium-polyspermum",
+      "chenopodium-vulvaria",
+      "dysphania-ambrosioides",
+      "beta-vulgaris"
+     ]
+    },
+    {
+     "n": "Sources des dessins et des critères de terrain — Flora Helvetica 2018 sur InfoFlora, INRAE Hypp, VicFlora et North Carolina State University Extension. Les lieux proviennent de l’inventaire du Muséum de Toulouse."
+    }
+   ]
   }
  ],
  "groupes": [

@@ -172,8 +172,8 @@ function fouille(sauf){
   const o=(a,b)=>RL.indexOf(a.rarete)-RL.indexOf(b.rarete)||a.nom.localeCompare(b.nom,'fr');return{oui:oui.sort(o),presque:presque.sort((a,b)=>o(a[0],b[0])),K};
 }
 /* --- la page --- */
-const garderE=()=>reglage('enquete',JSON.stringify({t:Date.now(),MODE,ET,Q,QA}));
-function reprendreE(){Q.mois=String(ce);try{const e=JSON.parse(reglage('enquete')||'null');if(!e)return;MODE=e.MODE==='avance'?'avance':'simple';if(Date.now()-e.t>6*36e5)return;Object.assign(Q,e.Q);for(const k in e.QA)if(CAR[k])QA[k]=e.QA[k];ET=AL.has(e.ET)?e.ET:null}catch{}}
+const garderE=()=>reglage('enquete',JSON.stringify({t:Date.now(),MODE,ET,Q:{...Q,mois:null},QA}));
+function reprendreE(){try{const e=JSON.parse(reglage('enquete')||'null');if(!e)return;MODE=e.MODE==='avance'?'avance':'simple';if(Date.now()-e.t>6*36e5)return;Object.assign(Q,e.Q,{mois:null});for(const k in e.QA)if(CAR[k])QA[k]=e.QA[k];ET=AL.has(e.ET)?e.ET:null}catch{}}
 const PN=/Android/i.test(navigator.userAgent)?'href="intent://identify.plantnet.org/fr#Intent;scheme=https;package=org.plantnet;end"':'href="https://identify.plantnet.org/fr" target="_blank" rel="noopener"';
 const photoA=(e,i=0)=>{const k=e.id+'-'+i;if(!AU.has(k))AU.set(k,URL.createObjectURL(e.photos[i]));return AU.get(k)},oublierA=id=>{for(const[k,u]of AU)if(k.startsWith(id+'-')){URL.revokeObjectURL(u);AU.delete(k)}};
 const parDate=()=>[...AL.values()].sort((a,b)=>b.date.localeCompare(a.date)||b.maj-a.maj);
@@ -306,7 +306,7 @@ function gesteIdentifier(d){
   else if('importe' in d){const i=document.createElement('input');i.type='file';i.accept='image/*';i.multiple=true;i.onchange=async()=>{const l=[];for(const f of[...i.files].slice(0,6))try{l.push(await reduire(f))}catch{mot('Une image ne s\'ouvre pas. Essaie une autre photo.')}ajouterA(l)};i.click()}
   else if(d.epingle)epingler(AL.get(d.epingle).photos[vuA]);
   else if(d.vue){vuA=+d.vue;montrer(true)}else if(d.grossir)agrandir(AL.get(d.grossir),location.hash==='#/album/'+d.grossir?vuA:0);
-  else if(d.enquete){ET=d.enquete;const e=AL.get(ET);COMMUNS.forEach(k=>Q[k]=null);Object.keys(QA).forEach(k=>delete QA[k]);QM='';Q.mois=String(+e.date.slice(5,7));garderE();hauts.identifier=0;location.hash='#/identifier'}
+  else if(d.enquete){ET=d.enquete;COMMUNS.forEach(k=>Q[k]=null);Object.keys(QA).forEach(k=>delete QA[k]);QM='';garderE();hauts.identifier=0;location.hash='#/identifier'}
   else if('finetude' in d){ET=null;garderE();montrer(true)}
   else if(d.partage)partager(AL.get(d.partage));else if(d.copie)copier(AL.get(d.copie));else if(d.celle)cestElle(d.celle,d.de);
   else if(d.datea){const e=AL.get(d.datea);calendrier(e.date,v=>rangerA({...e,date:v}).then(()=>montrer(true),rate))}
