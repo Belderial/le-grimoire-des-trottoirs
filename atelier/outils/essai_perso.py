@@ -49,7 +49,8 @@ with sync_playwright() as p:
             elif k=='echoppe':
                 E("(()=>{const c=PJ.clients[PJ.actif];if(c&&!PJ.bloc){c.r=.01}})()")
             elif k=='carre':
-                E("!PJ.bloc&&caseC(PJ.cases.findIndex(c=>c.p&&!c.oui&&!c.e))")
+                # Avec six cartes, il peut rester moins de trois mauvaises réponses.
+                E('()=>{if(PJ.bloc)return;const i=PJ.cases.findIndex(c=>c.p&&!c.oui&&!c.e);caseC(i>=0?i:PJ.cases.findIndex(c=>c.oui&&!c.e))}')
             elif k=='jumelles':
                 E("!PJ.bloc&&jugerJ(PJ.haut.find(p=>p!==PJ.c).id)")
             else:E("!PJ.bloc&&jugerF(PJ.et.findIndex(e=>!e.faux))")

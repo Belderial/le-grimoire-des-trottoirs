@@ -1,7 +1,7 @@
 'use strict';
 /* L'onglet Identifier : la recherche simple (couleur, forme, endroit, mois), l'avancée (les mots des botanistes)
    et l'album des photos à identifier plus tard. Les caractères des plantes viennent d'atelier/caracteres.py. */
-const Q={couleurs:null,feuille:null,milieux:null,mois:null},QA={};let MODE='simple',ET=null,QM='';const PASSE=new Set(),AL=new Map(),AU=new Map();
+const Q={couleurs:null,feuille:null,milieux:null,mois:null},QA={};let MODE='simple',ET=null,QM='';const AL=new Map(),AU=new Map();
 /* --- petits dessins, sur 48 x 48 --- */
 const V1='#6fa877',V2='#8fc08d',FL='#e79ab8',ORD='#f0c56b',ENC='#33234f',PAPI='#fffaf0';
 const dF=(x,y,a,l=14,w=5,c=V1)=>`<path transform="translate(${x} ${y}) rotate(${a})" d="M0 0C${-w} ${-l*.3} ${-w*.8} ${-l*.75} 0 ${-l}C${w*.8} ${-l*.75} ${w} ${-l*.3} 0 0z" fill="${c}"/>`;
@@ -171,12 +171,6 @@ function fouille(sauf){
     const non=K.filter(k=>!accord(p,k,choixK(k)));if(!non.length)oui.push(p);else if(non.length===1)presque.push([p,non[0]])}
   const o=(a,b)=>RL.indexOf(a.rarete)-RL.indexOf(b.rarete)||a.nom.localeCompare(b.nom,'fr');return{oui:oui.sort(o),presque:presque.sort((a,b)=>o(a[0],b[0])),K};
 }
-/* La question qui partage le mieux les cartes restantes. */
-const POIDS={d:1.1,c:1.1,p:1,y:1,q:1,b:.95,i:.9,h:.8,s:.85,t:.85,a:.75,n:.8,f:.7,u:.6,e:.6,k:.7,x:.55,o:.55,couleurs:1.05,feuille:.8,vie:.35};
-function aiguiller(l){
-  let m=null,s=.5;for(const k in POIDS){if(choixK(k)!=null||PASSE.has(k))continue;const n={};let t=0;for(const p of l){const v=montreP(p,k);for(const x of v?.length?v:['?']){n[x]=(n[x]||0)+1/(v?.length||1)}t++}
-    const e=-Object.values(n).reduce((a,x)=>a+x/t*Math.log2(x/t),0)*POIDS[k]*(1-(n['?']||0)/t*.7);if(e>s){s=e;m=k}}return m;
-}
 /* --- la page --- */
 const garderE=()=>reglage('enquete',JSON.stringify({t:Date.now(),MODE,ET,Q,QA}));
 function reprendreE(){Q.mois=String(ce);try{const e=JSON.parse(reglage('enquete')||'null');if(!e)return;MODE=e.MODE==='avance'?'avance':'simple';if(Date.now()-e.t>6*36e5)return;Object.assign(Q,e.Q);for(const k in e.QA)if(CAR[k])QA[k]=e.QA[k];ET=AL.has(e.ET)?e.ET:null}catch{}}
@@ -202,12 +196,11 @@ function simple(){
 }
 function avance(){
   const herbe=!['couleurs','k','u'].some(k=>choixK(k)!=null)&&(QA.a==='ga'||QA.n==='pa'||QA.p==='to'||QA.r!=null||QA.l!=null||['Poacées'].includes(QA.famille)||QA.t==='tr');
-  return `<p class="intro haut">Observe la plante de bas en haut. Chaque ligne t'apprend un mot de botaniste. Passe ce que tu ne vois pas.</p><div id="conseil">${ligneConseil()}</div>
+  return `<p class="intro haut">Choisis les détails que tu reconnais, dans l’ordre que tu veux.</p>
     ${GROUPES.filter(g=>g!=='Si c\'est une herbe'||herbe).map(g=>`<h2 class="strate">${g}</h2><div class="cles">${Object.entries(CAR).filter(([,c])=>c.g===g).map(([k,c])=>{const v=choixK(k);return`<button class="cle-b ${v!=null?'mis':''}" data-cle="${k}" aria-haspopup="dialog"><span>${c.t}</span><b>${v!=null?typo(nomme(k,v)):''}</b>${I('suite')}</button>`}).join('')}</div>`).join('')}
     <h2 class="strate">Un mot de sa carte</h2><label class="cherche">${I('indice')}<input type="search" id="qm" value="${esc(QM)}" placeholder="Bec, collant, fourche" aria-label="Chercher un mot dans les signes" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label>
     <div class="compte"><button class="bouton" data-resultats></button></div><div id="trouves">${trouves()}</div>`;
 }
-function ligneConseil(){const{oui,K}=fouille(),k=oui.length>3?aiguiller(oui):null;return k?`<div class="aiguille"><p><small>${K.filter(x=>x!=='mois').length?'Pour avancer, regarde':'Commence par'}</small><b>${titreK(k)}</b>${typo(CAR[k].q)}</p><div class="deux"><button class="bouton" data-cle="${k}">Répondre</button><button class="bouton doux" data-passe="${k}">Je ne vois pas</button></div></div>`:''}
 function trouves(){
   const{oui,presque,K}=fouille(),n=K.length+(QM.trim()?1:0),max=60;setTimeout(()=>{const b=$('[data-resultats]');if(b)b.innerHTML=`${oui.length?pl(oui.length,'carte possible','cartes possibles'):'Aucune carte'}${I('bas')}`});
   return `<h2 class="groupe" id="res">${oui.length?pl(oui.length,'carte possible','cartes possibles'):'Aucune carte'} ${n?'<button class="puce" data-vider>Tout effacer</button>':''}</h2>
@@ -258,20 +251,20 @@ function agrandir(e,i){const d=$('#loupe');d.innerHTML=`<div><img src="${photoA(
 function gesteIdentifier(d){
   if(d.volet){MODE=d.volet;garderE();montrer(true)}
   else if(d.indice){Q[d.indice]=Q[d.indice]===d.v?null:d.v;garderE();montrer(true)}
-  else if('vider' in d){COMMUNS.forEach(k=>Q[k]=null);if(MODE==='avance'){Object.keys(QA).forEach(k=>delete QA[k]);QM='';PASSE.clear()}garderE();montrer(true)}
+  else if('vider' in d){COMMUNS.forEach(k=>Q[k]=null);if(MODE==='avance'){Object.keys(QA).forEach(k=>delete QA[k]);QM=''}garderE();montrer(true)}
   else if('mois' in d)choisir('Quel mois ?',[['','N\'importe quand'],...MOIS.map((m,i)=>[String(i+1),maj(m)])],Q.mois||'',v=>{Q.mois=v||null;garderE();montrer(true)},'mois3');
-  else if(d.cle)ouvrirCle(d.cle);else if(d.oter){if(COMMUNS.includes(d.oter))Q[d.oter]=null;else delete QA[d.oter];garderE();montrer(true)}else if(d.passe){PASSE.add(d.passe);$('#conseil').innerHTML=ligneConseil();placer()}
+  else if(d.cle)ouvrirCle(d.cle);else if(d.oter){if(COMMUNS.includes(d.oter))Q[d.oter]=null;else delete QA[d.oter];garderE();montrer(true)}
   else if('resultats' in d)filer($('#res'),ET?100:16);
   else if('prise' in d)viser().then(b=>b&&ajouterA([b],d.prise));
   else if('importe' in d){const i=document.createElement('input');i.type='file';i.accept='image/*';i.multiple=true;i.onchange=async()=>{const l=[];for(const f of[...i.files].slice(0,6))try{l.push(await reduire(f))}catch{mot('Une image ne s\'ouvre pas. Essaie une autre photo.')}ajouterA(l)};i.click()}
   else if(d.vue){vuA=+d.vue;montrer(true)}else if(d.grossir)agrandir(AL.get(d.grossir),location.hash==='#/album/'+d.grossir?vuA:0);
-  else if(d.enquete){ET=d.enquete;const e=AL.get(ET);COMMUNS.forEach(k=>Q[k]=null);Object.keys(QA).forEach(k=>delete QA[k]);QM='';PASSE.clear();Q.mois=String(+e.date.slice(5,7));garderE();hauts.identifier=0;location.hash='#/identifier'}
+  else if(d.enquete){ET=d.enquete;const e=AL.get(ET);COMMUNS.forEach(k=>Q[k]=null);Object.keys(QA).forEach(k=>delete QA[k]);QM='';Q.mois=String(+e.date.slice(5,7));garderE();hauts.identifier=0;location.hash='#/identifier'}
   else if('finetude' in d){ET=null;garderE();montrer(true)}
   else if(d.partage)partager(AL.get(d.partage));else if(d.copie)copier(AL.get(d.copie));else if(d.celle)cestElle(d.celle,d.de);
   else if(d.datea){const e=AL.get(d.datea);calendrier(e.date,v=>rangerA({...e,date:v}).then(()=>montrer(true),rate))}
   else if(d.jeter){const e=AL.get(d.jeter),n=e.photos.length;demander(n>1?'Effacer cette photo ?':'Effacer cette plante de l\'album ?','Elle sera perdue si elle n\'est pas aussi dans ta galerie.','Effacer','Garder',async()=>{oublierA(e.id);if(n>1){await rangerA({...e,photos:e.photos.filter((_,i)=>i!==vuA)});vuA=0;montrer(true)}else{await tx('album','readwrite',s=>s.delete(e.id));AL.delete(e.id);if(ET===e.id)ET=null;location.replace('#/album')}})}
   else return false;return true;
 }
-document.addEventListener('input',e=>{const t=e.target;if(t.id==='qm'){QM=t.value;$('#trouves').innerHTML=trouves();$('#conseil').innerHTML=ligneConseil();regarder();placer()}else if(t.id==='nomA'){const a=AL.get(t.dataset.a);if(a){a.nom=t.value;$('#nomsA').innerHTML=nomsA(a);clearTimeout(NOMS);NOMS=setTimeout(()=>rangerA(a).catch(rate),500)}}});
+document.addEventListener('input',e=>{const t=e.target;if(t.id==='qm'){QM=t.value;$('#trouves').innerHTML=trouves();regarder();placer()}else if(t.id==='nomA'){const a=AL.get(t.dataset.a);if(a){a.nom=t.value;$('#nomsA').innerHTML=nomsA(a);clearTimeout(NOMS);NOMS=setTimeout(()=>rangerA(a).catch(rate),500)}}});
 document.addEventListener('change',e=>{const t=e.target,k=t.dataset?.champa,a=AL.get(t.dataset?.a);if(k&&a){a[k]=t.value.trim();rangerA(a).catch(rate)}});
 document.addEventListener('keydown',e=>{if(['qm','nomA'].includes(e.target.id)&&e.key==='Enter')e.target.blur()});

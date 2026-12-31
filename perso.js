@@ -50,10 +50,10 @@ function verifierQuiz(){
   const t=[a.p&&`Révisions incomplètes sur ${pl(a.n,'jour')}`,b.p&&`${pl(b.n,'jour')} sans lecture`].filter(Boolean).join(' · ');
   setTimeout(()=>{bandeau(`${t} : ${pl(p,'pièce envolée','pièces envolées')}.`,a.p?'Quiz':'Lire',()=>location.hash=a.p?'#/quiz':'#/guides');const h=$('#bandeau').innerHTML;setTimeout(()=>{if($('#bandeau').innerHTML===h)$('#bandeau').hidden=true},12e3)},1200);
 }
-function compterLecture(){if(!JA?.lect)return false;verifierQuiz();const J=jourN(),n=JA.lect.fait!==J;JA.lect.fait=J;garderJ();return n}
+function compterLecture(){if(!JA?.lect)return false;const J=jourN(),n=JA.lect.fait!==J;JA.lect.fait=J;garderJ();return n}
 function ligneLecture(){
   const reste=resteALire(),ok=JA.lect?.fait===jourN(),x=perteJour(JA.pieces);
-  return`<p class="pz-quiz ${ok||!reste?'ok':''}">${I(ok||!reste?'coche':'livre')}<span>${typo(!reste?'Tu as lu tous les guides : plus rien à craindre de ce côté.':ok?'Lecture du jour faite.':`Pas encore de lecture aujourd'hui.${x?` Sans une nouvelle page des guides, ${pl(x,'pièce s\'envolera','pièces s\'envoleront')} à 4 h du matin.`:''}`)}</span></p>`;
+  return`<p class="pz-quiz ${ok||!reste?'ok':''}">${I(ok||!reste?'coche':'livre')}<span>${typo(!reste?'Tu as lu tous les guides : plus rien à craindre de ce côté.':ok?'Lecture du jour faite.':`Pas encore de lecture aujourd'hui.${x?` Sans une nouvelle page des guides, ${pl(x,'pièce s\'envolera','pièces s\'envoleront')} à minuit.`:''}`)}</span></p>`;
 }
 function compterQuiz(echeance){
   const J=jourN(),q=JA.quiz;if(!q)return;
@@ -64,7 +64,7 @@ function compterQuiz(echeance){
 }
 function ligneQuiz(){
   const n=aRevoir(),x=perteJour(JA.pieces);
-  const t=n?`Il te reste ${pl(n,'question')} à revoir sur les deux paquets. Termine avant 4 h${x?` pour garder tes ${pl(x,'pièce')}`:''}. Les nouvelles questions sont facultatives.`:'Tout est à jour. Aucune pièce à perdre pour le quiz.';
+  const t=n?`Il te reste ${pl(n,'question')} à revoir sur les deux paquets. Termine avant minuit${x?` pour garder tes ${pl(x,'pièce')}`:''}. Les nouvelles questions sont facultatives.`:'Tout est à jour. Aucune pièce à perdre pour le quiz.';
   return`<p class="pz-quiz ${n?'':'ok'}">${I(n?'piece':'coche')}<span>${typo(t)}</span></p>`
 }
 /* --- dessiner. Tout tient dans un cadre de 200 x 290 : les objets se posent au même endroit, portés ou non --- */

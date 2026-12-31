@@ -1,7 +1,7 @@
 {
- "version": "essai-31",
+ "version": "essai-32",
  "date": "2026-12-31",
- "nouveautes": "20 plantes peu communes rejoignent le Grimoire ! Cherche les deux grands pétales bleus de la misère commune et découvre quatre nouvelles familles dans l’arbre.",
+ "nouveautes": "Dans les mini-jeux, surveille les pièces de ta partie. Une erreur en retire, sans toucher à ta bourse. L’averse passe en difficulté moyenne. Les orties poussent au pré, le marché propose un tonneau moyen et la journée du quiz et des lectures se termine à minuit.",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -12643,7 +12643,8 @@
    "milieux": [
     "eau",
     "haie",
-    "trottoir"
+    "trottoir",
+    "pelouse"
    ],
    "lieux": [
     "Digue de la Croix de Pierre, rive gauche (août 2012)",
@@ -39394,7 +39395,8 @@
    ],
    "feuille": "ovale",
    "milieux": [
-    "trottoir"
+    "trottoir",
+    "pelouse"
    ],
    "lieux": [
     "Pied des platanes, allées Jules-Guesde (avril 2016)",

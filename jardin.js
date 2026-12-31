@@ -16,6 +16,7 @@ const LENT={CC:1,C:1.4,PC:1.8,R:2.3,RR:3,RRR:4},SACHET={CC:15,C:28,PC:50,R:90,RR
 const GOUTTE=2,SOIF=16,BASE_EAU=200,PAR_PLANTE=40;
 const FUTS={
   petit:{nom:'Petit tonneau',prix:360,pluie:32,cap:80},
+  moyen:{nom:'Tonneau moyen',prix:600,pluie:56,cap:140},
   grand:{nom:'Grand tonneau',prix:850,pluie:80,cap:200}
 };
 Object.defineProperty(SOLS,'tonneau',{value:{nom:'Tonneau',texte:'',seche:0,boit:0,sol:0,eau:0}});

@@ -231,6 +231,7 @@ const regarder=()=>{veilleur.disconnect();document.querySelectorAll('a.carte').f
 let ongletActif='';
 function navigation(actif=ongletActif){ongletActif=actif;const N={guides:[JA&&!JA.voile&&JA.lect&&JA.lect.fait!==jourN()&&resteALire()?1:0,'page à lire aujourd\'hui'],quiz:[aRevoir(),'à revoir'],perso:[aFaire()+placables(),'à faire']};$('#menu').innerHTML=MENU.map(([k,i,t])=>{const[n,d]=N[k]||[0];return`<a href="#/${k==='perso'?reglage('volet')||'perso':k}" ${k===actif?'aria-current="page"':''}>${I(i)}${t}${n?`<i class="point" aria-label="${n} ${d}">${n>99?'99':n}</i>`:''}</a>`}).join('')}
 function montrer(garde){
+  if(JA?.quiz&&JA.quiz.vu<jourN())verifierQuiz();
   const [,r='',a='']=location.hash.split('/'),n=V[r]?r:'grimoire',y=scrollY;stopJ();
   if(!garde){noter();if(avant)hauts[avant]=y}
   const la=!garde&&history.state?.k?places[history.state.k]:null;

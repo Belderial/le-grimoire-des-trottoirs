@@ -33,7 +33,7 @@ with sync_playwright() as p:
     with g.expect_download() as d:g.click('[data-copie]')
     print('copie',d.value.suggested_filename,g.get_attribute('.chambre-b a[href^=intent]','href') if g.locator('.chambre-b a[href^=intent]').count() else '')
     # enquete avancee
-    g.click('[data-enquete]');att(400);g.click('[data-volet=avance]');att(300);S('avancee');bord();print('lien',g.evaluate("PN"),'conseil',g.inner_text('#conseil').replace('\n',' / '))
+    g.click('[data-enquete]');att(400);g.click('[data-volet=avance]');att(300);S('avancee');bord();assert not g.locator('#conseil,.aiguille').count() and g.locator('[data-cle]').count()
     for k,v in (('t','ca'),('d','op'),('o','ar'),('b','cr')):
         g.click(f'.cles [data-cle={k}]');att(250)
         if k=='d':S('cle')

@@ -73,17 +73,17 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     }""")
     print('Mise à jour, copie automatique, records et prêts communs aux cinq jeux OK')
     assert E("""()=>{
-      const gains=Object.keys(JEUX).map(k=>gainJeu(k,20));
-      return gains.join()==='10,15,10,15,20'
+      const gains=Object.keys(JEUX).map(k=>gainJeu(k,10));
+      return gains.join()==='15,15,10,15,20'
     }""")
-    assert E("Array.from({length:11},()=>payer('averse',200).net)")==[100,100,100,100,85,70,55,40,25,10,0]
+    assert E("Array.from({length:11},()=>payer({id:'averse',brut:200,lot:100}).net)")==[150,150,150,150,128,105,83,60,38,15,0]
     assert E("""()=>{
       const x=JA.pieces;
-      if(payer('averse',250).net||JA.pieces!==x||jx('averse').rec!==250)return false;
+      if(payer({id:'averse',brut:250,lot:125}).net||JA.pieces!==x||jx('averse').rec!==250)return false;
       jx('averse').t-=24*HEURE;
-      payer('echoppe',3,500,false);
+      payer({id:'echoppe',brut:3,lot:1.5},500,false);
       if(jx('averse').las!==12)return false;
-      payer('echoppe',15);
+      payer({id:'echoppe',brut:15,lot:7.5});
       return jx('averse').las===11&&taux_('averse')===0
     }""")
     aller('jeu/averse')

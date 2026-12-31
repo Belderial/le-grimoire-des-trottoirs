@@ -5,7 +5,7 @@
 let QS={},SE=null,exercice=null;const RV=new Map(),LU=new Map();
 const PAQ={botanique:{l:'b',titre:'Les chapitres',texte:'Tout ce que tu as lu jusqu\'au bout dans les guides.',icone:'lanterne',vide:'Lis un chapitre jusqu\'en bas : ses questions arriveront ici.',ou:['#/guides','Ouvrir les guides']},plantes:{l:'p',titre:'Mes plantes',texte:'Les plantes de ton deck, à reconnaître sur de vraies photos.',icone:'photo',vide:'Trouve une première plante : ses questions arriveront ici.',ou:['#/','Ouvrir le grimoire']}};
 const LUNES=['jamais vue','fraîche','en mémoire','ancrée'],APPRISE=21;
-const jourN=(t=Date.now())=>Math.floor((t-new Date(t).getTimezoneOffset()*6e4-4*36e5)/864e5);/* la journée change à 4 h du matin */
+const jourN=(t=Date.now())=>Math.floor((t-new Date(t).getTimezoneOffset()*6e4)/864e5);/* minuit, heure locale */
 const melange=l=>{l=[...l];for(let i=l.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[l[i],l[j]]=[l[j],l[i]]}return l};
 /* --- mémoire --- */
 const FS=[.4872,1.4003,3.7145,13.8206,5.1618,1.2298,.8975,.031,1.6474,.1367,1.0461,2.1072,.0793,.3246,1.587,.2272,2.8755],entre=(v,a,b)=>Math.max(a,Math.min(b,v));
@@ -112,6 +112,7 @@ function classer(g,S=SE){
     S.faits++;suivante(S);return
   }
   verifierQuiz();
+  S.J=jourN();
   const id=S.it.id,juste=g!==1,echeance=RV.get(id)?.d<=S.J;
   if(!S.rates.has(id)){const e=RV.get(id),m=memoire(e,g,S.J),d=delai(e,g,S.J),x={id,p:e?.p??S.J,d:S.J+(d<3?d:Math.max(2,Math.round(d*(.95+Math.random()*.1)))),s:m.s,f:m.f,n:(e?.n||0)+1,e:(e?.e||0)+(juste?0:1),der:S.J,vu:Date.now(),h:((e?.h||'')+g).slice(-24)};
     RV.set(id,x);tx('revisions','readwrite',s=>s.put(x)).catch(()=>mot('Cette réponse n\'a pas pu être enregistrée. Libère un peu de place.'));if(juste)S.justes++}
@@ -169,6 +170,7 @@ function gesteQuiz(d){
 let guet=null,delaiLu=0;const refus=new Set(),DEJALU=new Set();/* relue après avoir été décochée : elle ne compte pas deux fois */
 const pied_=id=>{const l=LU.get(id);return `<p class="fin-lu" id="fin">${l?`<span>${I('coche')}Lu le ${jour(l.quand.slice(0,10))}</span>`:''}<button class="puce" data-lu="${id}">${l?'Marquer comme non lu':'Marquer comme lu'}</button></p>`};
 async function marquer(id,oui){
+  verifierQuiz();
   if(oui){const x={id,quand:new Date().toISOString()};LU.set(id,x);refus.delete(id);await tx('lus','readwrite',s=>s.put(x)).catch(()=>{});const n=!DEJALU.has(id)&&compterLecture();DEJALU.add(id);mot(`${questionsDe(id).length?'Page lue. Ses questions t\'attendent dans le quiz.':'Page lue.'}${n?' Lecture du jour faite.':''}`)}else{LU.delete(id);refus.add(id);DEJALU.add(id);await tx('lus','readwrite',s=>s.delete(id)).catch(()=>{})}
   const f=$('#fin');if(f&&location.hash==='#/guide/'+id)f.outerHTML=pied_(id);navigation();
 }

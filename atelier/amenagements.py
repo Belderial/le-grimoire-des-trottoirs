@@ -10,9 +10,9 @@ def goutte(c,x,y,k):
     c.fill(arr([(x,y-23*k),(x+18*k,y+4*k),(x+10*k,y+19*k),(x-10*k,y+19*k),(x-18*k,y+4*k)],2),'#8fdaec')
     c.line([(x-6*k,y+6*k),(x-4*k,y+1*k)],'#eefbfa',3*k)
 
-def tonneau(grand):
+def tonneau(taille):
     bois=['#a65536','#c77643','#e69d57','#d88747','#c7713b','#af5939','#934035']
-    cercles=['#35556a','#658ca0'] if not grand else ['#925534','#efb453']
+    cercles={'petit':['#35556a','#658ca0'],'moyen':['#1f535a','#55afa1'],'grand':['#925534','#efb453']}[taille]
     def base(c):
         ovale(c,105,245,73,18,'#743e36')
         for i,col in enumerate(bois):
@@ -40,9 +40,10 @@ def tonneau(grand):
         for x,y,k in ((74,55,.74),(105,30,1),(143,62,.62)): goutte(c,x,y,k)
     def echelle(f):
         def dessiner(c):
-            if not grand:
-                c.c.translate(23.1,57.2)
-                c.c.scale(.78,.78)
+            if taille!='grand':
+                k=.78 if taille=='petit' else .89
+                c.c.translate(105*(1-k),260*(1-k))
+                c.c.scale(k,k)
             f(c)
         return dessiner
     return list(map(echelle,[base,fer,eau,medaille,pluie]))
@@ -155,5 +156,5 @@ def machine():
     return [chassis,tremie,moteur,sortie,paillis]
 
 if __name__=='__main__':
-    for nom,calques in [('petit',tonneau(False)),('grand',tonneau(True)),('hotel',hotel()),('vers',vers()),('broyeur',machine())]:
-        garde(nom,compo(210,281,calques,None,.40,5,6) if nom in ('petit','grand','hotel') else compo(200,200,calques,None,.40,5,6),82)
+    for nom,calques in [('petit',tonneau('petit')),('moyen',tonneau('moyen')),('grand',tonneau('grand')),('hotel',hotel()),('vers',vers()),('broyeur',machine())]:
+        garde(nom,compo(210,281,calques,None,.40,5,6) if nom in ('petit','moyen','grand','hotel') else compo(200,200,calques,None,.40,5,6),82)
