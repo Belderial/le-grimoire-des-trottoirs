@@ -1,9 +1,9 @@
 'use strict';
-/* Le quiz. Deux paquets : les chapitres lus et les plantes trouvées.
+/* Le quiz. Deux paquets : les chapitres choisis et les plantes trouvées.
    Le rythme suit FSRS, la méthode d'Anki : chaque question garde une stabilité (combien de jours elle tient en mémoire)
    et une difficulté. Une bonne réponse allonge le délai, un raté le raccourcit. Les identifiants des questions ne changent jamais. */
-let QS={},SE=null,exercice=null;const RV=new Map(),LU=new Map();
-const PAQ={botanique:{l:'b',titre:'Les chapitres',texte:'Tout ce que tu as lu jusqu\'au bout dans les guides.',icone:'lanterne',vide:'Lis un chapitre jusqu\'en bas : ses questions arriveront ici.',ou:['#/guides','Ouvrir les guides']},plantes:{l:'p',titre:'Mes plantes',texte:'Les plantes de ton deck, à reconnaître sur de vraies photos.',icone:'photo',vide:'Trouve une première plante : ses questions arriveront ici.',ou:['#/','Ouvrir le grimoire']}};
+let QS={},SE=null,exercice=null;const RV=new Map(),LU=new Map(),CHOIXG=new Map();
+const PAQ={botanique:{l:'b',titre:'Les chapitres',texte:'Les chapitres que tu as choisis pour le quiz.',icone:'lanterne',vide:'Dans les guides, touche « Pas de quiz » pour ajouter un chapitre.',ou:['#/guides','Ouvrir les guides']},plantes:{l:'p',titre:'Mes plantes',texte:'Les plantes de ton deck, à reconnaître sur de vraies photos.',icone:'photo',vide:'Trouve une première plante : ses questions arriveront ici.',ou:['#/','Ouvrir le grimoire']}};
 const LUNES=['jamais vue','fraîche','en mémoire','ancrée'],APPRISE=21;
 const jourN=(t=Date.now())=>Math.floor((t-new Date(t).getTimezoneOffset()*6e4)/864e5);/* minuit, heure locale */
 const melange=l=>{l=[...l];for(let i=l.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[l[i],l[j]]=[l[j],l[i]]}return l};
@@ -53,8 +53,8 @@ function questionsPlante(p){
   return l.map(([k,pose])=>({id:`p:${p.id}:${k}`,p:p.id,k,titre:'Mes plantes',pose}));
 }
 const RANG=['photo','manger','signes','famille'];
-const paquet=d=>d==='botanique'?[...LU.values()].sort((a,b)=>a.quand<b.quand?-1:1).flatMap(x=>questionsDe(x.id)):C.plantes.filter(p=>D.has(p.id)).sort((a,b)=>D.get(a.id).date<D.get(b.id).date?-1:1).flatMap(questionsPlante).map((x,i)=>[x,i]).sort((a,b)=>RANG.indexOf(a[0].k)-RANG.indexOf(b[0].k)||a[1]-b[1]).map(x=>x[0]);
-const actif_=id=>{const[l,p,k]=id.split(':');return l==='b'?LU.has(p)&&!horsQuiz(p,k):D.has(p)&&k!=='sosie'};
+const paquet=d=>d==='botanique'?[...CHOIXG.values()].filter(x=>x.quiz).sort((a,b)=>a.quiz-b.quiz).flatMap(x=>questionsDe(x.id)):C.plantes.filter(p=>D.has(p.id)).sort((a,b)=>D.get(a.id).date<D.get(b.id).date?-1:1).flatMap(questionsPlante).map((x,i)=>[x,i]).sort((a,b)=>RANG.indexOf(a[0].k)-RANG.indexOf(b[0].k)||a[1]-b[1]).map(x=>x[0]);
+const actif_=id=>{const[l,p,k]=id.split(':');return l==='b'?!!CHOIXG.get(p)?.quiz&&!horsQuiz(p,k):D.has(p)&&k!=='sosie'};
 const aRevoir=(J=jourN())=>{let n=0;for(const e of RV.values())if(e.d<=J&&actif_(e.id))n++;return n};
 const parJour=()=>+(reglage('neuves')||10);
 /* Garder la question ouverte et les reprises après erreur. Seules les
@@ -129,7 +129,7 @@ function vueQuiz(d){
     return `<h1 class="titre">Quiz</h1><p class="intro">Jusqu’à ${parJour()} nouvelles questions par jour et par paquet. Les révisions s’ajoutent quand elles sont dues. L’entraînement libre ne modifie ni tes progrès ni tes dates de révision.</p>${ligneQuiz()}
     ${Object.entries(PAQ).map(([k,q])=>{const e=etatPaquet(k),n=e.dus.length+e.auj.length,cours=SE&&SE.d===k&&!SE.fin&&SE.J===e.J;
       return `<section class="feuille paquet"><div class="tete">${I(q.icone,'i gros')}<div><h2>${q.titre}</h2><p>${typo(q.texte)}</p></div></div>
-      ${!e.I.length?`<p class="petit">${typo(k==='botanique'&&LU.size?'Les pages lues ne proposent pas d’exercice. Lis un autre chapitre pour commencer.':q.vide)}</p><div><a class="bouton doux" href="${q.ou[0]}">${q.ou[1]}</a></div>`:`<ul class="lunes">${e.lunes.map((x,i)=>`<li>${LSVG(i)}<b>${x}</b><span>${LUNES[i]}${x>1&&i!==2?'s':''}</span></li>`).join('')}</ul>
+      ${!e.I.length?`<p class="petit">${typo(q.vide)}</p><div><a class="bouton doux" href="${q.ou[0]}">${q.ou[1]}</a></div>`:`<ul class="lunes">${e.lunes.map((x,i)=>`<li>${LSVG(i)}<b>${x}</b><span>${LUNES[i]}${x>1&&i!==2?'s':''}</span></li>`).join('')}</ul>
       ${e.deja?`<p class="petit">${pl(e.deja,'nouvelle question découverte','nouvelles questions découvertes')} aujourd’hui</p>`:''}
       ${n||cours?`<div class="ligne"><a class="bouton" href="#/quiz/${k}">${cours?'Reprendre':'Commencer'}</a><p class="petit">${cours?`Encore ${pl(SE.file.length+1,'question')}`:[e.dus.length&&`${e.dus.length} à revoir`,e.auj.length&&pl(e.auj.length,'nouvelle')].filter(Boolean).join(', ')}</p></div>`:`<p>${typo(`Tout est à jour. ${isFinite(e.suite)?`Prochaine révision ${e.suite===1?'demain':`dans ${duree(e.suite)}`}.`:''}`)}</p>${e.neufs.length?`<div><button class="bouton doux" data-plus="${k}">${pl(Math.min(parJour(),e.neufs.length),'nouvelle')} de plus</button></div>`:''}`}`}
       ${e.I.length||k==='plantes'?`<div>${boutonLibre(k)}</div>${!e.I.length?'<p class="petit">Les six plantes des mini-jeux te sont prêtées pour cet entraînement.</p>':''}`:''}</section>`}).join('')}
@@ -166,16 +166,43 @@ function gesteQuiz(d){
   else if('neuves' in d)choisir('Nouvelles par jour',[['5','5','Tranquille'],['10','10','Le bon rythme'],['20','20','Pressée'],['40','40','Marathon']],String(parJour()),v=>{reglerQuiz(+v);montrer(true)});
   else return false;return true;
 }
+/* Les sélections sont indépendantes de la lecture. Une désactivation garde la mémoire
+   des réponses et retire seulement les questions concernées des séances en cours. */
+function actualiserSeances(){
+  for(const S of [SE,exercice]){
+    if(S?.d!=='botanique'||S.fin)continue;
+    const avant=S.file.length;
+    S.file=S.file.filter(it=>actif_(it.id));S.total-=avant-S.file.length;
+    if(!actif_(S.it.id)){S.total--;suivante(S)}
+  }
+}
+async function choisirGuide(id,cle){
+  verifierQuiz();
+  const e=CHOIXG.get(id),maj=Date.now(),x={...e,id,maj,[cle]:cle==='quiz'?(e?.quiz?0:maj):!e?.favori};
+  CHOIXG.set(id,x);
+  try{await tx('choixGuides','readwrite',s=>s.put(x))}
+  catch(err){if(CHOIXG.get(id)===x){if(e)CHOIXG.set(id,e);else CHOIXG.delete(id)}rate(err)}
+  if(cle==='quiz'){actualiserSeances();navigation()}
+  actualiserGuides()
+}
 /* --- chapitres lus --- */
 let guet=null,delaiLu=0;const refus=new Set(),DEJALU=new Set();/* relue après avoir été décochée : elle ne compte pas deux fois */
 const pied_=id=>{const l=LU.get(id);return `<p class="fin-lu" id="fin">${l?`<span>${I('coche')}Lu le ${jour(l.quand.slice(0,10))}</span>`:''}<button class="puce" data-lu="${id}">${l?'Marquer comme non lu':'Marquer comme lu'}</button></p>`};
 async function marquer(id,oui){
   verifierQuiz();
-  if(oui){const x={id,quand:new Date().toISOString()};LU.set(id,x);refus.delete(id);await tx('lus','readwrite',s=>s.put(x)).catch(()=>{});const n=!DEJALU.has(id)&&compterLecture();DEJALU.add(id);mot(`${questionsDe(id).length?'Page lue. Ses questions t\'attendent dans le quiz.':'Page lue.'}${n?' Lecture du jour faite.':''}`)}else{LU.delete(id);refus.add(id);DEJALU.add(id);await tx('lus','readwrite',s=>s.delete(id)).catch(()=>{})}
-  const f=$('#fin');if(f&&location.hash==='#/guide/'+id)f.outerHTML=pied_(id);navigation();
+  const x={id,quand:new Date().toISOString()};
+  try{await tx('lus','readwrite',s=>oui?s.put(x):s.delete(id))}
+  catch(err){return rate(err)}
+  if(oui){
+    LU.set(id,x);refus.delete(id);
+    const n=!DEJALU.has(id)&&compterLecture();DEJALU.add(id);
+    mot(`Page lue.${n?' Lecture du jour faite.':''}`)
+  }else{LU.delete(id);refus.add(id);DEJALU.add(id)}
+  const f=$('#fin');if(f&&location.hash==='#/guide/'+id)f.outerHTML=pied_(id);actualiserGuides();navigation();
 }
 /* Un chapitre est lu quand sa fin reste un instant à l'écran. */
 function guetter(id){
-  guet?.disconnect();clearTimeout(delaiLu);const f=$('#fin');if(!f||LU.has(id)||refus.has(id))return;
-  guet=new IntersectionObserver(l=>{clearTimeout(delaiLu);if(l.at(-1).isIntersecting)delaiLu=setTimeout(()=>{guet.disconnect();if(!LU.has(id))marquer(id,true)},fond()<80?8000:900)},{rootMargin:'0px 0px -66px 0px'});guet.observe(f);
+  guet?.disconnect();clearTimeout(delaiLu);const f=$('#fin');if(!id||!f||LU.has(id))return;
+  refus.delete(id);
+  guet=new IntersectionObserver(l=>{clearTimeout(delaiLu);if(l.at(-1).isIntersecting)delaiLu=setTimeout(()=>{guet.disconnect();if(f.isConnected&&!LU.has(id)&&!refus.has(id))marquer(id,true)},fond()<80?8000:900)},{rootMargin:'0px 0px -66px 0px'});guet.observe(f);
 }

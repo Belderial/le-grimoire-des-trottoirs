@@ -19,3 +19,14 @@
 #loupe{width:100vw;height:100dvh;max-width:none;max-height:none;border-radius:0;background:#120a1f;overflow:hidden}#loupe div{width:100%;height:100%;overflow:auto}#loupe img{display:block;width:100%;height:100%;object-fit:contain}#loupe.zoome img{width:300%;height:300%}#loupe .rond{position:absolute;right:12px;top:calc(12px + env(safe-area-inset-top))}#loupe p{position:absolute;left:0;right:0;bottom:calc(16px + env(safe-area-inset-bottom));text-align:center;color:#dccbe6;pointer-events:none}#loupe.zoome p{display:none}
 .mis-l{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.mis-l button{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:6px 11px 6px 14px;border:0;border-radius:22px;background:var(--or);color:#2c1c49}.mis-l svg{width:15px;height:15px;stroke-width:2.400}
 #menu a{letter-spacing:-.01em}@media(max-width:400px){#menu{padding-left:0;padding-right:0}#menu a{font-size:13px}}
+
+/* La photo épinglée se déplace au doigt. Les boutons restent accessibles même au format minimal. */
+#epingle{position:fixed;z-index:31;overflow:hidden;border:2px solid var(--or);background:#201631;color:var(--creme);border-radius:13px;box-shadow:0 4px 18px #120923ad;user-select:none;touch-action:none;cursor:grab}
+#epingle:active{cursor:grabbing}
+#epingle img{display:block;width:100%;object-fit:contain;pointer-events:none}
+#epingle div{display:flex}
+#epingle button{display:grid;place-items:center;flex:1;background:none;border:0;padding:0;min-height:42px;font:24px/1 Spectral}
+#epingle button+button{border-left:1px solid #fff2}
+#epingle button:last-child{color:var(--or);font-size:15px}
+#epingle button:disabled{opacity:.42}
+#epingle button:focus-visible{outline-offset:-3px}

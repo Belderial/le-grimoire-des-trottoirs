@@ -40,7 +40,7 @@ const LIEU={trottoir:'Trottoir',mur:'Mur',pelouse:'Pelouse',haie:'Haie','sous-bo
 let C,P={},D=new Map(),reg=null;const U=new Map();
 /* --- base de donnees --- */
 const ouvrirB=nom=>new Promise((ok,ko)=>{/* On ajoute des tiroirs, on n'en vide jamais. */
-  const r=indexedDB.open(nom,4);r.onupgradeneeded=()=>{for(const[n,k]of[['trouvailles','id'],['copies','quand'],['lus','id'],['revisions','id'],['jeu','id'],['album','id']])if(!r.result.objectStoreNames.contains(n))r.result.createObjectStore(n,{keyPath:k})};r.onblocked=()=>mot('Le grimoire est ouvert dans une autre fenêtre. Ferme-la pour continuer.');r.onsuccess=()=>{r.result.onversionchange=()=>r.result.close();ok(r.result)};r.onerror=()=>ko(r.error)}),bd=ouvrirB(BASE_);
+  const r=indexedDB.open(nom,5);r.onupgradeneeded=()=>{for(const[n,k]of[['trouvailles','id'],['copies','quand'],['lus','id'],['revisions','id'],['jeu','id'],['album','id'],['choixGuides','id']])if(!r.result.objectStoreNames.contains(n))r.result.createObjectStore(n,{keyPath:k})};r.onblocked=()=>mot('Le grimoire est ouvert dans une autre fenêtre. Ferme-la pour continuer.');r.onsuccess=()=>{r.result.onversionchange=()=>r.result.close();ok(r.result)};r.onerror=()=>ko(r.error)}),bd=ouvrirB(BASE_);
 const tx=async(s,m,f)=>{const b=await bd;return new Promise((ok,ko)=>{const t=b.transaction(s,m),q=f(t.objectStore(s));t.oncomplete=()=>ok(q&&q.result);t.onerror=t.onabort=()=>ko(t.error)})};
 const reglage=(k,v)=>{try{if(v===undefined)return localStorage.getItem(PREF_+k);localStorage.setItem(PREF_+k,v)}catch{return null}};
 /* --- petits outils --- */
@@ -99,6 +99,51 @@ let G=reglage('partie')||'livre';
 const RAYONS={base:['lanterne','Bien commencer'],duels:['masque','Ne pas confondre'],sorties:['soleil','En promenade'],cuisine:['chaudron','Cuisine et croyances']},rayonG=g=>g.rayon||'base',rangG=g=>g.partie==='terrain'?Object.keys(RAYONS).indexOf(rayonG(g))*10+g.niveau:g.niveau;
 const NIV=[,['graine','Graine','facile'],['pousse','Pousse','moyen'],['fleur','Fleur','difficile'],['fruit','Fruit','avancé']];
 const GUIDES=()=>[{id:'carte',titre:'Lire une carte',resume:'Ce que disent les symboles, le liseré doré et les fenêtres allumées.',partie:'terrain',niveau:1,icone:'livre'},{id:'cueillir',titre:'Cueillir en ville',resume:'Où, quand et comment manger une plante sans risque.',partie:'terrain',niveau:1,icone:'lanterne'},...C.guides];
+/* Chaque recueil garde sa recherche quand on passe de l'un à l'autre. */
+const filtresG={livre:{q:'',favoris:false},terrain:{q:'',favoris:false}},textesG=new Map();
+const motsG=t=>plat(t).replace(/\s+/g,' ');
+function texteGuide(g){
+  if(!textesG.has(g.id)){
+    /* Le texte affiché, légendes et cartes comprises, sans compter les adresses des liens.
+       Le modèle inerte ne charge pas les planches. La première feuille exclut le chapitre suivant. */
+    const t=document.createElement('template');t.innerHTML=V.guide(g.id);
+    const f=t.content.querySelector('.feuille');
+    f.querySelectorAll('.niveau,.tr-nb,svg').forEach(x=>x.remove());
+    f.querySelectorAll('p,h2,h3,li,span,b').forEach(x=>x.after(' '));
+    textesG.set(g.id,motsG(f.textContent))
+  }
+  return textesG.get(g.id);
+}
+function ligneGuide(g,n){
+  const id=g.id,lu=LU.has(id),choix=CHOIXG.get(id),quiz=!!choix?.quiz,favori=!!choix?.favori,possible=questionsDe(id).length>0;
+  return `<article class="feuille guide chapitre ${lu?'lu':''}">
+    <a href="#/guide/${id}">${g.image?`<img src="img/planches/mini/${g.image}.webp" alt="" width="180" height="180" loading="lazy">`:g.icone?I(g.icone,'i gros'):SVG(g.dessin)}
+      <h2>${typo(g.titre)}</h2><p>${typo(g.resume)}</p>${n?`<small>${pl(n,'mention')}</small>`:''}</a>
+    <aside role="group" aria-label="${esc(g.titre)}">
+      <button data-quizguide="${id}" aria-pressed="${quiz}" ${possible?'':'disabled'}>${!possible?'Sans quiz':quiz?I('boule')+'Quiz':'Pas de quiz'}</button>
+      <button data-lu="${id}" aria-pressed="${lu}">${lu?I('coche')+'Lu':'Non lu'}</button>
+      <button data-favori="${id}" aria-pressed="${favori}">${favori?I('etoile')+'Enregistré':'Pas enregistré'}</button>
+    </aside></article>`
+}
+function listeGuides(){
+  const l=GUIDES().filter(g=>g.partie===G).sort((a,b)=>rangG(a)-rangG(b)),livre=G==='livre',q=motsG(filtresG[G].q),tri=filtresG[G].favoris;
+  const lus=l=>l.filter(g=>LU.has(g.id)).length,nb=lus(l),favori=g=>!!CHOIXG.get(g.id)?.favori;
+  const haut=`${ligneLecture()}<div class="avance"><span class="t">${nb} ${nb>1?'lus':'lu'} sur ${l.length}</span><div class="jauge"><i style="width:${100*nb/l.length}%"></i></div></div>`;
+  if(q||tri){
+    const r=l.map(g=>({g,n:q?texteGuide(g).split(q).length-1:0})).filter(x=>!q||x.n)
+      .sort((a,b)=>(tri&&favori(b.g)-favori(a.g))||b.n-a.n);
+    return (q?'':haut)+`<p class="intro" role="status">${!r.length?'Aucun chapitre trouvé.':q?pl(r.length,'chapitre trouvé','chapitres trouvés'):pl(l.filter(favori).length,'chapitre enregistré','chapitres enregistrés')}</p>`+r.map(x=>ligneGuide(x.g,x.n)).join('')
+  }
+  return haut+(livre?[1,2,3,4]:Object.keys(RAYONS)).map(k=>{
+    const a=l.filter(g=>livre?g.niveau===k:rayonG(g)===k);
+    return a.length?`<section class="rang"><h2 class="groupe difficulte colle">${livre?I(NIV[k][0])+NIV[k][1]:I(RAYONS[k][0])+RAYONS[k][1]} <small>${livre?NIV[k][2]+', ':''}${lus(a)} sur ${a.length}</small></h2>${a.map(g=>ligneGuide(g)).join('')}</section>`:''
+  }).join('')
+}
+function actualiserGuides(){
+  const l=$('#chapitres');if(!l)return;
+  $('#enteteG').hidden=!!(filtresG[G].q||filtresG[G].favoris);
+  l.innerHTML=listeGuides();placer();
+}
 /* Le glossaire : un mot, sa définition, le chapitre qui en parle. */
 let GQ='';
 function lexique(){
@@ -200,11 +245,13 @@ const V={
     return `${voletsP('quetes')}<h1 class="titre">Quêtes</h1><p class="intro">${f?pl(f,'médaille gagnée','médailles gagnées')+` sur ${l.length}. `:''}Plus la quête est dure, plus sa médaille est précieuse : cuivre, argent, or, puis améthyste. Chaque médaille donne aussi des points de talent à ton personnage.</p>${[1,2,3,4].map(k=>{const q=l.filter(x=>x[0]===k);return `<section class="niv${k}"><h2 class="groupe difficulte"><span class="astres" role="img" aria-label="Difficulté ${k} sur 4">${[1,2,3,4].map(i=>I('astre',i<=k?'plein':'')).join('')}</span>${NQ[k]} <small>${q.filter(x=>x[3]>=x[4]).length} sur ${q.length}</small></h2>${q.map(([,t,d,a,b])=>`<div class="quete ${a>=b?'faite':''}">${med(k)}<div><b>${typo(t)}</b>${typo(d)}<div class="progres"><div class="jauge"><i style="width:${Math.min(100,100*a/b)}%"></i></div><small>${a>=b?`Gagnée, +${POINTS[k]}`:`${Math.min(a,b)} sur ${b}`}</small></div></div></div>`).join('')}</section>`}).join('')}`;
   },
   guides(){
-    const l=GUIDES().filter(g=>g.partie===G),lus=l.filter(g=>LU.has(g.id)).length,livre=G==='livre',ici=C.guides.some(g=>g.partie==='livre'&&g.image);
+    const filtre=filtresG[G],livre=G==='livre',ici=C.guides.some(g=>g.partie==='livre'&&g.image),texte=livre?'Chercher en botanique':'Chercher dans le carnet';
     return `<h1 class="titre">Guides</h1><div class="bascule" role="group" aria-label="Guides à montrer">${[['livre','Botanique'],['terrain','Terrain']].map(([k,t])=>`<button data-partie="${k}" aria-pressed="${G===k}">${t}</button>`).join('')}</div>
+    <label class="cherche cherche-g">${I('indice')}<input type="search" id="rechercheG" value="${esc(filtre.q)}" placeholder="${texte}" aria-label="${texte}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label>
+    <button class="puce tri-g" data-trig aria-pressed="${filtre.favoris}">${I('etoile')}Enregistrés en premier</button>
+    <div id="enteteG" ${filtre.q||filtre.favoris?'hidden':''}>
     ${livre?`${ici?'<div class="couverture"><img src="img/planches/couverture.webp" alt="" width="1000" height="520"></div>':''}<h2 class="grand">Le petit livre des plantes</h2><p class="intro">La botanique en petits chapitres. Commence par les graines, puis grimpe jusqu'aux fruits, la vraie botanique.</p><a class="feuille guide gloss" href="#/glossaire">${I('livre','i gros')}<div><h2>Glossaire</h2><p>${C.glossaire.length} mots de botanique, de l'acaule au xylème.</p></div></a>`:'<h2 class="grand">Le carnet de terrain</h2><p class="intro">Pour reconnaître les pièges, savoir où chercher et cuisiner ta cueillette.</p>'}
-    ${ligneLecture()}<div class="avance"><span class="t">${lus} ${lus>1?'lus':'lu'} sur ${l.length}</span><div class="jauge"><i style="width:${100*lus/l.length}%"></i></div></div>
-    ${(livre?[1,2,3,4]:Object.keys(RAYONS)).map(k=>{const q=livre?l.filter(g=>g.niveau===k):l.filter(g=>rayonG(g)===k).sort((a,b)=>a.niveau-b.niveau);return q.length?`<section class="rang"><h2 class="groupe difficulte colle">${livre?I(NIV[k][0])+NIV[k][1]:I(RAYONS[k][0])+RAYONS[k][1]} <small>${livre?NIV[k][2]+', ':''}${q.filter(g=>LU.has(g.id)).length} sur ${q.length}</small></h2>${q.map(g=>`<a class="feuille guide ${LU.has(g.id)?'lu':''}" href="#/guide/${g.id}">${g.image?`<img src="img/planches/mini/${g.image}.webp" alt="" width="180" height="180" loading="lazy">`:g.icone?I(g.icone,'i gros'):SVG(g.dessin)}<div><h2>${typo(g.titre)}</h2><p>${typo(g.resume)}</p></div>${LU.has(g.id)?`<span class="sceau">${I('coche')}Lu</span>`:''}</a>`).join('')}</section>`:''}).join('')}`},
+    </div><div id="chapitres">${listeGuides()}</div>`},
   guide(q){
     const h=`<div class="barre"><a class="rond" href="#/guides" data-retour aria-label="Retour">${I('retour')}</a></div>`,g=C.guides.find(x=>x.id===q),L=GUIDES().sort((a,b)=>rangG(a)-rangG(b)),m=L.find(x=>x.id===q);
     const M=m?L.filter(x=>x.partie===m.partie):[],suite=M[M.indexOf(m)+1],pied=(m?pied_(q):'')+(suite?`<a class="feuille guide suite ${LU.has(suite.id)?'lu':''}" href="#/guide/${suite.id}"><div><p class="petit">${m.partie==='livre'?'Chapitre suivant':'Page suivante'}</p><h2>${typo(suite.titre)}</h2></div>${LU.has(suite.id)?`<span class="sceau">${I('coche')}Lu</span>`:''}${I('suite')}</a>`:'');
@@ -217,7 +264,7 @@ const V={
   jardin:a=>vueJardin(a),marche:()=>vueMarche(),jeux:()=>vueJeux(),jeu:id=>vueJeu(id),bilan:()=>vueBilan(),recoltes:a=>vueRecoltes(a),perso:a=>vuePerso(a),
   sauvegarde(){
     const n=D.size,ph=[...D.values()].reduce((s,e)=>s+poidsT(e),0)+[...AL.values()].reduce((s,e)=>s+e.photos.reduce((a,f)=>a+f.size,0),0),der=reglage('sauvegarde');
-    return `<div class="barre"><a class="rond" href="#/" data-retour aria-label="Retour">${I('retour')}</a></div><section class="feuille"><h2>Ta sauvegarde</h2><p>${n?`${pl(n,'carte trouvée','cartes trouvées')}, ${(ph/1048576).toFixed(1).replace('.',',')} Mo de photos.`:LU.size||RV.size||AL.size?'Aucune carte trouvée pour l\'instant.':'Rien à sauvegarder pour l\'instant.'} ${LU.size||RV.size?`${pl(LU.size,'chapitre lu','chapitres lus')}, ${pl(RV.size,'question vue','questions vues')} au quiz. `:''}${AL.size?`${pl(AL.size,'plante')} à identifier. `:''}${der?`Dernière sauvegarde le ${jour(der.slice(0,10))}.`:n?'Aucune sauvegarde pour l\'instant.':''}</p><p>Un seul fichier contient ton deck, tes photos, ton album à identifier, tes lectures, ton quiz, ton jardin et ton personnage. Range-le ailleurs que sur ce téléphone, dans tes e-mails ou sur un ordinateur.</p><div class="deux"><button class="bouton" data-sauver ${n||LU.size||RV.size||AL.size?'':'disabled'}>Sauvegarder</button><button class="bouton doux" data-restaurer>Restaurer</button></div><p class="petit">Restaurer ajoute ce que contient le fichier à ce que tu as déjà. Rien n'est effacé.</p></section>
+    return `<div class="barre"><a class="rond" href="#/" data-retour aria-label="Retour">${I('retour')}</a></div><section class="feuille"><h2>Ta sauvegarde</h2><p>${n?`${pl(n,'carte trouvée','cartes trouvées')}, ${(ph/1048576).toFixed(1).replace('.',',')} Mo de photos.`:LU.size||RV.size||CHOIXG.size||AL.size?'Aucune carte trouvée pour l\'instant.':'Rien à sauvegarder pour l\'instant.'} ${LU.size||RV.size?`${pl(LU.size,'chapitre lu','chapitres lus')}, ${pl(RV.size,'question vue','questions vues')} au quiz. `:''}${AL.size?`${pl(AL.size,'plante')} à identifier. `:''}${der?`Dernière sauvegarde le ${jour(der.slice(0,10))}.`:n?'Aucune sauvegarde pour l\'instant.':''}</p><p>Un seul fichier contient ton deck, tes photos, ton album à identifier, tes lectures, tes choix de chapitres, ton quiz, ton jardin et ton personnage. Range-le ailleurs que sur ce téléphone, dans tes e-mails ou sur un ordinateur.</p><div class="deux"><button class="bouton" data-sauver ${n||LU.size||RV.size||CHOIXG.size||AL.size?'':'disabled'}>Sauvegarder</button><button class="bouton doux" data-restaurer>Restaurer</button></div><p class="petit">Restaurer ajoute ce que contient le fichier à ce que tu as déjà. Rien n'est effacé.</p></section>
     <section class="feuille"><h2>Mode testeur</h2><p>${typo(TEST?'Tu es dans la partie d\'essai. Ta vraie partie t\'attend, intacte.':'Une partie d\'essai avec plein de pièces, de graines, de cartes et de tuiles, pour essayer sans risque. Ta vraie partie reste à part. Chaque entrée repart d\'une partie d\'essai neuve.')}</p><div><button class="bouton doux" data-testeur>${TEST?'Revenir à ma partie':'Tester'}</button></div></section>
     <section class="feuille"><h2>Mises à jour</h2><p id="etat">Version ${esc(C.version)}, du ${jour(C.date)}. ${typo(C.nouveautes)}</p><div><button class="bouton doux" data-verifier>Chercher une mise à jour</button></div><p class="petit" id="stock"></p></section>
     <section class="feuille"><h2>Crédits</h2><p class="petit">Illustrations, textes et code par Claude et Codex. Photos et relevés : Boris Presseq, Muséum de Toulouse, inventaire de la flore sauvage de Toulouse Métropole, Licence Ouverte 2.0. Les autres photos viennent de Wikimedia Commons : le nom de l\'auteur ou de l\'autrice et la licence sont écrits sous chacune, avec un lien vers l\'original ; elles ont été réduites. Polices Macondo et Spectral, licence OFL.</p></section>`;
@@ -244,7 +291,7 @@ function montrer(garde){
   const actif={grimoire:'',progression:'',carte:'',sauvegarde:'',guide:'guides',glossaire:'guides',famille:'familles',groupe:'familles',jardin:'perso',quetes:'perso',bilan:'perso',marche:'perso',jeux:'perso',jeu:'perso',recoltes:'perso',indices:'identifier',album:'identifier'}[n]??n;
   if(!garde&&['perso','jardin','quetes'].includes(n)&&!a)reglage('volet',n);if(n!=='perso')BR=null;navigation(actif);
   if(la?.v)$('.tourne')?.classList.add('verso');
-  scrollTo(0,garde?y:la?la.y:ONGLETS.includes(n)&&!(n==='quiz'&&a)?hauts[n]||0:0);avant=n;placer();if(n==='guide')guetter(decodeURIComponent(a));
+  scrollTo(0,garde?y:la?la.y:ONGLETS.includes(n)&&!(n==='quiz'&&a)?hauts[n]||0:0);avant=n;placer();guetter(n==='guide'?decodeURIComponent(a):null);
   if(n==='sauvegarde')navigator.storage?.persisted?.().then(ok=>{const s=$('#stock');if(s)s.textContent=ok?'Ton téléphone protège les données de l\'appli.':'Installe l\'appli sur l\'écran d\'accueil pour que le téléphone protège tes données.'});
 }
 /* --- se repérer dans les longues pages : un onglet doré à faire glisser, et le nom de la catégorie --- */
@@ -316,18 +363,22 @@ const TC=Uint32Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xEDB88
 async function zip(l){const E=new TextEncoder(),out=[],cd=[];let o=0;for(const [nom,bl] of l){const n=E.encode(nom),c=crc(new Uint8Array(await bl.arrayBuffer())),t=(sig,x)=>{const b=new DataView(new ArrayBuffer(x?46:30));let i=0;const w=(v,s)=>{s===4?b.setUint32(i,v,true):b.setUint16(i,v,true);i+=s};w(sig,4);if(x)w(20,2);[20,0x800,0,0,0x5a21].forEach(v=>w(v,2));w(c,4);w(bl.size,4);w(bl.size,4);w(n.length,2);w(0,2);if(x){w(0,2);w(0,2);w(0,2);w(0,4);w(o,4)}return b.buffer};out.push(t(0x04034b50),n,bl);cd.push(t(0x02014b50,1),n);o+=30+n.length+bl.size}
   const T=cd.reduce((s,x)=>s+x.byteLength,0),b=new DataView(new ArrayBuffer(22));b.setUint32(0,0x06054b50,true);b.setUint16(8,l.length,true);b.setUint16(10,l.length,true);b.setUint32(12,T,true);b.setUint32(16,o,true);return new Blob([...out,...cd,b.buffer],{type:'application/zip'})}
 async function dezip(f){const v=async(a,n)=>new DataView(await f.slice(a,a+n).arrayBuffer()),k=Math.min(f.size,65557),q=await v(f.size-k,k);let i=k-22;while(i>=0&&q.getUint32(i,true)!==0x06054b50)i--;if(i<0)throw Error('zip');const n=q.getUint16(i+10,true),T=q.getUint32(i+12,true),o=q.getUint32(i+16,true),c=await v(o,T),r=new Map();let p=0;for(let j=0;j<n;j++){if(c.getUint16(p+10,true))throw Error('compresse');const s=c.getUint32(p+20,true),a=c.getUint16(p+28,true),x=c.getUint16(p+30,true),m=c.getUint16(p+32,true),l=c.getUint32(p+42,true),nom=new TextDecoder().decode(new Uint8Array(c.buffer,p+46,a)),h=await v(l,30);r.set(nom,f.slice(l+30+h.getUint16(26,true)+h.getUint16(28,true),l+30+h.getUint16(26,true)+h.getUint16(28,true)+s));p+=46+a+x+m}return r}
-async function sauver(){if(TEST)return mot('Reviens à ta partie pour la sauvegarder');const l=[...D.values()],j={appli:'grimoire-trottoirs',format:1,version:C.version,quand:new Date().toISOString(),cartes:l.map(versFichier),lus:[...LU.values()],revisions:[...RV.values()],neuves:parJour(),jeu:[JA],album:[...AL.values()].map(e=>({...e,photos:e.photos.map((_,i)=>`album/${e.id}-${i+1}.jpg`)}))},z=await zip([['grimoire.json',new Blob([JSON.stringify(j,null,1)])],...l.flatMap(fichiersT),...[...AL.values()].flatMap(e=>e.photos.map((f,i)=>[`album/${e.id}-${i+1}.jpg`,f]))]),a=document.createElement('a');a.href=URL.createObjectURL(z);a.download=`grimoire-${aujourdhui()}.zip`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);reglage('sauvegarde',new Date().toISOString());reglage('compte',D.size);montrer(true);mot('Sauvegarde rangée dans tes téléchargements')}
-function restaurer(){if(TEST)return mot('Reviens à ta partie pour la restaurer');const i=document.createElement('input');i.type='file';i.accept='.zip,application/zip';i.onchange=async()=>{try{const z=await dezip(i.files[0]),j=JSON.parse(await z.get('grimoire.json').text());if(j.appli!=='grimoire-trottoirs')throw 0;let n=0;for(const e of j.cartes)if(await rendreT(e,async c=>z.has(c)?new Blob([await z.get(c).arrayBuffer()],{type:'image/jpeg'}):null))n++;let m=0;for(const e of j.lus||[])if(!LU.has(e.id)){await tx('lus','readwrite',s=>s.put(e));LU.set(e.id,e);m++}for(const e of j.revisions||[])if(!(RV.get(e.id)?.vu>=e.vu)){await tx('revisions','readwrite',s=>s.put(e));RV.set(e.id,e);m++}for(const e of j.album||[])if(!AL.has(e.id)){const x={...e,photos:[]};for(const f of e.photos)x.photos.push(new Blob([await z.get(f).arrayBuffer()],{type:'image/jpeg'}));await tx('album','readwrite',s=>s.put(x));AL.set(x.id,x);m++}if(await rendreJ(j.jeu,j.quand))m++;if(reglerQuiz(j.neuves))m++;offrir();montrer(true);mot(n?`${pl(n,'carte restaurée','cartes restaurées')}`:m?'Lectures, quiz, jardin et album restaurés':'Ton grimoire avait déjà tout')}catch{mot('Ce fichier n\'est pas une sauvegarde du grimoire.')}};i.click()}
+async function sauver(){if(TEST)return mot('Reviens à ta partie pour la sauvegarder');const l=[...D.values()],j={appli:'grimoire-trottoirs',format:1,version:C.version,quand:new Date().toISOString(),cartes:l.map(versFichier),lus:[...LU.values()],choixGuides:[...CHOIXG.values()],revisions:[...RV.values()],neuves:parJour(),jeu:[JA],album:[...AL.values()].map(e=>({...e,photos:e.photos.map((_,i)=>`album/${e.id}-${i+1}.jpg`)}))},z=await zip([['grimoire.json',new Blob([JSON.stringify(j,null,1)])],...l.flatMap(fichiersT),...[...AL.values()].flatMap(e=>e.photos.map((f,i)=>[`album/${e.id}-${i+1}.jpg`,f]))]),a=document.createElement('a');a.href=URL.createObjectURL(z);a.download=`grimoire-${aujourdhui()}.zip`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);reglage('sauvegarde',new Date().toISOString());reglage('compte',D.size);montrer(true);mot('Sauvegarde rangée dans tes téléchargements')}
+function restaurer(){if(TEST)return mot('Reviens à ta partie pour la restaurer');const i=document.createElement('input');i.type='file';i.accept='.zip,application/zip';i.onchange=async()=>{try{const z=await dezip(i.files[0]),j=JSON.parse(await z.get('grimoire.json').text());if(j.appli!=='grimoire-trottoirs')throw 0;let n=0;for(const e of j.cartes)if(await rendreT(e,async c=>z.has(c)?new Blob([await z.get(c).arrayBuffer()],{type:'image/jpeg'}):null))n++;let m=0;for(const e of j.lus||[])if(!LU.has(e.id)){await tx('lus','readwrite',s=>s.put(e));LU.set(e.id,e);m++}for(const e of j.choixGuides||[])if(!CHOIXG.has(e.id)){await tx('choixGuides','readwrite',s=>s.put(e));CHOIXG.set(e.id,e);m++}actualiserSeances();for(const e of j.revisions||[])if(!(RV.get(e.id)?.vu>=e.vu)){await tx('revisions','readwrite',s=>s.put(e));RV.set(e.id,e);m++}for(const e of j.album||[])if(!AL.has(e.id)){const x={...e,photos:[]};for(const f of e.photos)x.photos.push(new Blob([await z.get(f).arrayBuffer()],{type:'image/jpeg'}));await tx('album','readwrite',s=>s.put(x));AL.set(x.id,x);m++}if(await rendreJ(j.jeu,j.quand))m++;if(reglerQuiz(j.neuves))m++;offrir();montrer(true);mot(n?`${pl(n,'carte restaurée','cartes restaurées')}`:m?'Lectures, quiz, jardin et album restaurés':'Ton grimoire avait déjà tout')}catch{mot('Ce fichier n\'est pas une sauvegarde du grimoire.')}};i.click()}
 /* --- gestes --- */
 document.addEventListener('click',e=>{const o=e.target.closest('#menu a');if(o&&o.getAttribute('href')===(location.hash||'#/')){e.preventDefault();return scrollTo({top:0,behavior:scrollY<4000?'smooth':'auto'})}
   const t=e.target.closest('button,[data-retour]');if(!t)return;const d=t.dataset;
-  if(gesteTest(d)||gesteProgres(d)||gesteJeux(d)||gesteJardin(d)||gesteQuiz(d)||gesteIdentifier(d)||gesteTrouvailles(d)||gestePerso(d))return;if(d.lu)marquer(d.lu,!LU.has(d.lu));else if(d.filtre){F.filtre=d.filtre;montrer(true)}else if(d.partie){G=d.partie;reglage('partie',G);montrer(true)}else if('now' in d){F.now=!F.now;montrer(true)}
+  if(gesteTest(d)||gesteProgres(d)||gesteJeux(d)||gesteJardin(d)||gesteQuiz(d)||gesteIdentifier(d)||gesteTrouvailles(d)||gestePerso(d))return;
+  if(d.lu)marquer(d.lu,!LU.has(d.lu));
+  else if(d.quizguide||d.favori)choisirGuide(d.quizguide||d.favori,d.quizguide?'quiz':'favori');
+  else if('trig' in d){const f=filtresG[G];f.favoris=!f.favoris;t.setAttribute('aria-pressed',String(f.favoris));actualiserGuides()}
+  else if(d.filtre){F.filtre=d.filtre;montrer(true)}else if(d.partie){G=d.partie;reglage('partie',G);montrer(true)}else if('now' in d){F.now=!F.now;montrer(true)}
   else if('efface' in d){F.q='';montrer(true);$('#q').focus()}
   else if('tri' in d)choisir('Trier par',Object.entries(TRI).map(([k,[t,s]])=>[k,t,s]),F.tri,v=>{F.tri=v;montrer(true)});else if('aller' in d)aller();
   else if('tourne' in d)$('.tourne').classList.toggle('verso');else if('sauver' in d)sauver();else if('restaurer' in d)restaurer();
   else if('verifier' in d){mot('Je cherche…');reg?reg.update().then(()=>setTimeout(()=>{if(!reg.waiting&&!reg.installing)mot('Tu as déjà la dernière version')},900)).catch(()=>mot('Pas de réseau pour l\'instant')):mot('Indisponible ici')}
   else if('retour' in d&&ici?.p>0){e.preventDefault();history.back()}});
-document.addEventListener('input',e=>{if(e.target.id==='q'){F.q=e.target.value;$('#liste').innerHTML=liste();regarder();placer()}else if(e.target.id==='gq'){GQ=e.target.value;$('#mots').innerHTML=lexique();placer()}});document.addEventListener('keydown',e=>{if((e.target.id==='q'||e.target.id==='gq')&&e.key==='Enter')e.target.blur()});
+document.addEventListener('input',e=>{if(e.target.id==='rechercheG'){filtresG[G].q=e.target.value;actualiserGuides()}else if(e.target.id==='q'){F.q=e.target.value;$('#liste').innerHTML=liste();regarder();placer()}else if(e.target.id==='gq'){GQ=e.target.value;$('#mots').innerHTML=lexique();placer()}});document.addEventListener('keydown',e=>{if((e.target.id==='q'||e.target.id==='gq'||e.target.id==='rechercheG')&&e.key==='Enter')e.target.blur()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)noter();else if(JA)verifierQuiz()});addEventListener('pagehide',noter);
 let deja=false;addEventListener('hashchange',()=>{if(!C)return;if(deja)for(const k of['#boite','#choix','#loupe'])if($(k).open)$(k).close();deja=true;montrer()});setTimeout(()=>deja=true,1500);
 /* Une fiche se ferme en la glissant vers le bas, à partir de son haut. */
@@ -340,10 +391,11 @@ let deja=false;addEventListener('hashchange',()=>{if(!C)return;if(deja)for(const
 (async()=>{
   let Z;[C,QS,Z]=await Promise.all(['contenu.json','questions.json','jeux.json'].map(async f=>(await fetch(f)).json()));TRIS=Z.tris.filter(t=>!C.guides.some(g=>g.id===t.ch&&g.rayon==='duels'));C.plantes.forEach(p=>P[p.id]=p);
   for(const e of await tx('trouvailles','readonly',s=>s.getAll()))D.set(e.id,e);
+  for(const e of await tx('choixGuides','readonly',s=>s.getAll()))CHOIXG.set(e.id,e);
   for(const e of await tx('lus','readonly',s=>s.getAll()))LU.set(e.id,e);for(const e of await tx('revisions','readonly',s=>s.getAll()))RV.set(e.id,e);
   for(const e of await tx('album','readonly',s=>s.getAll()))AL.set(e.id,e);reprendreE();const v=reglage('version');
   /* La copie précède la migration du jardin, y compris les remboursements. */
-  if(v&&v!==C.version){const jardinAvant=await tx('jeu','readonly',s=>s.getAll());await tx('copies','readwrite',s=>s.put({quand:new Date().toISOString(),version:v,cartes:[...D.values()].map(sansPhotos),lus:[...LU.values()],revisions:[...RV.values()],neuves:parJour(),jeu:jardinAvant,album:[...AL.values()].map(({photos,...e})=>e)}));const vieux=(await tx('copies','readonly',s=>s.getAllKeys())).slice(0,-8);if(vieux.length)await tx('copies','readwrite',s=>vieux.map(k=>s.delete(k)).at(-1));setTimeout(()=>mot(C.nouveautes),700)}
+  if(v&&v!==C.version){const jardinAvant=await tx('jeu','readonly',s=>s.getAll());await tx('copies','readwrite',s=>s.put({quand:new Date().toISOString(),version:v,cartes:[...D.values()].map(sansPhotos),lus:[...LU.values()],choixGuides:[...CHOIXG.values()],revisions:[...RV.values()],neuves:parJour(),jeu:jardinAvant,album:[...AL.values()].map(({photos,...e})=>e)}));const vieux=(await tx('copies','readonly',s=>s.getAllKeys())).slice(0,-8);if(vieux.length)await tx('copies','readwrite',s=>vieux.map(k=>s.delete(k)).at(-1));setTimeout(()=>mot(C.nouveautes),700)}
   await ouvrirJ();reglage('version',C.version);history.scrollRestoration='manual';
   let br=null;try{br=JSON.parse(reglage('encours')||'null')}catch{}if(br&&P[br.id]&&Date.now()-br.quand<9e5){location.hash='#/carte/'+br.id;montrer();trouver(br.id,{...(br.k?{k:br.k}:{}),date:br.date,lieu:br.lieu,note:br.note});mot('Le téléphone a fermé l\'appli pendant le choix de la photo. Réessaie, ou utilise « Prendre une photo ».')}else montrer();reglage('encours','');
   if('serviceWorker' in navigator){let neuf=!!navigator.serviceWorker.controller;

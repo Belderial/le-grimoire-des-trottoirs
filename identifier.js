@@ -220,6 +220,53 @@ const fiche=p=>`<details class="feuille botaniste"><summary><h2>Sa fiche de bota
 const celle=id=>{const e=AL.get(ET);return e?`<div class="etude"><button data-grossir="${e.id}" aria-label="Agrandir ta photo"><img src="${photoA(e)}" alt="La plante à identifier"></button><p><b>Est-ce ta plante ?</b>Compare les trois signes.</p><button class="bouton" data-celle="${id}">C'est elle !</button></div>`:''};
 /* --- l'album --- */
 let vuA=0,NOMS='';
+/* Photo flottante de l'album, hors de #vue pour rester en place entre les pages. */
+let epingle=null;
+function epingler(photo){
+  epingle?.fermer();
+  const cadre=document.createElement('aside'),url=URL.createObjectURL(photo);
+  cadre.id='epingle';cadre.setAttribute('aria-label','Photo épinglée');
+  cadre.innerHTML=`<img draggable="false" alt="Photo épinglée de ton album"><div>
+    <button aria-label="Réduire la photo">−</button><button aria-label="Agrandir la photo épinglée">+</button>
+    <button aria-label="Fermer la photo épinglée">${I('croix')}</button></div>`;
+  const image=cadre.querySelector('img'),[moins,plus,croix]=cadre.querySelectorAll('button'),v=window.visualViewport;
+  let x=innerWidth,y=20,taille=158,depart;
+  const doigts=new Map();
+  function ajuster(){
+    const w=v?.width||innerWidth,h=v?.height||innerHeight,g=v?.offsetLeft||0,t=v?.offsetTop||0;
+    if(w<148||h<120)return; // taille transitoire pendant le changement de vue
+    const max=Math.min(560,w-16),min=Math.min(132,max);
+    taille=entre(taille,min,max);cadre.style.width=taille+'px';
+    image.style.maxHeight=Math.min(taille*1.35,Math.max(52,h-134))+'px';
+    x=entre(x,g+8,g+w-cadre.offsetWidth-8);y=entre(y,t+8,t+h-cadre.offsetHeight-8);
+    cadre.style.left=x+'px';cadre.style.top=y+'px';
+    moins.disabled=taille<=min;plus.disabled=taille>=max;
+  }
+  function position(){
+    const [a,b=a]=doigts.values();
+    return {cx:(a.clientX+b.clientX)/2,cy:(a.clientY+b.clientY)/2,d:Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)}
+  }
+  function origine(){if(doigts.size)depart={x,y,taille,...position()}}
+  cadre.onpointerdown=e=>{
+    if(e.target.closest('button')||e.button!==0)return;
+    cadre.setPointerCapture(e.pointerId);doigts.set(e.pointerId,e);origine()
+  };
+  cadre.onpointermove=e=>{
+    if(!doigts.has(e.pointerId))return;
+    doigts.set(e.pointerId,e);const {cx,cy,d}=position(),z=depart.d?d/depart.d:1;
+    taille=depart.taille*z;x=cx-(depart.cx-depart.x)*z;y=cy-(depart.cy-depart.y)*z;ajuster()
+  };
+  cadre.onlostpointercapture=e=>{doigts.delete(e.pointerId);origine()};
+  moins.onclick=()=>{taille/=1.3;ajuster()};plus.onclick=()=>{taille*=1.3;ajuster()};
+  function fermer(){
+    cadre.remove();URL.revokeObjectURL(url);epingle=null;
+    window.removeEventListener('resize',ajuster);v?.removeEventListener('resize',ajuster);v?.removeEventListener('scroll',ajuster)
+  }
+  croix.onclick=fermer;epingle={photo,fermer};
+  window.addEventListener('resize',ajuster);v?.addEventListener('resize',ajuster);v?.addEventListener('scroll',ajuster);
+  document.body.append(cadre);image.onload=ajuster;image.src=url;ajuster();
+  mot('Glisse la photo pour la déplacer. Écarte deux doigts pour l’agrandir.')
+}
 function vueAlbum(id){
   const h=(r)=>`<div class="barre"><a class="rond" href="#/${r}" data-retour aria-label="Retour">${I('retour')}</a></div>`,e=AL.get(id);
   if(!e){const l=parDate();return h('identifier')+`<h1 class="titre serre">À identifier plus tard</h1><p class="intro">${l.length?'Touche une photo pour mener l\'enquête.':'Une plante inconnue ? Photographie-la, et cherche son nom plus tard, au calme.'}</p><div class="chambre-b"><button class="bouton" data-prise>${I('photo')}Photographier</button><button class="bouton doux" data-importe>${I('album')}Depuis la galerie</button></div>
@@ -227,7 +274,7 @@ function vueAlbum(id){
   vuA=Math.min(vuA,e.photos.length-1);const n=e.photos.length;
   return h('album')+`<figure class="negatif"><button data-grossir="${id}" aria-label="Agrandir la photo"><img src="${photoA(e,vuA)}" alt="Plante à identifier"></button></figure>
     <div class="vignettes">${n>1?e.photos.map((_,i)=>`<button data-vue="${i}" aria-pressed="${i===vuA}" aria-label="Photo ${i+1} sur ${n}"><img src="${photoA(e,i)}" alt=""></button>`).join(''):''}${n<6?`<button class="encore" data-prise="${id}">${I('photo')}<span>${n>1?'Encore une':'Ajouter une vue'}</span></button>`:''}</div>${n===1?'<p class="intro haut">Fleur, feuille, plante entière : deux ou trois vues aident beaucoup.</p>':''}
-    <div class="pistes"><button class="bouton" data-reconnue="${id}">${I('coche')}Je sais ce que c'est</button><button class="bouton doux" data-enquete="${id}">${I('indice')}Chercher avec les indices</button><button class="bouton doux" data-partage="${id}">${I('feuille')}Envoyer à Pl@ntNet</button><button class="bouton doux" data-copie="${id}">${I('album')}Copier dans la galerie</button></div>
+    <div class="pistes"><button class="bouton" data-reconnue="${id}">${I('coche')}Je sais ce que c'est</button><button class="bouton doux" data-enquete="${id}">${I('indice')}Chercher avec les indices</button><button class="bouton doux" data-partage="${id}">${I('feuille')}Envoyer à Pl@ntNet</button><button class="bouton doux" data-copie="${id}">${I('album')}Copier dans la galerie</button><button class="bouton doux" data-epingle="${id}"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="m14 3 7 7-2 2-1-1-5 5-1 4-8-8 4-1 5-5-1-1zM8 16l-6 6"/></svg>Épingler la photo</button></div>
     <section class="feuille"><h2>Un nom à garder en tête ?</h2><p>Écris le nom français ou latin, celui de Pl@ntNet par exemple. Il reste noté sous la photo.</p><input id="nomA" value="${esc(e.nom)}" data-a="${id}" placeholder="Nom de la plante" aria-label="Nom de la plante" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><div id="nomsA">${nomsA(e)}</div></section>
     <section class="feuille"><h2>Notes de terrain</h2><div class="etiq">Date<button type="button" class="champ clair" data-dateA="${id}" aria-haspopup="dialog"><b>${jour(e.date)}</b>${I('bas')}</button></div><label class="etiq">Lieu <input data-champA="lieu" data-a="${id}" value="${esc(e.lieu)}" placeholder="Rue, parc, quartier" maxlength="120"></label><label class="etiq">Note <textarea data-champA="note" data-a="${id}" rows="2" maxlength="600" placeholder="Odeur, taille, toucher">${esc(e.note)}</textarea></label></section>
     <div class="actions"><button class="puce" data-jeter="${id}">${n>1?'Effacer cette photo':'Effacer de l\'album'}</button></div>`;
@@ -257,12 +304,13 @@ function gesteIdentifier(d){
   else if('resultats' in d)filer($('#res'),ET?100:16);
   else if('prise' in d)viser().then(b=>b&&ajouterA([b],d.prise));
   else if('importe' in d){const i=document.createElement('input');i.type='file';i.accept='image/*';i.multiple=true;i.onchange=async()=>{const l=[];for(const f of[...i.files].slice(0,6))try{l.push(await reduire(f))}catch{mot('Une image ne s\'ouvre pas. Essaie une autre photo.')}ajouterA(l)};i.click()}
+  else if(d.epingle)epingler(AL.get(d.epingle).photos[vuA]);
   else if(d.vue){vuA=+d.vue;montrer(true)}else if(d.grossir)agrandir(AL.get(d.grossir),location.hash==='#/album/'+d.grossir?vuA:0);
   else if(d.enquete){ET=d.enquete;const e=AL.get(ET);COMMUNS.forEach(k=>Q[k]=null);Object.keys(QA).forEach(k=>delete QA[k]);QM='';Q.mois=String(+e.date.slice(5,7));garderE();hauts.identifier=0;location.hash='#/identifier'}
   else if('finetude' in d){ET=null;garderE();montrer(true)}
   else if(d.partage)partager(AL.get(d.partage));else if(d.copie)copier(AL.get(d.copie));else if(d.celle)cestElle(d.celle,d.de);
   else if(d.datea){const e=AL.get(d.datea);calendrier(e.date,v=>rangerA({...e,date:v}).then(()=>montrer(true),rate))}
-  else if(d.jeter){const e=AL.get(d.jeter),n=e.photos.length;demander(n>1?'Effacer cette photo ?':'Effacer cette plante de l\'album ?','Elle sera perdue si elle n\'est pas aussi dans ta galerie.','Effacer','Garder',async()=>{oublierA(e.id);if(n>1){await rangerA({...e,photos:e.photos.filter((_,i)=>i!==vuA)});vuA=0;montrer(true)}else{await tx('album','readwrite',s=>s.delete(e.id));AL.delete(e.id);if(ET===e.id)ET=null;location.replace('#/album')}})}
+  else if(d.jeter){const e=AL.get(d.jeter),n=e.photos.length;demander(n>1?'Effacer cette photo ?':'Effacer cette plante de l\'album ?','Elle sera perdue si elle n\'est pas aussi dans ta galerie.','Effacer','Garder',async()=>{if(epingle?.photo===e.photos[vuA])epingle.fermer();oublierA(e.id);if(n>1){await rangerA({...e,photos:e.photos.filter((_,i)=>i!==vuA)});vuA=0;montrer(true)}else{await tx('album','readwrite',s=>s.delete(e.id));AL.delete(e.id);if(ET===e.id)ET=null;location.replace('#/album')}})}
   else return false;return true;
 }
 document.addEventListener('input',e=>{const t=e.target;if(t.id==='qm'){QM=t.value;$('#trouves').innerHTML=trouves();regarder();placer()}else if(t.id==='nomA'){const a=AL.get(t.dataset.a);if(a){a.nom=t.value;$('#nomsA').innerHTML=nomsA(a);clearTimeout(NOMS);NOMS=setTimeout(()=>rangerA(a).catch(rate),500)}}});

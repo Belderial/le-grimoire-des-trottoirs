@@ -4,7 +4,7 @@ Notes de travail détaillées, à lire après `AGENTS.md` et `atelier/passation/
 
 ## Où on en est
 
-- Essai-34 du 31 décembre 2026. 437 cartes, 68 familles, 75 guides, 150 mots de glossaire et 704 photos. Les listes de `passation` et l’index du code sont à jour. Les captures et le guide de passation décrivent encore l’essai-25.
+- Essai-35 du 31 décembre 2026. 437 cartes, 68 familles, 75 guides, 150 mots de glossaire et 704 photos. Les listes de `passation` et l’index du code sont à jour. Les captures et le guide de passation décrivent encore l’essai-25.
 - Le jardin reste à la version 7. La migration de l’essai-28 remet uniquement la fatigue des jeux à zéro. Elle garde les records, les niveaux et les statistiques. Les règles ci-dessous tiennent compte de la pluie, du paillis et des soins de l’essai-26, puis de la séparation des déplacements de plantes et de tuiles dans l’essai-27. Le dernier onglet s’appelle désormais RPG. Les adresses des pages et la base restent les mêmes.
 
 - Première vague terminée le 29 décembre 2026 : 261 cartes, soit les 73 plantes très communes et les 188 communes de l'inventaire, sans les arbres.
@@ -23,6 +23,9 @@ Notes de travail détaillées, à lire après `AGENTS.md` et `atelier/passation/
 
 ## Les guides
 
+- Essai-35. Dans `app.js`, chaque recueil garde sa recherche et son tri en mémoire pendant la navigation. `texteGuide` indexe au premier besoin le titre et le contenu du chapitre, y compris légendes et noms des cartes. Les boutons et le chapitre suivant sont exclus. `listeGuides` trie les résultats par nombre de mentions décroissant. Si « Enregistrés en premier » est actif, il s’applique avant le nombre de mentions.
+- `ligneGuide` sépare le lien de lecture des trois boutons. La fin de lecture continue de cocher « Lu ». La lecture du jour, les quêtes et les mini-jeux consultent toujours `LU`. Les sélections du quiz et des favoris sont indépendantes de la lecture.
+
 Deux recueils, choisis en haut de la page : `partie: livre` (Le petit livre des plantes, botanique) et `partie: terrain` (Le carnet de terrain). 
 
 - Le petit livre a 52 chapitres et il est complet pour les plantes : 8 Graine (facile), 21 Pousse (moyen), 12 Fleur (difficile), 11 Fruit (avancé). Mousses, champignons et arbres auront leurs propres chapitres avec leurs vagues de cartes.
@@ -38,7 +41,9 @@ Deux recueils, choisis en haut de la page : `partie: livre` (Le petit livre des 
 
 ## Le quiz et les chapitres lus
 
-- Tout est dans `quiz.js`. Base version 2 : `lus` (chapitres lus) et `revisions` (mémoire de chaque question). On ajoute des tiroirs, on n'en vide jamais.
+- Essai-35. Base version 5, ajout du tiroir `choixGuides` par `ouvrirB` sans changer les objets de `lus`, `revisions` ou du jardin. `CHOIXG` conserve par chapitre la date d’activation du quiz (0 si retiré) et le favori. Sauvegarde ZIP et copie interne incluses. Une restauration conserve les choix locaux existants.
+- La sélection du quiz commence vide, même pour les chapitres déjà lus. `paquet` et `actif_` respectent ce choix. Désactiver suspend les questions du chapitre, y compris dans les séances ouvertes et les échéances du jour, en conservant les réponses dans `RV`. Réactiver reprend les dates et la mémoire. Les chapitres `trefles`, `pissenlits` et `fleches` ont chacun reçu une question d’observation indépendante des comparaisons.
+- Essai depuis `ee7311d` avec partie en cours, photo, lecture et révision échue, puis redémarrage hors ligne et réactivation de la révision. `essai_quiz.py` vérifie le choix explicite et sa restauration.
 - Questions des chapitres : `atelier/questions.py`, à lancer après chaque changement, puis `construire.py`. Quatre à six par chapitre. Tout nouveau chapitre a les siennes.
 - L'identifiant d'une question ne change jamais : `b:<chapitre>:<clé>`, `b:<chapitre>:n<numéro>` pour une planche (`PLQ`), `p:<plante>:<photo|manger|signes|sosie|famille>`. Ne pas réordonner la légende d'une planche de `PLQ`.
 - Pas d’exercice sur les sosies. `comparaisons` et `horsQuiz` dans `quiz.js` écartent les questions concernées des guides et `actif_` ignore aussi les anciennes entrées `p:<id>:sosie`. Les fiches, les avertissements et les historiques restent intacts. Les tris des duels sont exclus à la lecture dans `app.js`. Ne pas remettre les sosies dans les demandes de l’échoppe, les étiquettes du faussaire ni le quiz du jardin.
@@ -63,6 +68,7 @@ Deux recueils, choisis en haut de la page : `partie: livre` (Le petit livre des 
 - Essai-32. Recherche avancée en liste libre. Plus de conseil automatique ni de bouton pour passer la suggestion.
 - Les caractères de la recherche avancée viennent d'`atelier/caracteres.py`, qui les écrit dans le champ `car` de chaque plante. Toute nouvelle plante doit y avoir sa ligne, puis `caracteres.py`, puis `construire.py`. Le script signale les signes de la carte qui le contredisent : beaucoup sont de fausses alertes, les relire.
 - Les mots, définitions et dessins sont dans `CAR` (`identifier.js`). Un caractère absent d'une plante ne l'écarte pas, sauf dans `STRICTS`.
+- Essai-35. `epingler` dans `identifier.js` ouvre la vue choisie de l’album dans un cadre fixe hors de `#vue`. On déplace la photo au doigt et on change sa taille avec deux doigts ou les boutons. Une seule photo à la fois, le temps de la navigation dans le Grimoire. L’URL locale est libérée à la fermeture ou au remplacement.
 - Album : tiroir `album` de la base, version 4. Une photo ne quitte l'album qu'après l'enregistrement de la carte. L'album est dans la sauvegarde.
 - Pl@ntNet : `navigator.share` avec la photo (Pl@ntNet accepte les images partagées sur Android, voir son journal des versions), sinon copie dans les téléchargements. Le lien d'ouverture est un `intent:` ; si Android ne l'ouvre pas, il mène à la page du Play Store.
 - Essai : `atelier/outils/essai_identifier.py [commit]`.

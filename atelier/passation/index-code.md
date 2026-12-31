@@ -26,7 +26,7 @@ Petits dessins des fiches de famille et des guides, en repère 64 x 64. (ligne 2
 
 ## quiz.js
 
-Le quiz. Deux paquets : les chapitres lus et les plantes trouvées. (ligne 2)
+Le quiz. Deux paquets : les chapitres choisis et les plantes trouvées. (ligne 2)
 
 `QS`, `PAQ`, `LUNES`, `jourN`, `melange`
 
@@ -70,11 +70,15 @@ Les gestes du quiz ; renvoie vrai si le geste était pour lui. (ligne 154)
 
 `gesteQuiz(d)`
 
-chapitres lus (ligne 169)
+Les sélections sont indépendantes de la lecture. Une désactivation garde la mémoire (ligne 169)
+
+`actualiserSeances()`, `choisirGuide(id,cle)`
+
+chapitres lus (ligne 188)
 
 `guet`, `pied_`, `marquer(id,oui)`
 
-Un chapitre est lu quand sa fin reste un instant à l'écran. (ligne 177)
+Un chapitre est lu quand sa fin reste un instant à l'écran. (ligne 203)
 
 `guetter(id)`
 
@@ -509,13 +513,17 @@ Sur la fiche d'une plante : ses caractères, avec les mots de la recherche avanc
 
 l'album (ligne 221)
 
-`vuA`, `vueAlbum(id)`, `nomsA(e)`, `rangerA`, `rate`, `ajouterA(l,id)`
+`vuA`
 
-Le téléphone ouvre sa fenêtre de partage : Pl@ntNet y reçoit la photo. (ligne 242)
+Photo flottante de l'album, hors de #vue pour rester en place entre les pages. (ligne 223)
+
+`epingle`, `epingler(photo)`, `vueAlbum(id)`, `nomsA(e)`, `rangerA`, `rate`, `ajouterA(l,id)`
+
+Le téléphone ouvre sa fenêtre de partage : Pl@ntNet y reçoit la photo. (ligne 289)
 
 `partager(e)`, `copier`, `agrandir(e,i)`
 
-gestes (ligne 250)
+gestes (ligne 297)
 
 `gesteIdentifier(d)`
 
@@ -671,57 +679,61 @@ Deux recueils : le petit livre des plantes (botanique) et le carnet de terrain. 
 
 `G`, `RAYONS`, `NIV`, `GUIDES`
 
-Le glossaire : un mot, sa définition, le chapitre qui en parle. (ligne 102)
+Chaque recueil garde sa recherche quand on passe de l'un à l'autre. (ligne 102)
+
+`filtresG`, `motsG`, `texteGuide(g)`, `ligneGuide(g,n)`, `listeGuides()`, `actualiserGuides()`
+
+Le glossaire : un mot, sa définition, le chapitre qui en parle. (ligne 147)
 
 `GQ`, `lexique()`
 
-Les quêtes : difficulté, nom, énoncé, où l'on en est, but. Le nom sert de clé aux médailles : ne jamais le changer. (ligne 108)
+Les quêtes : difficulté, nom, énoncé, où l'on en est, but. Le nom sert de clé aux médailles : ne jamais le changer. (ligne 153)
 
 `listeQuetes()`
 
-L'arbre des familles : une feuille par plante. Il sert deux fois, pour les trouvailles et pour les récoltes. (ligne 121)
+L'arbre des familles : une feuille par plante. Il sert deux fois, pour les trouvailles et pour les récoltes. (ligne 166)
 
 `dessinArbre(o_)`, `teteG`, `V`, `MENU`
 
-Chaque page de l'historique garde sa place : la flèche retour ramène exactement où l'on était. (ligne 227)
+Chaque page de l'historique garde sa place : la flèche retour ramène exactement où l'on était. (ligne 274)
 
 `hauts`, `noter`, `regarder`, `ongletActif`, `navigation(actif=ongletActif)`, `montrer(garde)`
 
-se repérer dans les longues pages : un onglet doré à faire glisser, et le nom de la catégorie (ligne 250)
+se repérer dans les longues pages : un onglet doré à faire glisser, et le nom de la catégorie (ligne 297)
 
 `defile`, `fond`, `placer()`, `reperes()`, `saisir(e)`, `glisser(e)`
 
-La bulle dit la catégorie, avec l'initiale des cartes quand la catégorie est longue. (ligne 270)
+La bulle dit la catégorie, avec l'initiale des cartes quand la catégorie est longue. (ligne 317)
 
 `dire()`, `lacher`
 
-Toucher le titre d'une catégorie ouvre la liste des autres. (ligne 278)
+Toucher le titre d'une catégorie ouvre la liste des autres. (ligne 325)
 
 `filer(e,marge=0)`, `aller()`
 
-fenêtres de choix, aux couleurs du grimoire (ligne 285)
+fenêtres de choix, aux couleurs du grimoire (ligne 332)
 
 `choisir(titre,options,actuel,fait,cl='')`, `demander(titre,texte,oui,non,fait)`, `calendrier(v,fait)`
 
-ajouter une trouvaille (ligne 297)
+ajouter une trouvaille (ligne 344)
 
 `poser`, `reduire(f)`
 
-L'appareil photo s'ouvre dans l'appli. Passer par celui du telephone ferme l'appli quand la memoire manque, et la photo est perdue. (ligne 300)
+L'appareil photo s'ouvre dans l'appli. Passer par celui du telephone ferme l'appli quand la memoire manque, et la photo est perdue. (ligne 347)
 
 `viser()`, `rappel`, `bandeau(t,b,f)`
 
-sauvegarde : un .zip sans compression, lisible sur un ordinateur (ligne 314)
+sauvegarde : un .zip sans compression, lisible sur un ordinateur (ligne 361)
 
 `TC`, `zip(l)`, `dezip(f)`, `sauver()`, `restaurer()`
 
-gestes (ligne 321)
+gestes (ligne 368)
 
 `deja`
 
-Une fiche se ferme en la glissant vers le bas, à partir de son haut. (ligne 333)
+Une fiche se ferme en la glissant vers le bas, à partir de son haut. (ligne 384)
 
-demarrage (ligne 339)
+demarrage (ligne 390)
 
-La copie précède la migration du jardin, y compris les remboursements. (ligne 345)
+La copie précède la migration du jardin, y compris les remboursements. (ligne 397)
 

@@ -252,7 +252,8 @@ Q={
 'trefles':[
 ('a',"Trois folioles en forme de cœur : quelle plante ?","Un oxalis",["Un trèfle","Une luzerne","Un lotier"],"Les folioles du trèfle sont plutôt ovales."),
 ('b',"Comment démasquer le lotier parmi les trèfles ?","Il a cinq folioles, dont deux tout en bas",["Il a des folioles en cœur","Il sent la menthe","Ses folioles sont dentées"],"On ne le mange pas."),
-('c',"Des folioles dentées au bout, et des fruits en spirale ?","Une luzerne",["Un trèfle blanc","Un oxalis","Un lotier"],"La luzerne polymorphe a même des crochets sur ses fruits.")],
+('c',"Des folioles dentées au bout, et des fruits en spirale ?","Une luzerne",["Un trèfle blanc","Un oxalis","Un lotier"],"La luzerne polymorphe a même des crochets sur ses fruits."),
+('d',"Sur quelle partie du trèfle des prés peut-on voir un V clair ?","Sur les folioles",["Sur les racines","Sur les pétales","Sur le fruit"],"Chaque foliole peut porter ce petit dessin clair.")],
 'assiette':[
 ('a',"Qu'est-ce qui détruit vraiment l'échinocoque sur une plante basse ?","La cuisson",["Le vinaigre","La congélation à la maison","Un rinçage rapide"],"Ce parasite rare mais grave vient des crottes de renard et de chien."),
 ('b',"Combien de nouvelles plantes goûter à la fois ?","Une seule, en petite quantité",["Deux ou trois, bien mélangées","Autant qu'on veut si c'est cuit","Aucune sans vinaigre"],"Et on garde un brin et une photo jusqu'au lendemain."),
@@ -341,7 +342,8 @@ Q={
 ('b',"Une fleur jaune, une tige feuillée, et pas de lait. À quoi penser ?","À un séneçon, toxique",["À un vieux pissenlit","À un laiteron","À une porcelle"],"Le lait blanc manque : on laisse la plante."),
 ('c',"Comment distinguer les deux laiterons ?","Par les oreilles autour de la tige",["Par la couleur du lait","Par le nombre de fleurs sur la tige","Par l'odeur"],"Pointues chez le maraîcher, rondes et piquantes chez le rude."),
 ('d',"Que cherche-t-on sous la nervure d'une laitue sauvage ?","Une rangée d'épines",["Des points noirs","Une ligne de lait","Des œufs d'insecte"],"La laitue vireuse en a. Le laiteron, jamais."),
-('e',"La porcelle ressemble au pissenlit. Qu'a-t-elle de différent ?","Une tige pleine et ramifiée",["Un lait orange","Des fleurs blanches","Des feuilles face à face"],"Ses feuilles sont aussi rudes et poilues.")],
+('e',"La porcelle ressemble au pissenlit. Qu'a-t-elle de différent ?","Une tige pleine et ramifiée",["Un lait orange","Des fleurs blanches","Des feuilles face à face"],"Ses feuilles sont aussi rudes et poilues."),
+('f',"Comment appelle-t-on le cercle de feuilles au pied du pissenlit ?","Une rosette",["Une grappe","Un épi","Une ombelle"],"Les feuilles partent de la base et s’étalent autour du centre.")],
 'marguerites':[
 ('a',"Quelle fleur a une tige sans aucune feuille ?","La pâquerette",["La marguerite","La camomille vraie","La vergerette du Canada"],"Toutes ses feuilles sont au sol."),
 ('b',"Comment vérifier une camomille vraie ?","Son cœur est creux quand on le coupe",["Son lait est blanc","Ses pétales jaunissent quand on les froisse","Sa tige est carrée"],"Et elle sent la pomme."),
@@ -361,7 +363,8 @@ Q={
 ('a',"Une feuille en flèche épaisse et luisante. Laquelle ?","L'arum d'Italie",["La grande oseille","La petite oseille","Le liseron des champs"],"Elle brûle la bouche. L'oseille est mate et souple."),
 ('b',"Quel détail n'existe que chez les oseilles ?","Une gaine en papier au bas des feuilles",["Du lait blanc dans la tige et les feuilles","Des taches blanches","Des vrilles"],"Elle entoure la tige, juste au-dessus de la feuille."),
 ('c',"Vers où pointent les oreilles de la petite oseille ?","Vers les côtés",["Vers la queue","Vers le ciel","Elle n'en a pas"],"Chez la grande, elles pointent vers la queue."),
-('d',"En mars, pourquoi cueillir l'oseille feuille par feuille ?","L'arum sort au même moment, parfois mêlé",["Elle devient plus acide en grosse poignée","Ses racines cassent","Elle pique les mains"],"Une seule intruse suffit.")],
+('d',"En mars, pourquoi cueillir l'oseille feuille par feuille ?","L'arum sort au même moment, parfois mêlé",["Elle devient plus acide en grosse poignée","Ses racines cassent","Elle pique les mains"],"Une seule intruse suffit."),
+('e',"Comment placer une feuille pour voir ses nervures par transparence ?","À contre-jour",["À plat sur la terre","Sous une autre feuille","Contre le tronc d’un arbre"],"La lumière traverse le limbe et fait ressortir le réseau des nervures.")],
 'menthes':[
 ('a',"Une allure de menthe au bord de l'eau, mais aucune odeur. Qui est-ce ?","Le lycope",["La menthe aquatique","L'origan","Le calament"],"L'odeur manque : ce n'est pas une menthe."),
 ('b',"Quelle plante sent le citron ?","La mélisse",["L'origan","La ballote noire","La brunelle"],"Ses fleurs sont blanches."),

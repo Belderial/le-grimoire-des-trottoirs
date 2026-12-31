@@ -10,7 +10,7 @@ class H(http.server.SimpleHTTPRequestHandler):
     def end_headers(s): s.send_header('Cache-Control','max-age=600'); super().end_headers()
 srv=http.server.ThreadingHTTPServer(('127.0.0.1',8141),functools.partial(H,directory=W)); threading.Thread(target=srv.serve_forever,daemon=True).start()
 B='http://127.0.0.1:8141/g/'; err=[]
-LIRE="(n)=>new Promise(r=>{const q=indexedDB.open('grimoire-trottoirs');q.onsuccess=()=>{const v=q.result.version,s=[...q.result.objectStoreNames];if(!s.includes(n)){q.result.close();return r({v,s,l:null})}const t=q.result.transaction(n).objectStore(n).getAll();t.onsuccess=()=>{q.result.close();r({v,s,l:t.result.map(({photo,...e})=>({...e,photo:photo?photo.size:undefined}))})}}})"
+LIRE="(n)=>new Promise(r=>{const q=indexedDB.open('grimoire-trottoirs');q.onsuccess=()=>{const v=q.result.version,s=[...q.result.objectStoreNames];if(!s.includes(n)){q.result.close();return r({v,s,l:null})}const t=q.result.transaction(n).objectStore(n).getAll();t.onsuccess=()=>{q.result.close();r({v,s,l:t.result.map(e=>e.photo?{...e,photo:e.photo.size}:e)})}}})"
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']); c=b.new_context(viewport={'width':393,'height':851},device_scale_factor=1.3,has_touch=True,is_mobile=True,locale='fr-FR',timezone_id='Europe/Paris',accept_downloads=True); g=c.new_page()
     g.on('console',lambda m:m.type=='error' and err.append(m.text[:200])); g.on('pageerror',lambda e:err.append('EXC '+str(e)[:300]))
@@ -27,7 +27,11 @@ with sync_playwright() as p:
     # lire un chapitre
     g.goto(B+'#/guide/parties'); att(600); print('lu en arrivant ?',len(g.evaluate(LIRE,'lus')['l'])); g.evaluate("scrollTo(0,document.documentElement.scrollHeight)"); att(500); print('trop vite ?',len(g.evaluate(LIRE,'lus')['l'])); att(1500); print('lu en bas :',[x['id'] for x in g.evaluate(LIRE,'lus')['l']]); S(1)
     g.click('[data-lu]'); att(1600); print('decoche :',len(g.evaluate(LIRE,'lus')['l'])); g.click('[data-lu]'); att(400)
-    g.goto(B+'#/guides'); att(500); print('sceaux',g.locator('.sceau').count(),g.inner_text('.avance')); S(2)
+    g.goto(B+'#/guides'); att(500); lu=g.locator('[data-lu="parties"]'); assert lu.get_attribute('aria-pressed')=='true'
+    assert g.evaluate("paquet('botanique').length===0")
+    g.click('[data-quizguide="parties"]');g.wait_for_selector('[data-quizguide="parties"][aria-pressed=true]')
+    assert g.evaluate("paquet('botanique').length>0")
+    print('lecture et quiz indépendants',g.inner_text('.avance')); S(2)
     g.goto(B+'#/quiz'); att(400); S(3); print(g.inner_text('#vue')[:420].replace('\n',' / '))
     def seance(d,k,juste=lambda i:True):
         g.goto(B+'#/quiz/'+d); att(350); n=0
@@ -57,12 +61,13 @@ with sync_playwright() as p:
     g.goto(B+'#/sauvegarde'); att(300); S(7)
     with g.expect_download() as d: g.click('[data-sauver]')
     f=T+'/quiz.zip'; d.value.save_as(f); j=json.loads(zipfile.ZipFile(f).read('grimoire.json')); print('zip :',len(j['cartes']),'cartes',len(j['lus']),'lus',len(j['revisions']),'revisions')
-    t0={n:g.evaluate(LIRE,n)['l'] for n in('trouvailles','lus','revisions')}
-    g.evaluate("new Promise(r=>{const q=indexedDB.open('grimoire-trottoirs');q.onsuccess=()=>{const t=q.result.transaction(['trouvailles','lus','revisions'],'readwrite');for(const n of['trouvailles','lus','revisions'])t.objectStore(n).clear();t.oncomplete=()=>{q.result.close();r()}}})"); g.reload(); att(600); print('efface :',[len(g.evaluate(LIRE,n)['l']) for n in t0])
+    t0={n:g.evaluate(LIRE,n)['l'] for n in('trouvailles','lus','choixGuides','revisions')}
+    g.evaluate("new Promise(r=>{const q=indexedDB.open('grimoire-trottoirs');q.onsuccess=()=>{const t=q.result.transaction(['trouvailles','lus','choixGuides','revisions'],'readwrite');for(const n of['trouvailles','lus','choixGuides','revisions'])t.objectStore(n).clear();t.oncomplete=()=>{q.result.close();r()}}})"); g.reload(); att(600); print('efface :',[len(g.evaluate(LIRE,n)['l']) for n in t0])
     with g.expect_file_chooser() as fc: g.click('[data-restaurer]')
     fc.value.set_files(f); att(1500); t1={n:g.evaluate(LIRE,n)['l'] for n in t0}; print('restaure :',[len(x) for x in t1.values()],'identique',t1['lus']==t0['lus'],t1['revisions']==t0['revisions'])
+    assert t1['choixGuides']==t0['choixGuides']==j['choixGuides'] and t1['choixGuides'][0]['quiz']
     # une sauvegarde de l'ancien format se restaure encore
-    z=T+'/vieux.zip'; j2={k:v for k,v in j.items() if k not in('lus','revisions')}
+    z=T+'/vieux.zip'; j2={k:v for k,v in j.items() if k not in('lus','choixGuides','revisions')}
     s=zipfile.ZipFile(f); o=zipfile.ZipFile(z,'w')
     for n in s.namelist(): o.writestr(n,json.dumps(j2) if n=='grimoire.json' else s.read(n))
     o.close()
