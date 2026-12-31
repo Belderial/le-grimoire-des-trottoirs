@@ -523,6 +523,65 @@ veronica-chamaedrys p=dr,et h=1,2 d=op c=si b=de,cr a=se,pe y=bi,ra q=4 u=so i=g
 # Violacées h=1,2 c=si b=cr a=pe y=bi q=5 u=li i=so f=cp x=sp,ep
 viola-arvensis p=dr,et d=al b=cr,de s=ve
 viola-riviniana p=dr d=al,ba n=pm
+# Orchidacées p=dr c=si b=en n=pa y=bi i=ep f=cp x=bu a=ga,em d=al,ba s=gl
+ophrys-sphegodes h=1,2
+orchis-morio h=1,2 x=bu,ep
+# Iridacées
+gladiolus-segetum p=dr h=2,3 d=ba,al c=si b=en n=pa a=ga,em s=gl y=bi q=6,3 u=so i=ep,gr f=cp x=bu
+# Campanulacées c=si y=ra q=5 u=so f=cp
+campanula-muralis p=et,to h=1,2 d=ba,al a=pe b=de,lo n=pm i=so,gr
+campanula-rapunculoides p=dr h=2,3 t=cn,ro d=al,ba b=de,cr a=se,pe s=ve,gl i=gr x=rh
+# Caryophyllacées
+cerastium-fontanum p=et,dr h=1,2 d=op c=si b=en a=se y=ra q=5,+ u=li i=cy f=cp s=ve
+# Rubiacées t=ca d=ve c=si b=en a=se y=ra u=so
+galium-mollugo p=dr,gr h=2,3 q=4 i=pa,cy f=di s=gl,ve
+rubia-peregrina p=gr h=2,3,4 q=5 b=en,de i=cy f=ba s=ac
+# Onagracées c=si u=li q=4 i=gr f=cp
+gaura-lindheimeri p=dr h=2,3 d=al b=en,de a=se,pe s=ve y=bi
+epilobium-parviflorum p=dr h=2,3 d=op,al b=de,en a=se s=ve y=ra f=cp,ai
+# Boraginacées
+lithospermum-officinale p=dr h=2,3 d=al c=si b=en a=se s=ve,ac y=ra q=5 u=so i=sc,gr f=te
+# Violacées
+viola-alba p=ro,et h=1 d=ba c=si b=cr a=pe n=pm s=ve,gl y=bi q=5 u=li i=so f=cp x=sp,ep,st o=ar
+# Scrophulariacées
+verbascum-pulverulentum p=ro,dr h=3,4 d=ba,al c=si b=cr,en a=se,pe s=to y=ra q=5 u=so i=pa f=cp
+# Astéracées p=dr d=al,ba c=si y=ra q=+ i=ca f=ai
+pallenis-spinosa h=1,2 b=en a=se,em s=ve,ep k=mi f=ak
+dittrichia-viscosa h=2,3 d=al b=de,en a=se,em s=ac,ve k=mi o=ar
+carduus-tenuiflorus h=2,3 b=ep,dc,lo s=ep,to a=dk k=tu t=cn
+# Brassicacées y=ra q=4 u=li i=gr c=si d=al,ba
+rapistrum-rugosum p=dr h=1,2,3 b=lo,dc,de a=pe,se s=ve,ac f=sl
+sisymbrium-officinale p=dr h=2,3 b=dc,lo a=pe,se s=ve f=si
+cheiranthus-cheiri p=dr h=2 d=al b=en,de a=pe,se s=ve o=ar f=si
+lepidium-didymum p=et h=1,2 b=dc,de c=pe,bi,si a=pe s=ve,gl q=4,0 o=fe f=sl
+# Fabacées y=bi q=5 f=go x=sp c=tr d=al a=pe b=en,de i=gr
+trifolium-scabrum p=et h=1 i=ca,gl s=ve
+melilotus-alba p=dr h=3,4 b=de s=gl,ve o=ar
+melilotus-indicus p=dr,et h=1,2 b=de s=gl o=ar
+lotus-angustissimus p=et,dr h=1,2 c=tr,pe b=en i=so s=ve
+# Crassulacées
+sedum-telephium p=dr,to h=2,3 s=gl c=si b=de a=se d=al,op y=ra q=5 u=li i=cy,co f=fo x=ch
+# Hydrocharitacées
+elodea-nuttallii p=aq c=si a=se y=ra q=3,0 i=so s=gl d=ve b=de,en
+# Potamogétonacées
+potamogeton-crispus p=aq d=al c=si b=de n=pa y=nu q=0,4 i=ep f=ak s=gl a=em,se
+# Polygonacées
+persicaria-lapathifolia p=dr h=2,3 d=al c=si b=en a=pe x=oc,ta f=ak s=gl,ve y=ra q=5,4 i=ep
+# Joncacées p=to y=nu,ra q=0,6 f=cp
+juncus-conglomeratus h=2,3 c=ab t=cn,ro s=gl i=gl,cy
+juncus-articulatus h=2 p=to,dr d=al,ba c=si b=en a=ga n=pa s=gl i=cy,gl x=rh
+# Cypéracées p=to,dr t=tr d=ba,al c=si b=en a=ga n=pa y=nu q=0 i=ep f=ak s=gl
+carex-riparia h=3,4 x=rh
+carex-elata h=2,3 p=to s=ac
+carex-hirta h=1,2 s=gl,ve x=rh
+# Poacées p=to,dr d=al c=si b=en a=ga n=pa y=nu q=0 f=cy i=pa l=m
+agrostis-stolonifera p=et,dr h=1,2,3 r=0 x=st s=gl
+phalaris-arundinacea p=dr,aq h=3,4 r=0 x=rh s=gl
+brachypodium-sylvaticum h=2,3 r=1 i=ep s=ve
+phleum-pratense h=2,3 r=0,1 i=ep,pa s=gl
+anthoxanthum-odoratum h=2 r=1 i=ep,pa o=ar s=ve,gl
+alopecurus-myosuroides h=2,3 r=1 i=ep,pa s=gl
+piptatherum-miliaceum h=3,4 r=0 s=gl
 '''
 def lire(m):return {k:v.split(',') for k,v in (x.split('=') for x in m)}
 CAR={};com={}
