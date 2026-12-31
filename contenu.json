@@ -1,7 +1,7 @@
 {
- "version": "essai-30",
+ "version": "essai-31",
  "date": "2026-12-31",
- "nouveautes": "30 plantes peu communes rejoignent le Grimoire ! Cherche les points blancs de l’œillet arméria, la collerette de la nigelle et deux nouvelles familles dans l’arbre.",
+ "nouveautes": "20 plantes peu communes rejoignent le Grimoire ! Cherche les deux grands pétales bleus de la misère commune et découvre quatre nouvelles familles dans l’arbre.",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -40,6 +40,24 @@
    "prudence": "On ne les mange pas.",
    "anecdote": "L'une d'elles, la doradille cétérach, peut sécher au soleil et se recroqueviller. À la première pluie, elle reverdit en quelques heures.",
    "guide": "histoire"
+  },
+  {
+   "nom": "Dennstaedtiacées",
+   "latin": "Dennstaedtiaceae",
+   "groupe": "fougeres",
+   "signe": "Grandes frondes souvent très divisées, avec les spores près du bord.",
+   "surnom": "La famille de la fougère-aigle",
+   "dessin": "fougere",
+   "nombre": "environ 265",
+   "texte": "Pour suivre les divisions d’une fronde, pars du grand axe central et remonte une branche latérale jusqu’à sa pointe.",
+   "signes": [
+    "Frondes très découpées chez la fougère-aigle",
+    "Longue tige souterraine rampante",
+    "Petits sacs à spores près du bord"
+   ],
+   "celebres": "Fougère-aigle",
+   "prudence": "Ne consomme pas la fougère-aigle, même au stade de jeune crosse.",
+   "anecdote": "Dans une nappe de fougères-aigles, plusieurs frondes éloignées peuvent appartenir à la même plante."
   },
   {
    "nom": "Polypodiacées",
@@ -115,6 +133,24 @@
    "celebres": "Philodendron, monstera, taro, lentille d'eau",
    "prudence": "Presque toutes contiennent de fines aiguilles qui brûlent la bouche. Ici, aucune ne se mange.",
    "anecdote": "Certains arums chauffent : leur bougie peut dépasser l'air d'une dizaine de degrés, pour mieux répandre son odeur."
+  },
+  {
+   "nom": "Alismatacées",
+   "latin": "Alismataceae",
+   "groupe": "mono",
+   "signe": "Des plantes d’eau dont les fleurs ont souvent trois pétales.",
+   "surnom": "Les fluteaux et les sagittaires",
+   "dessin": "panicule",
+   "nombre": "environ 90",
+   "texte": "Regarde le pied dans la vase puis les fleurs au-dessus de l’eau. Les feuilles des fluteaux se rassemblent à la base.",
+   "signes": [
+    "Herbes aquatiques ou de vase",
+    "Feuilles souvent en rosette",
+    "Trois pétales et trois sépales"
+   ],
+   "celebres": "Fluteau lancéolé, plantain d’eau commun, sagittaire",
+   "prudence": "Le fluteau lancéolé est toxique à l’état frais.",
+   "anecdote": "Les feuilles du fluteau lancéolé rappellent une lance. Celles de la sagittaire commune qui sortent de l’eau évoquent une flèche."
   },
   {
    "nom": "Hydrocharitacées",
@@ -224,6 +260,24 @@
    "celebres": "Asperge, jacinthe, muguet, agave, yucca",
    "prudence": "L'asperge se mange. Le muguet et la dame de onze heures empoisonnent le cœur.",
    "anecdote": "La tequila vient d'une cousine de l'asperge : l'agave bleu."
+  },
+  {
+   "nom": "Commélinacées",
+   "latin": "Commelinaceae",
+   "groupe": "mono",
+   "signe": "Des feuilles alternes dont la base forme une gaine autour de la tige.",
+   "surnom": "Les misères",
+   "dessin": "verte",
+   "nombre": "environ 700",
+   "texte": "Chez la misère commune, regarde la base de la fleur. Une feuille repliée comme une petite barque abrite les boutons.",
+   "signes": [
+    "Tige à nœuds marqués",
+    "Feuilles à base engainante",
+    "Trois pétales souvent inégaux"
+   ],
+   "celebres": "Misère commune, misère de Virginie",
+   "prudence": "Les usages d’une espèce ne valent pas pour toutes les misères.",
+   "anecdote": "Les deux grands pétales bleus de la misère commune attirent le regard. Un troisième pétale, plus discret, se cache dessous."
   },
   {
    "nom": "Joncacées",
@@ -1068,6 +1122,24 @@
    "celebres": "Orobanches, euphraises, rhinanthes",
    "prudence": "On ne les mange pas. Certaines ravagent les champs de tournesol.",
    "anecdote": "Leurs graines, fines comme de la poussière, peuvent attendre des années. Elles ne germent que si elles sentent les racines de leur victime."
+  },
+  {
+   "nom": "Acanthacées",
+   "latin": "Acanthaceae",
+   "groupe": "eudi",
+   "signe": "Fleurs souvent à deux lèvres, accompagnées de bractées bien visibles.",
+   "surnom": "La famille des acanthes",
+   "dessin": "levres",
+   "nombre": "environ 3 200",
+   "texte": "Chez l’acanthe, observe les pièces qui enveloppent chaque fleur. Les bractées sont des feuilles modifiées placées contre la fleur.",
+   "signes": [
+    "Feuilles souvent opposées",
+    "Fleurs souvent symétriques de gauche à droite",
+    "Fruit souvent en capsule"
+   ],
+   "celebres": "Acanthe molle, acanthe épineuse, suzanne aux yeux noirs",
+   "prudence": "Attention aux pointes cachées dans les épis des acanthes.",
+   "anecdote": "Chez l’acanthe molle, le casque violet fait partie du calice. La grande lèvre blanche en dessous appartient à la corolle."
   },
   {
    "nom": "Apiacées",
@@ -54240,6 +54312,2792 @@
     ],
     "f": [
      "di"
+    ]
+   }
+  },
+  {
+   "id": "acanthus-mollis",
+   "n": 378,
+   "nom": "Acanthe molle",
+   "alias": [
+    "Acanthe à feuilles molles"
+   ],
+   "latin": "Acanthus mollis",
+   "famille": "Acanthacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "mur",
+   "signes": [
+    "Grandes feuilles luisantes, profondément découpées.",
+    "Haut épi blanc et pourpre.",
+    "Sous chaque fleur, une petite lame verte qui pique."
+   ],
+   "sosies": [
+    {
+     "nom": "Acanthe épineuse",
+     "toxique": false,
+     "texte": "Ses feuilles sont elles aussi armées de fortes épines. Chez l’acanthe molle, méfie-toi surtout de l’épi."
+    }
+   ],
+   "usage": [
+    "Comestibilité non confirmée. Pour regarder les fleurs, évite les pointes qui les entourent."
+   ],
+   "anecdote": "Tu as peut-être déjà vu ses feuilles sculptées dans la pierre. Elles ont inspiré le décor des chapiteaux corinthiens.",
+   "guide": "defenses",
+   "fleur": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "fruit": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "blanc",
+    "violet"
+   ],
+   "feuille": "decoupee",
+   "milieux": [
+    "mur",
+    "trottoir",
+    "haie"
+   ],
+   "lieux": [
+    "Lac-déversoir des Amidonniers, près du port de l’Embouchure (mai 2015)",
+    "Rive gauche du canal du Midi, au bord de la piste cyclable (juillet 2008)"
+   ],
+   "sources": [
+    "PFAF, Acanthus mollis",
+    "Wikipédia, Acanthe à feuilles molles"
+   ],
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "acanthus-mollis-c1",
+     "par": "Wildfeuer",
+     "lic": "CC BY-SA 3.0",
+     "src": "2007-06-26Acanthus06.jpg",
+     "cadre": [
+      541,
+      800
+     ]
+    }
+   ],
+   "pique": true,
+   "repere": "Les grandes feuilles découpées au pied des briques.",
+   "car": {
+    "p": [
+     "ro",
+     "dr"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl",
+     "ep"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "ba",
+     "op"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "dc",
+     "lo"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "bi"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "ep"
+    ],
+    "f": [
+     "cp"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "alisma-lanceolatum",
+   "n": 379,
+   "nom": "Fluteau lancéolé",
+   "alias": [
+    "Plantain d’eau lancéolé"
+   ],
+   "latin": "Alisma lanceolatum",
+   "famille": "Alismatacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Feuilles pointues qui se rétrécissent vers leur queue.",
+    "Longs rameaux fins disposés par étages.",
+    "Trois petits pétales roses ou presque blancs."
+   ],
+   "sosies": [
+    {
+     "nom": "Plantain d’eau commun",
+     "toxique": false,
+     "texte": "Ses feuilles sont habituellement plus larges, avec une base arrondie ou en cœur. Une feuille isolée peut tromper."
+    }
+   ],
+   "usage": [
+    "La plante fraîche est toxique. Ne la goûte pas."
+   ],
+   "anecdote": "Le feuillage reste près de l’eau, mais les fleurs se dispersent très haut au-dessus. Suis les branches jusqu’aux petits points roses.",
+   "guide": "feuilles",
+   "fleur": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "rose",
+    "blanc"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "eau"
+   ],
+   "lieux": [
+    "Étang entre les logements de l’INSA et le canal du Midi (juillet 2006)",
+    "Grand étang-déversoir de Montaudran (août 2010)"
+   ],
+   "sources": [
+    "Conservatoire botanique national de Bailleul, Plantes protégées et menacées du Nord / Pas-de-Calais, Alisma lanceolatum",
+    "InfoFlora, Flora Helvetica 2018, Alisma lanceolatum"
+   ],
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "alisma-lanceolatum-c1",
+     "par": "Yuvalr",
+     "lic": "CC BY-SA 4.0",
+     "src": "Alisma lanceolatum in rehovot vernal pool (2).JPG",
+     "cadre": [
+      800,
+      533
+     ]
+    }
+   ],
+   "repere": "La touffe aux longs rameaux fins au milieu de la vase.",
+   "car": {
+    "p": [
+     "aq",
+     "ro"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "ba"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pa"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "3"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "pa"
+    ],
+    "f": [
+     "ak"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "commelina-communis",
+   "n": 380,
+   "nom": "Misère commune",
+   "alias": [
+    "Comméline commune"
+   ],
+   "latin": "Commelina communis",
+   "famille": "Commélinacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Deux grands pétales bleu vif au-dessus d’un petit blanc.",
+    "Pièces jaunes en forme de croix devant la fleur.",
+    "Feuilles alternes qui enveloppent les nœuds de la tige."
+   ],
+   "sosies": [
+    {
+     "nom": "Misère de Virginie",
+     "toxique": false,
+     "texte": "Ses trois pétales colorés sont de taille comparable."
+    }
+   ],
+   "usage": [
+    "Les jeunes tiges et feuilles sont consommées cuites dans certaines régions d’Asie. Laisse les pieds des trottoirs et des gouttières sur place."
+   ],
+   "anecdote": "Les petites croix jaunes ressemblent à des étamines. Sur les six étamines de la fleur, seules trois produisent du pollen fertile.",
+   "guide": "fleur",
+   "fleur": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "recolte": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "bleu",
+    "blanc"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "eau"
+   ],
+   "lieux": [
+    "Trottoir de la rue du Chant-du-Merle, au pied d’une bignone (août 2019)",
+    "Berge des Amidonniers, sous le pont du périphérique (octobre 2014)"
+   ],
+   "sources": [
+    "PFAF, Commelina communis",
+    "Étude ethnobotanique de Jianghua, PMC11360554, tableau des plantes alimentaires, n° 36",
+    "PROSEA, Commelina",
+    "InfoFlora, Flora Helvetica 2018, Commelina communis"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "commelina-communis-c1",
+     "par": "Alex Abair",
+     "lic": "CC BY 4.0",
+     "src": "01AA2026 Commelina communis flower.jpg",
+     "cadre": [
+      600,
+      800
+     ]
+    }
+   ],
+   "repere": "Les petites fleurs bleues au pied du poteau.",
+   "car": {
+    "p": [
+     "et",
+     "dr"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "ro"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "ga",
+     "se"
+    ],
+    "n": [
+     "pa"
+    ],
+    "y": [
+     "bi"
+    ],
+    "q": [
+     "3"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "so",
+     "cy"
+    ],
+    "f": [
+     "cp"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "pteridium-aquilinum",
+   "n": 381,
+   "nom": "Fougère-aigle",
+   "alias": [
+    "Grande fougère"
+   ],
+   "latin": "Pteridium aquilinum",
+   "famille": "Dennstaedtiacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Grande fronde dont le contour dessine un triangle.",
+    "Long pied nu sous les premières ramifications.",
+    "Divisions découpées à leur tour en petites plumes."
+   ],
+   "sosies": [
+    {
+     "nom": "Polypode",
+     "toxique": false,
+     "texte": "Sa fronde est divisée une seule fois en longs lobes qui se suivent comme les dents d’un peigne."
+    }
+   ],
+   "usage": [
+    "Toute la plante est toxique, même ses jeunes crosses. Ne la consomme pas."
+   ],
+   "anecdote": "Regarde le dessous d’une fronde adulte. Les petits sacs à spores suivent le bord des divisions, à demi cachés sous une mince marge repliée.",
+   "guide": "generations",
+   "fleur": [],
+   "fruit": [
+    7,
+    8,
+    9
+   ],
+   "recolte": [],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "plume",
+   "milieux": [
+    "sous-bois",
+    "haie",
+    "mur"
+   ],
+   "lieux": [
+    "Rive gauche du canal de Brienne (juin 2017)",
+    "Friche du chemin Lapujade, près de la voie ferrée (avril 2012)"
+   ],
+   "sources": [
+    "PFAF, Pteridium aquilinum",
+    "Washington State University, Brackenfern",
+    "InfoFlora, Flora Helvetica 2018, Pteridium aquilinum"
+   ],
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "pteridium-aquilinum-c1",
+     "par": "Rasbak",
+     "lic": "CC BY-SA 3.0",
+     "src": "Adelaarsvaren plant Pteridium aquilinum.jpg",
+     "cadre": [
+      600,
+      800
+     ]
+    },
+    {
+     "f": "pteridium-aquilinum-c2",
+     "par": "Konrad Lackerbeck",
+     "lic": "CC0",
+     "src": "Adlerfarn Lindberg.JPG",
+     "cadre": [
+      800,
+      600
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2",
+     "3",
+     "4"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve",
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "ba"
+    ],
+    "c": [
+     "bi"
+    ],
+    "b": [
+     "dc",
+     "lo"
+    ],
+    "a": [
+     "pe"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "f": [
+     "sp"
+    ],
+    "x": [
+     "rh"
+    ]
+   }
+  },
+  {
+   "id": "leersia-oryzoides",
+   "n": 382,
+   "nom": "Léersie faux-riz",
+   "alias": [],
+   "latin": "Leersia oryzoides",
+   "famille": "Poacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Longues feuilles vert jaunâtre à bord très rêche.",
+    "Petites collerettes de poils aux nœuds.",
+    "Épillets aplatis sur de fins rameaux souples."
+   ],
+   "sosies": [
+    {
+     "nom": "Paspale à deux épis",
+     "toxique": false,
+     "texte": "Ses épillets s’alignent sur deux branches formant un V. La léersie porte un bouquet ramifié."
+    }
+   ],
+   "usage": [
+    "Aucun usage alimentaire confirmé ici. Évite de glisser tes doigts le long du bord coupant des feuilles."
+   ],
+   "anecdote": "Une partie du bouquet reste souvent cachée dans la gaine de la feuille du haut. Cherche les petits épillets qui en dépassent.",
+   "guide": "herbes",
+   "fleur": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "eau"
+   ],
+   "lieux": [
+    "Rive droite de la Garonne après le pont des Catalans (août 2012)",
+    "Douves de l’écluse sous le pont Saint-Michel (août 2007)"
+   ],
+   "sources": [
+    "University of Tennessee, Tennessee Smart Yards, Leersia oryzoides",
+    "InfoFlora, Flora Helvetica 2018, Leersia oryzoides"
+   ],
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "leersia-oryzoides-c1",
+     "par": "Andrey Zharkikh from Salt Lake City, USA",
+     "lic": "CC BY 2.0",
+     "src": "2015.09.05 13.35.29 IMG 0388 - Flickr - andrey zharkikh.jpg",
+     "cadre": [
+      533,
+      800
+     ]
+    }
+   ],
+   "repere": "La tige aux fins rameaux devant la prairie.",
+   "car": {
+    "p": [
+     "aq",
+     "to",
+     "dr"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ac",
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "ga"
+    ],
+    "n": [
+     "pa"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "i": [
+     "pa"
+    ],
+    "f": [
+     "cy"
+    ],
+    "x": [
+     "st"
+    ],
+    "r": [
+     "0"
+    ],
+    "l": [
+     "m"
+    ]
+   },
+   "cadre": [
+    599,
+    900
+   ]
+  },
+  {
+   "id": "salpichroa-origanifolia",
+   "n": 383,
+   "nom": "Muguet des pampas",
+   "alias": [],
+   "latin": "Salpichroa origanifolia",
+   "famille": "Solanacées",
+   "rarete": "PC",
+   "type": "grimpante",
+   "statut": "toxique",
+   "sosie": "possible",
+   "scene": "mur",
+   "signes": [
+    "Longues tiges qui courent sur le sol ou dans les haies.",
+    "Petites feuilles ovales à bord lisse.",
+    "Clochettes blanches solitaires au départ des feuilles."
+   ],
+   "sosies": [
+    {
+     "nom": "Muguet de mai",
+     "toxique": true,
+     "texte": "Ses clochettes sont toutes sur une même hampe, entre de grandes feuilles qui partent du sol."
+    }
+   ],
+   "usage": [
+    "Cette plante est signalée comme toxique. Ne goûte pas les fruits blancs."
+   ],
+   "anecdote": "Avenue de Casselardit, la même population a été revue en fleurs cinq ans plus tard. Ses rameaux avaient gagné du terrain après les travaux du trottoir.",
+   "guide": "grimpantes",
+   "fleur": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "blanc"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "haie",
+    "mur",
+    "trottoir"
+   ],
+   "lieux": [
+    "Piste cyclable de l’avenue de Casselardit (septembre 2015)",
+    "Même avenue après les travaux (octobre 2020)"
+   ],
+   "sources": [
+    "Department of Natural Resources and Environment Tasmania, Pampas Lily-of-the-Valley",
+    "Wikipédia, Salpichroa origanifolia"
+   ],
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "salpichroa-origanifolia-c1",
+     "par": "Marcia  Stefani",
+     "lic": "CC BY 2.0",
+     "src": "Salpichroa origanifolia 3.jpg",
+     "cadre": [
+      800,
+      600
+     ]
+    }
+   ],
+   "repere": "Les clochettes blanches entre les petites feuilles ovales.",
+   "car": {
+    "p": [
+     "et",
+     "gr"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "so"
+    ],
+    "f": [
+     "ba"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "bidens-tripartita",
+   "n": 384,
+   "nom": "Bident tripartite",
+   "alias": [
+    "Chanvre d’eau"
+   ],
+   "latin": "Bidens tripartita",
+   "famille": "Astéracées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Feuilles opposées souvent divisées en trois lobes dentés.",
+    "Une bordure verte descend sur la queue des feuilles.",
+    "Petites têtes jaunes entourées de longues pointes vertes."
+   ],
+   "sosies": [
+    {
+     "nom": "Bident feuillu",
+     "toxique": false,
+     "texte": "Ses folioles sont bien séparées. La centrale a sa propre petite queue."
+    }
+   ],
+   "usage": [
+    "Un usage des jeunes feuilles est signalé, sans confirmation suffisante. Ne les consomme pas."
+   ],
+   "anecdote": "Les pointes du fruit portent de petits crochets. Un passant qui frôle la plante peut emporter les fruits sur ses vêtements.",
+   "guide": "voyages",
+   "fleur": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "recolte": [],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "lobee",
+   "milieux": [
+    "eau"
+   ],
+   "lieux": [
+    "Ruisseau de Maltemps, à Ginestous (juillet 2013)",
+    "Jardin botanique Henri-Gaussen (septembre 2012)"
+   ],
+   "sources": [
+    "PFAF, Bidens tripartita",
+    "Wikipédia, Bidens tripartita"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "bidens-tripartita-c1",
+     "par": "Lazaregagnidze",
+     "lic": "CC BY-SA 3.0",
+     "src": "Bidens tripartita trifid Bur Marigold ორკბილა (2).JPG",
+     "cadre": [
+      532,
+      800
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "op"
+    ],
+    "c": [
+     "si",
+     "tr"
+    ],
+    "b": [
+     "de",
+     "lo",
+     "dc"
+    ],
+    "a": [
+     "pe"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "0",
+     "+"
+    ],
+    "i": [
+     "ca"
+    ],
+    "k": [
+     "tu",
+     "mi"
+    ],
+    "f": [
+     "ak"
+    ],
+    "x": [
+     "cr"
+    ]
+   }
+  },
+  {
+   "id": "onopordum-acanthium",
+   "n": 385,
+   "nom": "Chardon aux ânes",
+   "alias": [
+    "Onopordon acanthe",
+    "Chardon des ânes"
+   ],
+   "latin": "Onopordum acanthium",
+   "famille": "Astéracées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Feuilles gris blanc couvertes d’un feutre doux.",
+    "Larges ailes épineuses le long de la tige.",
+    "Grosse tête pourpre sur une boule de pointes."
+   ],
+   "sosies": [
+    {
+     "nom": "Cirse commun",
+     "toxique": false,
+     "texte": "Le dessus de ses feuilles est en général bien plus vert et couvert de petites pointes raides."
+    }
+   ],
+   "usage": [
+    "Les jeunes têtes encore fermées ont servi de légume cuit. Les épines sont redoutables. Laisse les pieds de ville sur place."
+   ],
+   "anecdote": "Sur la tige, les ailes piquantes prolongent la base des feuilles. Suis-en une des yeux pour voir où elle rejoint la suivante.",
+   "guide": "defenses",
+   "fleur": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [
+    5,
+    6
+   ],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "rose",
+    "violet"
+   ],
+   "feuille": "decoupee",
+   "milieux": [
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Friche près de la Piste des Géants à Montaudran (juin 2020)",
+    "Entre Jules-Julien et le pont-canal (mai 2007)"
+   ],
+   "sources": [
+    "PFAF, Onopordum acanthium",
+    "Agriculture Canada, The Thistles of Canada, Onopordum acanthium",
+    "InfoFlora, Flora Helvetica 2018, Onopordum acanthium"
+   ],
+   "vie": "bisannuelle",
+   "photos": [
+    {
+     "f": "onopordum-acanthium-c1",
+     "par": "H. Zell",
+     "lic": "CC BY-SA 3.0",
+     "src": "Onopordum acanthium 002.JPG",
+     "cadre": [
+      600,
+      800
+     ]
+    }
+   ],
+   "pique": true,
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2",
+     "3",
+     "4"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ep",
+     "to"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al",
+     "ba"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "ep",
+     "dc",
+     "lo"
+    ],
+    "a": [
+     "dk"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "+"
+    ],
+    "i": [
+     "ca"
+    ],
+    "k": [
+     "tu"
+    ],
+    "f": [
+     "ai"
+    ]
+   }
+  },
+  {
+   "id": "crepis-setosa",
+   "n": 386,
+   "nom": "Crépide à soies",
+   "alias": [],
+   "latin": "Crepis setosa",
+   "famille": "Astéracées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Tiges ramifiées portant plusieurs têtes jaune clair.",
+    "Poils raides jaunâtres jusque sous les fleurs.",
+    "Feuilles du haut à deux pointes qui embrassent la tige."
+   ],
+   "sosies": [
+    {
+     "nom": "Crépide de Nîmes",
+     "toxique": false,
+     "texte": "Ses feuilles sont surtout regroupées au ras du sol."
+    }
+   ],
+   "usage": [
+    "Sa comestibilité reste incertaine. Ne la récolte pas pour une salade."
+   ],
+   "anecdote": "Pour voir les soies, cadre le dessous d’une tête devant une zone sombre. Les poils clairs se détachent sur le fond.",
+   "guide": "pissenlits",
+   "fleur": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "decoupee",
+   "milieux": [
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Zone verte de la Maurine (juillet 2010)",
+    "Rive droite du canal du Midi au port Saint-Sauveur (juin 2011)"
+   ],
+   "sources": [
+    "Native Plant Trust, Go Botany, Crepis setosa",
+    "InfoFlora, Flora Helvetica 2018, Crepis setosa"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "crepis-setosa-c1",
+     "par": "Franz Xaver",
+     "lic": "CC BY-SA 3.0",
+     "src": "Crepis setosa 2.jpg",
+     "cadre": [
+      800,
+      640
+     ]
+    }
+   ],
+   "seve": true,
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "1",
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve",
+     "ac"
+    ],
+    "e": [
+     "bl"
+    ],
+    "d": [
+     "al",
+     "ba"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "de",
+     "dc",
+     "lo"
+    ],
+    "a": [
+     "em",
+     "pe",
+     "se"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "+"
+    ],
+    "i": [
+     "ca"
+    ],
+    "k": [
+     "li"
+    ],
+    "f": [
+     "ai"
+    ]
+   }
+  },
+  {
+   "id": "lepidium-campestre",
+   "n": 387,
+   "nom": "Passerage des champs",
+   "alias": [
+    "Passerage champêtre"
+   ],
+   "latin": "Lepidium campestre",
+   "famille": "Brassicacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Très petites fleurs blanches à quatre pétales.",
+    "Feuilles du haut à deux oreilles pointues autour de la tige.",
+    "Petits fruits plats presque ronds, échancrés au sommet."
+   ],
+   "sosies": [
+    {
+     "nom": "Bourse-à-pasteur",
+     "toxique": false,
+     "texte": "Ses petits fruits sont triangulaires et rappellent des cœurs."
+    }
+   ],
+   "usage": [
+    "Des usages des jeunes feuilles sont rapportés, sans confirmation indépendante suffisante. Ne les goûte pas."
+   ],
+   "anecdote": "Sur la même grappe, tu peux suivre le passage de la fleur au fruit. Regarde tout en bas pour trouver les petits disques déjà formés.",
+   "guide": "fruits",
+   "fleur": [
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "recolte": [],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "couleurs": [
+    "blanc"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Ancien aérodrome de Montaudran (avril 2005)",
+    "Piste cyclable près du pont des Minimes (mai 2007)"
+   ],
+   "sources": [
+    "PFAF, Lepidium campestre",
+    "InfoFlora, Flora Helvetica 2018, Lepidium campestre"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "lepidium-campestre-c1",
+     "par": "AnRo0002",
+     "lic": "CC0",
+     "src": "20200419Lepidium campestre2.jpg",
+     "cadre": [
+      800,
+      600
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "ro",
+     "dr"
+    ],
+    "h": [
+     "1",
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al",
+     "ba"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en",
+     "de",
+     "lo"
+    ],
+    "a": [
+     "em",
+     "pe",
+     "se"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "4"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "gr"
+    ],
+    "f": [
+     "si"
+    ]
+   }
+  },
+  {
+   "id": "medicago-minima",
+   "n": 388,
+   "nom": "Petite luzerne",
+   "alias": [
+    "Luzerne naine"
+   ],
+   "latin": "Medicago minima",
+   "famille": "Fabacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Petites tiges velues, couchées ou à peine redressées.",
+    "Trois folioles et quelques fleurs jaunes par bouquet.",
+    "Gousse en boule hérissée de crochets."
+   ],
+   "sosies": [
+    {
+     "nom": "Minette",
+     "toxique": false,
+     "texte": "Ses petites gousses noircissent et ne portent pas ces longues épines crochues."
+    }
+   ],
+   "usage": [
+    "Pas d’usage alimentaire confirmé ici. Les crochets des fruits peuvent s’accrocher à la peau."
+   ],
+   "anecdote": "La boule épineuse est une gousse enroulée. Sur un gros plan, tu peux compter trois à cinq tours de spirale.",
+   "guide": "trefles",
+   "fleur": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "fruit": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "recolte": [],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "trefle",
+   "milieux": [
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Butte de sable sur la rive droite du canal du Midi (mai 2015)",
+    "Piste cyclable près de l’ancien site AZF (mai 2019)"
+   ],
+   "sources": [
+    "InfoFlora, Flora Helvetica 2018, Medicago minima"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "medicago-minima-c1",
+     "par": "AnRo0002",
+     "lic": "CC0",
+     "src": "20130528Medicago minima1.jpg",
+     "cadre": [
+      600,
+      800
+     ]
+    }
+   ],
+   "pique": true,
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "et",
+     "dr"
+    ],
+    "h": [
+     "1",
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "tr"
+    ],
+    "b": [
+     "en",
+     "de"
+    ],
+    "a": [
+     "pe"
+    ],
+    "y": [
+     "bi"
+    ],
+    "q": [
+     "5"
+    ],
+    "i": [
+     "gr"
+    ],
+    "f": [
+     "go"
+    ],
+    "x": [
+     "sp",
+     "cr"
+    ]
+   }
+  },
+  {
+   "id": "trifolium-striatum",
+   "n": 389,
+   "nom": "Trèfle strié",
+   "alias": [],
+   "latin": "Trifolium striatum",
+   "famille": "Fabacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Trois folioles poilues à nervures latérales bien droites.",
+    "Petites têtes roses posées contre les feuilles.",
+    "Après la floraison, les calices rougissent et gonflent."
+   ],
+   "sosies": [
+    {
+     "nom": "Trèfle pied-de-lièvre",
+     "toxique": false,
+     "texte": "Ses longs pompons soyeux sont portés au bout d’une queue bien dégagée des feuilles."
+    }
+   ],
+   "usage": [
+    "Les usages des autres trèfles ne permettent pas de conclure pour celui-ci. Pas de cueillette."
+   ],
+   "anecdote": "Quand les pétales tombent, le calice velu reste en place. Il forme autour du fruit une petite enveloppe ventrue à dents raides.",
+   "guide": "trefles",
+   "fleur": [
+    5,
+    6,
+    7
+   ],
+   "fruit": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "couleurs": [
+    "rose",
+    "blanc"
+   ],
+   "feuille": "trefle",
+   "milieux": [
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Au pied des charmes, allées Charles-de-Fitte (mai 2019)",
+    "Prairies de l’École nationale vétérinaire (mai 2019)"
+   ],
+   "sources": [
+    "InfoFlora, Flora Helvetica 2018, Trifolium striatum"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "trifolium-striatum-c1",
+     "par": "Stefan.lefnaer",
+     "lic": "CC BY-SA 4.0",
+     "src": "Trifolium striatum sl26.jpg",
+     "cadre": [
+      597,
+      800
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "dr",
+     "et"
+    ],
+    "h": [
+     "1",
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "tr"
+    ],
+    "b": [
+     "en",
+     "de"
+    ],
+    "a": [
+     "pe"
+    ],
+    "y": [
+     "bi"
+    ],
+    "q": [
+     "5"
+    ],
+    "i": [
+     "ca"
+    ],
+    "f": [
+     "go"
+    ],
+    "x": [
+     "sp"
+    ]
+   }
+  },
+  {
+   "id": "vicia-bithynica",
+   "n": 390,
+   "nom": "Vesce de Bithynie",
+   "alias": [],
+   "latin": "Vicia bithynica",
+   "famille": "Fabacées",
+   "rarete": "PC",
+   "type": "grimpante",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Une à trois paires de folioles suivies d’une vrille.",
+    "Deux petites pièces très dentées au départ de la feuille.",
+    "Grand pétale pourpre au-dessus de deux ailes blanchâtres."
+   ],
+   "sosies": [
+    {
+     "nom": "Vesce cultivée",
+     "toxique": false,
+     "texte": "Ses feuilles comptent souvent bien plus de paires de folioles et les ailes de la fleur sont colorées."
+    }
+   ],
+   "usage": [
+    "Ne prends pas ses graines pour des petits pois. Sa comestibilité n’est pas confirmée."
+   ],
+   "anecdote": "Les deux pièces dentées s’appellent des stipules. Sur cette vesce, elles sont assez grandes pour qu’on les prenne pour de petites feuilles.",
+   "guide": "grimpantes",
+   "fleur": [
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "recolte": [],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "couleurs": [
+    "violet",
+    "blanc"
+   ],
+   "feuille": "plume",
+   "milieux": [
+    "pelouse",
+    "haie"
+   ],
+   "lieux": [
+    "Versant sud de Pech-David, face à Larrey (mai 2004)",
+    "Pelouses des allées Jules-Guesde (mai 2014)"
+   ],
+   "sources": [
+    "FloreAlpes, Vicia bithynica",
+    "Wikipédia, Vicia bithynica"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "vicia-bithynica-c1",
+     "par": "Krzysztof Ziarnek, Kenraiz",
+     "lic": "CC BY 4.0",
+     "src": "Vicia bithynica kz02.jpg",
+     "cadre": [
+      800,
+      600
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "gr",
+     "dr"
+    ],
+    "h": [
+     "2"
+    ],
+    "t": [
+     "cn",
+     "ca"
+    ],
+    "s": [
+     "ve",
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "pe"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "y": [
+     "bi"
+    ],
+    "q": [
+     "5"
+    ],
+    "i": [
+     "so",
+     "gr"
+    ],
+    "f": [
+     "go"
+    ],
+    "x": [
+     "sp",
+     "vr"
+    ]
+   }
+  },
+  {
+   "id": "hypericum-tetrapterum",
+   "n": 391,
+   "nom": "Millepertuis à quatre ailes",
+   "alias": [
+    "Millepertuis à quatre angles"
+   ],
+   "latin": "Hypericum tetrapterum",
+   "famille": "Hypéricacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "possible",
+   "scene": "canal",
+   "signes": [
+    "Quatre fines ailes longent la tige carrée.",
+    "Feuilles opposées sans queue, à bord plat.",
+    "Petites fleurs jaunes à cinq pétales et nombreuses étamines."
+   ],
+   "sosies": [
+    {
+     "nom": "Millepertuis",
+     "toxique": true,
+     "texte": "Le millepertuis perforé porte deux lignes en relief sur la tige au lieu de quatre ailes."
+    }
+   ],
+   "usage": [
+    "La plante est signalée comme toxique pour les chevaux, les moutons et les bovins. Ne l’utilise pas en tisane."
+   ],
+   "anecdote": "À Toulouse, deux écluses ont livré des observations de cette plante des lieux humides. Sur un mur mouillé, cherche ses tiges dans les joints.",
+   "guide": "tiges",
+   "fleur": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "eau",
+    "mur"
+   ],
+   "lieux": [
+    "Murs de l’écluse de Lalande, sur le canal latéral (juillet 2013)",
+    "Écluse du pont Saint-Michel (août 2016)"
+   ],
+   "sources": [
+    "Fiche Hypericum tetrapterum, St Peter’s wort, weeds.mangrovemountain.net",
+    "Toxicology for Australian Veterinarians, Hypericum tetrapterum",
+    "InfoFlora, Flora Helvetica 2018, Hypericum tetrapterum"
+   ],
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "hypericum-tetrapterum-c1",
+     "par": "Liné1",
+     "lic": "CC BY-SA 3.0",
+     "src": "Hypericum tetrapterum 03 by Line1.jpg",
+     "cadre": [
+      800,
+      600
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "cn",
+     "ca"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "op"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "se"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "cy",
+     "pa"
+    ],
+    "f": [
+     "cp"
+    ]
+   }
+  },
+  {
+   "id": "hypericum-humifusum",
+   "n": 392,
+   "nom": "Millepertuis couché",
+   "alias": [
+    "Millepertuis discret"
+   ],
+   "latin": "Hypericum humifusum",
+   "famille": "Hypéricacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "mur",
+   "signes": [
+    "Tiges fines plaquées au sol puis relevées au bout.",
+    "Petites feuilles ovales bordées de points noirs dessous.",
+    "Cinq pétales jaunes à peine plus longs que les sépales."
+   ],
+   "sosies": [
+    {
+     "nom": "Millepertuis à quatre ailes",
+     "toxique": true,
+     "texte": "Sa tige dressée porte quatre côtes bien saillantes. Le couché n’a que deux lignes discrètes."
+    }
+   ],
+   "usage": [
+    "Pas de consommation ni d’infusion. Les propriétés d’un millepertuis ne valent pas forcément pour les autres."
+   ],
+   "anecdote": "Rue Lascrosses, il a même fleuri dans les jardinières en décembre puis en février. Ces deux observations locales expliquent les mois inhabituels du calendrier.",
+   "guide": "tiges",
+   "fleur": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12
+   ],
+   "fruit": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "trottoir",
+    "mur",
+    "pelouse"
+   ],
+   "lieux": [
+    "Jardinières blanches de la cité administrative, rue Lascrosses (décembre 2006)",
+    "Même rue, dans les grandes jardinières (février 2007)",
+    "Friche du boulevard Escande (mars 2008)"
+   ],
+   "sources": [
+    "Wikipédia, Hypericum humifusum",
+    "InfoFlora, Flora Helvetica 2018, Hypericum humifusum"
+   ],
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "hypericum-humifusum-c1",
+     "par": "Kristian Peters (Fabelfroh)",
+     "lic": "CC BY-SA 3.0",
+     "src": "Hypericum humifusum.jpeg",
+     "cadre": [
+      800,
+      600
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "et"
+    ],
+    "h": [
+     "1"
+    ],
+    "t": [
+     "cn",
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "op"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "se"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "cy",
+     "pa"
+    ],
+    "f": [
+     "cp"
+    ],
+    "x": [
+     "ta"
+    ]
+   }
+  },
+  {
+   "id": "orobanche-minor",
+   "n": 393,
+   "nom": "Orobanche du trèfle",
+   "alias": [
+    "Petite orobanche"
+   ],
+   "latin": "Orobanche minor",
+   "famille": "Orobanchacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Tige jaune brun à petites écailles, sans feuilles vertes.",
+    "Fleurs en tubes arqués, veinées de violet.",
+    "Au bout de chaque fleur, un stigmate pourpre ou violet."
+   ],
+   "sosies": [
+    {
+     "nom": "Orobanche du lierre",
+     "toxique": false,
+     "texte": "Cherche le lierre à ses pieds et un stigmate plutôt jaune. La plante voisine ne suffit pas pour trancher."
+    }
+   ],
+   "usage": [
+    "Pas d’usage alimentaire confirmé. Laisse la tige attachée à sa plante hôte."
+   ],
+   "anecdote": "Elle puise sa nourriture dans les racines d’une autre plante. Le trèfle est un hôte fréquent, mais elle peut aussi se fixer sur une carotte sauvage.",
+   "guide": "voleuses",
+   "fleur": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "fruit": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "recolte": [],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "couleurs": [
+    "jaune",
+    "violet",
+    "rose"
+   ],
+   "feuille": "aucune",
+   "milieux": [
+    "pelouse"
+   ],
+   "lieux": [
+    "Île du Ramier, à la pointe de l’île du Casino (avril 2016)",
+    "Prairie à Pouvourville, près du Castel (juin 2013)"
+   ],
+   "sources": [
+    "PFAF, Orobanche minor",
+    "Oregon State University, Small broomrape",
+    "InfoFlora, Flora Helvetica 2018, Orobanche minor"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "orobanche-minor-c1",
+     "par": "Didier Descouens",
+     "lic": "CC BY-SA 4.0",
+     "src": "(MHNT) Orobanche minor.jpg",
+     "cadre": [
+      552,
+      800
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "1",
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "c": [
+     "ab"
+    ],
+    "y": [
+     "bi"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "ep"
+    ],
+    "f": [
+     "cp"
+    ]
+   }
+  },
+  {
+   "id": "ranunculus-sardous",
+   "n": 394,
+   "nom": "Renoncule sarde",
+   "alias": [],
+   "latin": "Ranunculus sardous",
+   "famille": "Renonculacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "possible",
+   "scene": "colline",
+   "signes": [
+    "Petite tige velue, sans renflement à la base.",
+    "Feuilles du bas divisées en trois parties dentées.",
+    "Sous les pétales jaunes, les sépales se rabattent vers le bas."
+   ],
+   "sosies": [
+    {
+     "nom": "Renoncule bulbeuse",
+     "toxique": true,
+     "texte": "Ses sépales se rabattent aussi, mais le bas de sa tige est renflé comme un petit bulbe."
+    }
+   ],
+   "usage": [
+    "Cette renoncule est toxique. Ne la goûte pas et évite le contact avec son suc."
+   ],
+   "anecdote": "Pour voir les sépales, photographie une fleur de côté. De dessus, les pétales jaunes cachent complètement ces petites pièces vertes.",
+   "guide": "boutons",
+   "fleur": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "fruit": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "recolte": [],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "lobee",
+   "milieux": [
+    "pelouse",
+    "eau"
+   ],
+   "lieux": [
+    "Bord de l’Hers à Montaudran (avril 2005)",
+    "Friche des Ponts-Jumeaux (mai 2005)"
+   ],
+   "sources": [
+    "INRAE, Hypp, Ranunculus sardous",
+    "InfoFlora, Flora Helvetica 2018, Ranunculus sardous"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "ranunculus-sardous-c1",
+     "par": "Kristian Peters (Fabelfroh)",
+     "lic": "CC BY-SA 3.0",
+     "src": "Ranunculus sardous detail.jpeg",
+     "cadre": [
+      800,
+      600
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "1",
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al",
+     "ba"
+    ],
+    "c": [
+     "si",
+     "tr"
+    ],
+    "b": [
+     "lo",
+     "dc",
+     "de"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pm"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "so",
+     "cy"
+    ],
+    "f": [
+     "ak"
+    ]
+   }
+  },
+  {
+   "id": "veronica-chamaedrys",
+   "n": 395,
+   "nom": "Véronique petit-chêne",
+   "alias": [],
+   "latin": "Veronica chamaedrys",
+   "famille": "Plantaginacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "canal",
+   "signes": [
+    "Deux lignes de poils sur la tige.",
+    "Feuilles opposées à fortes dents.",
+    "Grappes de fleurs bleues veinées, à gorge blanche."
+   ],
+   "sosies": [
+    {
+     "nom": "Véronique de Perse",
+     "toxique": false,
+     "texte": "Ses fleurs sont isolées sur de longues queues au départ des feuilles."
+    }
+   ],
+   "usage": [
+    "Des usages en infusion sont rapportés, mais je n’ai pas assez de confirmations pour la classer comestible."
+   ],
+   "anecdote": "Tourne autour d’une tige à contre-jour. Les poils forment deux files étroites et laissent presque nu le reste de sa surface.",
+   "guide": "toucher",
+   "fleur": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "fruit": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "recolte": [],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "bleu"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "pelouse",
+    "haie",
+    "sous-bois"
+   ],
+   "lieux": [
+    "Sous un aulne en bord de Garonne, à Empalot (avril 2017)",
+    "Butte du monument de la Résistance, au Jardin des Plantes (avril 2012)"
+   ],
+   "sources": [
+    "PFAF, Veronica chamaedrys",
+    "InfoFlora, Flora Helvetica 2018, Veronica chamaedrys"
+   ],
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "veronica-chamaedrys-c1",
+     "par": "Didier Descouens",
+     "lic": "CC BY-SA 4.0",
+     "src": "(MHNT) Veronica chamaedrys - Plant Habit.jpg",
+     "cadre": [
+      587,
+      800
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "dr",
+     "et"
+    ],
+    "h": [
+     "1",
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "op"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "de",
+     "cr"
+    ],
+    "a": [
+     "se",
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "bi",
+     "ra"
+    ],
+    "q": [
+     "4"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "gr"
+    ],
+    "f": [
+     "cp"
+    ]
+   }
+  },
+  {
+   "id": "viola-arvensis",
+   "n": 396,
+   "nom": "Pensée des champs",
+   "alias": [
+    "Pensée commune"
+   ],
+   "latin": "Viola arvensis",
+   "famille": "Violacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "aucun",
+   "scene": "ville",
+   "signes": [
+    "Petite fleur crème, jaune vif à la gorge.",
+    "Sépales verts souvent aussi longs que les pétales.",
+    "Grandes stipules découpées au pied des feuilles."
+   ],
+   "sosies": [
+    {
+     "nom": "Pensée tricolore",
+     "toxique": false,
+     "texte": "Ses pétales dépassent généralement les sépales. Le violet seul ne suffit pas à les distinguer."
+    }
+   ],
+   "usage": [
+    "Les fleurs de cette espèce ont un usage alimentaire reconnu. Laisse sur place celles des trottoirs et des terrains traités."
+   ],
+   "anecdote": "Même une pensée des champs peut avoir du violet sur ses deux pétales du haut. Compare la longueur des pièces vertes et des pétales de profil.",
+   "guide": "couleurs",
+   "fleur": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [
+    4,
+    5,
+    6
+   ],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "blanc",
+    "jaune",
+    "violet"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Zone verte de la Maurine (juin 2008)",
+    "Trottoir à l’entrée de la rue Ausone (juin 2016)"
+   ],
+   "sources": [
+    "Plantlife, Field Pansy",
+    "Université d’Aarhus, Greenhouses Aarhus, Field pansy (Viola arvensis)",
+    "InfoFlora, Flora Helvetica 2018, Viola arvensis"
+   ],
+   "vie": "annuelle",
+   "photos": [
+    {
+     "f": "viola-arvensis-c1",
+     "par": "Didier Descouens",
+     "lic": "CC BY-SA 4.0",
+     "src": "(MHNT) Viola arvensis - flower.jpg",
+     "cadre": [
+      800,
+      663
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "dr",
+     "et"
+    ],
+    "h": [
+     "1",
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "cr",
+     "de"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "bi"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "so"
+    ],
+    "f": [
+     "cp"
+    ],
+    "x": [
+     "sp",
+     "ep"
+    ]
+   }
+  },
+  {
+   "id": "viola-riviniana",
+   "n": 397,
+   "nom": "Violette de Rivinus",
+   "alias": [],
+   "latin": "Viola riviniana",
+   "famille": "Violacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "aucun",
+   "scene": "colline",
+   "signes": [
+    "Feuilles en cœur presque aussi larges que longues.",
+    "Pétales larges, bleu violet.",
+    "Éperon épais et pâle, souvent échancré au bout."
+   ],
+   "sosies": [
+    {
+     "nom": "Violette de Reichenbach",
+     "toxique": false,
+     "texte": "Son éperon est plus mince et violet foncé. Compare les fleurs de côté."
+    }
+   ],
+   "usage": [
+    "Les usages rapportés des jeunes feuilles ne sont pas suffisamment confirmés ici. Ne la goûte pas."
+   ],
+   "anecdote": "Pour voir l’éperon, regarde derrière la fleur. Cette petite poche qui pointe vers l’arrière prolonge le pétale du bas.",
+   "guide": "fleur",
+   "fleur": [
+    3,
+    4,
+    5
+   ],
+   "fruit": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "recolte": [],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "violet",
+    "bleu"
+   ],
+   "feuille": "coeur",
+   "milieux": [
+    "sous-bois",
+    "haie",
+    "pelouse"
+   ],
+   "lieux": [
+    "Rive droite du canal du Midi, près de l’université Paul-Sabatier (mars 2017)",
+    "Terre-plein rue d’Assalit (avril 2012)"
+   ],
+   "sources": [
+    "PFAF, Viola riviniana",
+    "InfoFlora, Flora Helvetica 2018, Viola riviniana"
+   ],
+   "vie": "vivace",
+   "photos": [
+    {
+     "f": "viola-riviniana-c1",
+     "par": "Ulrika from Västergötland, Sweden",
+     "lic": "CC BY 2.0",
+     "src": "Ulrika - Skogsviol, Viola riviniana (by).jpg",
+     "cadre": [
+      600,
+      800
+     ]
+    },
+    {
+     "f": "viola-riviniana-c2",
+     "par": "AnRo0002",
+     "lic": "CC0",
+     "src": "20180408Viola riviniana3.jpg",
+     "cadre": [
+      800,
+      600
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "1",
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al",
+     "ba"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "cr"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pm"
+    ],
+    "y": [
+     "bi"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "so"
+    ],
+    "f": [
+     "cp"
+    ],
+    "x": [
+     "sp",
+     "ep"
     ]
    }
   }

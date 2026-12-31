@@ -489,6 +489,40 @@ centaurium-erythraea p=dr,ro h=1,2 t=ca d=op,ba c=si b=en a=se s=gl y=ra q=5 u=s
 agrimonia-eupatoria p=dr h=2,3 d=al c=pe b=de a=pe s=ve,ac y=ra q=5 u=li i=gr f=ak x=sp
 # Rubiacées
 cruciata-laevipes p=dr h=2,3 t=ca d=ve c=si b=en a=se s=ve y=ra q=4 u=so i=cy,gl f=di
+# Acanthacées
+acanthus-mollis p=ro,dr h=2,3 d=ba,op c=si b=dc,lo a=pe y=bi u=so i=ep f=cp s=gl,ep
+# Alismatacées
+alisma-lanceolatum p=aq,ro h=2,3 d=ba c=si b=en a=pe n=pa s=gl y=ra q=3 u=li i=pa f=ak
+# Commélinacées
+commelina-communis p=et,dr h=2,3 d=al c=si b=en a=ga,se n=pa y=bi q=3 u=li i=so,cy f=cp
+# Dennstaedtiacées
+pteridium-aquilinum p=dr h=2,3,4 d=ba c=bi b=dc,lo a=pe s=ve,gl y=nu q=0 f=sp x=rh
+# Poacées
+leersia-oryzoides p=aq,to,dr h=2,3 d=al c=si b=en a=ga n=pa y=nu q=0 f=cy i=pa l=m r=0 s=ac,ve x=st
+# Solanacées
+salpichroa-origanifolia p=et,gr h=2,3 d=al c=si b=en a=pe y=ra q=5 u=so i=so f=ba s=ve
+# Astéracées p=dr d=al c=si y=ra q=+ i=ca f=ai
+bidens-tripartita h=2,3 d=op c=si,tr b=de,lo,dc a=pe s=gl k=tu,mi q=0,+ f=ak x=cr
+onopordum-acanthium h=2,3,4 d=al,ba b=ep,dc,lo s=ep,to a=dk k=tu
+crepis-setosa h=1,2 d=al,ba b=de,dc,lo a=em,pe,se k=li s=ve,ac
+# Brassicacées
+lepidium-campestre p=ro,dr h=1,2 d=al,ba c=si b=en,de,lo a=em,pe,se y=ra q=4 u=li i=gr f=si s=ve
+# Fabacées y=bi q=5 f=go x=sp c=tr d=al a=pe b=en,de i=gr
+medicago-minima p=et,dr h=1,2 s=ve x=sp,cr
+trifolium-striatum p=dr,et h=1,2 i=ca s=ve
+vicia-bithynica p=gr,dr h=2 t=cn,ca c=pe i=so,gr x=sp,vr b=en s=ve,gl
+# Hypéricacées d=op c=si b=en a=se s=gl y=ra q=5 u=li i=cy,pa f=cp
+hypericum-tetrapterum p=dr h=2,3 t=cn,ca
+hypericum-humifusum p=et h=1 t=cn,ro x=ta
+# Orobanchacées
+orobanche-minor p=dr h=1,2 c=ab s=ve y=bi u=so i=ep f=cp
+# Renonculacées
+ranunculus-sardous p=dr h=1,2 d=al,ba c=si,tr a=pe b=lo,dc,de n=pm s=ve y=ra q=5 u=li i=so,cy f=ak
+# Plantaginacées
+veronica-chamaedrys p=dr,et h=1,2 d=op c=si b=de,cr a=se,pe y=bi,ra q=4 u=so i=gr s=ve f=cp
+# Violacées h=1,2 c=si b=cr a=pe y=bi q=5 u=li i=so f=cp x=sp,ep
+viola-arvensis p=dr,et d=al b=cr,de s=ve
+viola-riviniana p=dr d=al,ba n=pm
 '''
 def lire(m):return {k:v.split(',') for k,v in (x.split('=') for x in m)}
 CAR={};com={}
