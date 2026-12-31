@@ -48,9 +48,25 @@ const masque=(G,t)=>COTES.reduce((a,[i,j],n)=>a+(G.get(cle(t.x+i,t.y+j))?.s===t.
 const place=(x,y)=>`left:${(x-E_.x0)*E_.t}px;top:${(y-E_.y0)*E_.h}px`;
 /* Une tuile endormie en réserve se montre telle qu'elle s'est endormie. */
 const reveil=t=>t.gel&&t.p?{...t,p:{...t.p,eau:t.p.eau+Date.now()-t.gel}}:t;
+/* Même disponibilité que les boutons sur la fiche. Une ligne, même
+   quand les pucerons et la soif accompagnent les trois soins. */
+function reperesJ(q,e){
+  if(!q||q.mort||CH||JA.voile||repiquage)return [];
+  const l=[];
+  if(q.inf)l.push(['puc','Pucerons',I('puceron')]);
+  if(!e.mure){
+    if(!q.fert&&accessibleSoin('purin'))l.push(['purin','Purin d’ortie',iconeSoin('purin')]);
+    if(!q.vers&&accessibleSoin('vers'))l.push(['vers','Vers de terre',iconeSoin('vers')]);
+    if(peutQuizJ(q))l.push(['quiz','Quiz','<img src="img/jardin/quiz.webp" alt="">']);
+  }
+  if(e.soif)l.push(['soif','Eau',I('goutte')]);
+  else if(e.mure)l.push(['panier','Récolte',I('panier')]);
+  return l;
+}
 function tuileH(a,G,attr,cl=''){
   const t=reveil(a.t||a),q=t.p,e=q&&etat(t),p=q&&P[q.id],dit=t.st?`Statue des ${t.st}`:t.r?nomEquipement(t.r):!q?`${SOLS[t.s].nom}, tuile libre`:`${p.nom}, ${q.mort?'morte':e.mure?'à récolter':q.inf?'a des pucerons':e.sec?'a très soif':e.soif?'a bientôt soif':'pousse'}`;
-  return`<button class="tuile t-${t.s} ${q?`e${e.stade}`:t.r||t.st?'':'vide'} ${q?.mort?'morte':e?.mure?'mure':''} ${e?.sec?'seche':''} ${cl}" ${attr} aria-label="${esc(dit)}" style="${place(a.x,a.y)};--z:${2*(a.y-E_.y0)+2}"><i class="sol" style="${fondSol(t.s,masque(G,a),((a.x*7+a.y*5)%3+3)%3)}"></i>${q?plante(t):t.st?statueH(t.st):t.r?dessinEquipement(t.r):'<b class="plus">+</b>'}${q&&!q.mort&&q.inf?`<i class="badge puc">${I('puceron')}</i>`:''}${q&&!q.mort&&e.soif?`<i class="badge soif">${I('goutte')}</i>`:e?.mure?`<i class="badge">${I('panier')}</i>`:''}</button>`;
+  const signes=reperesJ(q,e);
+  return`<button class="tuile t-${t.s} ${q?`e${e.stade}`:t.r||t.st?'':'vide'} ${q?.mort?'morte':e?.mure?'mure':''} ${e?.sec?'seche':''} ${cl}" ${attr} aria-label="${esc([dit,...signes.map(x=>x[1])].join(', '))}" style="${place(a.x,a.y)};--z:${2*(a.y-E_.y0)+2}"><i class="sol" style="${fondSol(t.s,masque(G,a),((a.x*7+a.y*5)%3+3)%3)}"></i>${q?plante(t):t.st?statueH(t.st):t.r?dessinEquipement(t.r):'<b class="plus">+</b>'}${signes.length?`<span class="il-reperes" style="--nb:${signes.length}">${signes.map(([k,nom,im])=>`<i class="badge ${k}" title="${nom}">${im}</i>`).join('')}</span>`:''}</button>`;
 }
 const loin=()=>reglage('vue-ile')==='loin';
 function mesurer(T,marge){

@@ -44,23 +44,27 @@ Cache les mots du nom dans les signes, sinon la réponse se lit dans la question
 
 `nu`, `cacher(p,t)`, `questionsPlante(p)`, `RANG`, `paquet`, `actif_`, `aRevoir`, `parJour`
 
-une séance (ligne 52)
+Garder la question ouverte et les reprises après erreur. Seules les (ligne 52)
+
+`reglerQuiz(n)`
+
+une séance (ligne 73)
 
 `etatPaquet(d)`, `seance(d,plus)`, `suivante()`, `classer(g)`, `repondre(k)`
 
-les pages (ligne 75)
+les pages (ligne 96)
 
 `vueQuiz(d)`
 
-Les gestes du quiz ; renvoie vrai si le geste était pour lui. (ligne 97)
+Les gestes du quiz ; renvoie vrai si le geste était pour lui. (ligne 120)
 
 `gesteQuiz(d)`
 
-chapitres lus (ligne 106)
+chapitres lus (ligne 129)
 
 `guet`, `pied_`, `marquer(id,oui)`
 
-Un chapitre est lu quand sa fin reste un instant à l'écran. (ligne 113)
+Un chapitre est lu quand sa fin reste un instant à l'écran. (ligne 136)
 
 `guetter(id)`
 
@@ -95,79 +99,81 @@ Version 5 : rembourser les achats retirés une seule fois. Ne jamais écrêter l
 
 Les longs délais de l'ancien tirage repartent au nouveau rythme. (ligne 50)
 
+Les anciennes heures de repos n'ont plus cours. Les niveaux, (ligne 59)
+
 `garderJ`
 
-les règles (ligne 62)
+les règles (ligne 68)
 
 `saison`, `dureeJ`, `pousseMs`, `repart`, `autour`, `parVent`, `pollinisee`, `sousHotel`, `protegee`, `valeur`, `prixTuile`, `prixGraine`, `ruches`, `prixSoin`, `vivantes`, `futsPoses`, `pluieJ`, `capaciteJ`, `placeEau`, `pailleJ`, `boitJ`, `manque`, `pucerons`, `avancer(t,now=Date.now()`, `remplir(now=Date.now()`, `humide`, `etat(t)`
 
-Sous le voile, les heures notées glissent avec le temps : le jardin se réveille comme il s'est endormi. (ligne 104)
+Sous le voile, les heures notées glissent avec le temps : le jardin se réveille comme il s'est endormi. (ligne 110)
 
 `glisserT`, `glisserJ(j,d)`, `avancerTout()`
 
-Chaque plante trouvée dans la vraie vie offre un sachet, une seule fois. (ligne 108)
+Chaque plante trouvée dans la vraie vie offre un sachet, une seule fois. (ligne 114)
 
 `offrir()`, `aFaire`
 
-petits mots (ligne 111)
+petits mots (ligne 117)
 
 `temps`, `enJours`, `sous`, `SOLEIL`, `jauges`
 
-La moitié droite de chaque dessin contient la plante adulte. Seule son échelle varie. (ligne 117)
+La moitié droite de chaque dessin contient la plante adulte. Seule son échelle varie. (ligne 123)
 
 `plante(t)`
 
-Dans le jardin, seule la plante se déplace. Construire garde la tuile entière. (ligne 122)
+Dans le jardin, seule la plante se déplace. Construire garde la tuile entière. (ligne 128)
 
 `repiquage`, `peutRecevoir`, `tuile`, `choisirSol(t)`, `replanter(t)`
 
-L'heure du ciel suit à peu près le soleil de Toulouse. (ligne 144)
+L'heure du ciel suit à peu près le soleil de Toulouse. (ligne 150)
 
 `ciel()`, `pilulePiece`, `bourse`
 
-Ce que chaque tuile libre peut recevoir, en variant les plantes autant que possible. (ligne 148)
+Ce que chaque tuile libre peut recevoir, en variant les plantes autant que possible. (ligne 154)
 
 `semis()`, `outils()`
 
-la page du jardin (ligne 157)
+la page du jardin (ligne 163)
 
 `tempsPaillis`, `etatPaillis`, `conseil`, `vueJardin(a)`, `majJardin()`, `boiteJ`
 
-Une pièce qui s'envole, des gouttes qui tombent. (ligne 179)
+Une pièce qui s'envole, des gouttes qui tombent. (ligne 185)
 
 `envol(i,t,cl='')`, `gouttes(i)`, `assoiffees`
 
-L'eau va d'abord aux plus assoiffées. On ne paie que ce qui manque : arroser tôt ne gaspille rien. (ligne 183)
+L'eau va d'abord aux plus assoiffées. On ne paie que ce qui manque : arroser tôt ne gaspille rien. (ligne 189)
 
 `arroser(L)`
 
-Recalculer la place après la pluie, même si le marché est resté ouvert. (ligne 190)
+Recalculer la place après la pluie, même si le marché est resté ouvert. (ligne 196)
 
 `acheterEau(n)`, `recolter(i,seul=true)`
 
-Une graine arrive dans une terre à peine humide : il faut l'arroser. (ligne 206)
+Une graine arrive dans une terre à peine humide : il faut l'arroser. (ligne 212)
 
 `semer(i,id)`
 
-Un soin sort de la réserve, ou s'achète sur-le-champ. (ligne 211)
+Un soin sort de la réserve, ou s'achète sur-le-champ. (ligne 217)
 
-`soin(k,i)`, `ligneGraine`, `iconeSoin`, `boutonSoin`, `nomEquipement`, `dessinEquipement`, `ouvrirEquipement(i)`, `ouvrirTuile(i)`, `deplacer`, `changer(i)`
+`soin(k,i)`, `ligneGraine`, `iconeSoin`, `accessibleSoin`, `boutonSoin`, `nomEquipement`, `dessinEquipement`, `ouvrirEquipement(i)`, `ouvrirTuile(i)`, `deplacer`, `changer(i)`
 
-Une autre nature de sol doit convenir aux voisines, et ne pas priver un trottoir de son muret. (ligne 269)
+Une autre nature de sol doit convenir aux voisines, et ne pas priver un trottoir de son muret. (ligne 276)
 
-le marché (ligne 272)
+le marché (ligne 279)
 
 `marchePaillis()`, `marcheEau(n)`, `marcheSoins(n)`, `vueMarche()`, `aideJ`
 
-Les gestes du jardin ; renvoie vrai si le geste était pour lui. (ligne 327)
+Les gestes du jardin ; renvoie vrai si le geste était pour lui. (ligne 334)
 
 `gesteJardin(d)`
 
-ouverture, sauvegarde (ligne 364)
+ouverture, sauvegarde (ligne 371)
 
 `ouvrirJ()`
 
-Un jardin restauré reprend là où il en était : le temps passé dans le fichier ne compte pas. (ligne 366)
+Un jardin restauré reprend là où il en était : le temps passé dans le fichier ne compte pas. (ligne 373)
 
 `rendreJ(l,quand)`
 
@@ -196,31 +202,35 @@ le dessin (ligne 43)
 
 Une tuile endormie en réserve se montre telle qu'elle s'est endormie. (ligne 49)
 
-`reveil`, `tuileH(a,G,attr,cl='')`, `loin`, `mesurer(T,marge)`, `ile(T,tuiles,plus='')`, `scene()`
+`reveil`
 
-Redessine tout l'îlot sans que l'endroit regardé bouge. (ligne 68)
+Même disponibilité que les boutons sur la fiche. Une ligne, même (ligne 51)
+
+`reperesJ(q,e)`, `tuileH(a,G,attr,cl='')`, `loin`, `mesurer(T,marge)`, `ile(T,tuiles,plus='')`, `scene()`
+
+Redessine tout l'îlot sans que l'endroit regardé bouge. (ligne 84)
 
 `redessiner()`
 
-Une tuile qu'on tient reste sous les yeux ; sinon, l'îlot se centre. (ligne 73)
+Une tuile qu'on tient reste sous les yeux ; sinon, l'îlot se centre. (ligne 89)
 
 `centrer`
 
-le mode construction (ligne 75)
+le mode construction (ligne 91)
 
-CH : le plan en cours. T, les tuiles posées ; R, la réserve ; pris, celle qu'on tient. Le jardin suit dès que le plan est permis. (ligne 76)
+CH : le plan en cours. T, les tuiles posées ; R, la réserve ; pris, celle qu'on tient. Le jardin suit dès que le plan est permis. (ligne 92)
 
 `CH`, `ouvrirC`
 
-Le marché reste accessible pendant les travaux. Annuler un déplacement (ligne 79)
+Le marché reste accessible pendant les travaux. Annuler un déplacement (ligne 95)
 
 `ajouterReserve(t)`, `tenue`, `sceneC()`, `nomT`, `outilsC()`, `majC()`
 
-Le jardin prend le plan s'il est permis. Une plante rangée s'endort ; posée, elle reprend où elle en était. (ligne 100)
+Le jardin prend le plan s'il est permis. Une plante rangée s'endort ; posée, elle reprend où elle en était. (ligne 116)
 
 `appliquer()`, `photoC`, `changerC(f)`, `poserC(x,y)`, `toucherC(i)`
 
-Sur une tuile posée : on échange les deux. Depuis la réserve, la tuile remplacée y retourne. (ligne 115)
+Sur une tuile posée : on échange les deux. Depuis la réserve, la tuile remplacée y retourne. (ligne 131)
 
 `gesteIlot(d)`
 
@@ -252,104 +262,106 @@ On connaît déjà son nom : les questions vont donc du nom vers la plante. (lig
 
 Toutes les plantes de l'espèce, au jardin, profitent des réponses du jour. (ligne 19)
 
-`nourrirQ`, `boutonQuizJ(q)`, `quizJ(i)`
+`nourrirQ`, `peutQuizJ`, `boutonQuizJ(q)`, `quizJ(i)`
 
 
 ## jeux.js
 
 Les mini-jeux de Petit Jardin. Ils puisent dans les plantes trouvées et dans les chapitres lus, et paient en pièces. (ligne 2)
 
-`TRIS`, `JEUX`, `jx`
+`TRIS`, `JEUX`, `jx(id)`
 
-La rotation des cultures. Dix parties d'affilée au plein tarif, puis la terre du jeu se fatigue. (ligne 13)
+Pourcentage de la prochaine partie. Le score reste en points. (ligne 18)
 
-`LIBRE`, `taux_`, `payer(id,brut,ms=0)`
+`tarifs`, `taux_`, `foisJeu`, `difficulte`, `gainJeu`, `payer(id,brut,ms=0,terminee=true)`
 
-les plantes d'une partie : celles du deck, complétées par les prochaines à trouver (ligne 23)
+les plantes d'une partie : celles du deck, complétées par les prochaines à trouver (ligne 33)
 
-`bassin(min=20,ok=()`, `lu`, `groupeDe`, `ENTIERE`
+`bassin()`, `lu`, `groupeDe`, `ENTIERE`
 
-Des critères vrais ou faux pour une plante. ch : le chapitre qui ouvre le critère. (ligne 28)
+Des critères vrais ou faux pour une plante. ch : le chapitre qui ouvre le critère. (ligne 42)
 
 `DE`, `criteres()`
 
-le cadre commun (ligne 44)
+le cadre commun (ligne 58)
 
 `barreJ`, `majBarre`, `vueJeux()`, `vueJeu(id)`
 
-La préparation : la partie est tirée au sort avant le départ, et sa fiche dit ce qu'il faut savoir. (ligne 58)
+La préparation : la partie est tirée au sort avant le départ, et sa fiche dit ce qu'il faut savoir. (ligne 74)
 
-`preparer(id)`, `cartesP`
+`nomJeu`, `preparer(id)`, `cartesP`
 
-Ce qui distingue un panier de l'autre. (ligne 70)
+Ce qui distingue un panier de l'autre. (ligne 93)
 
 `motTri(t,k)`, `ficheJ(id,S)`, `stopJ()`, `dureeP`, `plusTard`, `jouer(id)`
 
-Une boucle qui s'arrête quand l'appli passe derrière. dt en secondes, jamais plus d'un dixième. (ligne 93)
+Une boucle qui s'arrête quand l'appli passe derrière. dt en secondes, jamais plus d'un dixième. (ligne 116)
 
 `boucle(f)`, `faute`
 
-La correction reste à l'écran jusqu'à ce qu'on ait lu. Le chrono attend. (ligne 97)
+La correction reste à l'écran jusqu'à ce qu'on ait lu. Le chrono attend. (ligne 120)
 
 `corriger(o,suite)`, `vignette`, `perdreVie()`
 
-parfait et gagne changent le niveau : le jeu suit la joueuse, dans les deux sens. (ligne 104)
+parfait et gagne changent le niveau : le jeu suit la joueuse, dans les deux sens. (ligne 127)
 
 `finir(gagne,titre)`
 
-Le bilan a sa propre adresse : on y revient après avoir lu une fiche. (ligne 109)
+Le bilan a sa propre adresse : on y revient après avoir lu une fiche. (ligne 132)
 
 `garderB`, `vueBilan()`, `mini`
 
-L'averse (ligne 120)
+L'averse (ligne 143)
 
-`FEM`, `lesTris()`
+`FEM`, `lesTris(B=bassin()`
 
-Au moins un tri de plantes par partie ; les chapitres prennent le reste. (ligne 132)
+Un petit deck peut ne fournir aucune des paires habituelles. (ligne 154)
+
+Au moins un tri de plantes par partie ; les chapitres prennent le reste. (ligne 165)
 
 `averse()`, `manche()`, `tomber()`, `envoyer(k)`
 
-L'échoppe (ligne 163)
+L'échoppe (ligne 197)
 
 `echoppe()`, `etaler`
 
-Une demande a toujours au moins une réponse à l'étal, et jamais plus de cinq. (ligne 173)
+Une demande a toujours au moins une réponse à l'étal, et jamais plus de cinq. (ligne 207)
 
 `demande()`, `arrivee()`, `fileJ()`, `trier`, `partir(c,content)`
 
-Pourquoi cette plante ne convient pas, en deux mots. (ligne 188)
+Pourquoi cette plante ne convient pas, en deux mots. (ligne 224)
 
 `refusE`, `servir(i)`
 
-Le carré secret (ligne 197)
+Le carré secret (ligne 233)
 
 `voisinsC(i,w,h)`
 
-Compte les solutions, deux au plus : une grille juste n'en a qu'une. (ligne 199)
+Compte les solutions, deux au plus : une grille juste n'en a qu'une. (ligne 235)
 
-`solutions(w,h,nb,total)`, `T_C`, `themeC(n)`, `carre()`, `dessineC()`, `caseC(i)`, `raisonC`, `prendre(c,g)`
+`solutions(w,h,nb,total)`, `themeC(n,B)`, `carre()`, `dessineC()`, `caseC(i)`, `raisonC`, `prendre(c,g)`
 
-Les jumelles et le faussaire : dix manches contre la montre (ligne 234)
+Les jumelles et le faussaire : dix manches contre la montre (ligne 277)
 
 `MONTRE`, `chrono(rate)`, `prime`, `tourSuivant(f)`, `genre_`
 
-Les photos où la plante se voit bien : on en tire une au hasard à chaque manche. (ligne 240)
+Les photos où la plante se voit bien : on en tire une au hasard à chaque manche. (ligne 283)
 
-`nettes`, `jumelles()`
+`nettes`, `photosJeu(p)`, `jumelles()`
 
-Au début, les autres plantes ne ressemblent pas à celle qu'on cherche. Deux espèces d'un même genre ne se font jamais face. (ligne 246)
+Deux planches de même taille, une seule espèce en commun. Éviter les sosies si le choix le permet. (ligne 294)
 
 `tourJ()`, `jugerJ(id)`
 
-Les étiquettes d'une plante : la vraie, et une fausse quand elle est sans ambiguïté. (ligne 264)
+Les étiquettes d'une plante : la vraie, et une fausse quand elle est sans ambiguïté. (ligne 321)
 
 `FEUILLE`, `etiquettes(p)`, `faussaire()`, `RUSES`, `tourF()`, `jugerF(i)`
 
-les indices (ligne 296)
+les indices (ligne 354)
 
 `loupe()`
 
-Les gestes des mini-jeux ; renvoie vrai si le geste était pour eux. (ligne 306)
+Les gestes des mini-jeux ; renvoie vrai si le geste était pour eux. (ligne 364)
 
 `gesteJeux(d)`
 

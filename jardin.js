@@ -31,7 +31,7 @@ const ortieTrouvee=()=>[...D.keys()].some(id=>id.startsWith('urtica-'));
 /* Menthe, origan, ail : au potager, on les plante pour éloigner les pucerons des voisines. */
 const GARDIENNE=/^(mentha|origanum|clinopodium|allium|artemisia|salvia)-/,VENT_=/^(plantago|mercurialis|rumex|artemisia|sanguisorba|amaranthus|chenopodium|beta)-/,VENTF=['Poacées','Cypéracées','Joncacées','Urticacées','Typhacées','Cératophyllacées','Potamogétonacées'];
 const NEUFS=[],TIRES=[];let JA=null,horloge=0,onglet='graines';
-const neufJ=()=>({id:'jardin',v:6,dechets:0,broyeur:false,paillis:0,pailleFin:0,cree:Date.now(),pieces:100,gagnees:0,ton:{niv:0,eau:200,t:Date.now()},tuiles:[['mur',0,0],['trottoir',1,0],['pelouse',0,1],['pelouse',1,1]].map(([s,x,y])=>({s,p:null,x,y})),reserve:[],graines:{},offerts:[],recoltes:{},panier:{},meill:{},jeux:{},soins:{},voile:0,perso:null,xp:{},xpInit:0,pts:{},badges:[],objets:[],quiz:null,lect:null,quizP:{},branches:{},merle:''});
+const neufJ=()=>({id:'jardin',v:7,dechets:0,broyeur:false,paillis:0,pailleFin:0,cree:Date.now(),pieces:100,gagnees:0,ton:{niv:0,eau:200,t:Date.now()},tuiles:[['mur',0,0],['trottoir',1,0],['pelouse',0,1],['pelouse',1,1]].map(([s,x,y])=>({s,p:null,x,y})),reserve:[],graines:{},offerts:[],recoltes:{},panier:{},meill:{},jeux:{},soins:{},voile:0,perso:null,xp:{},xpInit:0,pts:{},badges:[],objets:[],quiz:null,lect:null,quizP:{},branches:{},merle:''});
 /* Les anciens jardins passent aux nouveaux prix, avec un petit cadeau. */
 function migrer(j){if(!(j.v>=2)){j.v=2;j.ton.eau=Math.min([200,350,500,900][j.ton.niv],j.ton.eau*34);j.pieces+=60}
   /* Version 3 : les talents coûtent plus cher à faire monter, sans perdre un seul cran, et les récoltes d'avant entrent au panier en qualité normale. */
@@ -55,6 +55,12 @@ function migrer(j){if(!(j.v>=2)){j.v=2;j.ton.eau=Math.min([200,350,500,900][j.to
       if(q&&!q.inf&&!q.mort&&q.puc>debut+36*HEURE)q.puc=debut+pucerons()
     }
     j.v=6;
+  }
+  /* Les anciennes heures de repos n'ont plus cours. Les niveaux,
+     les records et le nombre total de parties restent acquis. */
+  if(j.v<7){
+    for(const jeu of Object.values(j.jeux||{}))jeu.las=0;
+    j.v=7;
   }
   return{...neufJ(),...j}
 }
@@ -225,7 +231,8 @@ function soin(k,i){
 }
 const ligneGraine=(p,fin,cl='')=>`<img src="img/vignettes/${p.id}.webp" alt=""><span><b>${esc(p.nom)}</b><small>${VIE[p.vie].nom}, ${enJours(dureeJ(p)*(saison(p)?.8:1))}${saison(p)?', de saison':''}</small></span>${fin}`;
 const iconeSoin=k=>SOINS[k]?.i!==undefined?`<i class="item" style="background-position:${SOINS[k].i*25}% 0"></i>`:`<i class="item j-accessoire" style="background-image:url(img/jardin/${k}.webp)"></i>`;
-const boutonSoin=(k,non)=>`<button data-soin="${k}" ${non||!JA.soins[k]&&JA.pieces<prixSoin(k)?'disabled':''}>${iconeSoin(k)}<b>${SOINS[k].nom}</b><span>${non||(JA.soins[k]?`en réserve : ${JA.soins[k]}`:sous(prixSoin(k)))}</span></button>`;
+const accessibleSoin=k=>!!JA.soins[k]||JA.pieces>=prixSoin(k)&&(k!=='purin'||ortieTrouvee());
+const boutonSoin=(k,non)=>`<button data-soin="${k}" ${non||!accessibleSoin(k)?'disabled':''}>${iconeSoin(k)}<b>${SOINS[k].nom}</b><span>${non||(JA.soins[k]?`en réserve : ${JA.soins[k]}`:sous(prixSoin(k)))}</span></button>`;
 const nomEquipement=k=>(FUTS[k]||SOINS[k]).nom;
 const dessinEquipement=k=>`<span class="ruche" style="background-image:url(img/jardin/${k}.webp)"></span>`;
 function ouvrirEquipement(i){

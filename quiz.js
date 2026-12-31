@@ -49,16 +49,37 @@ const paquet=d=>d==='botanique'?[...LU.values()].sort((a,b)=>a.quand<b.quand?-1:
 const actif_=id=>{const[l,p]=id.split(':');return l==='b'?LU.has(p):D.has(p)};
 const aRevoir=()=>{const J=jourN();let n=0;for(const e of RV.values())if(e.d<=J&&actif_(e.id))n++;return n};
 const parJour=()=>+(reglage('neuves')||10);
+/* Garder la question ouverte et les reprises après erreur. Seules les
+   questions encore inédites sont concernées par le quota quotidien. */
+function reglerQuiz(n){
+  if(![5,10,20,40].includes(n)||n===parJour())return false;
+  reglage('neuves',String(n));
+  const S=SE;
+  if(S&&!S.fin&&S.J===jourN()){
+    const e=etatPaquet(S.d),avant=S.file.length;
+    const reprises=[S.it,...S.file].filter(it=>S.rates.has(it.id)).length;
+    const reste=S.plus?Math.max(0,n-S.faits-reprises):e.auj.length;
+    let places=Math.max(0,reste-(RV.has(S.it.id)?0:1));
+    S.file=S.file.filter(it=>{if(RV.has(it.id))return true;if(!places)return false;places--;return true});
+    const gardees=new Set([S.it.id,...S.file.map(it=>it.id)]);
+    for(const it of e.neufs){
+      if(places<=0)break;
+      if(!gardees.has(it.id)){S.file.push(it);places--}
+    }
+    S.total+=S.file.length-avant;
+  }
+  return true;
+}
 /* --- une séance --- */
 function etatPaquet(d){
   const J=jourN(),I=paquet(d),deja=[...RV.values()].filter(e=>e.id[0]===PAQ[d].l&&e.p===J).length,vues=I.map(i=>RV.get(i.id)),dus=I.filter((_,k)=>vues[k]?.d<=J),neufs=I.filter((_,k)=>!vues[k]);
-  return{J,I,dus,neufs,auj:neufs.slice(0,Math.max(0,parJour()-deja)),lunes:[0,1,2,3].map(k=>vues.filter(e=>lune(e)===k).length),suite:Math.min(...vues.filter(e=>e&&e.d>J).map(e=>e.d))-J};
+  return{J,I,dus,neufs,deja,auj:neufs.slice(0,Math.max(0,parJour()-deja)),lunes:[0,1,2,3].map(k=>vues.filter(e=>lune(e)===k).length),suite:Math.min(...vues.filter(e=>e&&e.d>J).map(e=>e.d))-J};
 }
 function seance(d,plus){
   const e=etatPaquet(d),n=plus?e.neufs.slice(0,parJour()):e.auj,r=melange(e.dus),f=[];const pas=n.length?Math.max(1,Math.floor(r.length/n.length)):0;
   for(let i=0,k=0;i<r.length||k<n.length;){if(k<n.length&&(i>=r.length||i>=(k+1)*pas))f.push(n[k++]);else f.push(r[i++])}
   if(d==='plantes')for(let i=1;i<f.length;i++)if(f[i].p===f[i-1].p){const j=f.findIndex((x,z)=>z>i&&x.p!==f[i-1].p);if(j>0)[f[i],f[j]]=[f[j],f[i]]}
-  SE={d,J:e.J,file:f,total:f.length,faits:0,justes:0,rates:new Set(),fin:!f.length};if(f.length)suivante();
+  SE={d,plus,J:e.J,file:f,total:f.length,faits:0,justes:0,rates:new Set(),fin:!f.length};if(f.length)suivante();
 }
 function suivante(){
   const S=SE;S.it=S.file.shift();S.rep=null;if(!S.it){S.fin=true;return}
@@ -75,12 +96,14 @@ function repondre(k){SE.rep={k,juste:k===null?null:SE.ch[k]===SE.c.r}}
 /* --- les pages --- */
 function vueQuiz(d){
   if(!PAQ[d]){if(SE?.fin)SE=null;
-    return `<h1 class="titre">Quiz</h1><p class="intro">Quelques questions par jour. Celles que tu sais reviennent de moins en moins souvent, les autres insistent.</p>${ligneQuiz()}
+    return `<h1 class="titre">Quiz</h1><p class="intro">Jusqu’à ${parJour()} nouvelles questions par jour et par paquet. Les révisions s’ajoutent quand elles sont dues.</p>${ligneQuiz()}
     ${Object.entries(PAQ).map(([k,q])=>{const e=etatPaquet(k),n=e.dus.length+e.auj.length,cours=SE&&SE.d===k&&!SE.fin&&SE.J===e.J;
       return `<section class="feuille paquet"><div class="tete">${I(q.icone,'i gros')}<div><h2>${q.titre}</h2><p>${typo(q.texte)}</p></div></div>
       ${!e.I.length?`<p class="petit">${typo(q.vide)}</p><div><a class="bouton doux" href="${q.ou[0]}">${q.ou[1]}</a></div>`:`<ul class="lunes">${e.lunes.map((x,i)=>`<li>${LSVG(i)}<b>${x}</b><span>${LUNES[i]}${x>1&&i!==2?'s':''}</span></li>`).join('')}</ul>
+      ${e.deja?`<p class="petit">${pl(e.deja,'nouvelle question découverte','nouvelles questions découvertes')} aujourd’hui</p>`:''}
       ${n||cours?`<div class="ligne"><a class="bouton" href="#/quiz/${k}">${cours?'Reprendre':'Commencer'}</a><p class="petit">${cours?`Encore ${pl(SE.file.length+1,'question')}`:[e.dus.length&&`${e.dus.length} à revoir`,e.auj.length&&pl(e.auj.length,'nouvelle')].filter(Boolean).join(', ')}</p></div>`:`<p>${typo(`Tout est à jour. ${isFinite(e.suite)?`Prochaine révision ${e.suite===1?'demain':`dans ${duree(e.suite)}`}.`:''}`)}</p>${e.neufs.length?`<div><button class="bouton doux" data-plus="${k}">${pl(Math.min(parJour(),e.neufs.length),'nouvelle')} de plus</button></div>`:''}`}`}</section>`}).join('')}
     <button class="champ" data-neuves aria-haspopup="dialog"><span>Nouvelles questions par jour</span> <b>${parJour()}</b>${I('bas')}</button>
+    <p class="petit">Le changement s’applique aussi à la séance en cours. Les questions déjà découvertes aujourd’hui comptent dans le total.</p>
     <section class="feuille" style="margin-top:16px"><h2>Comment ça marche ?</h2><p>${typo('Après chaque réponse, dis si c\'était difficile, bien ou facile. Le grimoire calcule quand tu risques d\'oublier et te repose la question juste avant.')}</p><ul><li>${typo('Une erreur : la question revient dans la séance, puis le lendemain.')}</li><li>${typo('Une bonne réponse : elle attend quelques jours, puis des semaines, puis des mois.')}</li><li>${typo('Une question bien ancrée perd ses choix : tu réponds dans ta tête, puis tu te notes.')}</li></ul></section>`}
   const retour=`<div class="barre quizb"><a class="rond" href="#/quiz" data-retour aria-label="Retour">${I('retour')}</a>`;
   if(!SE||SE.d!==d||SE.J!==jourN())seance(d);const S=SE;
@@ -100,7 +123,7 @@ function gesteQuiz(d){
   else if('voir' in d){repondre(null);montrer(true)}
   else if(d.note){classer(+d.note);montrer(true);scrollTo(0,0)}
   else if(d.plus){seance(d.plus,true);if(location.hash==='#/quiz/'+d.plus){montrer(true);scrollTo(0,0)}else location.hash='#/quiz/'+d.plus}
-  else if('neuves' in d)choisir('Nouvelles par jour',[['5','5','Tranquille'],['10','10','Le bon rythme'],['20','20','Pressée'],['40','40','Marathon']],String(parJour()),v=>{reglage('neuves',v);montrer(true)});
+  else if('neuves' in d)choisir('Nouvelles par jour',[['5','5','Tranquille'],['10','10','Le bon rythme'],['20','20','Pressée'],['40','40','Marathon']],String(parJour()),v=>{reglerQuiz(+v);montrer(true)});
   else return false;return true;
 }
 /* --- chapitres lus --- */

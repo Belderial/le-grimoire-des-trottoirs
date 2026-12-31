@@ -8,7 +8,13 @@
 .tuile .plant{width:104%;margin-left:-52%;bottom:40%;z-index:calc(var(--z) + 1)}
 .tuile .ruche{width:84%;margin-left:-42%;bottom:28%;z-index:calc(var(--z) + 1)}
 .t-mur .plant,.t-mur .ruche{bottom:68%}
-.tuile .badge{z-index:500;right:1%;bottom:4%;width:min(26px,calc(var(--t)*.4));height:min(26px,calc(var(--t)*.4))}.tuile .badge.puc{left:1%;right:auto}.badge svg{width:66%;height:66%}
+.il-reperes{position:absolute;display:flex;justify-content:center;bottom:4%;left:0;right:0;gap:1px;z-index:500;pointer-events:none}
+.tuile .il-reperes .badge{width:min(24px,calc(var(--t)*.32),calc(var(--t)/var(--nb) - 1.5px));height:auto;aspect-ratio:1;position:static;animation:none}
+.tuile .il-reperes .badge:is(.soif,.puc,.panier){animation:saute 1.6s ease-in-out infinite}
+.il-reperes .badge:is(.purin,.vers,.quiz){background:#fff0d6;box-shadow:0 1px 3px #24132f99}
+.il-reperes .badge .item,.il-reperes .badge img{width:93%;height:93%;object-fit:contain}
+@media(prefers-reduced-motion:reduce){.tuile .il-reperes .badge:is(.soif,.puc,.panier){animation:none}}
+.badge svg{width:66%;height:66%}
 .tuile .plus{z-index:calc(var(--z) + 1);bottom:30%;width:min(24px,calc(var(--t)*.4));height:min(24px,calc(var(--t)*.4));margin-left:calc(-1*min(12px,var(--t)*.2));font-size:min(20px,calc(var(--t)*.36));line-height:min(23px,calc(var(--t)*.38));opacity:.8}.t-mur .plus{bottom:60%}
 .tuile .envol,.tuile .averse-g{z-index:600}
 [data-ciel=nuit] .sol,[data-ciel=nuit] .falaise{filter:brightness(.8) saturate(.92)}#choix .sol{filter:none}

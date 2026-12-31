@@ -18,9 +18,10 @@ function questionsJ(p){
 }
 /* Toutes les plantes de l'espèce, au jardin, profitent des réponses du jour. */
 const nourrirQ=(id,x)=>{for(const t of JA.tuiles)if(t.p?.id===id&&!t.p.mort)t.p.quiz=Math.min(MAXQ,Math.round(((t.p.quiz||0)+x)*10)/10)};
+const peutQuizJ=q=>essaiQ(q.id).i<5&&(q.quiz||0)<MAXQ;
 function boutonQuizJ(q){
   const e=essaiQ(q.id),fini=e.i>=5,plein=(q.quiz||0)>=MAXQ;
-  return`<button data-quizj ${fini||plein?'disabled':''}><img src="img/jardin/quiz.webp" alt="" width="52" height="52"><b>Quiz</b><span>${fini?`fait : ${e.ok} sur 5`:plein?'au maximum':e.i?`encore ${5-e.i}`:'5 questions'}</span></button>`;
+  return`<button data-quizj ${!peutQuizJ(q)?'disabled':''}><img src="img/jardin/quiz.webp" alt="" width="52" height="52"><b>Quiz</b><span>${fini?`fait : ${e.ok} sur 5`:plein?'au maximum':e.i?`encore ${5-e.i}`:'5 questions'}</span></button>`;
 }
 function quizJ(i){
   const p=P[JA.tuiles[i].p.id],L=questionsJ(p);let c=null,ch=[],k=null;
@@ -31,7 +32,7 @@ function quizJ(i){
     <div class="${c.photos?'qj-photos':'qj-choix'}">${ch.map((t,j)=>`<button data-qj="${j}" ${k!==null?'disabled':''} class="${k===null?'':t===c.r?'qj-oui':j===k?'qj-non':'qj-hors'}" ${c.photos?`aria-label="Photo ${j+1}"`:''}>${c.photos?`<img src="${t}" alt="">`:typo(t)}${k!==null&&t===c.r?I('coche'):''}</button>`).join('')}</div>
     ${k===null?'':`<p><b>${ch[k]===c.r?'Juste !':'Pas cette fois.'}</b> ${typo(c.x)}</p><button class="bouton" data-qsuite>${n===4?'Voir le résultat':'Continuer'}</button>`}`};
   const agir=(d,b)=>{
-    if(d.qj!==undefined&&k===null){k=+d.qj;const e={...essaiQ(p.id)},ok=ch[k]===c.r;e.i++;if(ok){e.ok++;nourrirQ(p.id,JOURQ/5)}for(const x in JA.quizP)if(JA.quizP[x].j!==e.j)delete JA.quizP[x];JA.quizP[p.id]=e;garderJ();navigator.vibrate?.(ok?10:[18,50,18]);boiteJ(page(),agir);b.scrollTop=b.scrollHeight}
+    if(d.qj!==undefined&&k===null){k=+d.qj;const e={...essaiQ(p.id)},ok=ch[k]===c.r;e.i++;if(ok){e.ok++;nourrirQ(p.id,JOURQ/5)}for(const x in JA.quizP)if(JA.quizP[x].j!==e.j)delete JA.quizP[x];JA.quizP[p.id]=e;garderJ();if(e.i===5||!peutQuizJ(JA.tuiles[i].p))majJardin();navigator.vibrate?.(ok?10:[18,50,18]);boiteJ(page(),agir);b.scrollTop=b.scrollHeight}
     else if('qsuite' in d){k=null;boiteJ(page(),agir)}
     else if('revenir' in d){b.close();ouvrirTuile(i)}else b.close();
   };
