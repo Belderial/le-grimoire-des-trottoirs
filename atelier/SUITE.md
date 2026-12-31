@@ -4,12 +4,15 @@ Notes de travail détaillées, à lire après `AGENTS.md` et `atelier/passation/
 
 ## Où on en est
 
-- Essai-29 du 31 décembre 2026. 347 cartes, 62 familles, 75 guides, 150 mots de glossaire et 587 photos. Les listes de `passation` et l’index du code sont à jour. Les captures et le guide de passation décrivent encore l’essai-25.
+- Essai-30 du 31 décembre 2026. 377 cartes, 64 familles, 75 guides, 150 mots de glossaire et 633 photos. Les listes de `passation` et l’index du code sont à jour. Les captures et le guide de passation décrivent encore l’essai-25.
 - Le jardin reste à la version 7. La migration de l’essai-28 remet uniquement la fatigue des jeux à zéro. Elle garde les records, les niveaux et les statistiques. Les règles ci-dessous tiennent compte de la pluie, du paillis et des soins de l’essai-26, puis de la séparation des déplacements de plantes et de tuiles dans l’essai-27. Le dernier onglet s’appelle désormais RPG. Les adresses des pages et la base restent les mêmes.
 
 - Première vague terminée le 29 décembre 2026 : 261 cartes, soit les 73 plantes très communes et les 188 communes de l'inventaire, sans les arbres.
-- Deuxième vague, 86 peu communes faites. Cartes 262 à 297 dans `plantes13.py`, 298 à 307 dans `plantes14.py` et 308 à 347 dans `plantes15.py`. Chacune des 40 dernières a une photo du Muséum et une de Commons. Depuis le retrait des questions de sosies, ces 40 cartes ajoutent 160 questions à mesure des trouvailles et le jardin en propose 200, cinq par espèce. Les chapitres ne changent pas.
-- `python3 atelier/outils/reste.py PC` donne encore 152 plantes hors arbres, dont 38 avec photo du Muséum. Ne pas doubler le Jonc glauque, n° 249. `reste.py` regroupe Juncus inflexus avec [Juncus glaucus, synonyme selon Kew](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77242800-1). La carte garde son identifiant. Après les peu communes viendront les rares (`R`, `RR`), les champignons et les arbres, sur demande.
+- Deuxième vague, 116 peu communes faites. Cartes 262 à 297 dans `plantes13.py`, 298 à 307 dans `plantes14.py` et 308 à 347 dans `plantes15.py`. Chacune des 40 cartes de l’essai-27 a une photo du Muséum et une de Commons. Depuis le retrait des questions de sosies, ces 40 cartes ajoutent 160 questions à mesure des trouvailles et le jardin en propose 200, cinq par espèce. Les chapitres ne changent pas.
+- Essai-30, cartes 348 à 377 dans `plantes16.py`. 30 espèces du Muséum, 16 photos de Boris Presseq et 30 photos de Commons. Six espèces n’ont qu’un seul relevé. Le Trèfle pied-de-lièvre (*Trifolium arvense*) est distinct du Trèfle des champs (*T. campestre*) déjà présent. Le lien du Lamier hybride pointe vers le genre, faute de page française à son nom.
+- Deux familles et leurs statues. Pour les effectifs approximatifs, voir [VicFlora, Linaceae](https://vicflora.rbg.vic.gov.au/flora/taxon/51396cf8-7a7f-412d-8b9a-e60953b3deb5) et [Flora of China, Resedaceae](https://www.iplant.cn/foc/pdf/Resedaceae.pdf). Les fiches donnent les références par espèce. Les quatre statuts comestibles du lot ont deux sources au moins. Les alertes concernant les animaux ou une partie particulière sont précisées dans les usages.
+- Test depuis `7011132` avec partie en cours et redémarrage hors ligne. Les 30 cartes ajoutent automatiquement 120 questions à mesure des trouvailles et 150 au jardin. Les caractères de l’identification sont dans `caracteres.py`. Aucun changement du code de jeu ni de la sauvegarde.
+- `python3 atelier/outils/reste.py PC` donne encore 122 plantes hors arbres, dont 22 avec photo du Muséum. Ne pas doubler le Jonc glauque, n° 249. `reste.py` regroupe Juncus inflexus avec [Juncus glaucus, synonyme selon Kew](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77242800-1). La carte garde son identifiant. Après les peu communes viendront les rares (`R`, `RR`), les champignons et les arbres, sur demande.
 - Prévu plus tard : des cartes d'avertissement pour les sosies dangereux.
 
 ## Les guides
@@ -82,7 +85,7 @@ Deux recueils, choisis en haut de la page : `partie: livre` (Le petit livre des 
 1. Choisir une quarantaine de plantes avec `reste.py`.
 2. `python3 atelier/outils/releves.py liste.txt 4 80 photos` donne les relevés et range les photos du Muséum.
 3. Chercher la comestibilité, la toxicité et les sosies dangereux.
-4. Dessiner dans un nouveau fichier `atelier/plantes16.py`, qui commence par `from plantes15 import *` et remplace `RECETTES`. Le lancer, puis regarder `python3 atelier/outils/planche.py id1 id2`.
+4. Dessiner dans un nouveau fichier `atelier/plantes17.py`, qui commence par `from plantes16 import *` et remplace `RECETTES`. Le lancer, puis regarder `python3 atelier/outils/planche.py id1 id2`.
 5. Ajouter les textes dans `contenu.json`, les nouvelles familles à leur place dans l'arbre, puis changer `version` et `nouveautes`.
 6. Compléter `atelier/caracteres.py`. Lancer `python3 atelier/caracteres.py`, relire les avertissements, lancer `python3 atelier/pousses.py` puis `python3 atelier/construire.py`. Pour les listes et l’index, `python3 atelier/passation/fabriquer.py` sans argument.
 7. Essais : `essai_complet.py`, `essai_photo.py`, et des captures avec `vues.py`.

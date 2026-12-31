@@ -440,6 +440,55 @@ veronica-beccabunga p=et,aq h=1,2 d=op c=si b=de,en a=pe s=gl y=bi,ra q=4 u=so i
 veronica-cymbalaria p=et h=1,2 d=al,op c=si b=lo a=pe n=pm s=ve y=bi,ra q=4 u=so i=so f=cp
 # Violacées
 viola-tricolor p=dr,et h=1,2 d=al c=si b=cr,de a=pe y=bi q=5 u=li i=so f=cp x=sp,ep
+# Apiacées
+petroselinum-crispum p=ro,dr h=2,3 d=al,ba y=ra q=5 u=li i=om f=di c=bi b=dc,de a=ga,pe t=cn s=gl o=ar
+# Astéracées p=dr d=al,ba c=si y=ra q=+ i=ca f=ai
+artemisia-campestris h=2,3 b=dc c=si,bi a=se,pe q=0 y=nu,ra k=tu i=pa,ca f=ak s=gl,ve
+centaurea-nigra h=2,3 b=en,de,lo a=se,pe k=tu f=ak s=ve
+tragopogon-porrifolius h=2,3 b=en a=em k=li n=pa s=gl
+tragopogon-dubius h=2,3 b=en a=em k=li n=pa s=gl
+# Poacées p=to,dr d=al c=si b=en a=ga n=pa y=nu q=0 f=cy i=pa l=m
+bromus-diandrus h=2,3 s=ve,ac r=1
+bromus-catharticus h=2,3 s=ve,ac r=0,1
+arundo-donax h=4 s=ac,gl r=0,1 x=rh
+paspalum-distichum h=1,2 p=et,aq,dr s=gl,ve r=0 x=st,rh i=ep,gr
+# Cypéracées
+eleocharis-palustris p=to,aq h=2,3 c=ab d=ba a=ga s=gl y=nu q=0 i=ep f=ak x=rh
+# Joncacées
+juncus-bufonius p=to,dr h=1,2 d=al,ba c=si b=en n=pa a=ga y=nu,ra q=0,6 f=cp s=gl i=cy,so
+# Lamiacées
+lamium-hybridum p=dr,et h=1,2 t=ca d=op c=si b=dc,de,lo a=pe y=bi u=so f=te s=gl,ve i=ve
+# Linacées p=dr h=2 d=al c=si b=en a=se s=gl y=ra q=5 u=li i=cy,so f=cp
+linum-usitatissimum h=2,3 n=pa
+linum-bienne n=pa
+# Malvacées
+hibiscus-syriacus p=li h=3,4 d=al c=si b=lo,de a=pe n=pm y=ra q=5 u=li i=so f=cp x=sp
+# Hydrocharitacées
+najas-marina p=aq h=1,2,3 d=op c=si b=de,ep a=ga,se s=ep y=nu q=0 i=so f=ak
+# Renonculacées p=dr d=al c=bi b=dc a=pe,se
+consolida-ajacis h=2,3 y=bi q=5 i=gr f=fo x=ep
+nigella-damascena h=2 y=ra q=5,+ u=li i=so f=cp,fo
+# Résédacées p=dr h=1,2 d=al c=si a=pe,se y=bi q=6 u=li i=gr f=cp s=gl
+reseda-lutea b=dc,lo
+reseda-phyteuma b=en,lo
+# Solanacées
+solanum-villosum p=dr h=2,3 d=al c=si b=en,de a=pe s=ve y=ra q=5 u=so i=cy f=ba
+# Apocynacées
+vinca-minor p=et h=1,2 d=op c=si b=en a=pe s=gl y=ra q=5 u=so i=so f=fo x=st
+# Brassicacées
+cardamine-pratensis p=ro,dr h=2 d=al,ba c=pe b=en,cr a=pe,se y=ra q=4 u=li i=gr f=si
+# Caryophyllacées p=dr h=2 d=op c=si b=en a=se y=ra q=5 u=li i=cy,gl f=cp
+dianthus-armeria s=ve
+lychnis-flos-cuculi h=2,3 d=op,ba s=ve,ac i=cy
+dianthus-carthusianorum h=1,2 s=gl t=cn,ca
+# Fabacées
+trifolium-arvense p=dr h=1,2 c=tr d=al a=pe b=en,de s=ve,to y=bi q=5 i=ca f=go x=sp
+# Gentianacées
+centaurium-erythraea p=dr,ro h=1,2 t=ca d=op,ba c=si b=en a=se s=gl y=ra q=5 u=so i=cy f=cp
+# Rosacées
+agrimonia-eupatoria p=dr h=2,3 d=al c=pe b=de a=pe s=ve,ac y=ra q=5 u=li i=gr f=ak x=sp
+# Rubiacées
+cruciata-laevipes p=dr h=2,3 t=ca d=ve c=si b=en a=se s=ve y=ra q=4 u=so i=cy,gl f=di
 '''
 def lire(m):return {k:v.split(',') for k,v in (x.split('=') for x in m)}
 CAR={};com={}
