@@ -335,7 +335,7 @@ let deja=false;addEventListener('hashchange',()=>{if(!C)return;if(deja)for(const
   b.addEventListener('touchend',fin);b.addEventListener('touchcancel',fin)})();
 /* --- demarrage --- */
 (async()=>{
-  let Z;[C,QS,Z]=await Promise.all(['contenu.json','questions.json','jeux.json'].map(async f=>(await fetch(f)).json()));TRIS=Z.tris;C.plantes.forEach(p=>P[p.id]=p);
+  let Z;[C,QS,Z]=await Promise.all(['contenu.json','questions.json','jeux.json'].map(async f=>(await fetch(f)).json()));TRIS=Z.tris.filter(t=>!C.guides.some(g=>g.id===t.ch&&g.rayon==='duels'));C.plantes.forEach(p=>P[p.id]=p);
   for(const e of await tx('trouvailles','readonly',s=>s.getAll()))D.set(e.id,e);
   for(const e of await tx('lus','readonly',s=>s.getAll()))LU.set(e.id,e);for(const e of await tx('revisions','readonly',s=>s.getAll()))RV.set(e.id,e);
   for(const e of await tx('album','readonly',s=>s.getAll()))AL.set(e.id,e);reprendreE();const v=reglage('version');

@@ -116,3 +116,5 @@ html{scrollbar-width:none}html::-webkit-scrollbar{display:none}#choix{scrollbar-
 .feuille.guide{position:relative}.guide.lu{background:#c9e0c4;box-shadow:inset 7px 0 0 #2a7a52,var(--ombre);padding-left:20px}.guide.lu h2{color:#1f5f4c}.guide.lu img{opacity:.8}.sceau{display:inline-flex;align-items:center;gap:4px;flex:none;align-self:center;padding:5px 10px 5px 7px;border-radius:14px;background:#2a7a52;color:#fff;font:17px/1 Macondo}.sceau svg{width:17px;height:17px;stroke-width:2.800}.suite.lu>svg{color:#1f5f4c}
 .corrige{scroll-margin-bottom:calc(168px + env(safe-area-inset-bottom))}
 dl.feuille{margin:0 0 14px;gap:14px}dl.feuille dt{font:21px/1.2 Macondo;color:#6b3f8f}dl.feuille dd{margin:2px 0 0}dl.feuille dd a{display:block;font-size:15px;margin-top:3px}.gloss{margin:12px 0 18px}.gloss .gros{width:52px;height:52px}
+/* Le bandeau reprend sa place quand la question laisse la place au bilan. */
+#vue:has(.question) ~ #bandeau{display:none}

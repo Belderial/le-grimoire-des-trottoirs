@@ -37,12 +37,9 @@ function badges(){
 }
 /* --- la séance de quiz du jour. Elle ne rapporte rien, mais la sauter coûte des pièces --- */
 const perteJour=p=>Math.min(p,Math.round(Math.max(20,Math.min(100,p*.12))*(1-.03*talent('sagesse'))*(porte('chat')?.5:1)));
-/* Y avait-il quelque chose à réviser ce jour-là ? Sinon, rien à payer. */
-function quizDu(J){
-  for(const e of RV.values())if(e.d<=J&&actif_(e.id))return true;
-  for(const x of LU.values())if(jourN(Date.parse(x.quand))<=J&&questionsDe(x.id).some(q=>!RV.has(q.id)))return true;
-  for(const e of D.values())if(P[e.id]&&jourN(e.maj||Date.parse(e.date))<=J&&questionsPlante(P[e.id]).some(q=>!RV.has(q.id)))return true;return false;
-}
+/* Seules les questions dont la date de révision est atteinte comptent.
+   Un chapitre ou une trouvaille encore jamais étudiés ne coûtent rien. */
+const quizDu=J=>aRevoir(J)>0;
 /* Une page des guides encore jamais lue compte pour la lecture du jour. Quand tout est lu, plus rien à payer. */
 const resteALire=()=>GUIDES().some(g=>!LU.has(g.id));
 /* Les jours passés sans quiz ou sans lecture se paient à la première ouverture, trois jours au plus. */
@@ -50,7 +47,7 @@ function verifierQuiz(){
   const J=jourN();let neuf=false;if(!JA.quiz){JA.quiz={vu:J,fait:0,n:0,j:J};neuf=true}if(!JA.lect){JA.lect={vu:J,fait:0};neuf=true}
   const jours=(q,du)=>{let n=0,p=0;if(q.vu<J){if(!JA.voile)for(let d=q.vu;d<J&&n<3;d++)if(d!==q.fait&&du(d)){n++;const x=perteJour(JA.pieces);JA.pieces-=x;p+=x}q.vu=J;neuf=true}return{n,p}};
   const a=jours(JA.quiz,quizDu),b=jours(JA.lect,resteALire),p=a.p+b.p;if(neuf)garderJ();if(!p)return;
-  const dire=(x,t)=>x.n>1?`${x.n} jours sans ${t}`:`${x===a?'pas de quiz':'pas de lecture'} hier`,t=maj([a.p&&dire(a,'quiz'),b.p&&dire(b,'lecture')].filter(Boolean).join(', '));
+  const t=[a.p&&`Révisions incomplètes sur ${pl(a.n,'jour')}`,b.p&&`${pl(b.n,'jour')} sans lecture`].filter(Boolean).join(' · ');
   setTimeout(()=>{bandeau(`${t} : ${pl(p,'pièce envolée','pièces envolées')}.`,a.p?'Quiz':'Lire',()=>location.hash=a.p?'#/quiz':'#/guides');const h=$('#bandeau').innerHTML;setTimeout(()=>{if($('#bandeau').innerHTML===h)$('#bandeau').hidden=true},12e3)},1200);
 }
 function compterLecture(){if(!JA?.lect)return false;verifierQuiz();const J=jourN(),n=JA.lect.fait!==J;JA.lect.fait=J;garderJ();return n}
@@ -58,11 +55,17 @@ function ligneLecture(){
   const reste=resteALire(),ok=JA.lect?.fait===jourN(),x=perteJour(JA.pieces);
   return`<p class="pz-quiz ${ok||!reste?'ok':''}">${I(ok||!reste?'coche':'livre')}<span>${typo(!reste?'Tu as lu tous les guides : plus rien à craindre de ce côté.':ok?'Lecture du jour faite.':`Pas encore de lecture aujourd'hui.${x?` Sans une nouvelle page des guides, ${pl(x,'pièce s\'envolera','pièces s\'envoleront')} à 4 h du matin.`:''}`)}</span></p>`;
 }
-/* Une séance finie compte, ou dix questions. */
-function compterQuiz(fini){const J=jourN(),q=JA.quiz;if(!q)return;verifierQuiz();if(q.j!==J){q.j=J;q.n=0}q.n++;if((fini||q.n>=10)&&q.fait!==J){q.fait=J;mot('Quiz du jour fait')}garderJ()}
+function compterQuiz(echeance){
+  const J=jourN(),q=JA.quiz;if(!q)return;
+  if(q.j!==J){q.j=J;q.n=0}
+  q.n++;
+  if(echeance&&!quizDu(J)&&q.fait!==J){q.fait=J;mot('Révisions du jour terminées')}
+  garderJ()
+}
 function ligneQuiz(){
-  const J=jourN(),ok=JA.quiz?.fait===J,du=ok||quizDu(J),x=perteJour(JA.pieces);
-  return`<p class="pz-quiz ${ok||!du?'ok':''}">${I(ok||!du?'coche':'piece')}<span>${typo(ok?'Séance de quiz du jour faite.':!du?'Rien à réviser aujourd\'hui : tu ne risques rien.':`Pas encore de quiz aujourd'hui.${x?` Sans lui, ${pl(x,'pièce s\'envolera','pièces s\'envoleront')} à 4 h du matin.`:''}`)}</span></p>`;
+  const n=aRevoir(),x=perteJour(JA.pieces);
+  const t=n?`Il te reste ${pl(n,'question')} à revoir sur les deux paquets. Termine avant 4 h${x?` pour garder tes ${pl(x,'pièce')}`:''}. Les nouvelles questions sont facultatives.`:'Tout est à jour. Aucune pièce à perdre pour le quiz.';
+  return`<p class="pz-quiz ${n?'':'ok'}">${I(n?'piece':'coche')}<span>${typo(t)}</span></p>`
 }
 /* --- dessiner. Tout tient dans un cadre de 200 x 290 : les objets se posent au même endroit, portés ou non --- */
 const teinter=(h,k)=>'#'+[1,3,5].map(i=>{const v=parseInt(h.slice(i,i+2),16);return Math.round(k<0?v*(1+k):v+(255-v)*k).toString(16).padStart(2,'0')}).join('');

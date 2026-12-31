@@ -6,15 +6,16 @@ const JOURQ=2,MAXQ=6,signeQ=x=>String(Math.round(Math.abs(x)*10)/10).replace('.'
 const essaiQ=id=>{const e=JA.quizP[id],J=jourN();return e?.j===J?e:{j:J,i:0,ok:0}};
 /* On connaît déjà son nom : les questions vont donc du nom vers la plante. */
 function questionsJ(p){
-  const st=k=>STAT[k][1],F=C.familles.find(x=>x.nom===p.famille),tox=p.sosies.filter(x=>x.toxique),au3=l=>melange(l).slice(0,3),l=[];
+  const st=k=>STAT[k][1],F=C.familles.find(x=>x.nom===p.famille),au3=l=>melange(l).slice(0,3),l=[];
   const proche=x=>(x.famille===p.famille?3:0)+(x.couleurs.some(c=>p.couleurs.includes(c))?2:0)+(x.type===p.type?1:0)+Math.random(),autres=C.plantes.filter(x=>x!==p&&genre_(x)!==genre_(p));
   const latin={q:'Quel est son nom latin ?',r:p.latin,f:autres.map(x=>[proche(x),x.latin]).sort((a,b)=>b[0]-a[0]).slice(0,3).map(x=>x[1]),x:`${p.nom} se dit ${p.latin}.`};
   if(nettes(p).length)l.push({q:'Laquelle de ces photos la montre ?',photos:1,r:nettes(p)[0].img,f:au3(autres.filter(x=>nettes(x).length).map(x=>[proche(x),x]).sort((a,b)=>b[0]-a[0]).slice(0,12)).map(x=>nettes(x[1])[0].img),x:p.signes[0]});
   l.push({q:'Lequel de ces signes est le sien ?',r:cacher(p,p.signes[0]),f:au3(autres.filter(x=>x.famille!==p.famille&&x.feuille!==p.feuille&&!x.couleurs.some(c=>p.couleurs.includes(c)))).map(x=>cacher(x,x.signes[0])),x:p.signes.slice(1).join(' ')});
   l.push({q:'Que dit sa carte ?',ordre:Object.keys(STAT).map(st),r:st(p.statut),f:[],x:p.usage[0]||''});
-  if(tox.length){const n=p.sosies.map(x=>x.nom).concat(p.nom);l.push({q:'Quel sosie toxique la guette ?',r:tox[0].nom,f:au3([...new Set(C.plantes.flatMap(x=>[...(x.statut==='toxique'?[x.nom]:[]),...x.sosies.filter(y=>y.toxique).map(y=>y.nom)]))].filter(x=>!n.includes(x))),x:tox[0].texte})}else l.push(latin);
+  l.push(latin);
   l.push({q:'Dans quelle famille est-elle ?',r:F.nom,f:au3(C.familles.filter(x=>x!==F&&(x.groupe===F.groupe||F.groupe!=='eudi'))).map(x=>x.nom),x:F.signe});
-  if(l.length<5)l.push(latin);return l;
+  if(l.length<5)l.push({q:'Quel est son cycle de vie ?',r:VIE[p.vie].nom,f:Object.keys(VIE).filter(k=>k!==p.vie).map(k=>VIE[k].nom),x:VIE[p.vie].texte});
+  return l;
 }
 /* Toutes les plantes de l'espèce, au jardin, profitent des réponses du jour. */
 const nourrirQ=(id,x)=>{for(const t of JA.tuiles)if(t.p?.id===id&&!t.p.mort)t.p.quiz=Math.min(MAXQ,Math.round(((t.p.quiz||0)+x)*10)/10)};

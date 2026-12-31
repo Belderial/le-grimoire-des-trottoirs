@@ -6,7 +6,7 @@ try{BILAN=JSON.parse(sessionStorage.getItem('grimoire-bilan')||'null')}catch{}
 const JEUX={
   averse:{nom:'L\'averse',texte:'Des cartes tombent du ciel. Envoie-les dans le bon panier.',mult:1,regle:['Touche la gauche ou la droite pour envoyer la carte dans ce panier.','Trois tris, huit cartes chacun au plus. Trois erreurs, et l\'averse s\'arrête.','La loupe montre le bon panier, mais la carte ne rapporte rien.']},
   echoppe:{nom:'L\'échoppe',texte:'Des clients pressés à l\'étal. Sers-les avant qu\'ils partent.',mult:1.5,regle:['Le client entouré d\'or parle : touche la plante qu\'il demande.','Touche un autre client pour le servir avant.','Quand il parle de couleur, les images se cachent : il reste les noms.','La loupe garde trois plantes possibles, mais il paie moitié prix.']},
-  carre:{nom:'Le carré secret',texte:'Aide-toi des chiffres pour retrouver toutes les plantes demandées.',mult:1.5,regle:['Un chiffre compte les plantes cherchées dans les huit cases autour de lui.','Touche une plante pour la cueillir. Avec « Écarter », tu notes celles que tu élimines.','La loupe révèle une case, contre deux points.']},
+  carre:{nom:'Le carré secret',texte:'Aide-toi des chiffres pour retrouver toutes les plantes demandées.',mult:1,regle:['Un chiffre compte les plantes cherchées dans les huit cases autour de lui.','Touche une plante pour la cueillir. Avec « Écarter », tu notes celles que tu élimines.','La loupe révèle une case, contre deux points.']},
   jumelles:{nom:'Les jumelles',texte:'Deux planches de plantes. Une seule est sur les deux.',mult:1.5,regle:['En haut, de vraies photos, qui changent d\'une fois à l\'autre. En bas, les cartes du grimoire.','Une seule plante est sur les deux planches : touche-la, en haut ou en bas.','La loupe écarte des plantes sur chaque planche.']},
   faussaire:{nom:'Le faussaire',texte:'Il a glissé un mensonge dans chaque fiche d\'herbier. Démasque-le.',mult:2,regle:['Chaque fiche porte quatre étiquettes. Une seule est fausse : touche-la.','Dix fiches, et le temps file un peu.','La loupe valide deux étiquettes vraies.']}};
 function jx(id){
@@ -21,14 +21,14 @@ const tarifs=[100,100,100,100,85,70,55,40,25,10];
 const taux_=id=>tarifs[jx(id).las]??0;
 const foisJeu=x=>'×'+String(x).replace('.',',');
 const difficulte=j=>({1:'Facile',1.5:'Moyen',2:'Difficile'})[j.mult]+' · '+foisJeu(j.mult);
-const gainJeu=(id,brut)=>brut>0&&taux_(id)?Math.max(1,Math.round(brut*JEUX[id].mult*taux_(id)/100)):0;
+const gainJeu=(id,brut)=>brut>0&&taux_(id)?Math.max(1,Math.round(brut*JEUX[id].mult*taux_(id)/200)):0;
 function payer(id,brut,ms=0,terminee=true){
   const j=jx(id),f=taux_(id),mult=JEUX[id].mult,net=gainJeu(id,brut),rec=brut>j.rec,d=aujourdhui();
-  if(!terminee&&brut<=0)return{f,mult,net,rec:false};
+  if(!terminee&&brut<=0)return{f,mult,base:.5,net,rec:false};
   j.las++;j.n++;if(rec)j.rec=brut;
   if(terminee)for(const k of Object.keys(JEUX))if(k!==id&&jx(k).las>0)jx(k).las--;
   JA.pieces+=net;JA.gagnees+=net;
-  if(JA.jour?.d!==d)JA.jour={d,ms:0,p:0,n:0};JA.jour.ms+=ms;JA.jour.p+=net;JA.jour.n++;garderJ();return{f,mult,net,rec:rec&&j.n>1};
+  if(JA.jour?.d!==d)JA.jour={d,ms:0,p:0,n:0};JA.jour.ms+=ms;JA.jour.p+=net;JA.jour.n++;garderJ();return{f,mult,base:.5,net,rec:rec&&j.n>1};
 }
 /* --- les plantes d'une partie : celles du deck, complétées par les prochaines à trouver --- */
 function bassin(){
@@ -46,7 +46,6 @@ function criteres(){
     ...C.familles.map(f=>({k:'f:'+f.nom,ok:p=>p.famille===f.nom,nom:f.nom,dit:`une plante de la famille des ${f.nom}`,un:f.nom,aide:f.signe})),
     ...Object.keys(COUL).filter(c=>c!=='vert'&&c!=='noir').map(c=>({k:'c:'+c,ok:p=>p.couleurs.includes(c),dit:`des fleurs ou des fruits ${{violet:'violets',bleu:'bleus',rose:'roses',rouge:'rouges',orange:'orange',jaune:'jaunes',blanc:'blancs'}[c]}`,nom:c})),
     {k:'manger',ok:p=>p.statut==='comestible',dit:'une plante qui se mange',nom:'Plantes comestibles'},{k:'tox',ok:p=>p.statut==='toxique',dit:'une plante toxique, juste pour la regarder',nom:'Plantes toxiques'},
-    {k:'sosie',ok:p=>p.sosie==='danger',dit:'une plante qui a un sosie dangereux',nom:'Sosies dangereux'},
     ...Object.entries({mur:'une plante qui pousse sur les murs',eau:'une plante du bord de l\'eau',haie:'une plante de haie'}).map(([k,d])=>({k:'m:'+k,ok:p=>p.milieux.includes(k),dit:d,nom:LIEU[k]})),
     {k:'mois',ok:p=>p.fleur.includes(ce),dit:`une plante qui fleurit en ${m}`,nom:`En fleur en ${m}`},
     {k:'mono',ch:'deux',ok:p=>groupeDe(p)==='mono',dit:'une monocotylédone',nom:'Monocotylédones'},{k:'foug',ch:'generations',ok:p=>groupeDe(p)==='fougeres',dit:'une plante sans fleurs ni graines',nom:'Sans fleurs ni graines'},
@@ -60,13 +59,13 @@ const barreJ=()=>{const S=PJ;return`<button class="rond" data-quitter aria-label
 const majBarre=()=>{const b=$('.jbar');if(b)b.innerHTML=barreJ()};
 function vueJeux(){
   avancerTout();const l=Object.entries(JEUX).sort((a,b)=>a[1].mult-b[1].mult),ouverts=TRIS.filter(t=>lu(t.ch)).length;
-  return`<div class="barre"><a class="rond" href="#/jardin" data-retour aria-label="Retour">${I('retour')}</a><div class="jbourse"><span class="pilule">${I('piece')}<b>${JA.pieces}</b></span></div></div><h1 class="titre">Mini-jeux</h1><p class="intro">${typo(`${JA.jour?.d===aujourdhui()?`Aujourd'hui : ${Math.max(1,Math.round(JA.jour.ms/6e4))} min de jeu, ${pl(JA.jour.p,'pièce gagnée','pièces gagnées')}. `:''}Ton score donne des pièces selon la difficulté. Les gains baissent dès la 5ᵉ partie du même jeu. Après la 10ᵉ, tu peux encore battre ton record, sans gagner de pièces. Chaque partie terminée ailleurs retire une partie de la série. Attendre ne change rien.`)}</p>
-  ${l.map(([k,j])=>{const f=taux_(k),e=jx(k);return`<a class="feuille affiche" href="#/jeu/${k}"><img src="img/jardin/affiche-${k}.webp" alt="" style="object-position:${{averse:'29%',echoppe:'72%',carre:'7%',jumelles:'79%',faussaire:'93%'}[k]||'50%'} 50%"><div class="aff"><div><h2>${typo(j.nom)}</h2><p>${typo(j.texte)}</p></div><p class="j-difficulte">${difficulte(j)}</p><p class="rc-rec">${I('etoile')}Meilleur score · ${e.rec}</p><div class="terre"><div class="jauge ${f<100?'lasse':''}"><i style="width:${f}%"></i></div><span>Niveau ${e.niv} · ${f===100?'Plein tarif':f?`${f} % des gains`:'0 pièce'}</span></div></div></a>`}).join('')}
+  return`<div class="barre"><a class="rond" href="#/jardin" data-retour aria-label="Retour">${I('retour')}</a><div class="jbourse"><span class="pilule">${I('piece')}<b>${JA.pieces}</b></span></div></div><h1 class="titre">Mini-jeux</h1><p class="intro">${typo('Les jeux difficiles rapportent plus de pièces. Les gains baissent dès la 5ᵉ partie du même jeu. Après la 10ᵉ, un jeu ne rapporte plus de pièces. Pour qu’un jeu redonne des pièces, il faut jouer à d’autres jeux.')}</p>
+  ${l.map(([k,j])=>{const f=taux_(k),e=jx(k);return`<a class="feuille affiche" href="#/jeu/${k}"><img src="img/jardin/affiche-${k}.webp" alt="" style="object-position:${{averse:'29%',echoppe:'72%',carre:'7%',jumelles:'79%',faussaire:'93%'}[k]||'50%'} 50%"><div class="aff"><div><h2>${typo(j.nom)}</h2><p>${typo(j.texte)}</p></div><p class="j-difficulte">${difficulte(j)}</p><p class="rc-rec">${I('etoile')}Meilleur score · ${e.rec}</p><div class="terre"><div class="jauge ${f<100?'lasse':''}"><i style="width:${f}%"></i></div><span>${f===100?'Plein tarif':f?`${f} % des gains`:'0 pièce'}</span></div></div></a>`}).join('')}
   <p class="intro">${typo(`Tes lectures comptent : ${pl(ouverts,'tri ouvert','tris ouverts')} sur ${TRIS.length} dans L'averse, et de nouvelles demandes à l'échoppe à chaque chapitre lu.`)}</p>`;
 }
 function vueJeu(id){
   const j=JEUX[id];if(!j)return vueJeux();stopJ();const f=taux_(id),e=jx(id),k=D.size,S=preparer(id);
-  return`<div class="barre"><a class="rond" href="#/jeux" data-retour aria-label="Retour">${I('retour')}</a></div><section class="feuille seuil"><img src="img/jardin/affiche-${id}.webp" alt="" width="900" height="400"><h2>${typo(j.nom)}</h2><details class="pz-regles" ${e.n<2?'open':''}><summary>Règle du jeu</summary><ul>${j.regle.map(r=>`<li>${typo(r)}</li>`).join('')}</ul></details><p class="rc-rec">${I('etoile')}Meilleur score · ${e.rec}</p><p class="petit">${difficulte(j)} · Niveau ${e.niv}</p>
+  return`<div class="barre"><a class="rond" href="#/jeux" data-retour aria-label="Retour">${I('retour')}</a></div><section class="feuille seuil"><img src="img/jardin/affiche-${id}.webp" alt="" width="900" height="400"><h2>${typo(j.nom)}</h2><details class="pz-regles" ${e.n<2?'open':''}><summary>Règle du jeu</summary><ul>${j.regle.map(r=>`<li>${typo(r)}</li>`).join('')}</ul></details><p class="rc-rec">${I('etoile')}Meilleur score · ${e.rec}</p><p class="petit">${difficulte(j)} · Pour 20 points, ${j.mult*10} pièces à plein tarif.</p>
   ${f<100?`<p>${typo(`${f?`Tu gagneras ${f} % des pièces.`:'Tu joues pour le score, sans gagner de pièces.'} Pour retrouver le plein tarif, termine encore ${pl(e.las-3,'partie')} sur d’autres jeux.`)}</p>`:''}
   ${k<6?`<p class="petit">${typo(`Pour jouer avec six plantes, les mini-jeux te prêtent ${pl(6-k,'carte')}. Ton deck reste intact.`)}</p>`:''}</section>
   <h2 class="groupe">Avant de jouer</h2>${ficheJ(id,S)}<div class="compte"><button class="bouton" data-jouer="${id}">Jouer</button></div>`;
@@ -135,7 +134,7 @@ function finir(gagne,titre){
 const garderB=()=>{try{sessionStorage.setItem('grimoire-bilan',JSON.stringify(BILAN))}catch{}};
 function vueBilan(){
   const B=BILAN;if(!B)return vueJeux();const{id,gagne,parfait,L}=B,moi=moiAussi('42 10 116 124','');
-  return`<div class="barre"><a class="rond" href="#/jeux" data-retour aria-label="Retour">${I('retour')}</a><div class="jbourse"><span class="pilule">${I('piece')}<b>${JA.pieces}</b></span></div></div><section class="feuille bilan"><div class="${moi?'pz-heros':''}">${moi}<div><h2>${typo(B.titre||(parfait?'Sans une faute !':gagne?'Bien joué !':'La partie s\'arrête là'))}</h2><p class="gain">${I('piece')}<b>+${B.net}</b></p></div></div><p class="petit">${typo(`${pl(Math.max(0,B.brut),'point')} ${foisJeu(B.mult||1)}${B.f<100?` · ${B.f} % des gains`:''}${parfait?`. Le sans-faute vaut ${pl(B.prime,'point')}.`:''}`)}</p><p class="rc-rec">${I('etoile')}${typo(B.rec&&B.avantR?`Nouveau record : ${B.brut} ! L'ancien était de ${B.avantR}.`:B.avantR?B.brut===B.avantR?`Tu égales ton record : ${B.avantR}.`:`Score : ${B.brut}. Ton record : ${B.avantR}, à ${pl(B.avantR-B.brut,'point')} de là.`:`Premier score : ${B.brut}. À toi de le battre.`)}</p>${B.niv!==B.av?`<p class="petit">${B.niv>B.av?`Tu passes au niveau ${B.niv}.`:`Retour au niveau ${B.niv}, plus tranquille.`}</p>`:''}<div class="actions" style="justify-content:flex-start;margin:0"><button class="bouton" data-rejouer="${id}">Rejouer${taux_(id)<100?` · ${taux_(id)} %`:''}</button><a class="bouton doux" href="#/jeux">Autre jeu</a><a class="bouton doux" href="#/jardin">Jardin</a></div></section>
+  return`<div class="barre"><a class="rond" href="#/jeux" data-retour aria-label="Retour">${I('retour')}</a><div class="jbourse"><span class="pilule">${I('piece')}<b>${JA.pieces}</b></span></div></div><section class="feuille bilan"><div class="${moi?'pz-heros':''}">${moi}<div><h2>${typo(B.titre||(parfait?'Sans une faute !':gagne?'Bien joué !':'La partie s\'arrête là'))}</h2><p class="gain">${I('piece')}<b>+${B.net}</b></p></div></div><p class="petit">${typo(`${pl(Math.max(0,B.brut),'point')} ${B.base===.5?'÷ 2 ':''}${foisJeu(B.mult||1)}${B.f<100?` · ${B.f} % des gains`:''}${parfait?`. Le sans-faute vaut ${pl(B.prime,'point')}.`:''}`)}</p><p class="rc-rec">${I('etoile')}${typo(B.rec&&B.avantR?`Nouveau record : ${B.brut} ! L'ancien était de ${B.avantR}.`:B.avantR?B.brut===B.avantR?`Tu égales ton record : ${B.avantR}.`:`Score : ${B.brut}. Ton record : ${B.avantR}, à ${pl(B.avantR-B.brut,'point')} de là.`:`Premier score : ${B.brut}. À toi de le battre.`)}</p><div class="actions" style="justify-content:flex-start;margin:0"><button class="bouton" data-rejouer="${id}">Rejouer${taux_(id)<100?` · ${taux_(id)} %`:''}</button><a class="bouton doux" href="#/jeux">Autre jeu</a><a class="bouton doux" href="#/jardin">Jardin</a></div></section>
   ${L.length?`<h2 class="groupe">À réviser <small>${B.vus.length} sur ${L.length}</small></h2><section class="feuille pz-fiches">${L.map(x=>{const v=B.vus.includes(x.href),p=x.href.startsWith('#/carte/')&&P[x.href.slice(8)];return`<a href="${x.href}" class="${v?'pz-lue':''}" data-lire="${esc(x.href)}">${p?`<img src="${vignette(p)}" alt="">`:`<span class="pz-mot">${I('lanterne')}</span>`}<span><b>${typo(x.nom)}</b><small>${typo(maj(x.texte.replace(/^: /,'')))}</small></span>${I(v?'coche':'suite')}</a>`}).join('')}</section>`:''}`;
 }
 document.addEventListener('click',e=>{const a=e.target.closest?.('[data-lire]');if(a&&BILAN&&!BILAN.vus.includes(a.dataset.lire)){BILAN.vus.push(a.dataset.lire);garderB()}});
@@ -243,7 +242,7 @@ function themeC(n,B){
   const w=4,h=Math.min(n<3?5:n<5?6:7,innerHeight<720?6:7,Math.floor((B.length+6)/4));
   const nbs=Math.max(w*h-B.length,[6,6,7,7,8,8][n-1]),places=w*h-nbs;
   const but=Math.min(places-1,[4,5,5,6,7,8][n-1]),der=JA.jeux.carre?.der;
-  const choix=criteres().filter(c=>c.nom&&!/^(c:|m:|mois|coeur|lame|sosie)/.test(c.k)).map(crit=>{
+  const choix=criteres().filter(c=>c.nom&&!/^(c:|m:|mois|coeur|lame)/.test(c.k)).map(crit=>{
     const oui=B.filter(crit.ok).length;
     return {crit,K:Math.max(places-(B.length-oui),Math.min(oui,but))};
   }).filter(x=>x.K>0&&x.K<places);
@@ -332,7 +331,6 @@ function etiquettes(p){
   const F=['eau','mur','sous-bois'].filter(m=>!p.milieux.includes(m)&&!(m==='sous-bois'&&p.milieux.includes('haie'))&&!(m==='mur'&&p.milieux.includes('trottoir')));a('ou',OU[au(p.milieux)],F.length?OU[au(F)]:null,`${OU[p.milieux[0]].toLowerCase()}.`);
   if(p.seve||!['Papavéracées','Astéracées','Apocynacées','Convolvulacées','Moracées'].includes(p.famille))a('lait',p.seve?'Pleure du lait':null,p.seve?null:'Pleure du lait','ne pleure pas de lait.');
   if(lu('deux')&&(g==='mono'||g==='eudi'))a('gr',g==='mono'?'Monocotylédone':'Eudicotylédone',g==='mono'?'Eudicotylédone':'Monocotylédone',`est une ${g==='mono'?'mono':'eudi'}cotylédone.`);
-  if(p.sosie!=='possible')a('sos',p.sosie==='danger'?'A un sosie dangereux':null,p.sosie==='danger'?null:'A un sosie dangereux','n\'a pas de sosie dangereux sur sa carte.');
   return l;
 }
 function faussaire(){

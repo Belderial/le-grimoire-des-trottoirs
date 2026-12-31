@@ -73,13 +73,13 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     }""")
     print('Mise à jour, copie automatique, records et prêts communs aux cinq jeux OK')
     assert E("""()=>{
-      const gains=Object.keys(JEUX).map(k=>gainJeu(k,10));
-      return gains.join()==='10,15,15,15,20'
+      const gains=Object.keys(JEUX).map(k=>gainJeu(k,20));
+      return gains.join()==='10,15,10,15,20'
     }""")
-    assert E("Array.from({length:11},()=>payer('averse',100).net)")==[100,100,100,100,85,70,55,40,25,10,0]
+    assert E("Array.from({length:11},()=>payer('averse',200).net)")==[100,100,100,100,85,70,55,40,25,10,0]
     assert E("""()=>{
       const x=JA.pieces;
-      if(payer('averse',150).net||JA.pieces!==x||jx('averse').rec!==150)return false;
+      if(payer('averse',250).net||JA.pieces!==x||jx('averse').rec!==250)return false;
       jx('averse').t-=24*HEURE;
       payer('echoppe',3,500,false);
       if(jx('averse').las!==12)return false;
@@ -121,12 +121,12 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     with g.expect_download() as dl: clic('[data-sauver]')
     z=D/'partie.zip';dl.value.save_as(z)
     with zipfile.ZipFile(z) as f: j=json.loads(f.read('grimoire.json'))
-    assert j['neuves']==20 and len(j['revisions'])==1 and j['jeu'][0]['jeux']['averse']['rec']==150
+    assert j['neuves']==20 and len(j['revisions'])==1 and j['jeu'][0]['jeux']['averse']['rec']==250
     h=ouvrir()
     h.evaluate("location.hash='#/sauvegarde'")
     with h.expect_file_chooser() as fc: h.click('[data-restaurer]')
     fc.value.set_files(z)
-    h.wait_for_function("parJour()===20&&D.size>=10&&RV.size===1&&jx('averse').rec===150&&JA.v===7")
+    h.wait_for_function("parJour()===20&&D.size>=10&&RV.size===1&&jx('averse').rec===250&&JA.v===7")
     assert h.evaluate("JA.jeux.averse.las===11&&JA.tuiles[0].p.vers===1")
     print('Séance de 10 à 20 en cours, erreur conservée, restauration du ZIP dans un profil vierge OK')
     assert not erreurs,erreurs

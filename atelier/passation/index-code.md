@@ -38,33 +38,43 @@ les questions (ligne 22)
 
 Planches interrogées par leurs numéros. L'ordre d'une légende ne change plus : la mémoire du quiz s'y rattache. (ligne 23)
 
-`PLQ`, `questionsDe(ch)`, `voisines(p)`
+`PLQ`
 
-Cache les mots du nom dans les signes, sinon la réponse se lit dans la question. (ligne 34)
+Retirer les exercices de comparaison sans effacer les fiches ni leur (ligne 25)
+
+`comparaisons`, `horsQuiz`, `questionsDe(ch)`, `voisines(p)`
+
+Cache les mots du nom dans les signes, sinon la réponse se lit dans la question. (ligne 43)
 
 `nu`, `cacher(p,t)`, `questionsPlante(p)`, `RANG`, `paquet`, `actif_`, `aRevoir`, `parJour`
 
-Garder la question ouverte et les reprises après erreur. Seules les (ligne 52)
+Garder la question ouverte et les reprises après erreur. Seules les (ligne 60)
 
 `reglerQuiz(n)`
 
-une séance (ligne 73)
+une séance (ligne 81)
 
-`etatPaquet(d)`, `seance(d,plus)`, `suivante()`, `classer(g)`, `repondre(k)`
+`etatPaquet(d)`, `seance(d,plus)`
 
-les pages (ligne 96)
+Les révisions obligatoires passent avant les nouvelles facultatives. (ligne 87)
 
-`vueQuiz(d)`
+File indépendante. Les essais ne touchent ni RV, ni la séance notée. (ligne 96)
 
-Les gestes du quiz ; renvoie vrai si le geste était pour lui. (ligne 120)
+`entrainer(d)`, `suivante(S=SE)`, `classer(g,S=SE)`, `repondre(k,S=SE)`
+
+les pages (ligne 122)
+
+`boutonLibre`, `vueQuiz(d)`
+
+Les gestes du quiz ; renvoie vrai si le geste était pour lui. (ligne 153)
 
 `gesteQuiz(d)`
 
-chapitres lus (ligne 129)
+chapitres lus (ligne 168)
 
 `guet`, `pied_`, `marquer(id,oui)`
 
-Un chapitre est lu quand sa fin reste un instant à l'écran. (ligne 136)
+Un chapitre est lu quand sa fin reste un instant à l'écran. (ligne 175)
 
 `guetter(id)`
 
@@ -260,7 +270,7 @@ On connaît déjà son nom : les questions vont donc du nom vers la plante. (lig
 
 `questionsJ(p)`
 
-Toutes les plantes de l'espèce, au jardin, profitent des réponses du jour. (ligne 19)
+Toutes les plantes de l'espèce, au jardin, profitent des réponses du jour. (ligne 20)
 
 `nourrirQ`, `peutQuizJ`, `boutonQuizJ(q)`, `quizJ(i)`
 
@@ -283,85 +293,85 @@ Des critères vrais ou faux pour une plante. ch : le chapitre qui ouvre le crit�
 
 `DE`, `criteres()`
 
-le cadre commun (ligne 58)
+le cadre commun (ligne 57)
 
 `barreJ`, `majBarre`, `vueJeux()`, `vueJeu(id)`
 
-La préparation : la partie est tirée au sort avant le départ, et sa fiche dit ce qu'il faut savoir. (ligne 74)
+La préparation : la partie est tirée au sort avant le départ, et sa fiche dit ce qu'il faut savoir. (ligne 73)
 
 `nomJeu`, `preparer(id)`, `cartesP`
 
-Ce qui distingue un panier de l'autre. (ligne 93)
+Ce qui distingue un panier de l'autre. (ligne 92)
 
 `motTri(t,k)`, `ficheJ(id,S)`, `stopJ()`, `dureeP`, `plusTard`, `jouer(id)`
 
-Une boucle qui s'arrête quand l'appli passe derrière. dt en secondes, jamais plus d'un dixième. (ligne 116)
+Une boucle qui s'arrête quand l'appli passe derrière. dt en secondes, jamais plus d'un dixième. (ligne 115)
 
 `boucle(f)`, `faute`
 
-La correction reste à l'écran jusqu'à ce qu'on ait lu. Le chrono attend. (ligne 120)
+La correction reste à l'écran jusqu'à ce qu'on ait lu. Le chrono attend. (ligne 119)
 
 `corriger(o,suite)`, `vignette`, `perdreVie()`
 
-parfait et gagne changent le niveau : le jeu suit la joueuse, dans les deux sens. (ligne 127)
+parfait et gagne changent le niveau : le jeu suit la joueuse, dans les deux sens. (ligne 126)
 
 `finir(gagne,titre)`
 
-Le bilan a sa propre adresse : on y revient après avoir lu une fiche. (ligne 132)
+Le bilan a sa propre adresse : on y revient après avoir lu une fiche. (ligne 131)
 
 `garderB`, `vueBilan()`, `mini`
 
-L'averse (ligne 143)
+L'averse (ligne 142)
 
 `FEM`, `lesTris(B=bassin()`
 
-Un petit deck peut ne fournir aucune des paires habituelles. (ligne 154)
+Un petit deck peut ne fournir aucune des paires habituelles. (ligne 153)
 
-Au moins un tri de plantes par partie ; les chapitres prennent le reste. (ligne 165)
+Au moins un tri de plantes par partie ; les chapitres prennent le reste. (ligne 164)
 
 `averse()`, `manche()`, `tomber()`, `envoyer(k)`
 
-L'échoppe (ligne 197)
+L'échoppe (ligne 196)
 
 `echoppe()`, `etaler`
 
-Une demande a toujours au moins une réponse à l'étal, et jamais plus de cinq. (ligne 207)
+Une demande a toujours au moins une réponse à l'étal, et jamais plus de cinq. (ligne 206)
 
 `demande()`, `arrivee()`, `fileJ()`, `trier`, `partir(c,content)`
 
-Pourquoi cette plante ne convient pas, en deux mots. (ligne 224)
+Pourquoi cette plante ne convient pas, en deux mots. (ligne 223)
 
 `refusE`, `servir(i)`
 
-Le carré secret (ligne 233)
+Le carré secret (ligne 232)
 
 `voisinsC(i,w,h)`
 
-Compte les solutions, deux au plus : une grille juste n'en a qu'une. (ligne 235)
+Compte les solutions, deux au plus : une grille juste n'en a qu'une. (ligne 234)
 
 `solutions(w,h,nb,total)`, `themeC(n,B)`, `carre()`, `dessineC()`, `caseC(i)`, `raisonC`, `prendre(c,g)`
 
-Les jumelles et le faussaire : dix manches contre la montre (ligne 277)
+Les jumelles et le faussaire : dix manches contre la montre (ligne 276)
 
 `MONTRE`, `chrono(rate)`, `prime`, `tourSuivant(f)`, `genre_`
 
-Les photos où la plante se voit bien : on en tire une au hasard à chaque manche. (ligne 283)
+Les photos où la plante se voit bien : on en tire une au hasard à chaque manche. (ligne 282)
 
 `nettes`, `photosJeu(p)`, `jumelles()`
 
-Deux planches de même taille, une seule espèce en commun. Éviter les sosies si le choix le permet. (ligne 294)
+Deux planches de même taille, une seule espèce en commun. Éviter les sosies si le choix le permet. (ligne 293)
 
 `tourJ()`, `jugerJ(id)`
 
-Les étiquettes d'une plante : la vraie, et une fausse quand elle est sans ambiguïté. (ligne 321)
+Les étiquettes d'une plante : la vraie, et une fausse quand elle est sans ambiguïté. (ligne 320)
 
 `FEUILLE`, `etiquettes(p)`, `faussaire()`, `RUSES`, `tourF()`, `jugerF(i)`
 
-les indices (ligne 354)
+les indices (ligne 352)
 
 `loupe()`
 
-Les gestes des mini-jeux ; renvoie vrai si le geste était pour eux. (ligne 364)
+Les gestes des mini-jeux ; renvoie vrai si le geste était pour eux. (ligne 362)
 
 `gesteJeux(d)`
 
@@ -406,51 +416,47 @@ la séance de quiz du jour. Elle ne rapporte rien, mais la sauter coûte des pi�
 
 `perteJour`
 
-Y avait-il quelque chose à réviser ce jour-là ? Sinon, rien à payer. (ligne 40)
+Seules les questions dont la date de révision est atteinte comptent. (ligne 40)
 
-`quizDu(J)`
+`quizDu`
 
-Une page des guides encore jamais lue compte pour la lecture du jour. Quand tout est lu, plus rien à payer. (ligne 46)
+Une page des guides encore jamais lue compte pour la lecture du jour. Quand tout est lu, plus rien à payer. (ligne 43)
 
 `resteALire`
 
-Les jours passés sans quiz ou sans lecture se paient à la première ouverture, trois jours au plus. (ligne 48)
+Les jours passés sans quiz ou sans lecture se paient à la première ouverture, trois jours au plus. (ligne 45)
 
-`verifierQuiz()`, `compterLecture()`, `ligneLecture()`
+`verifierQuiz()`, `compterLecture()`, `ligneLecture()`, `compterQuiz(echeance)`, `ligneQuiz()`
 
-Une séance finie compte, ou dix questions. (ligne 61)
-
-`compterQuiz(fini)`, `ligneQuiz()`
-
-dessiner. Tout tient dans un cadre de 200 x 290 : les objets se posent au même endroit, portés ou non (ligne 67)
+dessiner. Tout tient dans un cadre de 200 x 290 : les objets se posent au même endroit, portés ou non (ligne 70)
 
 `teinter`, `zP`, `zF`, `PEAUX`
 
-Chaque coupe : ce qui passe derrière la tête, et devant. (ligne 72)
+Chaque coupe : ce qui passe derrière la tête, et devant. (ligne 75)
 
 `COUPES`, `TENUES`, `VISAGES`
 
-Les objets. t : place, x : prix, r : talent demandé, b : bonus, v : le cadre du dessin seul. (ligne 88)
+Les objets. t : place, x : prix, r : talent demandé, b : bonus, v : le cadre du dessin seul. (ligne 91)
 
 `PLACES`, `OBJETS`, `NEUF`
 
-couvre : une capuche ou un chapeau cache le dessus de la coiffure (ligne 115)
+couvre : une capuche ou un chapeau cache le dessus de la coiffure (ligne 118)
 
 `avatar(l,porteL={},cadre='0 -10 200 300',cl='')`, `objetSeul`, `moiAussi`
 
-les trois volets : personnage, jardin, quêtes (ligne 129)
+les trois volets : personnage, jardin, quêtes (ligne 132)
 
 `VOLETS`, `voletsP`, `decor`, `BR`, `vuePerso(a)`
 
-créer son personnage (ligne 143)
+créer son personnage (ligne 146)
 
 `creerP()`
 
-les objets (ligne 154)
+les objets (ligne 157)
 
 `effetO`, `ouvertO`, `ouvrirPlace(k)`
 
-Le merle dépose une graine par jour, d'une plante déjà trouvée. (ligne 163)
+Le merle dépose une graine par jour, d'une plante déjà trouvée. (ligne 166)
 
 `merleJ()`, `gestePerso(d)`
 

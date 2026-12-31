@@ -1,7 +1,7 @@
 {
- "version": "essai-28",
+ "version": "essai-29",
  "date": "2026-12-31",
- "nouveautes": "Les mini-jeux prêtent juste assez de cartes pour en avoir six. Le jardin montre les soins disponibles et ton réglage de quiz suit ta sauvegarde.",
+ "nouveautes": "Entraîne-toi librement dans Quiz. Pour garder tes pièces, termine les révisions dues des deux paquets. Les nouvelles questions sont facultatives.",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -50231,15 +50231,15 @@
        ],
        [
         "Étamine.",
-        "La partie mâle : un fil, avec un petit sac au bout."
+        "Le filet porte l’anthère. C’est là que se forme le pollen."
        ],
        [
         "Pollen.",
-        "La poussière jaune du sac."
+        "Les petits grains libérés par l’anthère."
        ],
        [
         "Stigmate.",
-        "Le bout collant du pistil, la partie femelle. Il attrape le pollen."
+        "Il reçoit le pollen. Le style le relie à l’ovaire."
        ],
        [
         "Ovaire.",
@@ -50248,10 +50248,28 @@
        [
         "Ovule.",
         "Il deviendra la graine."
+       ],
+       [
+        "Style.",
+        "La partie fine qui relie le stigmate à l’ovaire."
        ]
       ]
      ]
     },
+    {
+     "h": "Du côté des étamines"
+    },
+    "Sur le dessin, suis le petit fil du numéro 3. Ce fil s’appelle le filet. Il porte une anthère, la partie renflée où se forment les grains de pollen, au numéro 4. Le filet et l’anthère forment ensemble une étamine, la pièce mâle de la fleur.",
+    {
+     "h": "Du côté du pistil"
+    },
+    "Au centre, cherche le pistil, la partie femelle. Pars du stigmate, au numéro 5, qui reçoit le pollen. Descends jusqu’à l’ovaire, au numéro 6. Le numéro 8 montre le style, la partie fine qui les relie. Dans l’ovaire, les petits grains du numéro 7 sont les ovules.",
+    "Et le carpelle ? C’est une pièce qui enferme les ovules. Un pistil peut être fait d’un seul carpelle, comme chez le pois, ou de plusieurs carpelles soudés, comme chez le géranium.",
+    "Imagine un grain de pollen posé sur le stigmate. S’il germe, il forme un tube qui traverse le style et rejoint un ovule dans l’ovaire. Après la fécondation, l’ovule devient une graine et l’ovaire se transforme en fruit.",
+    {
+     "h": "Pollen ou nectar ?"
+    },
+    "Le pollen est une poudre que les insectes peuvent emporter d’une fleur à l’autre. Le nectar est un liquide sucré que certaines fleurs leur offrent. Il ne se transforme ni en graine ni en fruit.",
     {
      "h": "Il en manque parfois"
     },
@@ -50271,7 +50289,7 @@
     },
     {
      "r": [
-      "Les pétales attirent, les étamines donnent le pollen, le pistil le reçoit.",
+      "Dans l’étamine, le filet porte l’anthère qui produit le pollen. Dans le pistil, le style relie le stigmate à l’ovaire.",
       "L'ovaire devient le fruit, l'ovule devient la graine.",
       "Compter les pétales aide à trouver la famille."
      ]
@@ -56240,6 +56258,11 @@
    "Famille",
    "Groupe de genres parents. Son nom finit par « acées ».",
    "familles"
+  ],
+  [
+   "Filet",
+   "La partie fine de l’étamine qui porte l’anthère.",
+   "fleur"
   ],
   [
    "Foliole",
