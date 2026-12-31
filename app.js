@@ -156,7 +156,9 @@ const V={
     ${celle(id)}${boutonsT(id)}
     ${mesTrouvailles(id)}
     <div class="statut ${p.statut}">${I(ic)}<span>${st}<small>${typo(sc)}</small></span></div>
-    <section class="feuille"><h2>La reconnaître</h2><ol>${p.signes.map(s=>`<li>${typo(s)}</li>`).join('')}</ol>${pile(p)}${p.alias?.length?`<p class="petit">Autres noms : ${p.alias.map(typo).join(', ')}.</p>`:''}</section>
+    <section class="feuille"><h2>La reconnaître</h2><ol>${p.signes.map(s=>`<li>${typo(s)}</li>`).join('')}</ol>${pile(p)}${p.alias?.length?`<p class="petit">Autres noms : ${p.alias.map(typo).join(', ')}.</p>`:''}
+      <div class="liens"><a href="https://identify.plantnet.org/fr/k-world-flora/species/${encodeURIComponent(p.plantnet)}/data" target="_blank" rel="noopener noreferrer">Pl@ntNet</a></div>
+    </section>
     ${fiche(p)}
     <section class="feuille"><h2>Ses sosies</h2>${p.sosies.length?p.sosies.map(x=>sosie(x.nom,x.toxique,x.texte)).join(''):'<p>Pas de sosie courant à Toulouse.</p>'}${gu?`<p class="petit">À lire : <a href="#/guide/${gu.id}">${typo(gu.titre)}</a></p>`:''}</section>
     <section class="feuille"><h2>${p.statut==='comestible'?'Au chaudron':p.statut==='toxique'?'Pourquoi l\'éviter':'Se mange-t-elle ?'}</h2><ul>${p.usage.map(s=>`<li>${typo(s)}</li>`).join('')}</ul>${p.statut==='comestible'?'<p class="petit">Un seul signe qui manque, et on ne la mange pas. Ne cueille jamais au bord d\'une route ou là où passent les chiens. <a href="#/guide/cueillir">Cueillir en ville</a></p>':''}</section>

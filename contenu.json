@@ -1,7 +1,7 @@
 {
- "version": "essai-32",
+ "version": "essai-33",
  "date": "2026-12-31",
- "nouveautes": "Dans les mini-jeux, surveille les pièces de ta partie. Une erreur en retire, sans toucher à ta bourse. L’averse passe en difficulté moyenne. Les orties poussent au pré, le marché propose un tonneau moyen et la journée du quiz et des lectures se termine à minuit.",
+ "nouveautes": "Dans « La reconnaître », touche Pl@ntNet pour voir d’autres photos de la plante sur sa fiche.",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -1261,6 +1261,7 @@
    "n": 1,
    "nom": "Violette odorante",
    "latin": "Viola odorata",
+   "plantnet": "Viola odorata L.",
    "famille": "Violacées",
    "rarete": "CC",
    "type": "herbe",
@@ -1422,6 +1423,7 @@
     "Petite marguerite"
    ],
    "latin": "Bellis perennis",
+   "plantnet": "Bellis perennis L.",
    "famille": "Astéracées",
    "rarete": "CC",
    "type": "herbe",
@@ -1585,6 +1587,7 @@
     "Stellaire"
    ],
    "latin": "Stellaria media",
+   "plantnet": "Stellaria media (L.) Vill.",
    "famille": "Caryophyllacées",
    "rarete": "CC",
    "type": "herbe",
@@ -1753,6 +1756,7 @@
     "Dent-de-lion"
    ],
    "latin": "Taraxacum officinale",
+   "plantnet": "Taraxacum officinale F.H.Wigg.",
    "famille": "Astéracées",
    "rarete": "CC",
    "type": "herbe",
@@ -1920,6 +1924,7 @@
     "Séneçon vulgaire"
    ],
    "latin": "Senecio vulgaris",
+   "plantnet": "Senecio vulgaris L.",
    "famille": "Astéracées",
    "rarete": "CC",
    "type": "herbe",
@@ -2066,6 +2071,7 @@
     "Lierre grimpant"
    ],
    "latin": "Hedera helix",
+   "plantnet": "Hedera helix L.",
    "famille": "Araliacées",
    "rarete": "C",
    "type": "grimpante",
@@ -2221,6 +2227,7 @@
     "Glaïeul puant"
    ],
    "latin": "Iris foetidissima",
+   "plantnet": "Iris foetidissima L.",
    "famille": "Iridacées",
    "rarete": "C",
    "type": "herbe",
@@ -2375,6 +2382,7 @@
     "Gouet d'Italie"
    ],
    "latin": "Arum italicum",
+   "plantnet": "Arum italicum Mill.",
    "famille": "Aracées",
    "rarete": "C",
    "type": "herbe",
@@ -2529,6 +2537,7 @@
     "Ombilic des rochers"
    ],
    "latin": "Umbilicus rupestris",
+   "plantnet": "Umbilicus rupestris (Salisb.) Dandy",
    "famille": "Crassulacées",
    "rarete": "CC",
    "type": "herbe",
@@ -2671,6 +2680,7 @@
     "Viorne tin"
    ],
    "latin": "Viburnum tinus",
+   "plantnet": "Viburnum tinus L.",
    "famille": "Viburnacées",
    "rarete": "C",
    "type": "arbuste",
@@ -2816,6 +2826,7 @@
     "Ortie rouge"
    ],
    "latin": "Lamium purpureum",
+   "plantnet": "Lamium purpureum L.",
    "famille": "Lamiacées",
    "rarete": "CC",
    "type": "herbe",
@@ -2951,6 +2962,7 @@
    "n": 12,
    "nom": "Véronique de Perse",
    "latin": "Veronica persica",
+   "plantnet": "Veronica persica Poir.",
    "famille": "Plantaginacées",
    "rarete": "CC",
    "type": "herbe",
@@ -3087,6 +3099,7 @@
     "Renoncule ficaire"
    ],
    "latin": "Ficaria verna",
+   "plantnet": "Ranunculus ficaria L.",
    "famille": "Renonculacées",
    "rarete": "CC",
    "type": "herbe",
@@ -3230,6 +3243,7 @@
     "Cresson de muraille"
    ],
    "latin": "Cardamine hirsuta",
+   "plantnet": "Cardamine hirsuta L.",
    "famille": "Brassicacées",
    "rarete": "CC",
    "type": "herbe",
@@ -3378,6 +3392,7 @@
     "Capselle"
    ],
    "latin": "Capsella bursa-pastoris",
+   "plantnet": "Capsella bursa-pastoris (L.) Medik.",
    "famille": "Brassicacées",
    "rarete": "CC",
    "type": "herbe",
@@ -3537,6 +3552,7 @@
     "Géranium herbe-à-Robert"
    ],
    "latin": "Geranium robertianum",
+   "plantnet": "Geranium robertianum L.",
    "famille": "Géraniacées",
    "rarete": "CC",
    "type": "herbe",
@@ -3701,6 +3717,7 @@
     "Petit plantain"
    ],
    "latin": "Plantago lanceolata",
+   "plantnet": "Plantago lanceolata L.",
    "famille": "Plantaginacées",
    "rarete": "CC",
    "type": "herbe",
@@ -3858,6 +3875,7 @@
     "Ésule ronde"
    ],
    "latin": "Euphorbia peplus",
+   "plantnet": "Euphorbia peplus L.",
    "famille": "Euphorbiacées",
    "rarete": "CC",
    "type": "herbe",
@@ -4012,6 +4030,7 @@
     "Cymbalaire des murs"
    ],
    "latin": "Cymbalaria muralis",
+   "plantnet": "Cymbalaria muralis G.Gaertn., B.Mey. & Scherb.",
    "famille": "Plantaginacées",
    "rarete": "CC",
    "type": "herbe",
@@ -4168,6 +4187,7 @@
     "Pariétaire diffuse"
    ],
    "latin": "Parietaria judaica",
+   "plantnet": "Parietaria judaica L.",
    "famille": "Urticacées",
    "rarete": "CC",
    "type": "herbe",
@@ -4317,6 +4337,7 @@
     "Herbe collante"
    ],
    "latin": "Galium aparine",
+   "plantnet": "Galium aparine L.",
    "famille": "Rubiacées",
    "rarete": "CC",
    "type": "herbe",
@@ -4462,6 +4483,7 @@
    "n": 22,
    "nom": "Véronique à feuilles de lierre",
    "latin": "Veronica hederifolia",
+   "plantnet": "Veronica hederifolia L.",
    "famille": "Plantaginacées",
    "rarete": "CC",
    "type": "herbe",
@@ -4594,6 +4616,7 @@
     "Boursette"
    ],
    "latin": "Valerianella locusta",
+   "plantnet": "Valeriana locusta L.",
    "famille": "Caprifoliacées",
    "rarete": "CC",
    "type": "herbe",
@@ -4730,6 +4753,7 @@
     "Lait d'âne"
    ],
    "latin": "Sonchus oleraceus",
+   "plantnet": "Sonchus oleraceus L.",
    "famille": "Astéracées",
    "rarete": "CC",
    "type": "herbe",
@@ -4890,6 +4914,7 @@
     "Herbe aux verrues"
    ],
    "latin": "Chelidonium majus",
+   "plantnet": "Chelidonium majus L.",
    "famille": "Papavéracées",
    "rarete": "CC",
    "type": "herbe",
@@ -5040,6 +5065,7 @@
     "Fromageon"
    ],
    "latin": "Malva sylvestris",
+   "plantnet": "Malva sylvestris L.",
    "famille": "Malvacées",
    "rarete": "CC",
    "type": "herbe",
@@ -5216,6 +5242,7 @@
     "Ail"
    ],
    "latin": "Allium ampeloprasum",
+   "plantnet": "Allium ampeloprasum L.",
    "famille": "Amaryllidacées",
    "rarete": "CC",
    "type": "herbe",
@@ -5366,6 +5393,7 @@
     "Arabette de Thalius"
    ],
    "latin": "Arabidopsis thaliana",
+   "plantnet": "Arabidopsis thaliana (L.) Heynh.",
    "famille": "Brassicacées",
    "rarete": "CC",
    "type": "herbe",
@@ -5513,6 +5541,7 @@
     "Aster squamatus"
    ],
    "latin": "Symphyotrichum squamatum",
+   "plantnet": "Symphyotrichum squamatum (Spreng.) G.L.Nesom",
    "famille": "Astéracées",
    "rarete": "CC",
    "type": "herbe",
@@ -5638,6 +5667,7 @@
     "Bette maritime"
    ],
    "latin": "Beta vulgaris",
+   "plantnet": "Beta vulgaris L.",
    "famille": "Amaranthacées",
    "rarete": "CC",
    "type": "herbe",
@@ -5789,6 +5819,7 @@
     "Poule grasse"
    ],
    "latin": "Chenopodium album",
+   "plantnet": "Chenopodium album L.",
    "famille": "Amaranthacées",
    "rarete": "CC",
    "type": "herbe",
@@ -5944,6 +5975,7 @@
     "Endive"
    ],
    "latin": "Cichorium intybus",
+   "plantnet": "Cichorium intybus L.",
    "famille": "Astéracées",
    "rarete": "CC",
    "type": "herbe",
@@ -6099,6 +6131,7 @@
     "Chardon"
    ],
    "latin": "Cirsium arvense",
+   "plantnet": "Cirsium arvense (L.) Scop.",
    "famille": "Astéracées",
    "rarete": "CC",
    "type": "herbe",
@@ -6246,6 +6279,7 @@
     "Chardon"
    ],
    "latin": "Cirsium vulgare",
+   "plantnet": "Cirsium vulgare (Savi) Ten.",
    "famille": "Astéracées",
    "rarete": "CC",
    "type": "herbe",
@@ -6402,6 +6436,7 @@
     "Campaneto"
    ],
    "latin": "Convolvulus arvensis",
+   "plantnet": "Convolvulus arvensis L.",
    "famille": "Convolvulacées",
    "rarete": "CC",
    "type": "liane",
@@ -6538,6 +6573,7 @@
     "Crépis"
    ],
    "latin": "Crepis sancta",
+   "plantnet": "Crepis sancta (L.) Bornm.",
    "famille": "Astéracées",
    "rarete": "CC",
    "type": "herbe",
@@ -6671,6 +6707,7 @@
     "Herbe du diable"
    ],
    "latin": "Datura stramonium",
+   "plantnet": "Datura stramonium L.",
    "famille": "Solanacées",
    "rarete": "CC",
    "type": "herbe",
@@ -6833,6 +6870,7 @@
     "Daucus"
    ],
    "latin": "Daucus carota",
+   "plantnet": "Daucus carota L.",
    "famille": "Apiacées",
    "rarete": "CC",
    "type": "herbe",
@@ -6998,6 +7036,7 @@
     "Fraise"
    ],
    "latin": "Potentilla indica",
+   "plantnet": "Potentilla indica (Andrews) Th.Wolf",
    "famille": "Rosacées",
    "rarete": "CC",
    "type": "herbe",
@@ -7146,6 +7185,7 @@
     "Érigéron du Canada"
    ],
    "latin": "Erigeron canadensis",
+   "plantnet": "Erigeron canadensis L.",
    "famille": "Astéracées",
    "rarete": "CC",
    "type": "herbe",
@@ -7283,6 +7323,7 @@
     "Agulletos"
    ],
    "latin": "Erodium cicutarium",
+   "plantnet": "Erodium cicutarium (L.) L'Hér.",
    "famille": "Géraniacées",
    "rarete": "CC",
    "type": "herbe",
@@ -7447,6 +7488,7 @@
     "Bec-de-cigogne musqué"
    ],
    "latin": "Erodium moschatum",
+   "plantnet": "Erodium moschatum (L.) L'Hér.",
    "famille": "Géraniacées",
    "rarete": "CC",
    "type": "herbe",
@@ -7602,6 +7644,7 @@
     "Érophile"
    ],
    "latin": "Draba verna",
+   "plantnet": "Draba verna L.",
    "famille": "Brassicacées",
    "rarete": "CC",
    "type": "herbe",
@@ -7742,6 +7785,7 @@
     "Tithymale"
    ],
    "latin": "Euphorbia helioscopia",
+   "plantnet": "Euphorbia helioscopia L.",
    "famille": "Euphorbiacées",
    "rarete": "CC",
    "type": "herbe",
@@ -7886,6 +7930,7 @@
     "Porcelle"
    ],
    "latin": "Hypochaeris radicata",
+   "plantnet": "Hypochaeris radicata L.",
    "famille": "Astéracées",
    "rarete": "CC",
    "type": "herbe",
@@ -8045,6 +8090,7 @@
     "Escarole"
    ],
    "latin": "Lactuca serriola",
+   "plantnet": "Lactuca serriola L.",
    "famille": "Astéracées",
    "rarete": "CC",
    "type": "herbe",
@@ -8204,6 +8250,7 @@
     "Pinaousel"
    ],
    "latin": "Lotus corniculatus",
+   "plantnet": "Lotus corniculatus L.",
    "famille": "Fabacées",
    "rarete": "CC",
    "type": "herbe",
@@ -8346,6 +8393,7 @@
     "Luzerne changeante"
    ],
    "latin": "Medicago polymorpha",
+   "plantnet": "Medicago polymorpha L.",
    "famille": "Fabacées",
    "rarete": "CC",
    "type": "herbe",
@@ -8502,6 +8550,7 @@
     "Alléluia"
    ],
    "latin": "Oxalis corniculata",
+   "plantnet": "Oxalis corniculata L.",
    "famille": "Oxalidacées",
    "rarete": "CC",
    "type": "herbe",
@@ -8659,6 +8708,7 @@
     "Vigne vierge à cinq folioles"
    ],
    "latin": "Parthenocissus quinquefolia",
+   "plantnet": "Parthenocissus quinquefolia (L.) Planch.",
    "famille": "Vitacées",
    "rarete": "CC",
    "type": "liane",
@@ -8799,6 +8849,7 @@
     "Laque"
    ],
    "latin": "Phytolacca americana",
+   "plantnet": "Phytolacca americana L.",
    "famille": "Phytolaccacées",
    "rarete": "CC",
    "type": "herbe",
@@ -8955,6 +9006,7 @@
     "Polycarpe"
    ],
    "latin": "Polycarpon tetraphyllum",
+   "plantnet": "Polycarpon tetraphyllum (L.) L.",
    "famille": "Caryophyllacées",
    "rarete": "CC",
    "type": "herbe",
@@ -9095,6 +9147,7 @@
     "Herbo sannouso"
    ],
    "latin": "Polygonum aviculare",
+   "plantnet": "Polygonum aviculare L.",
    "famille": "Polygonacées",
    "rarete": "CC",
    "type": "herbe",
@@ -9240,6 +9293,7 @@
     "Pourpier maraîcher"
    ],
    "latin": "Portulaca oleracea",
+   "plantnet": "Portulaca oleracea L.",
    "famille": "Portulacacées",
    "rarete": "CC",
    "type": "herbe",
@@ -9379,6 +9433,7 @@
     "Herba nadadora"
    ],
    "latin": "Potamogeton nodosus",
+   "plantnet": "Potamogeton nodosus Poir.",
    "famille": "Potamogétonacées",
    "rarete": "CC",
    "type": "herbe",
@@ -9500,6 +9555,7 @@
     "Quintefeuille"
    ],
    "latin": "Potentilla reptans",
+   "plantnet": "Potentilla reptans L.",
    "famille": "Rosacées",
    "rarete": "CC",
    "type": "herbe",
@@ -9636,6 +9692,7 @@
     "Pied-de-corbin"
    ],
    "latin": "Ranunculus bulbosus",
+   "plantnet": "Ranunculus bulbosus L.",
    "famille": "Renonculacées",
    "rarete": "CC",
    "type": "herbe",
@@ -9778,6 +9835,7 @@
     "Pimpanélo"
    ],
    "latin": "Sanguisorba minor",
+   "plantnet": "Sanguisorba minor Scop.",
    "famille": "Rosacées",
    "rarete": "CC",
    "type": "herbe",
@@ -9931,6 +9989,7 @@
     "Perce-pierre"
    ],
    "latin": "Saxifraga tridactylites",
+   "plantnet": "Saxifraga tridactylites L.",
    "famille": "Saxifragacées",
    "rarete": "CC",
    "type": "herbe",
@@ -10061,6 +10120,7 @@
     "Séneçon sud-africain"
    ],
    "latin": "Senecio inaequidens",
+   "plantnet": "Senecio inaequidens DC.",
    "famille": "Astéracées",
    "rarete": "CC",
    "type": "herbe",
@@ -10206,6 +10266,7 @@
     "Crève-chien"
    ],
    "latin": "Solanum nigrum",
+   "plantnet": "Solanum nigrum L.",
    "famille": "Solanacées",
    "rarete": "CC",
    "type": "herbe",
@@ -10363,6 +10424,7 @@
     "Tréfel de prat"
    ],
    "latin": "Trifolium pratense",
+   "plantnet": "Trifolium pratense L.",
    "famille": "Fabacées",
    "rarete": "CC",
    "type": "herbe",
@@ -10513,6 +10575,7 @@
     "Porte-bonheur"
    ],
    "latin": "Trifolium repens",
+   "plantnet": "Trifolium repens L.",
    "famille": "Fabacées",
    "rarete": "CC",
    "type": "herbe",
@@ -10665,6 +10728,7 @@
     "Urosperme"
    ],
    "latin": "Urospermum dalechampii",
+   "plantnet": "Urospermum dalechampii (L.) Scop. ex F.W.Schmidt",
    "famille": "Astéracées",
    "rarete": "CC",
    "type": "herbe",
@@ -10800,6 +10864,7 @@
     "Ers velu"
    ],
    "latin": "Vicia hirsuta",
+   "plantnet": "Vicia hirsuta (L.) Gray",
    "famille": "Fabacées",
    "rarete": "CC",
    "type": "herbe",
@@ -10936,6 +11001,7 @@
     "Besso"
    ],
    "latin": "Vicia sativa",
+   "plantnet": "Vicia sativa L.",
    "famille": "Fabacées",
    "rarete": "CC",
    "type": "herbe",
@@ -11072,6 +11138,7 @@
     "Avoine sauvage"
    ],
    "latin": "Avena barbata",
+   "plantnet": "Avena barbata Pott ex Link",
    "wiki": "Avena",
    "famille": "Poacées",
    "rarete": "CC",
@@ -11203,6 +11270,7 @@
     "Avoine sauvage"
    ],
    "latin": "Avena fatua",
+   "plantnet": "Avena fatua L.",
    "famille": "Poacées",
    "rarete": "CC",
    "type": "herbe",
@@ -11332,6 +11400,7 @@
     "Brome érigé"
    ],
    "latin": "Bromus erectus",
+   "plantnet": "Bromus erectus Huds.",
    "famille": "Poacées",
    "rarete": "CC",
    "type": "herbe",
@@ -11459,6 +11528,7 @@
     "Anisantha"
    ],
    "latin": "Bromus sterilis",
+   "plantnet": "Bromus sterilis L.",
    "famille": "Poacées",
    "rarete": "CC",
    "type": "herbe",
@@ -11600,6 +11670,7 @@
     "Herbe des Bermudes"
    ],
    "latin": "Cynodon dactylon",
+   "plantnet": "Cynodon dactylon (L.) Pers.",
    "famille": "Poacées",
    "rarete": "CC",
    "type": "herbe",
@@ -11733,6 +11804,7 @@
     "Dactyle pelotonné"
    ],
    "latin": "Dactylis glomerata",
+   "plantnet": "Dactylis glomerata L.",
    "famille": "Poacées",
    "rarete": "CC",
    "type": "herbe",
@@ -11880,6 +11952,7 @@
     "Sanguinelle"
    ],
    "latin": "Digitaria sanguinalis",
+   "plantnet": "Digitaria sanguinalis (L.) Scop.",
    "famille": "Poacées",
    "rarete": "CC",
    "type": "herbe",
@@ -12020,6 +12093,7 @@
     "Orge queue-de-rat"
    ],
    "latin": "Hordeum murinum",
+   "plantnet": "Hordeum murinum L.",
    "famille": "Poacées",
    "rarete": "CC",
    "type": "herbe",
@@ -12159,6 +12233,7 @@
     "Poa"
    ],
    "latin": "Poa annua",
+   "plantnet": "Poa annua L.",
    "famille": "Poacées",
    "rarete": "CC",
    "type": "herbe",
@@ -12304,6 +12379,7 @@
     "Herbe de Johnson"
    ],
    "latin": "Sorghum halepense",
+   "plantnet": "Sorghum halepense (L.) Pers.",
    "famille": "Poacées",
    "rarete": "CC",
    "type": "herbe",
@@ -12441,6 +12517,7 @@
     "Sporobole fertile"
    ],
    "latin": "Sporobolus indicus",
+   "plantnet": "Sporobolus indicus (L.) R.Br.",
    "famille": "Poacées",
    "rarete": "CC",
    "type": "herbe",
@@ -12578,6 +12655,7 @@
     "Ourtic (occitan)"
    ],
    "latin": "Urtica dioica",
+   "plantnet": "Urtica dioica L.",
    "famille": "Urticacées",
    "rarete": "C",
    "type": "herbe",
@@ -12745,6 +12823,7 @@
     "Roumec (occitan)"
    ],
    "latin": "Rubus fruticosus",
+   "plantnet": "Rubus fruticosus L.",
    "famille": "Rosacées",
    "rarete": "C",
    "type": "arbuste",
@@ -12913,6 +12992,7 @@
     "Rousèlo (occitan)"
    ],
    "latin": "Papaver rhoeas",
+   "plantnet": "Papaver rhoeas L.",
    "famille": "Papavéracées",
    "rarete": "C",
    "type": "herbe",
@@ -13063,6 +13143,7 @@
     "Plantache (occitan)"
    ],
    "latin": "Plantago major",
+   "plantnet": "Plantago major L.",
    "famille": "Plantaginacées",
    "rarete": "C",
    "type": "herbe",
@@ -13218,6 +13299,7 @@
     "Corno de cerbi (occitan)"
    ],
    "latin": "Plantago coronopus",
+   "plantnet": "Plantago coronopus L.",
    "famille": "Plantaginacées",
    "rarete": "C",
    "type": "herbe",
@@ -13353,6 +13435,7 @@
     "Fenouil commun"
    ],
    "latin": "Foeniculum vulgare",
+   "plantnet": "Foeniculum vulgare Mill.",
    "famille": "Apiacées",
    "rarete": "C",
    "type": "herbe",
@@ -13507,6 +13590,7 @@
     "Alliaire officinale"
    ],
    "latin": "Alliaria petiolata",
+   "plantnet": "Alliaria petiolata (M.Bieb.) Cavara & Grande",
    "famille": "Brassicacées",
    "rarete": "C",
    "type": "herbe",
@@ -13658,6 +13742,7 @@
     "Fénouilheto (occitan)"
    ],
    "latin": "Achillea millefolium",
+   "plantnet": "Achillea millefolium L.",
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
@@ -13817,6 +13902,7 @@
     "Laparasso (occitan)"
    ],
    "latin": "Arctium lappa",
+   "plantnet": "Arctium lappa L.",
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
@@ -13974,6 +14060,7 @@
     "Artichaut sauvage"
    ],
    "latin": "Silybum marianum",
+   "plantnet": "Silybum marianum (L.) Gaertn.",
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
@@ -14133,6 +14220,7 @@
     "Poule grasse"
    ],
    "latin": "Lapsana communis",
+   "plantnet": "Lapsana communis L.",
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
@@ -14286,6 +14374,7 @@
     "Bouchicrabo (occitan)"
    ],
    "latin": "Tragopogon pratensis",
+   "plantnet": "Tragopogon pratensis L.",
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
@@ -14431,6 +14520,7 @@
     "Mentastre (occitan)"
    ],
    "latin": "Mentha suaveolens",
+   "plantnet": "Mentha suaveolens Ehrh.",
    "famille": "Lamiacées",
    "rarete": "C",
    "type": "herbe",
@@ -14581,6 +14671,7 @@
     "Thé rouge"
    ],
    "latin": "Origanum vulgare",
+   "plantnet": "Origanum vulgare L.",
    "famille": "Lamiacées",
    "rarete": "C",
    "type": "herbe",
@@ -14727,6 +14818,7 @@
     "Brunélo (occitan)"
    ],
    "latin": "Prunella vulgaris",
+   "plantnet": "Prunella vulgaris L.",
    "famille": "Lamiacées",
    "rarete": "C",
    "type": "herbe",
@@ -14866,6 +14958,7 @@
     "Lamier embrassant"
    ],
    "latin": "Lamium amplexicaule",
+   "plantnet": "Lamium amplexicaule L.",
    "famille": "Lamiacées",
    "rarete": "C",
    "type": "herbe",
@@ -14997,6 +15090,7 @@
     "Sahuquié (occitan)"
    ],
    "latin": "Sambucus nigra",
+   "plantnet": "Sambucus nigra L.",
    "famille": "Viburnacées",
    "rarete": "C",
    "type": "arbuste",
@@ -15148,6 +15242,7 @@
     "Bouissou negre (occitan)"
    ],
    "latin": "Prunus spinosa",
+   "plantnet": "Prunus spinosa L.",
    "famille": "Rosacées",
    "rarete": "C",
    "type": "arbuste",
@@ -15305,6 +15400,7 @@
     "Aoubérou (occitan)"
    ],
    "latin": "Humulus lupulus",
+   "plantnet": "Humulus lupulus L.",
    "famille": "Cannabacées",
    "rarete": "C",
    "type": "liane",
@@ -15453,6 +15549,7 @@
     "Valériane des jardins"
    ],
    "latin": "Centranthus ruber",
+   "plantnet": "Valeriana rubra L.",
    "famille": "Caprifoliacées",
    "rarete": "C",
    "type": "herbe",
@@ -15613,6 +15710,7 @@
     "Ail blanc"
    ],
    "latin": "Allium neapolitanum",
+   "plantnet": "Allium neapolitanum Cirillo",
    "famille": "Amaryllidacées",
    "rarete": "C",
    "type": "herbe",
@@ -15750,6 +15848,7 @@
     "Eoulé (occitan)"
    ],
    "latin": "Sambucus ebulus",
+   "plantnet": "Sambucus ebulus L.",
    "famille": "Viburnacées",
    "rarete": "C",
    "type": "herbe",
@@ -15900,6 +15999,7 @@
     "Coujarasso (occitan)"
    ],
    "latin": "Bryonia dioica",
+   "plantnet": "Bryonia dioica Jacq.",
    "famille": "Cucurbitacées",
    "rarete": "C",
    "type": "liane",
@@ -16045,6 +16145,7 @@
     "Bidalbo (occitan)"
    ],
    "latin": "Clematis vitalba",
+   "plantnet": "Clematis vitalba L.",
    "famille": "Renonculacées",
    "rarete": "C",
    "type": "liane",
@@ -16191,6 +16292,7 @@
     "Vigne de Judée"
    ],
    "latin": "Solanum dulcamara",
+   "plantnet": "Solanum dulcamara L.",
    "famille": "Solanacées",
    "rarete": "C",
    "type": "liane",
@@ -16340,6 +16442,7 @@
     "Mourtayrol (occitan)"
    ],
    "latin": "Mercurialis annua",
+   "plantnet": "Mercurialis annua L.",
    "famille": "Euphorbiacées",
    "rarete": "C",
    "type": "herbe",
@@ -16503,6 +16606,7 @@
     "Cagarrino (occitan)"
    ],
    "latin": "Euphorbia lathyris",
+   "plantnet": "Euphorbia lathyris L.",
    "famille": "Euphorbiacées",
    "rarete": "C",
    "type": "herbe",
@@ -16632,6 +16736,7 @@
     "Euphorbe tachée"
    ],
    "latin": "Euphorbia maculata",
+   "plantnet": "Euphorbia maculata L.",
    "famille": "Euphorbiacées",
    "rarete": "C",
    "type": "herbe",
@@ -16775,6 +16880,7 @@
     "Pissa-can (occitan)"
    ],
    "latin": "Ecballium elaterium",
+   "plantnet": "Ecballium elaterium (L.) A.Rich.",
    "famille": "Cucurbitacées",
    "rarete": "C",
    "type": "herbe",
@@ -16916,6 +17022,7 @@
     "Pied-de-poule"
    ],
    "latin": "Ranunculus repens",
+   "plantnet": "Ranunculus repens L.",
    "famille": "Renonculacées",
    "rarete": "C",
    "type": "herbe",
@@ -17070,6 +17177,7 @@
     "Laitue poison"
    ],
    "latin": "Lactuca virosa",
+   "plantnet": "Lactuca virosa L.",
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
@@ -17205,6 +17313,7 @@
     "Bidaillado (occitan)"
    ],
    "latin": "Calystegia sepium",
+   "plantnet": "Calystegia sepium (L.) R.Br.",
    "famille": "Convolvulacées",
    "rarete": "C",
    "type": "liane",
@@ -17344,6 +17453,7 @@
     "Cerisier de Jérusalem"
    ],
    "latin": "Solanum pseudocapsicum",
+   "plantnet": "Solanum pseudocapsicum L.",
    "famille": "Solanacées",
    "rarete": "C",
    "type": "arbuste",
@@ -17492,6 +17602,7 @@
     "Bello de joun (occitan)"
    ],
    "latin": "Ornithogalum umbellatum",
+   "plantnet": "Ornithogalum umbellatum L.",
    "famille": "Asparagacées",
    "rarete": "C",
    "type": "herbe",
@@ -17625,6 +17736,7 @@
     "Faux indigo"
    ],
    "latin": "Galega officinalis",
+   "plantnet": "Galega officinalis L.",
    "famille": "Fabacées",
    "rarete": "C",
    "type": "herbe",
@@ -17758,6 +17870,7 @@
     "Fausse capillaire"
    ],
    "latin": "Asplenium trichomanes",
+   "plantnet": "Asplenium trichomanes L.",
    "famille": "Aspléniacées",
    "rarete": "C",
    "type": "herbe",
@@ -17882,6 +17995,7 @@
     "Polypode intermédiaire"
    ],
    "latin": "Polypodium interjectum",
+   "plantnet": "Polypodium interjectum Shivas",
    "famille": "Polypodiacées",
    "rarete": "C",
    "type": "herbe",
@@ -18018,6 +18132,7 @@
     "Orobanche"
    ],
    "latin": "Orobanche hederae",
+   "plantnet": "Orobanche hederae Duby",
    "famille": "Orobanchacées",
    "rarete": "C",
    "type": "herbe",
@@ -18144,6 +18259,7 @@
     "Cardouillo (occitan)"
    ],
    "latin": "Dipsacus fullonum",
+   "plantnet": "Dipsacus fullonum L.",
    "famille": "Caprifoliacées",
    "rarete": "C",
    "type": "herbe",
@@ -18288,6 +18404,7 @@
     "Moussus (occitan)"
    ],
    "latin": "Anacamptis pyramidalis",
+   "plantnet": "Anacamptis pyramidalis (L.) Rich.",
    "famille": "Orchidacées",
    "rarete": "C",
    "type": "herbe",
@@ -18406,6 +18523,7 @@
     "Millepertuis perforé"
    ],
    "latin": "Hypericum perforatum",
+   "plantnet": "Hypericum perforatum L.",
    "famille": "Hypéricacées",
    "rarete": "C",
    "type": "herbe",
@@ -18552,6 +18670,7 @@
     "Faux jalap"
    ],
    "latin": "Mirabilis jalapa",
+   "plantnet": "Mirabilis jalapa L.",
    "famille": "Nyctaginacées",
    "rarete": "C",
    "type": "herbe",
@@ -18699,6 +18818,7 @@
     "Satin blanc"
    ],
    "latin": "Lunaria annua",
+   "plantnet": "Lunaria annua L.",
    "famille": "Brassicacées",
    "rarete": "C",
    "type": "herbe",
@@ -18846,6 +18966,7 @@
     "Amarante à racine rouge"
    ],
    "latin": "Amaranthus retroflexus",
+   "plantnet": "Amaranthus retroflexus L.",
    "famille": "Amaranthacées",
    "rarete": "C",
    "type": "herbe",
@@ -18991,6 +19112,7 @@
     "Chardon à cent têtes"
    ],
    "latin": "Eryngium campestre",
+   "plantnet": "Eryngium campestre L.",
    "famille": "Apiacées",
    "rarete": "C",
    "type": "herbe",
@@ -19138,6 +19260,7 @@
     "Chondrille à tige de jonc"
    ],
    "latin": "Chondrilla juncea",
+   "plantnet": "Chondrilla juncea L.",
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
@@ -19280,6 +19403,7 @@
     "Crépide à feuilles de pissenlit"
    ],
    "latin": "Crepis vesicaria",
+   "plantnet": "Crepis vesicaria L.",
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
@@ -19436,6 +19560,7 @@
     "Chardon laiteux"
    ],
    "latin": "Galactites tomentosa",
+   "plantnet": "Galactites tomentosus Moench",
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
@@ -19584,6 +19709,7 @@
     "Helminthie"
    ],
    "latin": "Picris echioides",
+   "plantnet": "Helminthotheca echioides (L.) Holub",
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
@@ -19735,6 +19861,7 @@
     "Artémise"
    ],
    "latin": "Artemisia vulgaris",
+   "plantnet": "Artemisia vulgaris L.",
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
@@ -19884,6 +20011,7 @@
     "Sénevé"
    ],
    "latin": "Sinapis alba",
+   "plantnet": "Sinapis alba L.",
    "famille": "Brassicacées",
    "rarete": "C",
    "type": "herbe",
@@ -20029,6 +20157,7 @@
     "Radis ravenelle"
    ],
    "latin": "Raphanus raphanistrum",
+   "plantnet": "Raphanus raphanistrum L.",
    "famille": "Brassicacées",
    "rarete": "C",
    "type": "herbe",
@@ -20191,6 +20320,7 @@
     "Roquette jaune"
    ],
    "latin": "Sisymbrium irio",
+   "plantnet": "Sisymbrium irio L.",
    "famille": "Brassicacées",
    "rarete": "C",
    "type": "herbe",
@@ -20334,6 +20464,7 @@
     "Menthe d'eau"
    ],
    "latin": "Mentha aquatica",
+   "plantnet": "Mentha aquatica L.",
    "famille": "Lamiacées",
    "rarete": "C",
    "type": "herbe",
@@ -20484,6 +20615,7 @@
     "Petit calament"
    ],
    "latin": "Clinopodium nepeta",
+   "plantnet": "Clinopodium nepeta (L.) Kuntze",
    "famille": "Lamiacées",
    "rarete": "C",
    "type": "herbe",
@@ -20636,6 +20768,7 @@
     "Parelle"
    ],
    "latin": "Rumex crispus",
+   "plantnet": "Rumex crispus L.",
    "famille": "Polygonacées",
    "rarete": "C",
    "type": "herbe",
@@ -20785,6 +20918,7 @@
     "Vinette"
    ],
    "latin": "Rumex acetosella",
+   "plantnet": "Rumex acetosella L.",
    "famille": "Polygonacées",
    "rarete": "C",
    "type": "herbe",
@@ -20932,6 +21066,7 @@
     "Renouée à feuilles pointues"
    ],
    "latin": "Fallopia japonica",
+   "plantnet": "Reynoutria japonica Houtt.",
    "wiki": "Reynoutria japonica",
    "famille": "Polygonacées",
    "rarete": "C",
@@ -21066,6 +21201,7 @@
     "Mauve à feuilles rondes"
    ],
    "latin": "Malva neglecta",
+   "plantnet": "Malva neglecta Wallr.",
    "famille": "Malvacées",
    "rarete": "C",
    "type": "herbe",
@@ -21227,6 +21363,7 @@
     "Mûre bleue"
    ],
    "latin": "Rubus caesius",
+   "plantnet": "Rubus caesius L.",
    "famille": "Rosacées",
    "rarete": "C",
    "type": "arbuste",
@@ -21371,6 +21508,7 @@
     "Pomme d'or"
    ],
    "latin": "Solanum lycopersicum",
+   "plantnet": "Solanum lycopersicum L.",
    "famille": "Solanacées",
    "rarete": "C",
    "type": "herbe",
@@ -21521,6 +21659,7 @@
     "Lyciet de Barbarie"
    ],
    "latin": "Lycium barbarum",
+   "plantnet": "Lycium barbarum L.",
    "famille": "Solanacées",
    "rarete": "C",
    "type": "arbuste",
@@ -21668,6 +21807,7 @@
     "Bouton d'or"
    ],
    "latin": "Ranunculus acris",
+   "plantnet": "Ranunculus acris L.",
    "famille": "Renonculacées",
    "rarete": "C",
    "type": "herbe",
@@ -21807,6 +21947,7 @@
     "Spartier à tiges de jonc"
    ],
    "latin": "Spartium junceum",
+   "plantnet": "Spartium junceum L.",
    "famille": "Fabacées",
    "rarete": "C",
    "type": "arbuste",
@@ -21948,6 +22089,7 @@
     "Vigne vierge de Veitch"
    ],
    "latin": "Parthenocissus tricuspidata",
+   "plantnet": "Parthenocissus tricuspidata (Siebold & Zucc.) Planch.",
    "famille": "Vitacées",
    "rarete": "C",
    "type": "liane",
@@ -22094,6 +22236,7 @@
     "Arbre de Moïse"
    ],
    "latin": "Pyracantha coccinea",
+   "plantnet": "Pyracantha coccinea M.Roem.",
    "famille": "Rosacées",
    "rarete": "C",
    "type": "arbuste",
@@ -22245,6 +22388,7 @@
     "Vermiculaire"
    ],
    "latin": "Sedum acre",
+   "plantnet": "Sedum acre L.",
    "famille": "Crassulacées",
    "rarete": "C",
    "type": "herbe",
@@ -22381,6 +22525,7 @@
     "Trique-madame"
    ],
    "latin": "Sedum album",
+   "plantnet": "Sedum album L.",
    "famille": "Crassulacées",
    "rarete": "C",
    "type": "herbe",
@@ -22518,6 +22663,7 @@
     "Fiel de terre"
    ],
    "latin": "Fumaria officinalis",
+   "plantnet": "Fumaria officinalis L.",
    "famille": "Papavéracées",
    "rarete": "C",
    "type": "herbe",
@@ -22652,6 +22798,7 @@
     "Lilas d'été"
    ],
    "latin": "Buddleja davidii",
+   "plantnet": "Buddleja davidii Franch.",
    "famille": "Scrophulariacées",
    "rarete": "C",
    "type": "arbuste",
@@ -22793,6 +22940,7 @@
     "Bois sanguin"
    ],
    "latin": "Cornus sanguinea",
+   "plantnet": "Cornus sanguinea L.",
    "famille": "Cornacées",
    "rarete": "C",
    "type": "arbuste",
@@ -22922,6 +23070,7 @@
     "Silène blanc"
    ],
    "latin": "Silene latifolia",
+   "plantnet": "Silene latifolia Poir.",
    "famille": "Caryophyllacées",
    "rarete": "C",
    "type": "herbe",
@@ -23064,6 +23213,7 @@
     "Herbe aux sorciers"
    ],
    "latin": "Verbena officinalis",
+   "plantnet": "Verbena officinalis L.",
    "famille": "Verbénacées",
    "rarete": "C",
    "type": "herbe",
@@ -23210,6 +23360,7 @@
     "Herbe aux chats"
    ],
    "latin": "Valeriana officinalis",
+   "plantnet": "Valeriana officinalis L.",
    "famille": "Caprifoliacées",
    "rarete": "C",
    "type": "herbe",
@@ -23348,6 +23499,7 @@
     "Petite consoude"
    ],
    "latin": "Ajuga reptans",
+   "plantnet": "Ajuga reptans L.",
    "famille": "Lamiacées",
    "rarete": "C",
    "type": "herbe",
@@ -23483,6 +23635,7 @@
     "Lin sauvage"
    ],
    "latin": "Linaria vulgaris",
+   "plantnet": "Linaria vulgaris Mill.",
    "famille": "Plantaginacées",
    "rarete": "C",
    "type": "herbe",
@@ -23620,6 +23773,7 @@
     "Molène à feuilles sinuées"
    ],
    "latin": "Verbascum sinuatum",
+   "plantnet": "Verbascum sinuatum L.",
    "famille": "Scrophulariacées",
    "rarete": "C",
    "type": "herbe",
@@ -23754,6 +23908,7 @@
     "Oreille de souris"
    ],
    "latin": "Myosotis arvensis",
+   "plantnet": "Myosotis arvensis (L.) Hill",
    "famille": "Boraginacées",
    "rarete": "C",
    "type": "herbe",
@@ -23883,6 +24038,7 @@
     "Scabieuse des champs"
    ],
    "latin": "Knautia arvensis",
+   "plantnet": "Knautia arvensis (L.) Coult.",
    "famille": "Caprifoliacées",
    "rarete": "C",
    "type": "herbe",
@@ -24020,6 +24176,7 @@
     "Primevère du soir"
    ],
    "latin": "Oenothera glazioviana",
+   "plantnet": "Oenothera glazioviana Micheli",
    "famille": "Onagracées",
    "rarete": "C",
    "type": "herbe",
@@ -24155,6 +24312,7 @@
     "Sérapias à labelle allongé"
    ],
    "latin": "Serapias vomeracea",
+   "plantnet": "Serapias vomeracea (Burm.f.) Briq.",
    "famille": "Orchidacées",
    "rarete": "C",
    "type": "herbe",
@@ -24279,6 +24437,7 @@
     "Prêle très rameuse"
    ],
    "latin": "Equisetum ramosissimum",
+   "plantnet": "Equisetum ramosissimum Desf.",
    "famille": "Équisétacées",
    "rarete": "C",
    "type": "herbe",
@@ -24399,6 +24558,7 @@
     "Pâquerette des murailles"
    ],
    "latin": "Erigeron karvinskianus",
+   "plantnet": "Erigeron karvinskianus DC.",
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
@@ -24544,6 +24704,7 @@
     "Tête de moineau"
    ],
    "latin": "Centaurea jacea",
+   "plantnet": "Centaurea jacea L.",
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
@@ -24679,6 +24840,7 @@
     "Grande stellaire"
    ],
    "latin": "Stellaria holostea",
+   "plantnet": "Stellaria holostea L.",
    "famille": "Caryophyllacées",
    "rarete": "C",
    "type": "herbe",
@@ -24804,6 +24966,7 @@
     "Céraiste à fleurs serrées"
    ],
    "latin": "Cerastium glomeratum",
+   "plantnet": "Cerastium glomeratum Thuill.",
    "famille": "Caryophyllacées",
    "rarete": "C",
    "type": "herbe",
@@ -24946,6 +25109,7 @@
     "Silène à cinq plaies"
    ],
    "latin": "Silene gallica",
+   "plantnet": "Silene gallica L.",
    "famille": "Caryophyllacées",
    "rarete": "C",
    "type": "herbe",
@@ -25084,6 +25248,7 @@
     "Tunique prolifère"
    ],
    "latin": "Petrorhagia prolifera",
+   "plantnet": "Petrorhagia prolifera (L.) P.W.Ball & Heywood",
    "famille": "Caryophyllacées",
    "rarete": "C",
    "type": "herbe",
@@ -25215,6 +25380,7 @@
     "Sabline des murs"
    ],
    "latin": "Arenaria serpyllifolia",
+   "plantnet": "Arenaria serpyllifolia L.",
    "famille": "Caryophyllacées",
    "rarete": "C",
    "type": "herbe",
@@ -25348,6 +25514,7 @@
     "Sagine sans pétales"
    ],
    "latin": "Sagina apetala",
+   "plantnet": "Sagina apetala Ard.",
    "wiki": "Sagina",
    "famille": "Caryophyllacées",
    "rarete": "C",
@@ -25483,6 +25650,7 @@
     "Mauvette"
    ],
    "latin": "Geranium rotundifolium",
+   "plantnet": "Geranium rotundifolium L.",
    "famille": "Géraniacées",
    "rarete": "C",
    "type": "herbe",
@@ -25619,6 +25787,7 @@
     "Géranium à feuilles découpées"
    ],
    "latin": "Geranium dissectum",
+   "plantnet": "Geranium dissectum L.",
    "famille": "Géraniacées",
    "rarete": "C",
    "type": "herbe",
@@ -25768,6 +25937,7 @@
     "Pied-de-pigeon"
    ],
    "latin": "Geranium molle",
+   "plantnet": "Geranium molle L.",
    "famille": "Géraniacées",
    "rarete": "C",
    "type": "herbe",
@@ -25919,6 +26089,7 @@
     "Trèfle champêtre"
    ],
    "latin": "Trifolium campestre",
+   "plantnet": "Trifolium campestre Schreb.",
    "famille": "Fabacées",
    "rarete": "C",
    "type": "herbe",
@@ -26055,6 +26226,7 @@
     "Luzerne houblon"
    ],
    "latin": "Medicago lupulina",
+   "plantnet": "Medicago lupulina L.",
    "famille": "Fabacées",
    "rarete": "C",
    "type": "herbe",
@@ -26208,6 +26380,7 @@
     "Luzerne tachetée"
    ],
    "latin": "Medicago arabica",
+   "plantnet": "Medicago arabica (L.) Huds.",
    "famille": "Fabacées",
    "rarete": "C",
    "type": "herbe",
@@ -26351,6 +26524,7 @@
     "Alfalfa"
    ],
    "latin": "Medicago sativa",
+   "plantnet": "Medicago sativa L.",
    "famille": "Fabacées",
    "rarete": "C",
    "type": "herbe",
@@ -26477,6 +26651,7 @@
     "Pois jaune"
    ],
    "latin": "Lathyrus pratensis",
+   "plantnet": "Lathyrus pratensis L.",
    "famille": "Fabacées",
    "rarete": "C",
    "type": "grimpante",
@@ -26607,6 +26782,7 @@
     "Herbe au bitume"
    ],
    "latin": "Psoralea bituminosa",
+   "plantnet": "Bituminaria bituminosa (L.) C.H.Stirt.",
    "wiki": "Bituminaria bituminosa",
    "famille": "Fabacées",
    "rarete": "C",
@@ -26751,6 +26927,7 @@
     "Pain-blanc"
    ],
    "latin": "Cardaria draba",
+   "plantnet": "Lepidium draba L.",
    "wiki": "Lepidium draba",
    "famille": "Brassicacées",
    "rarete": "C",
@@ -26890,6 +27067,7 @@
     "Chardon à capitules denses"
    ],
    "latin": "Carduus pycnocephalus",
+   "plantnet": "Carduus pycnocephalus L.",
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
@@ -27045,6 +27223,7 @@
     "Galinsoga velu"
    ],
    "latin": "Galinsoga quadriradiata",
+   "plantnet": "Galinsoga quadriradiata Ruiz & Pav.",
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
@@ -27183,6 +27362,7 @@
     "Bardane à petites têtes"
    ],
    "latin": "Arctium minus",
+   "plantnet": "Arctium minus (Hill) Bernh.",
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
@@ -27339,6 +27519,7 @@
     "Picris fausse épervière"
    ],
    "latin": "Picris hieracioides",
+   "plantnet": "Picris hieracioides L.",
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
@@ -27484,6 +27665,7 @@
     "Oreille-de-souris"
    ],
    "latin": "Hieracium pilosella",
+   "plantnet": "Pilosella officinarum Vaill.",
    "wiki": "Pilosella officinarum",
    "famille": "Astéracées",
    "rarete": "C",
@@ -27635,6 +27817,7 @@
     "Camomille inodore"
    ],
    "latin": "Tripleurospermum perforatum",
+   "plantnet": "Tripleurospermum inodorum (L.) Sch.Bip.",
    "wiki": "Tripleurospermum inodorum",
    "famille": "Astéracées",
    "rarete": "C",
@@ -27774,6 +27957,7 @@
     "Andryale sinueuse"
    ],
    "latin": "Andryala integrifolia",
+   "plantnet": "Andryala integrifolia L.",
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
@@ -27909,6 +28093,7 @@
     "Laitue saulière"
    ],
    "latin": "Lactuca saligna",
+   "plantnet": "Lactuca saligna L.",
    "wiki": "Lactuca",
    "famille": "Astéracées",
    "rarete": "C",
@@ -28037,6 +28222,7 @@
     "Marrube noir"
    ],
    "latin": "Ballota nigra",
+   "plantnet": "Ballota nigra L.",
    "famille": "Lamiacées",
    "rarete": "C",
    "type": "herbe",
@@ -28178,6 +28364,7 @@
     "Pied-de-loup"
    ],
    "latin": "Lycopus europaeus",
+   "plantnet": "Lycopus europaeus L.",
    "famille": "Lamiacées",
    "rarete": "C",
    "type": "herbe",
@@ -28310,6 +28497,7 @@
     "Sauge fausse-verveine"
    ],
    "latin": "Salvia verbenaca",
+   "plantnet": "Salvia verbenaca L.",
    "famille": "Lamiacées",
    "rarete": "C",
    "type": "herbe",
@@ -28463,6 +28651,7 @@
     "Toque"
    ],
    "latin": "Scutellaria galericulata",
+   "plantnet": "Scutellaria galericulata L.",
    "famille": "Lamiacées",
    "rarete": "C",
    "type": "herbe",
@@ -28591,6 +28780,7 @@
     "Épilobe à tige carrée"
    ],
    "latin": "Epilobium tetragonum",
+   "plantnet": "Epilobium tetragonum L.",
    "famille": "Onagracées",
    "rarete": "C",
    "type": "herbe",
@@ -28730,6 +28920,7 @@
     "Oxalis rose"
    ],
    "latin": "Oxalis articulata",
+   "plantnet": "Oxalis articulata Savigny",
    "famille": "Oxalidacées",
    "rarete": "C",
    "type": "herbe",
@@ -28859,6 +29050,7 @@
     "Fumeterre blanche"
    ],
    "latin": "Fumaria capreolata",
+   "plantnet": "Fumaria capreolata L.",
    "famille": "Papavéracées",
    "rarete": "C",
    "type": "grimpante",
@@ -28987,6 +29179,7 @@
     "Rumex à feuilles obtuses"
    ],
    "latin": "Rumex obtusifolius",
+   "plantnet": "Rumex obtusifolius L.",
    "famille": "Polygonacées",
    "rarete": "C",
    "type": "herbe",
@@ -29145,6 +29338,7 @@
     "Pied rouge"
    ],
    "latin": "Persicaria maculosa",
+   "plantnet": "Persicaria maculosa Gray",
    "famille": "Polygonacées",
    "rarete": "C",
    "type": "herbe",
@@ -29277,6 +29471,7 @@
     "Rubéole des champs"
    ],
    "latin": "Sherardia arvensis",
+   "plantnet": "Sherardia arvensis L.",
    "famille": "Rubiacées",
    "rarete": "C",
    "type": "herbe",
@@ -29410,6 +29605,7 @@
     "Herbe aux mites"
    ],
    "latin": "Verbascum blattaria",
+   "plantnet": "Verbascum blattaria L.",
    "famille": "Scrophulariacées",
    "rarete": "C",
    "type": "herbe",
@@ -29548,6 +29744,7 @@
     "Véronique des prés"
    ],
    "latin": "Veronica arvensis",
+   "plantnet": "Veronica arvensis L.",
    "famille": "Plantaginacées",
    "rarete": "C",
    "type": "herbe",
@@ -29689,6 +29886,7 @@
     "Violette des bois"
    ],
    "latin": "Viola reichenbachiana",
+   "plantnet": "Viola reichenbachiana Jord. ex Boreau",
    "famille": "Violacées",
    "rarete": "C",
    "type": "herbe",
@@ -29816,6 +30014,7 @@
     "Capillaire noir"
    ],
    "latin": "Asplenium adiantum-nigrum",
+   "plantnet": "Asplenium adiantum-nigrum L.",
    "famille": "Aspléniacées",
    "rarete": "C",
    "type": "herbe",
@@ -29923,6 +30122,7 @@
     "Cerfeuil commun"
    ],
    "latin": "Anthriscus caucalis",
+   "plantnet": "Anthriscus caucalis M.Bieb.",
    "famille": "Apiacées",
    "rarete": "C",
    "type": "herbe",
@@ -30059,6 +30259,7 @@
     "Torilis étalé"
    ],
    "latin": "Torilis arvensis",
+   "plantnet": "Torilis arvensis (Huds.) Link",
    "famille": "Apiacées",
    "rarete": "C",
    "type": "herbe",
@@ -30196,6 +30397,7 @@
     "Amarante couchée"
    ],
    "latin": "Amaranthus deflexus",
+   "plantnet": "Amaranthus deflexus L.",
    "famille": "Amaranthacées",
    "rarete": "C",
    "type": "herbe",
@@ -30312,6 +30514,7 @@
     "Berle nodiflore"
    ],
    "latin": "Helosciadium nodiflorum",
+   "plantnet": "Helosciadium nodiflorum (L.) W.D.J.Koch",
    "famille": "Apiacées",
    "rarete": "C",
    "type": "herbe",
@@ -30442,6 +30645,7 @@
     "Panais cultivé"
    ],
    "latin": "Pastinaca sativa",
+   "plantnet": "Pastinaca sativa L.",
    "famille": "Apiacées",
    "rarete": "C",
    "type": "herbe",
@@ -30585,6 +30789,7 @@
     "Torilis à fleurs nodales"
    ],
    "latin": "Torilis nodosa",
+   "plantnet": "Torilis nodosa (L.) Gaertn.",
    "famille": "Apiacées",
    "rarete": "C",
    "type": "herbe",
@@ -30719,6 +30924,7 @@
     "Petite buglosse"
    ],
    "latin": "Anchusa arvensis",
+   "plantnet": "Anchusa arvensis (L.) M.Bieb.",
    "famille": "Boraginacées",
    "rarete": "C",
    "type": "herbe",
@@ -30856,6 +31062,7 @@
     "Myosotis dressé"
    ],
    "latin": "Myosotis stricta",
+   "plantnet": "Myosotis stricta Link ex Roem. & Schult.",
    "famille": "Boraginacées",
    "rarete": "C",
    "type": "herbe",
@@ -30984,6 +31191,7 @@
     "Myosotis hérissé"
    ],
    "latin": "Myosotis ramosissima",
+   "plantnet": "Myosotis ramosissima Rochel",
    "famille": "Boraginacées",
    "rarete": "C",
    "type": "herbe",
@@ -31116,6 +31324,7 @@
     "Éventail de Caroline"
    ],
    "latin": "Cabomba caroliniana",
+   "plantnet": "Cabomba caroliniana A.Gray",
    "famille": "Cabombacées",
    "rarete": "C",
    "type": "herbe",
@@ -31239,6 +31448,7 @@
     "Cératophylle"
    ],
    "latin": "Ceratophyllum demersum",
+   "plantnet": "Ceratophyllum demersum L.",
    "famille": "Cératophyllacées",
    "rarete": "C",
    "type": "herbe",
@@ -31351,6 +31561,7 @@
     "Sédum à petites feuilles"
    ],
    "latin": "Sedum brevifolium",
+   "plantnet": "Sedum brevifolium DC.",
    "famille": "Crassulacées",
    "rarete": "C",
    "type": "herbe",
@@ -31485,6 +31696,7 @@
     "Sédum de Palmer"
    ],
    "latin": "Sedum palmeri",
+   "plantnet": "Sedum palmeri S.Watson",
    "famille": "Crassulacées",
    "rarete": "C",
    "type": "herbe",
@@ -31609,6 +31821,7 @@
     "Orpin de Nice"
    ],
    "latin": "Sedum sediforme",
+   "plantnet": "Petrosedum sediforme (Jacq.) Grulich",
    "famille": "Crassulacées",
    "rarete": "C",
    "type": "herbe",
@@ -31738,6 +31951,7 @@
     "Euphorbe figuier-nain"
    ],
    "latin": "Euphorbia chamaesyce",
+   "plantnet": "Euphorbia chamaesyce L.",
    "wiki": "Euphorbia",
    "famille": "Euphorbiacées",
    "rarete": "C",
@@ -31873,6 +32087,7 @@
     "Euphorbe rampante"
    ],
    "latin": "Euphorbia prostrata",
+   "plantnet": "Euphorbia prostrata Aiton",
    "famille": "Euphorbiacées",
    "rarete": "C",
    "type": "herbe",
@@ -32008,6 +32223,7 @@
     "Euphorbe à tête jaune"
    ],
    "latin": "Euphorbia flavicoma ssp. verrucosa",
+   "plantnet": "Euphorbia verrucosa L.",
    "wiki": "Euphorbia flavicoma",
    "famille": "Euphorbiacées",
    "rarete": "C",
@@ -32141,6 +32357,7 @@
     "Centaurée jaune"
    ],
    "latin": "Blackstonia perfoliata",
+   "plantnet": "Blackstonia perfoliata (L.) Huds.",
    "famille": "Gentianacées",
    "rarete": "C",
    "type": "herbe",
@@ -32271,6 +32488,7 @@
     "Volant d'eau"
    ],
    "latin": "Myriophyllum spicatum",
+   "plantnet": "Myriophyllum spicatum L.",
    "famille": "Haloragacées",
    "rarete": "C",
    "type": "herbe",
@@ -32386,6 +32604,7 @@
     "Égérie dense"
    ],
    "latin": "Egeria densa",
+   "plantnet": "Elodea densa (Planch.) Casp.",
    "famille": "Hydrocharitacées",
    "rarete": "C",
    "type": "herbe",
@@ -32494,6 +32713,7 @@
     "Peste d'eau"
    ],
    "latin": "Egeria canadensis",
+   "plantnet": "Elodea canadensis Michx.",
    "wiki": "Elodea canadensis",
    "famille": "Hydrocharitacées",
    "rarete": "C",
@@ -32616,6 +32836,7 @@
     "Vallisnérie"
    ],
    "latin": "Vallisneria spiralis",
+   "plantnet": "Vallisneria spiralis L.",
    "famille": "Hydrocharitacées",
    "rarete": "C",
    "type": "herbe",
@@ -32742,6 +32963,7 @@
     "Jussie"
    ],
    "latin": "Ludwigia grandiflora",
+   "plantnet": "Ludwigia grandiflora (Michx.) Greuter & Burdet",
    "famille": "Onagracées",
    "rarete": "C",
    "type": "herbe",
@@ -32868,6 +33090,7 @@
     "Jussie faux-péplis"
    ],
    "latin": "Ludwigia peploides",
+   "plantnet": "Ludwigia peploides (Kunth) P.H.Raven",
    "famille": "Onagracées",
    "rarete": "C",
    "type": "herbe",
@@ -32984,6 +33207,7 @@
     "Oseille agglomérée"
    ],
    "latin": "Rumex conglomeratus",
+   "plantnet": "Rumex conglomeratus Murray",
    "famille": "Polygonacées",
    "rarete": "C",
    "type": "herbe",
@@ -33123,6 +33347,7 @@
     "Patience violon"
    ],
    "latin": "Rumex pulcher",
+   "plantnet": "Rumex pulcher L.",
    "famille": "Polygonacées",
    "rarete": "C",
    "type": "herbe",
@@ -33277,6 +33502,7 @@
     "Potamot à feuilles de peigne"
    ],
    "latin": "Potamogeton pectinatus",
+   "plantnet": "Stuckenia pectinata (L.) Börner",
    "wiki": "Stuckenia pectinata",
    "famille": "Potamogétonacées",
    "rarete": "C",
@@ -33404,6 +33630,7 @@
     "Petit bouton-d'or"
    ],
    "latin": "Ranunculus parviflorus",
+   "plantnet": "Ranunculus parviflorus Loefl.",
    "famille": "Renonculacées",
    "rarete": "C",
    "type": "herbe",
@@ -33537,6 +33764,7 @@
     "Grenouillette"
    ],
    "latin": "Ranunculus aquatilis",
+   "plantnet": "Ranunculus aquatilis L.",
    "famille": "Renonculacées",
    "rarete": "C",
    "type": "herbe",
@@ -33660,6 +33888,7 @@
     "Alchémille des champs"
    ],
    "latin": "Aphanes arvensis",
+   "plantnet": "Alchemilla arvensis (L.) Scop.",
    "famille": "Rosacées",
    "rarete": "C",
    "type": "herbe",
@@ -33781,6 +34010,7 @@
     "Petit gaillet"
    ],
    "latin": "Galium parisiense",
+   "plantnet": "Galium parisiense L.",
    "famille": "Rubiacées",
    "rarete": "C",
    "type": "herbe",
@@ -33903,6 +34133,7 @@
     "Velvote"
    ],
    "latin": "Kickxia spuria",
+   "plantnet": "Kickxia spuria (L.) Dumort.",
    "famille": "Plantaginacées",
    "rarete": "C",
    "type": "herbe",
@@ -34046,6 +34277,7 @@
     "Fausse velvote"
    ],
    "latin": "Kickxia elatine",
+   "plantnet": "Kickxia elatine (L.) Dumort.",
    "famille": "Plantaginacées",
    "rarete": "C",
    "type": "herbe",
@@ -34192,6 +34424,7 @@
     "Faux bouillon-blanc"
    ],
    "latin": "Verbascum densiflorum",
+   "plantnet": "Verbascum densiflorum Bertol.",
    "famille": "Scrophulariacées",
    "rarete": "C",
    "type": "herbe",
@@ -34340,6 +34573,7 @@
     "Morelle sublobée"
    ],
    "latin": "Solanum chenopodioides",
+   "plantnet": "Solanum chenopodioides Lam.",
    "famille": "Solanacées",
    "rarete": "C",
    "type": "herbe",
@@ -34485,6 +34719,7 @@
     "Avoine française"
    ],
    "latin": "Arrhenatherum elatius",
+   "plantnet": "Arrhenatherum elatius (L.) P.Beauv. ex J.Presl & C.Presl",
    "famille": "Poacées",
    "rarete": "C",
    "type": "herbe",
@@ -34615,6 +34850,7 @@
     "Barbon d'Amérique"
    ],
    "latin": "Bothriochloa barbinodis",
+   "plantnet": "Bothriochloa barbinodis (Lag.) Herter",
    "famille": "Poacées",
    "rarete": "C",
    "type": "herbe",
@@ -34736,6 +34972,7 @@
     "Brome à grappe"
    ],
    "latin": "Bromus racemosus",
+   "plantnet": "Bromus racemosus L.",
    "famille": "Poacées",
    "rarete": "C",
    "type": "herbe",
@@ -34871,6 +35108,7 @@
     "Brome mollet"
    ],
    "latin": "Bromus hordeaceus",
+   "plantnet": "Bromus hordeaceus L.",
    "famille": "Poacées",
    "rarete": "C",
    "type": "herbe",
@@ -35018,6 +35256,7 @@
     "Carex écarté"
    ],
    "latin": "Carex divulsa",
+   "plantnet": "Carex divulsa Stokes",
    "famille": "Cypéracées",
    "rarete": "C",
    "type": "herbe",
@@ -35163,6 +35402,7 @@
     "Desmazérie rigide"
    ],
    "latin": "Catapodium rigidum",
+   "plantnet": "Catapodium rigidum (L.) C.E.Hubb.",
    "wiki": "Catapodium",
    "famille": "Poacées",
    "rarete": "C",
@@ -35295,6 +35535,7 @@
     "Stipe du Mexique"
    ],
    "latin": "Nassella tenuissima",
+   "plantnet": "Nassella tenuissima (Trin.) Barkworth",
    "wiki": "Nassella",
    "famille": "Poacées",
    "rarete": "C",
@@ -35434,6 +35675,7 @@
     "Petit chiendent"
    ],
    "latin": "Elytrigia repens",
+   "plantnet": "Elymus repens (L.) Gould",
    "wiki": "Elymus repens",
    "famille": "Poacées",
    "rarete": "C",
@@ -35588,6 +35830,7 @@
     "Chiendent des champs"
    ],
    "latin": "Elytrigia pungens",
+   "plantnet": "Elymus pungens (Pers.) Melderis",
    "wiki": "Elymus",
    "famille": "Poacées",
    "rarete": "C",
@@ -35726,6 +35969,7 @@
     "Millet du Japon"
    ],
    "latin": "Echinochloa crus-galli",
+   "plantnet": "Echinochloa crus-galli (L.) P.Beauv.",
    "famille": "Poacées",
    "rarete": "C",
    "type": "herbe",
@@ -35867,6 +36111,7 @@
     "Pied-de-poule d'Inde"
    ],
    "latin": "Eleusine indica",
+   "plantnet": "Eleusine indica (L.) Gaertn.",
    "famille": "Poacées",
    "rarete": "C",
    "type": "herbe",
@@ -36001,6 +36246,7 @@
     "Gynérium"
    ],
    "latin": "Cortaderia selloana",
+   "plantnet": "Cortaderia selloana (Schult. & Schult.f.) Asch. & Graebn.",
    "famille": "Poacées",
    "rarete": "C",
    "type": "herbe",
@@ -36136,6 +36382,7 @@
     "Gazon anglais"
    ],
    "latin": "Lolium perenne",
+   "plantnet": "Lolium perenne L.",
    "famille": "Poacées",
    "rarete": "C",
    "type": "herbe",
@@ -36284,6 +36531,7 @@
     "Jonc diffus"
    ],
    "latin": "Juncus effusus",
+   "plantnet": "Juncus effusus L.",
    "famille": "Joncacées",
    "rarete": "C",
    "type": "herbe",
@@ -36404,6 +36652,7 @@
     "Jonc des jardiniers"
    ],
    "latin": "Juncus glaucus",
+   "plantnet": "Juncus inflexus L.",
    "wiki": "Juncus inflexus",
    "famille": "Joncacées",
    "rarete": "C",
@@ -36525,6 +36774,7 @@
     "Koelérie à crêtes"
    ],
    "latin": "Rostraria cristata",
+   "plantnet": "Rostraria cristata (L.) Tzvelev",
    "wiki": "Koeleria",
    "famille": "Poacées",
    "rarete": "C",
@@ -36667,6 +36917,7 @@
     "Laîche géante"
    ],
    "latin": "Carex pendula",
+   "plantnet": "Carex pendula Huds.",
    "famille": "Cypéracées",
    "rarete": "C",
    "type": "herbe",
@@ -36806,6 +37057,7 @@
     "Carex des renards"
    ],
    "latin": "Carex vulpina",
+   "plantnet": "Carex vulpina L.",
    "famille": "Cypéracées",
    "rarete": "C",
    "type": "herbe",
@@ -36933,6 +37185,7 @@
     "Langue-de-pic"
    ],
    "latin": "Carex flacca",
+   "plantnet": "Carex flacca Schreb.",
    "famille": "Cypéracées",
    "rarete": "C",
    "type": "herbe",
@@ -37068,6 +37321,7 @@
     "Luzule champêtre"
    ],
    "latin": "Luzula campestris",
+   "plantnet": "Luzula campestris (L.) DC.",
    "famille": "Joncacées",
    "rarete": "C",
    "type": "herbe",
@@ -37211,6 +37465,7 @@
     "Millet bâtard"
    ],
    "latin": "Paspalum dilatatum",
+   "plantnet": "Paspalum dilatatum Poir.",
    "famille": "Poacées",
    "rarete": "C",
    "type": "herbe",
@@ -37343,6 +37598,7 @@
     "Gazon d'Angleterre"
    ],
    "latin": "Poa trivialis",
+   "plantnet": "Poa trivialis L.",
    "famille": "Poacées",
    "rarete": "C",
    "type": "herbe",
@@ -37481,6 +37737,7 @@
     "Sagne"
    ],
    "latin": "Phragmites australis",
+   "plantnet": "Phragmites australis (Cav.) Trin. ex Steud.",
    "famille": "Poacées",
    "rarete": "C",
    "type": "herbe",
@@ -37622,6 +37879,7 @@
     "Panic rude"
    ],
    "latin": "Setaria verticillata",
+   "plantnet": "Setaria verticillata (L.) P.Beauv.",
    "famille": "Poacées",
    "rarete": "C",
    "type": "herbe",
@@ -37764,6 +38022,7 @@
     "Millet sauvage"
    ],
    "latin": "Setaria viridis",
+   "plantnet": "Setaria viridis (L.) P.Beauv.",
    "famille": "Poacées",
    "rarete": "C",
    "type": "herbe",
@@ -37898,6 +38157,7 @@
     "Souchet fausse éragrostide"
    ],
    "latin": "Cyperus eragrostis",
+   "plantnet": "Cyperus eragrostis Lam.",
    "famille": "Cypéracées",
    "rarete": "C",
    "type": "herbe",
@@ -38038,6 +38298,7 @@
     "Souchet odorant"
    ],
    "latin": "Cyperus longus",
+   "plantnet": "Cyperus longus L.",
    "famille": "Cypéracées",
    "rarete": "C",
    "type": "herbe",
@@ -38168,6 +38429,7 @@
     "Morgeline d'été"
    ],
    "latin": "Anagallis arvensis",
+   "plantnet": "Lysimachia arvensis (L.) U.Manns & Anderb.",
    "famille": "Primulacées",
    "rarete": "PC",
    "type": "herbe",
@@ -38301,6 +38563,7 @@
     "Gros persil de Macédoine"
    ],
    "latin": "Smyrnium olusatrum",
+   "plantnet": "Smyrnium olusatrum L.",
    "famille": "Apiacées",
    "rarete": "PC",
    "type": "herbe",
@@ -38443,6 +38706,7 @@
     "Cerfeuil des fous"
    ],
    "latin": "Chaerophyllum temulum",
+   "plantnet": "Chaerophyllum temulum L.",
    "famille": "Apiacées",
    "rarete": "PC",
    "type": "herbe",
@@ -38584,6 +38848,7 @@
     "Langue-de-bœuf"
    ],
    "latin": "Borago officinalis",
+   "plantnet": "Borago officinalis L.",
    "famille": "Boraginacées",
    "rarete": "PC",
    "type": "herbe",
@@ -38741,6 +39006,7 @@
     "Herbe aux vipères"
    ],
    "latin": "Echium vulgare",
+   "plantnet": "Echium vulgare L.",
    "famille": "Boraginacées",
    "rarete": "PC",
    "type": "herbe",
@@ -38883,6 +39149,7 @@
     "Herbe de Saint-Jean"
    ],
    "latin": "Glechoma hederacea",
+   "plantnet": "Glechoma hederacea L.",
    "famille": "Lamiacées",
    "rarete": "PC",
    "type": "herbe",
@@ -39033,6 +39300,7 @@
     "Mélisse officinale"
    ],
    "latin": "Melissa officinalis",
+   "plantnet": "Melissa officinalis L.",
    "famille": "Lamiacées",
    "rarete": "PC",
    "type": "herbe",
@@ -39173,6 +39441,7 @@
     "Lamier maculé"
    ],
    "latin": "Lamium maculatum",
+   "plantnet": "Lamium maculatum (L.) L.",
    "famille": "Lamiacées",
    "rarete": "PC",
    "type": "herbe",
@@ -39321,6 +39590,7 @@
     "Ortie grièche"
    ],
    "latin": "Urtica urens",
+   "plantnet": "Urtica urens L.",
    "famille": "Urticacées",
    "rarete": "PC",
    "type": "herbe",
@@ -39474,6 +39744,7 @@
     "Leucanthème commun"
    ],
    "latin": "Leucanthemum vulgare",
+   "plantnet": "Leucanthemum vulgare Lam.",
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -39611,6 +39882,7 @@
     "Camomille allemande"
    ],
    "latin": "Matricaria chamomilla",
+   "plantnet": "Matricaria chamomilla L.",
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -39742,6 +40014,7 @@
     "Jacobée"
    ],
    "latin": "Jacobaea vulgaris",
+   "plantnet": "Jacobaea vulgaris Gaertn.",
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -39896,6 +40169,7 @@
     "Souci sauvage"
    ],
    "latin": "Calendula arvensis",
+   "plantnet": "Calendula arvensis L.",
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -40056,6 +40330,7 @@
     "Laiteron piquant"
    ],
    "latin": "Sonchus asper",
+   "plantnet": "Sonchus asper (L.) Hill",
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -40214,6 +40489,7 @@
     "Moutarde sauvage"
    ],
    "latin": "Sinapis arvensis",
+   "plantnet": "Sinapis arvensis L.",
    "famille": "Brassicacées",
    "rarete": "PC",
    "type": "herbe",
@@ -40366,6 +40642,7 @@
     "Herbe à savon"
    ],
    "latin": "Saponaria officinalis",
+   "plantnet": "Saponaria officinalis L.",
    "famille": "Caryophyllacées",
    "rarete": "PC",
    "type": "herbe",
@@ -40507,6 +40784,7 @@
     "Compagnon blanc enflé"
    ],
    "latin": "Silene vulgaris",
+   "plantnet": "Silene vulgaris (Moench) Garcke",
    "famille": "Caryophyllacées",
    "rarete": "PC",
    "type": "herbe",
@@ -40651,6 +40929,7 @@
     "Pervenche à grandes fleurs"
    ],
    "latin": "Vinca major",
+   "plantnet": "Vinca major L.",
    "famille": "Apocynacées",
    "rarete": "PC",
    "type": "herbe",
@@ -40784,6 +41063,7 @@
     "Poireau roux"
    ],
    "latin": "Muscari comosum",
+   "plantnet": "Leopoldia comosa (L.) Parl.",
    "famille": "Asparagacées",
    "rarete": "PC",
    "type": "herbe",
@@ -40921,6 +41201,7 @@
     "Trèfle des mouches"
    ],
    "latin": "Melilotus officinalis",
+   "plantnet": "Melilotus officinalis (L.) Lam.",
    "famille": "Fabacées",
    "rarete": "PC",
    "type": "herbe",
@@ -41053,6 +41334,7 @@
     "Queue-de-renard"
    ],
    "latin": "Equisetum arvense",
+   "plantnet": "Equisetum arvense L.",
    "famille": "Équisétacées",
    "rarete": "PC",
    "type": "herbe",
@@ -41173,6 +41455,7 @@
     "Langue-de-cerf"
    ],
    "latin": "Asplenium scolopendrium",
+   "plantnet": "Asplenium scolopendrium L.",
    "famille": "Aspléniacées",
    "rarete": "PC",
    "type": "herbe",
@@ -41290,6 +41573,7 @@
     "Herbe dorée"
    ],
    "latin": "Asplenium ceterach",
+   "plantnet": "Asplenium ceterach L.",
    "famille": "Aspléniacées",
    "rarete": "PC",
    "type": "herbe",
@@ -41410,6 +41694,7 @@
     "Buis piquant"
    ],
    "latin": "Ruscus aculeatus",
+   "plantnet": "Ruscus aculeatus L.",
    "famille": "Asparagacées",
    "rarete": "PC",
    "type": "arbuste",
@@ -41552,6 +41837,7 @@
     "Cenellier"
    ],
    "latin": "Crataegus monogyna",
+   "plantnet": "Crataegus monogyna Jacq.",
    "famille": "Rosacées",
    "rarete": "PC",
    "type": "arbuste",
@@ -41696,6 +41982,7 @@
     "Gratte-cul"
    ],
    "latin": "Rosa canina",
+   "plantnet": "Rosa canina L.",
    "famille": "Rosacées",
    "rarete": "PC",
    "type": "arbuste",
@@ -41841,6 +42128,7 @@
     "Bonnet carré"
    ],
    "latin": "Euonymus europaeus",
+   "plantnet": "Euonymus europaeus L.",
    "famille": "Célastracées",
    "rarete": "PC",
    "type": "arbuste",
@@ -41978,6 +42266,7 @@
     "Cranquillier"
    ],
    "latin": "Lonicera periclymenum",
+   "plantnet": "Lonicera periclymenum L.",
    "famille": "Caprifoliacées",
    "rarete": "PC",
    "type": "liane",
@@ -42121,6 +42410,7 @@
     "Oseille commune"
    ],
    "latin": "Rumex acetosa",
+   "plantnet": "Rumex acetosa L.",
    "famille": "Polygonacées",
    "rarete": "PC",
    "type": "herbe",
@@ -42265,6 +42555,7 @@
     "Racine-girofle"
    ],
    "latin": "Geum urbanum",
+   "plantnet": "Geum urbanum L.",
    "famille": "Rosacées",
    "rarete": "PC",
    "type": "herbe",
@@ -42414,6 +42705,7 @@
     "Vert-de-pommier"
    ],
    "latin": "Viscum album",
+   "plantnet": "Viscum album L.",
    "famille": "Santalacées",
    "rarete": "PC",
    "type": "arbuste",
@@ -42553,6 +42845,7 @@
     "Coucou jaune"
    ],
    "latin": "Narcissus pseudonarcissus",
+   "plantnet": "Narcissus pseudonarcissus L.",
    "famille": "Amaryllidacées",
    "rarete": "PC",
    "type": "herbe",
@@ -42675,6 +42968,7 @@
     "Galanthe des neiges"
    ],
    "latin": "Galanthus nivalis",
+   "plantnet": "Galanthus nivalis L.",
    "famille": "Amaryllidacées",
    "rarete": "PC",
    "type": "herbe",
@@ -42800,6 +43094,7 @@
     "Faux acore"
    ],
    "latin": "Iris pseudacorus",
+   "plantnet": "Iris pseudacorus L.",
    "famille": "Iridacées",
    "rarete": "PC",
    "type": "herbe",
@@ -42939,6 +43234,7 @@
     "Lysimaque rouge"
    ],
    "latin": "Lythrum salicaria",
+   "plantnet": "Lythrum salicaria L.",
    "famille": "Lythracées",
    "rarete": "PC",
    "type": "herbe",
@@ -43064,6 +43360,7 @@
     "Bâton-de-Jacob"
    ],
    "latin": "Campanula rapunculus",
+   "plantnet": "Campanula rapunculus L.",
    "famille": "Campanulacées",
    "rarete": "PC",
    "type": "herbe",
@@ -43217,6 +43514,7 @@
    "nom": "Vipérine à feuilles de plantain",
    "alias": [],
    "latin": "Echium plantagineum",
+   "plantnet": "Echium plantagineum L.",
    "famille": "Boraginacées",
    "rarete": "PC",
    "type": "herbe",
@@ -43351,6 +43649,7 @@
     "Petit coquelicot"
    ],
    "latin": "Papaver dubium",
+   "plantnet": "Papaver dubium L.",
    "famille": "Papavéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -43470,6 +43769,7 @@
     "Épilobe à grandes fleurs"
    ],
    "latin": "Epilobium hirsutum",
+   "plantnet": "Epilobium hirsutum L.",
    "famille": "Onagracées",
    "rarete": "PC",
    "type": "herbe",
@@ -43592,6 +43892,7 @@
    "nom": "Sauge des prés",
    "alias": [],
    "latin": "Salvia pratensis",
+   "plantnet": "Salvia pratensis L.",
    "famille": "Lamiacées",
    "rarete": "PC",
    "type": "herbe",
@@ -43716,6 +44017,7 @@
     "Pois vivace"
    ],
    "latin": "Lathyrus latifolius",
+   "plantnet": "Lathyrus latifolius L.",
    "famille": "Fabacées",
    "rarete": "PC",
    "type": "grimpante",
@@ -43846,6 +44148,7 @@
     "Jarosse"
    ],
    "latin": "Vicia cracca",
+   "plantnet": "Vicia cracca L.",
    "famille": "Fabacées",
    "rarete": "PC",
    "type": "grimpante",
@@ -43970,6 +44273,7 @@
     "Herbe sardonique"
    ],
    "latin": "Ranunculus sceleratus",
+   "plantnet": "Ranunculus sceleratus L.",
    "famille": "Renonculacées",
    "rarete": "PC",
    "type": "herbe",
@@ -44100,6 +44404,7 @@
     "Œil-de-perdrix"
    ],
    "latin": "Scabiosa columbaria",
+   "plantnet": "Scabiosa columbaria L.",
    "famille": "Caprifoliacées",
    "rarete": "PC",
    "type": "herbe",
@@ -44228,6 +44533,7 @@
     "Caille-lait jaune"
    ],
    "latin": "Galium verum",
+   "plantnet": "Galium verum L.",
    "famille": "Rubiacées",
    "rarete": "PC",
    "type": "herbe",
@@ -44354,6 +44660,7 @@
    "nom": "Épiaire des marais",
    "alias": [],
    "latin": "Stachys palustris",
+   "plantnet": "Stachys palustris L.",
    "famille": "Lamiacées",
    "rarete": "PC",
    "type": "herbe",
@@ -44475,6 +44782,7 @@
    "nom": "Amarante blanche",
    "alias": [],
    "latin": "Amaranthus albus",
+   "plantnet": "Amaranthus albus L.",
    "famille": "Amaranthacées",
    "rarete": "PC",
    "type": "herbe",
@@ -44609,6 +44917,7 @@
     "Doradille des murailles"
    ],
    "latin": "Asplenium ruta-muraria",
+   "plantnet": "Asplenium ruta-muraria L.",
    "famille": "Aspléniacées",
    "rarete": "PC",
    "type": "herbe",
@@ -44732,6 +45041,7 @@
    "nom": "Ail des vignes",
    "alias": [],
    "latin": "Allium vineale",
+   "plantnet": "Allium vineale L.",
    "famille": "Amaryllidacées",
    "rarete": "PC",
    "type": "herbe",
@@ -44882,6 +45192,7 @@
     "Ammi commun"
    ],
    "latin": "Ammi majus",
+   "plantnet": "Ammi majus L.",
    "famille": "Apiacées",
    "rarete": "PC",
    "type": "herbe",
@@ -45020,6 +45331,7 @@
     "Bident à fruits noirs"
    ],
    "latin": "Bidens frondosa",
+   "plantnet": "Bidens frondosa L.",
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -45161,6 +45473,7 @@
     "Eupatoire à feuilles de chanvre"
    ],
    "latin": "Eupatorium cannabinum",
+   "plantnet": "Eupatorium cannabinum L.",
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -45299,6 +45612,7 @@
     "Dittrichie odorante"
    ],
    "latin": "Dittrichia graveolens",
+   "plantnet": "Dittrichia graveolens (L.) Greuter",
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -45441,6 +45755,7 @@
    "nom": "Laiteron délicat",
    "alias": [],
    "latin": "Sonchus tenerrimus",
+   "plantnet": "Sonchus tenerrimus L.",
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -45605,6 +45920,7 @@
     "Herbe aux puces"
    ],
    "latin": "Pulicaria dysenterica",
+   "plantnet": "Pulicaria dysenterica (L.) Bernh.",
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -45742,6 +46058,7 @@
     "Chardon d’Espagne"
    ],
    "latin": "Scolymus hispanicus",
+   "plantnet": "Scolymus hispanicus L.",
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -45892,6 +46209,7 @@
     "Héliotrope commun"
    ],
    "latin": "Heliotropium europaeum",
+   "plantnet": "Heliotropium europaeum L.",
    "famille": "Boraginacées",
    "rarete": "PC",
    "type": "herbe",
@@ -46029,6 +46347,7 @@
     "Pulmonaire affine"
    ],
    "latin": "Pulmonaria affinis",
+   "plantnet": "Pulmonaria affinis Jord.",
    "famille": "Boraginacées",
    "rarete": "PC",
    "type": "herbe",
@@ -46176,6 +46495,7 @@
    "nom": "Colza",
    "alias": [],
    "latin": "Brassica napus",
+   "plantnet": "Brassica napus L.",
    "famille": "Brassicacées",
    "rarete": "PC",
    "type": "herbe",
@@ -46323,6 +46643,7 @@
     "Corbeille d’argent"
    ],
    "latin": "Lobularia maritima",
+   "plantnet": "Lobularia maritima (L.) Desv.",
    "famille": "Brassicacées",
    "rarete": "PC",
    "type": "herbe",
@@ -46487,6 +46808,7 @@
     "Cresson des marais"
    ],
    "latin": "Rorippa palustris",
+   "plantnet": "Rorippa palustris (L.) Besser",
    "famille": "Brassicacées",
    "rarete": "PC",
    "type": "herbe",
@@ -46628,6 +46950,7 @@
     "Spergulaire violette"
    ],
    "latin": "Spergularia rubra",
+   "plantnet": "Spergularia rubra (L.) J.Presl & C.Presl",
    "famille": "Caryophyllacées",
    "rarete": "PC",
    "type": "herbe",
@@ -46772,6 +47095,7 @@
     "Orpin rouge"
    ],
    "latin": "Sedum rubens",
+   "plantnet": "Sedum rubens L.",
    "famille": "Crassulacées",
    "rarete": "PC",
    "type": "herbe",
@@ -46907,6 +47231,7 @@
     "Cardère à feuilles découpées"
    ],
    "latin": "Dipsacus laciniatus",
+   "plantnet": "Dipsacus laciniatus L.",
    "famille": "Caprifoliacées",
    "rarete": "PC",
    "type": "herbe",
@@ -47042,6 +47367,7 @@
     "Prêle géante"
    ],
    "latin": "Equisetum telmateia",
+   "plantnet": "Equisetum telmateia Ehrh.",
    "famille": "Équisétacées",
    "rarete": "PC",
    "type": "herbe",
@@ -47173,6 +47499,7 @@
     "Sainfoin"
    ],
    "latin": "Onobrychis viciifolia",
+   "plantnet": "Onobrychis viciifolia Scop.",
    "famille": "Fabacées",
    "rarete": "PC",
    "type": "herbe",
@@ -47306,6 +47633,7 @@
    "nom": "Houlque laineuse",
    "alias": [],
    "latin": "Holcus lanatus",
+   "plantnet": "Holcus lanatus L.",
    "famille": "Poacées",
    "rarete": "PC",
    "type": "herbe",
@@ -47454,6 +47782,7 @@
     "Vulpie queue-de-souris"
    ],
    "latin": "Vulpia myuros",
+   "plantnet": "Vulpia myuros (L.) C.C.Gmel.",
    "famille": "Poacées",
    "rarete": "PC",
    "type": "herbe",
@@ -47594,6 +47923,7 @@
     "Lentille d’eau"
    ],
    "latin": "Lemna minor",
+   "plantnet": "Lemna minor L.",
    "famille": "Aracées",
    "rarete": "PC",
    "type": "herbe",
@@ -47720,6 +48050,7 @@
     "Muscari à grappe"
    ],
    "latin": "Muscari neglectum",
+   "plantnet": "Muscari neglectum Guss. ex Ten.",
    "famille": "Asparagacées",
    "rarete": "PC",
    "type": "herbe",
@@ -47862,6 +48193,7 @@
     "Mauve blanche"
    ],
    "latin": "Althaea officinalis",
+   "plantnet": "Althaea officinalis L.",
    "famille": "Malvacées",
    "rarete": "PC",
    "type": "herbe",
@@ -48013,6 +48345,7 @@
     "Rose de trémière"
    ],
    "latin": "Alcea rosea",
+   "plantnet": "Alcea rosea L.",
    "famille": "Malvacées",
    "rarete": "PC",
    "type": "herbe",
@@ -48173,6 +48506,7 @@
    "nom": "Ophrys abeille",
    "alias": [],
    "latin": "Ophrys apifera",
+   "plantnet": "Ophrys apifera Huds.",
    "famille": "Orchidacées",
    "rarete": "PC",
    "type": "herbe",
@@ -48306,6 +48640,7 @@
     "Himantoglosse à odeur de bouc"
    ],
    "latin": "Himantoglossum hircinum",
+   "plantnet": "Himantoglossum hircinum (L.) Spreng.",
    "famille": "Orchidacées",
    "rarete": "PC",
    "type": "herbe",
@@ -48444,6 +48779,7 @@
    "nom": "Orchis pourpre",
    "alias": [],
    "latin": "Orchis purpurea",
+   "plantnet": "Orchis purpurea Huds.",
    "famille": "Orchidacées",
    "rarete": "PC",
    "type": "herbe",
@@ -48576,6 +48912,7 @@
     "Spiranthe spiralée"
    ],
    "latin": "Spiranthes spiralis",
+   "plantnet": "Spiranthes spiralis (L.) Chevall.",
    "famille": "Orchidacées",
    "rarete": "PC",
    "type": "herbe",
@@ -48712,6 +49049,7 @@
     "Fumeterre à fleurs denses"
    ],
    "latin": "Fumaria densiflora",
+   "plantnet": "Fumaria densiflora DC.",
    "famille": "Papavéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -48848,6 +49186,7 @@
     "Vrillée sauvage"
    ],
    "latin": "Fallopia convolvulus",
+   "plantnet": "Fallopia convolvulus (L.) Á.Löve",
    "famille": "Polygonacées",
    "rarete": "PC",
    "type": "grimpante",
@@ -48986,6 +49325,7 @@
     "Grande lysimaque"
    ],
    "latin": "Lysimachia vulgaris",
+   "plantnet": "Lysimachia vulgaris L.",
    "famille": "Primulacées",
    "rarete": "PC",
    "type": "herbe",
@@ -49129,6 +49469,7 @@
     "Clandestine"
    ],
    "latin": "Lathraea clandestina",
+   "plantnet": "Lathraea clandestina L.",
    "famille": "Orobanchacées",
    "rarete": "PC",
    "type": "herbe",
@@ -49244,6 +49585,7 @@
     "Bartsie visqueuse"
    ],
    "latin": "Parentucellia viscosa",
+   "plantnet": "Parentucellia viscosa (L.) Caruel",
    "famille": "Orobanchacées",
    "rarete": "PC",
    "type": "herbe",
@@ -49382,6 +49724,7 @@
     "Muflier à grandes fleurs"
    ],
    "latin": "Antirrhinum majus",
+   "plantnet": "Antirrhinum majus L.",
    "famille": "Plantaginacées",
    "rarete": "PC",
    "type": "herbe",
@@ -49534,6 +49877,7 @@
     "Herbe du siège"
    ],
    "latin": "Scrophularia auriculata",
+   "plantnet": "Scrophularia auriculata L.",
    "famille": "Scrophulariacées",
    "rarete": "PC",
    "type": "herbe",
@@ -49676,6 +50020,7 @@
     "Cresson de cheval"
    ],
    "latin": "Veronica beccabunga",
+   "plantnet": "Veronica beccabunga L.",
    "famille": "Plantaginacées",
    "rarete": "PC",
    "type": "herbe",
@@ -49822,6 +50167,7 @@
    "nom": "Véronique cymbalaire",
    "alias": [],
    "latin": "Veronica cymbalaria",
+   "plantnet": "Veronica cymbalaria Bodard",
    "famille": "Plantaginacées",
    "rarete": "PC",
    "type": "herbe",
@@ -49963,6 +50309,7 @@
     "Pensée sauvage"
    ],
    "latin": "Viola tricolor",
+   "plantnet": "Viola tricolor L.",
    "famille": "Violacées",
    "rarete": "PC",
    "type": "herbe",
@@ -50123,6 +50470,7 @@
     "Persil cultivé"
    ],
    "latin": "Petroselinum crispum",
+   "plantnet": "Petroselinum crispum (Mill.) Fuss",
    "famille": "Apiacées",
    "rarete": "PC",
    "type": "herbe",
@@ -50268,6 +50616,7 @@
    "nom": "Armoise des champs",
    "alias": [],
    "latin": "Artemisia campestris",
+   "plantnet": "Artemisia campestris L.",
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -50405,6 +50754,7 @@
    "nom": "Brome à deux étamines",
    "alias": [],
    "latin": "Bromus diandrus",
+   "plantnet": "Bromus diandrus Roth",
    "famille": "Poacées",
    "rarete": "PC",
    "type": "herbe",
@@ -50546,6 +50896,7 @@
     "Brome cathartique"
    ],
    "latin": "Bromus catharticus",
+   "plantnet": "Bromus catharticus Vahl",
    "famille": "Poacées",
    "rarete": "PC",
    "type": "herbe",
@@ -50698,6 +51049,7 @@
    "nom": "Canne de Provence",
    "alias": [],
    "latin": "Arundo donax",
+   "plantnet": "Arundo donax L.",
    "famille": "Poacées",
    "rarete": "PC",
    "type": "herbe",
@@ -50849,6 +51201,7 @@
     "Éléocharis des marais"
    ],
    "latin": "Eleocharis palustris",
+   "plantnet": "Eleocharis palustris (L.) Roem. & Schult.",
    "famille": "Cypéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -50979,6 +51332,7 @@
    "nom": "Jonc des crapauds",
    "alias": [],
    "latin": "Juncus bufonius",
+   "plantnet": "Juncus bufonius L.",
    "famille": "Joncacées",
    "rarete": "PC",
    "type": "herbe",
@@ -51118,6 +51472,7 @@
     "Digitaire des marais"
    ],
    "latin": "Paspalum distichum",
+   "plantnet": "Paspalum distichum L.",
    "famille": "Poacées",
    "rarete": "PC",
    "type": "herbe",
@@ -51268,6 +51623,7 @@
     "Lamier découpé"
    ],
    "latin": "Lamium hybridum",
+   "plantnet": "Lamium hybridum Vill.",
    "famille": "Lamiacées",
    "rarete": "PC",
    "type": "herbe",
@@ -51414,6 +51770,7 @@
    "nom": "Lin cultivé",
    "alias": [],
    "latin": "Linum usitatissimum",
+   "plantnet": "Linum usitatissimum L.",
    "famille": "Linacées",
    "rarete": "PC",
    "type": "herbe",
@@ -51554,6 +51911,7 @@
     "Mauve en arbre"
    ],
    "latin": "Hibiscus syriacus",
+   "plantnet": "Hibiscus syriacus L.",
    "famille": "Malvacées",
    "rarete": "PC",
    "type": "arbuste",
@@ -51701,6 +52059,7 @@
     "Grande naïade"
    ],
    "latin": "Najas marina",
+   "plantnet": "Najas marina L.",
    "famille": "Hydrocharitacées",
    "rarete": "PC",
    "type": "herbe",
@@ -51834,6 +52193,7 @@
     "Dauphinelle d’Ajax"
    ],
    "latin": "Consolida ajacis",
+   "plantnet": "Delphinium ajacis L.",
    "famille": "Renonculacées",
    "rarete": "PC",
    "type": "herbe",
@@ -51968,6 +52328,7 @@
    "nom": "Réséda jaune",
    "alias": [],
    "latin": "Reseda lutea",
+   "plantnet": "Reseda lutea L.",
    "famille": "Résédacées",
    "rarete": "PC",
    "type": "herbe",
@@ -52117,6 +52478,7 @@
    "nom": "Réséda raiponce",
    "alias": [],
    "latin": "Reseda phyteuma",
+   "plantnet": "Reseda phyteuma L.",
    "famille": "Résédacées",
    "rarete": "PC",
    "type": "herbe",
@@ -52268,6 +52630,7 @@
     "Morelle orangée"
    ],
    "latin": "Solanum villosum",
+   "plantnet": "Solanum villosum Mill.",
    "famille": "Solanacées",
    "rarete": "PC",
    "type": "herbe",
@@ -52408,6 +52771,7 @@
    "nom": "Petite pervenche",
    "alias": [],
    "latin": "Vinca minor",
+   "plantnet": "Vinca minor L.",
    "famille": "Apocynacées",
    "rarete": "PC",
    "type": "herbe",
@@ -52547,6 +52911,7 @@
    "nom": "Centaurée noire",
    "alias": [],
    "latin": "Centaurea nigra",
+   "plantnet": "Centaurea nigra L.",
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -52687,6 +53052,7 @@
     "Salsifis blanc"
    ],
    "latin": "Tragopogon porrifolius",
+   "plantnet": "Tragopogon porrifolius L.",
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -52831,6 +53197,7 @@
    "nom": "Salsifis douteux",
    "alias": [],
    "latin": "Tragopogon dubius",
+   "plantnet": "Tragopogon dubius Scop.",
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -52976,6 +53343,7 @@
     "Cresson des prés"
    ],
    "latin": "Cardamine pratensis",
+   "plantnet": "Cardamine pratensis L.",
    "famille": "Brassicacées",
    "rarete": "PC",
    "type": "herbe",
@@ -53118,6 +53486,7 @@
     "Jalousie"
    ],
    "latin": "Dianthus armeria",
+   "plantnet": "Dianthus armeria L.",
    "famille": "Caryophyllacées",
    "rarete": "PC",
    "type": "herbe",
@@ -53254,6 +53623,7 @@
     "Passe-fleur"
    ],
    "latin": "Lychnis flos-cuculi",
+   "plantnet": "Silene flos-cuculi (L.) Greuter & Burdet",
    "famille": "Caryophyllacées",
    "rarete": "PC",
    "type": "herbe",
@@ -53389,6 +53759,7 @@
    "nom": "Œillet des Chartreux",
    "alias": [],
    "latin": "Dianthus carthusianorum",
+   "plantnet": "Dianthus carthusianorum L.",
    "famille": "Caryophyllacées",
    "rarete": "PC",
    "type": "herbe",
@@ -53527,6 +53898,7 @@
     "Pied-de-lièvre"
    ],
    "latin": "Trifolium arvense",
+   "plantnet": "Trifolium arvense L.",
    "famille": "Fabacées",
    "rarete": "PC",
    "type": "herbe",
@@ -53662,6 +54034,7 @@
     "Fiel de terre"
    ],
    "latin": "Centaurium erythraea",
+   "plantnet": "Centaurium erythraea Rafn",
    "famille": "Gentianacées",
    "rarete": "PC",
    "type": "herbe",
@@ -53796,6 +54169,7 @@
    "nom": "Lin bisannuel",
    "alias": [],
    "latin": "Linum bienne",
+   "plantnet": "Linum bienne Mill.",
    "famille": "Linacées",
    "rarete": "PC",
    "type": "herbe",
@@ -53928,6 +54302,7 @@
    "nom": "Nigelle de Damas",
    "alias": [],
    "latin": "Nigella damascena",
+   "plantnet": "Nigella damascena L.",
    "famille": "Renonculacées",
    "rarete": "PC",
    "type": "herbe",
@@ -54060,6 +54435,7 @@
     "Aigremoine commune"
    ],
    "latin": "Agrimonia eupatoria",
+   "plantnet": "Agrimonia eupatoria L.",
    "famille": "Rosacées",
    "rarete": "PC",
    "type": "herbe",
@@ -54194,6 +54570,7 @@
    "nom": "Gaillet croisette",
    "alias": [],
    "latin": "Cruciata laevipes",
+   "plantnet": "Cruciata laevipes Opiz",
    "famille": "Rubiacées",
    "rarete": "PC",
    "type": "herbe",
@@ -54325,6 +54702,7 @@
     "Acanthe à feuilles molles"
    ],
    "latin": "Acanthus mollis",
+   "plantnet": "Acanthus mollis L.",
    "famille": "Acanthacées",
    "rarete": "PC",
    "type": "herbe",
@@ -54470,6 +54848,7 @@
     "Plantain d’eau lancéolé"
    ],
    "latin": "Alisma lanceolatum",
+   "plantnet": "Alisma lanceolatum With.",
    "famille": "Alismatacées",
    "rarete": "PC",
    "type": "herbe",
@@ -54607,6 +54986,7 @@
     "Comméline commune"
    ],
    "latin": "Commelina communis",
+   "plantnet": "Commelina communis L.",
    "famille": "Commélinacées",
    "rarete": "PC",
    "type": "herbe",
@@ -54751,6 +55131,7 @@
     "Grande fougère"
    ],
    "latin": "Pteridium aquilinum",
+   "plantnet": "Pteridium aquilinum (L.) Kuhn",
    "famille": "Dennstaedtiacées",
    "rarete": "PC",
    "type": "herbe",
@@ -54885,6 +55266,7 @@
    "nom": "Léersie faux-riz",
    "alias": [],
    "latin": "Leersia oryzoides",
+   "plantnet": "Leersia oryzoides (L.) Sw.",
    "famille": "Poacées",
    "rarete": "PC",
    "type": "herbe",
@@ -55028,6 +55410,7 @@
    "nom": "Muguet des pampas",
    "alias": [],
    "latin": "Salpichroa origanifolia",
+   "plantnet": "Salpichroa origanifolia (Lam.) Baill.",
    "famille": "Solanacées",
    "rarete": "PC",
    "type": "grimpante",
@@ -55172,6 +55555,7 @@
     "Chanvre d’eau"
    ],
    "latin": "Bidens tripartita",
+   "plantnet": "Bidens tripartita L.",
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -55310,6 +55694,7 @@
     "Chardon des ânes"
    ],
    "latin": "Onopordum acanthium",
+   "plantnet": "Onopordum acanthium L.",
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -55457,6 +55842,7 @@
    "nom": "Crépide à soies",
    "alias": [],
    "latin": "Crepis setosa",
+   "plantnet": "Crepis setosa Haller f.",
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
@@ -55599,6 +55985,7 @@
     "Passerage champêtre"
    ],
    "latin": "Lepidium campestre",
+   "plantnet": "Lepidium campestre (L.) W.T.Aiton",
    "famille": "Brassicacées",
    "rarete": "PC",
    "type": "herbe",
@@ -55737,6 +56124,7 @@
     "Luzerne naine"
    ],
    "latin": "Medicago minima",
+   "plantnet": "Medicago minima (L.) L.",
    "famille": "Fabacées",
    "rarete": "PC",
    "type": "herbe",
@@ -55869,6 +56257,7 @@
    "nom": "Trèfle strié",
    "alias": [],
    "latin": "Trifolium striatum",
+   "plantnet": "Trifolium striatum L.",
    "famille": "Fabacées",
    "rarete": "PC",
    "type": "herbe",
@@ -55997,6 +56386,7 @@
    "nom": "Vesce de Bithynie",
    "alias": [],
    "latin": "Vicia bithynica",
+   "plantnet": "Vicia bithynica (L.) L.",
    "famille": "Fabacées",
    "rarete": "PC",
    "type": "grimpante",
@@ -56130,6 +56520,7 @@
     "Millepertuis à quatre angles"
    ],
    "latin": "Hypericum tetrapterum",
+   "plantnet": "Hypericum tetrapterum Fr.",
    "famille": "Hypéricacées",
    "rarete": "PC",
    "type": "herbe",
@@ -56267,6 +56658,7 @@
     "Millepertuis discret"
    ],
    "latin": "Hypericum humifusum",
+   "plantnet": "Hypericum humifusum L.",
    "famille": "Hypéricacées",
    "rarete": "PC",
    "type": "herbe",
@@ -56415,6 +56807,7 @@
     "Petite orobanche"
    ],
    "latin": "Orobanche minor",
+   "plantnet": "Orobanche minor Sm.",
    "famille": "Orobanchacées",
    "rarete": "PC",
    "type": "herbe",
@@ -56531,6 +56924,7 @@
    "nom": "Renoncule sarde",
    "alias": [],
    "latin": "Ranunculus sardous",
+   "plantnet": "Ranunculus sardous Crantz",
    "famille": "Renonculacées",
    "rarete": "PC",
    "type": "herbe",
@@ -56667,6 +57061,7 @@
    "nom": "Véronique petit-chêne",
    "alias": [],
    "latin": "Veronica chamaedrys",
+   "plantnet": "Veronica chamaedrys L.",
    "famille": "Plantaginacées",
    "rarete": "PC",
    "type": "herbe",
@@ -56810,6 +57205,7 @@
     "Pensée commune"
    ],
    "latin": "Viola arvensis",
+   "plantnet": "Viola arvensis Murray",
    "famille": "Violacées",
    "rarete": "PC",
    "type": "herbe",
@@ -56964,6 +57360,7 @@
    "nom": "Violette de Rivinus",
    "alias": [],
    "latin": "Viola riviniana",
+   "plantnet": "Viola riviniana Rchb.",
    "famille": "Violacées",
    "rarete": "PC",
    "type": "herbe",

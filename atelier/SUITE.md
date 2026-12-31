@@ -4,7 +4,7 @@ Notes de travail détaillées, à lire après `AGENTS.md` et `atelier/passation/
 
 ## Où on en est
 
-- Essai-32 du 31 décembre 2026. 397 cartes, 68 familles, 75 guides, 150 mots de glossaire et 660 photos. Les listes de `passation` et l’index du code sont à jour. Les captures et le guide de passation décrivent encore l’essai-25.
+- Essai-33 du 31 décembre 2026. 397 cartes, 68 familles, 75 guides, 150 mots de glossaire et 660 photos. Les listes de `passation` et l’index du code sont à jour. Les captures et le guide de passation décrivent encore l’essai-25.
 - Le jardin reste à la version 7. La migration de l’essai-28 remet uniquement la fatigue des jeux à zéro. Elle garde les records, les niveaux et les statistiques. Les règles ci-dessous tiennent compte de la pluie, du paillis et des soins de l’essai-26, puis de la séparation des déplacements de plantes et de tuiles dans l’essai-27. Le dernier onglet s’appelle désormais RPG. Les adresses des pages et la base restent les mêmes.
 
 - Première vague terminée le 29 décembre 2026 : 261 cartes, soit les 73 plantes très communes et les 188 communes de l'inventaire, sans les arbres.
@@ -78,6 +78,8 @@ Deux recueils, choisis en haut de la page : `partie: livre` (Le petit livre des 
 - `sosie` : `danger` si on peut la confondre avec une plante toxique, `possible` pour un sosie sans danger, `aucun` sinon.
 - `signes` : trois, de 68 caractères au plus.
 - `lieux` : deux ou trois relevés du Muséum, avec l'année. Les mois de `fleur` tiennent compte de ces relevés.
+- Depuis l’essai-33, chaque plante a un champ `plantnet` obligatoire. Copier le nom scientifique complet utilisé dans l’adresse de sa fiche Pl@ntNet, auteur compris, sans encoder les espaces. Le nom retenu diffère parfois de `latin`. Exemple pour le Jonc glauque, `Juncus inflexus L.`. Garder l’identifiant du Grimoire. Vérifier la fiche avant chaque ajout.
+- Le bouton « Pl@ntNet » de « La reconnaître » utilise `https://identify.plantnet.org/fr/k-world-flora/species/<nom encodé>/data`. Les [liens vers les espèces](https://plantnet.org/mobile-app-changelog/) ouvrent l’application à partir de la version 3.29.0 si le téléphone les lui associe. Aucun appel réseau avant le clic. Noms du premier lot vérifiés avec les [observations Pl@ntNet publiées sur GBIF](https://www.gbif.org/dataset/7a3679ef-5582-4aaa-81f0-8c2545cafc81) et les fiches indexées de Pl@ntNet. L’[Euphorbe verruqueuse](https://powo.science.kew.org/taxon/919904-1) figure sous `Euphorbia verrucosa L.`.
 - `wiki` : la page de Wikipédia, seulement si elle n'a pas le nom latin pour titre. Vérifier que la page existe.
 - `guide` : l'`id` d'un guide à lire. `sansphoto` : vrai si le Muséum n'a pas de photo (il en faut alors une de Commons). `pique` : vrai si elle pique. `seve` : vrai si elle coule blanc ou orange.
 - `groupes` : fougères, plantes à part, monocotylédones, eudicotylédones. Chaque famille dit son `groupe`, et les familles restent dans l'ordre de l'évolution.
