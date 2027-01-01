@@ -4,6 +4,7 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 
 ## Versions
 
+- Essai-45 du 1er janvier 2027. Cartes 488 à 527 dans `plantes21.py` : 22 peu communes et 18 rares. Trois familles nouvelles avec leurs statues. Photos d’iNaturalist avec le nouvel outil `photos_inat.py`. Sauvegarde inchangée. Jacinthe d’Orient écartée : sa photo du Muséum montre une autre plante.
 - Essai-43 du 1er janvier 2027. Carte : nom des plantes sur les points, selon le zoom, et liste des lieux sous la carte. Sauvegarde inchangée.
 - Essai-42 du 1er janvier 2027. Carte hors ligne des trouvailles (`plan.js`, `plan.bin`, `atelier/plan.py`), position du téléphone ou choix à la main. Champ `geo` ajouté aux trouvailles, rien d'autre ne change de forme. Nouvel essai `plan`.
 - Essai-41 du 1er janvier 2027. La barre du RPG ne remplace plus « Cartes / Progression » dans le grimoire. Vers de terre à +25 % au lieu de +50 %. Format du jardin inchangé.

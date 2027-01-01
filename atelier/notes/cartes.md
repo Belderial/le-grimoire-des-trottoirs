@@ -6,7 +6,7 @@ Cette page suffit. Ne pas relire les anciens `plantes*.py` ni `contenu.json` en 
 
 1. **Choisir.** `python3 atelier/outils/reste.py PC` (puis `R`, `RR`) donne les plantes sans carte. De préférence des sosies de cartes déjà faites, ou celles qui ont une photo du Muséum, en tête de `atelier/passation/cartes-restantes.md`.
 2. **Préparer.** `python3 atelier/lot.py nouveau 20 "Nom latin" "Nom latin"` crée `atelier/lots/20.json` (textes) et `atelier/plantes20.py` (dessins). Nom, famille, rareté et relevés viennent de l'inventaire, le reste est vide. L'outil dit le bon numéro si celui-ci est faux.
-3. **Photos du Muséum.** Mettre les noms latins dans un fichier, un par ligne, puis `python3 atelier/outils/releves.py liste.txt 4 80 photos`. Compléter avec une ou deux photos de Commons par plante.
+3. **Photos du Muséum.** Mettre les noms latins dans un fichier, un par ligne, puis `python3 atelier/outils/releves.py liste.txt 4 80 photos`. Compléter avec une ou deux photos libres par plante : `python3 atelier/outils/photos_inat.py voir liste.txt`, puis `prendre <id> 2 5`, ou Commons.
 4. **Chercher** statut, sosies, usages, et la fiche Pl@ntNet. Remplir `lots/20.json`.
 5. **Dessiner** dans `plantes20.py`, effacer la ligne `A DESSINER` de chaque plante finie, lancer le fichier (ou `python3 atelier/plantes20.py <id>`), regarder `python3 atelier/outils/planche.py <id> <id>`, qui écrit `/tmp/grimoire/planche.jpg`.
 6. **Vérifier.** `python3 atelier/lot.py verifier 20` ne montre que ce qui manque.
@@ -26,7 +26,7 @@ Un lot commencé peut être déposé tel quel dans `atelier/lots/` et repris dan
 - `usage` : liste de phrases. Y mettre les dangers pour les animaux ou une partie précise. `anecdote` : une ou deux phrases.
 - `lieux` : deux ou trois relevés du Muséum, avec l'année, réécrits proprement depuis `_inventaire.releves`. `fleur`, `fruit`, `recolte`, `visible` : mois de 1 à 12, `fleur` tient compte des relevés.
 - `couleurs` : blanc, bleu, jaune, noir, orange, rose, rouge, vert, violet. `milieux` : trottoir, pelouse, mur, haie, sous-bois, eau. `feuille` : aucune, coeur, decoupee, etoile, fleche, lame, lobee, main, ovale, plume, ronde, spatule, trefle. `scene` : colline, ville, mur, canal, la même que dans le dessin.
-- `photos` : liste de `{"f":"<id>-c1","par":auteur,"lic":licence,"src":page Commons,"cadre":[largeur,hauteur]}`. Images dans `img/photos/<id>-c1.webp`, 900 px au plus, sans déformer. La photo du Muséum est `img/photos/<id>.webp`, sans entrée dans `photos`.
+- `photos` : liste de `{"f":"<id>-c1","par":auteur,"lic":licence,"src":nom du fichier Commons (sans « File: ») ou adresse https complète de l'observation iNaturalist,"cadre":[largeur,hauteur]}`. Images dans `img/photos/<id>-c1.webp`, 900 px au plus, sans déformer. La photo du Muséum est `img/photos/<id>.webp`, sans entrée dans `photos`.
 - Au besoin : `sansphoto` (vrai sans photo du Muséum), `repere` (où regarder si la photo montre plusieurs espèces), `pique`, `seve` (latex blanc ou orange), `guide` (id d'un guide), `wiki` (page de Wikipédia si elle n'a pas le nom latin pour titre ; vérifier qu'elle existe).
 - Nouvelle famille : une entrée dans `familles` du lot, avec `nom`, `latin`, `groupe` (fougeres, apart, mono, eudi), `signe`, `surnom`, `dessin` (un nom de `dessins.js`), `nombre`, `texte`, `signes`, `celebres`, `prudence`, `anecdote`, et `apres` : la famille qui la précède dans l'ordre de l'évolution.
 
@@ -91,6 +91,6 @@ Plante difficile : chercher **une** recette de la même famille avec `grep -n "@
 - Toxicité : Université de Californie, centres antipoison de Lille et d'Angers.
 - Wikipédia : `https://fr.wikipedia.org/w/api.php?action=query&redirects=1&titles=A|B|C` dit d'un coup quelles pages manquent.
 - Pl@ntNet : `https://identify.plantnet.org/fr/k-world-flora/species/<nom encodé>/data`.
-- Photos : Wikimedia Commons, CC0, CC BY, CC BY-SA ou domaine public. Regarder chaque image, Commons contient des erreurs de nom. Ne pas relancer `photos_commons.py`, ses fichiers de travail ne sont pas dans le dépôt.
+- Photos : iNaturalist (observations confirmées) ou Wikimedia Commons, CC0, CC BY, CC BY-SA ou domaine public. Regarder chaque image, Commons et même le Muséum contiennent des erreurs de nom (la photo de la Jacinthe d'Orient montre une jacinthe des bois). Commons bloque vite les téléchargements en série. Ne pas relancer `photos_commons.py`, ses fichiers de travail ne sont pas dans le dépôt.
 
 Quelques cartes anciennes portent « classée toxique par prudence, source à confirmer » : elles peuvent être reprises.
