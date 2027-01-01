@@ -869,6 +869,57 @@ orobanche-artemisiae-campestris p=dr h=1,2 s=ve c=ab y=bi q=5 u=so i=ep f=cp
 spirodela-polyrrhiza p=aq h=1 s=gl c=ab,si b=en n=pm y=nu q=0 i=sp
 asparagus-densiflorus p=et,dr h=2 t=cn s=gl,ep d=ve,al c=ab,si b=en a=se y=ra q=6 i=gr f=ba x=rh
 myriophyllum-verticillatum p=aq h=2,3,4 s=gl d=ve c=pe b=dc a=se y=ra,nu q=4,0 i=ep,ve f=te x=rh
+# Lot27
+bupleurum-fruticosum p=li h=3,4 s=gl d=al c=si b=en a=se n=pn y=ra q=5 u=li i=om f=di o=ar
+silaum-silaus p=dr h=2,3 t=cn s=gl d=al,ba c=bi b=dc a=pe,ga y=ra q=5 u=li i=om f=di
+tanacetum-corymbosum p=dr h=2,3 t=cn,ro s=gl,ve d=al,ba c=pe,bi b=dc,de a=pe,se n=pn y=ra q=+ u=li i=ca,co k=mi f=ak
+lonicera-fragrantissima p=li h=3,4 s=gl,ve d=op c=si b=en a=pe n=pn y=bi q=5 u=so i=so,gr f=ba o=ar
+elaeagnus-angustifolia p=li h=4 s=ac,ep,to d=al c=si b=en a=pe n=pn y=ra q=4 u=so i=so,gr f=dr o=ar
+euphorbia-falcata p=dr h=1 s=gl e=bl d=al c=si b=en a=se n=pn y=nu q=0 i=om f=cp
+euphorbia-exigua p=dr h=1 s=gl e=bl d=al c=si b=en a=se n=pn y=nu q=0 i=om f=cp
+trifolium-subterraneum p=et h=1 s=ve d=al c=tr b=en,de a=pe n=pn y=bi q=5 i=gl,ca f=go x=sp,ta
+trigonella-monspeliaca p=et,dr h=1 s=ve d=al c=tr b=de a=pe n=pn y=bi q=5 i=gl f=go x=sp
+lemna-gibba p=aq h=1 s=gl c=ab,si b=en y=nu q=0 i=sp
+tulipa-gesneriana-cultivar p=dr h=1,2 s=gl d=al,ba c=si b=en a=em,se n=pa y=ra q=6 u=li i=so f=cp x=bu
+malva-parviflora p=dr,et h=1,2 s=ve,gl d=al c=si b=lo,cr a=pe n=pm y=ra q=5 u=li i=gl,so f=ak x=sp
+malva-mauritiana p=dr h=2,3 s=ve,gl d=al c=si b=lo,cr a=pe n=pm y=ra q=5 u=li i=gl,so f=ak x=sp
+plantago-arenaria p=dr h=1,2 s=ve d=op,ve c=si b=en a=se n=pa y=ra q=4 u=so i=ep,gl f=cp
+fagopyrum-tataricum p=dr h=2,3 s=gl d=al c=si b=en a=pe,se n=pm y=ra q=5 u=li i=gr f=ak x=oc
+pteris-vittata p=to h=2,3 t=ro,cn s=gl d=ba c=pe b=en,de a=pe y=nu q=0 f=sp x=rh
+rubus-laciniatus p=li,gr h=3 t=cn,ro s=ac,ep d=al c=pa b=dc a=pe n=pn y=ra q=5 u=li i=pa,gr f=dr x=sp
+petunia-grandiflora p=dr,et h=1,2 s=ve d=al,op c=si b=en a=se,pe n=pn y=ra q=5 u=so i=so f=cp
+cotinus-coggygria p=li h=3,4 s=gl d=al c=si b=en a=pe n=pn y=ra q=5 u=li i=pa f=dr o=ar
+phalaris-canariensis p=to,dr h=2 s=gl d=al c=si b=en a=ga n=pa y=nu q=0 i=ep f=cy r=0 l=m
+tragus-racemosus p=et,to h=1 s=gl,ve d=al c=si b=en a=ga n=pa y=nu q=0 i=ep,gr f=cy x=cr r=0 l=p
+cynosurus-cristatus p=to h=2 s=gl d=al,ba c=si b=en a=ga n=pa y=nu q=0 i=ep f=cy r=0,1 l=m
+aegilops-ovata p=to h=1,2 s=ve,gl d=al c=si b=en a=ga n=pa y=nu q=0 i=ep f=cy r=1 l=m
+eragrostis-pilosa p=to h=1,2 s=gl,ve d=al c=si b=en a=ga n=pa y=nu q=0 i=pa f=cy r=0 l=p
+scirpoides-holoschoenus p=to h=3 s=gl d=ba c=ab,si b=en a=ga n=pa y=nu q=0 i=gl f=ak x=rh
+schoenoplectus-lacustris p=aq,to h=3,4 s=gl d=ba c=ab,si b=en a=ga n=pa y=nu q=0 i=ep,pa f=ak x=rh
+bolboschoenus-maritimus p=aq,dr h=2,3 t=tr s=gl d=al c=si b=en a=ga n=pa y=nu q=0 i=ep,gl f=ak x=rh,bu
+melica-ciliata p=to h=2 s=gl d=al,ba c=si b=en a=ga n=pa y=nu q=0 i=ep,pa f=cy r=0 l=m
+panicum-capillare p=to h=2 s=ve d=al c=si b=en a=ga n=pa y=nu q=0 i=pa f=cy r=0 l=p
+poa-bulbosa p=to h=1,2 s=gl d=al,ba c=si b=en a=ga n=pa y=nu q=0 i=pa f=cy x=bu r=0 l=m
+cyperus-fuscus p=to h=1 t=tr s=gl d=ba c=si b=en a=ga n=pa y=nu q=0 i=gl,ep f=ak
+polypogon-monspeliensis p=to h=1,2 s=gl d=al c=si b=en a=ga n=pa y=nu q=0 i=ep f=cy r=1 l=m
+cyperus-alternifolius p=to,aq h=2,3 t=tr,ro s=gl d=ve c=si b=en a=ga n=pa y=nu q=0 i=om,ep f=ak x=rh
+triticum-aestivum p=dr,to h=3 s=gl,ve d=al c=si b=en a=ga n=pa y=nu q=0 i=ep f=cy r=0,1 l=m
+avena-sativa p=dr,to h=3 s=gl d=al c=si b=en a=ga n=pa y=nu q=0 i=pa f=cy r=0,1 l=m
+panicum-miliaceum p=dr,to h=2,3 s=ve d=al c=si b=en a=ga n=pa y=nu q=0 i=pa f=cy r=0 l=p
+setaria-italica p=dr h=3 s=gl d=al c=si b=en a=ga n=pa y=nu q=0 i=ep f=cy r=1 l=p
+setaria-pumila p=to h=1,2 s=gl d=al c=si b=en a=ga n=pa y=nu q=0 i=ep f=cy r=1 l=p
+briza-maxima p=to h=1,2 s=gl d=al c=si b=en a=ga n=pa y=nu q=0 i=pa,gr f=cy r=0 l=m
+briza-minor p=to h=1,2 s=gl d=al c=si b=en a=ga n=pa y=nu q=0 i=pa f=cy r=0 l=m
+deschampsia-coespitosa p=to h=2,3 s=ac d=ba,al c=si b=en a=ga n=pa y=nu q=0 i=pa f=cy r=0,1 l=m
+bromus-madritensis p=to h=1,2 s=gl,ve d=al c=si b=en a=ga n=pa y=nu q=0 i=pa f=cy r=1 l=m
+cynosurus-echinatus p=to h=1,2 s=gl d=al c=si b=en a=ga n=pa y=nu q=0 i=ep,pa f=cy r=1 l=m
+carex-pseudocyperus p=to h=2,3 t=tr s=gl,ac d=al,ba c=si b=en a=ga n=pa y=nu q=0 i=ep f=ak
+carex-otrubae p=to h=2,3 t=tr s=gl,ac d=al,ba c=si b=en a=ga n=pa y=nu q=0 i=ep f=ak
+carex-sylvatica p=to h=2 t=tr s=gl d=al,ba c=si b=en a=ga n=pa y=nu q=0 i=ep f=ak
+alopecurus-pratense p=to,dr h=2,3 s=gl d=al c=si b=en a=ga n=pa y=nu q=0 i=ep f=cy r=1 l=m
+aira-caryophyllea p=dr,to h=1,2 s=gl d=al,ba c=si b=en a=ga n=pa y=nu q=0 i=pa f=cy r=1 l=m
+gaudinia-fragilis p=to,dr h=2 s=ve d=al c=si b=en a=ga n=pa y=nu q=0 i=ep f=cy r=1 l=m
+eleusine-tristachya p=to h=1,2 s=gl d=al,ba c=si b=en a=ga n=pa y=nu q=0 i=do f=cy r=0 l=m,p
 '''
 def lire(m):return {k:v.split(',') for k,v in (x.split('=') for x in m)}
 CAR={};com={}

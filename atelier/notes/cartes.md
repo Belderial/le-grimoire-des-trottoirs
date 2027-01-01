@@ -79,6 +79,8 @@ Ambiances : `crepuscule`, `aube`, `hiver`, `ete` pour les comestibles et les inc
 | `boule(c,x,y,r,couleur)`, `ell_(c,x,y,rx,ry,couleur)`, `trait16(c,p,z,couleur,w)`, `poils(c,q,n)` | baie, tache, trait, poils |
 | `rayon16(p,angle,longueur)`, `di(q,j)` | le point à cette distance ; la direction de la tige `q` au point `j` |
 
+Herbes : `herbe27(F,Q,…)` (touffe et chaumes), puis `etages27` (panicule), `cylindre27` (épi en queue) ou `epi27`, dans `plantes27.py`.
+
 Formes de feuille (`kind`) : ovale, lance, spatule, goutte, petale, coeur, lierre, fleche, laiteron, lobe3, pissenlit, senecon, epee, et celles de `PTS` : cirse, datura, trident, patte, cerf, houblon, oreille, tronque, trois, violon, etalee, couchee, obier, murs, fetide, epazote. Une forme nouvelle est un demi-contour ajouté à `PTS`. Verts : `KA` à `KD`, deux trios `(sombre, clair, nervure)` chacun.
 
 Plante difficile : chercher **une** recette de la même famille avec `grep -n "@carte('genre" atelier/plantes*.py` et ne lire que cette fonction.
@@ -90,6 +92,7 @@ Plante difficile : chercher **une** recette de la même famille avec `grep -n "@
 - Deuxième source : ethnobotanique de Sicile (PMC5813353, PMC1858679), d'Italie (J. Ethnobiol. Ethnomed. 3:22), de Pologne (3:17), Cuisine sauvage (https://cuisinesauvage.org).
 - Toxicité : Université de Californie, centres antipoison de Lille et d'Angers. L’université de Caroline du Nord (https://plants.ces.ncsu.edu) donne la toxicité, mais recopie souvent PFAF pour la cuisine.
 - Articles : Europe PMC (`https://www.ebi.ac.uk/europepmc/webservices/rest/search`), et « Plants 2023, Andalousie » (PMC10051205).
+- InfoFlora : `https://www.infoflora.ch/fr/flore/<nom-latin>.html` donne taille, forme et floraison (Flora Helvetica).
 - Wikipédia : `https://fr.wikipedia.org/w/api.php?action=query&redirects=1&titles=A|B|C` dit d'un coup quelles pages manquent.
 - Pl@ntNet : `https://identify.plantnet.org/fr/k-world-flora/species/<nom encodé>/data`.
 - Photos : iNaturalist (observations confirmées) ou Wikimedia Commons, CC0, CC BY, CC BY-SA ou domaine public. Regarder chaque image, Commons et même le Muséum contiennent des erreurs de nom (la photo de la Jacinthe d'Orient montre une jacinthe des bois). Commons bloque vite les téléchargements en série. Ne pas relancer `photos_commons.py`, ses fichiers de travail ne sont pas dans le dépôt.
