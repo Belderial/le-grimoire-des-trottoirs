@@ -23,7 +23,7 @@ Object.defineProperty(SOLS,'tonneau',{value:{nom:'Tonneau',texte:'',seche:0,boit
 const BROYEUR=1600,DECHETS=2,DUREE_PAILLIS=24*HEURE;
 const SOINS={
   purin:{nom:"Purin d'ortie",prix:12,i:0,texte:"Ajoute 4 points de qualité à la prochaine récolte, sans accélérer la pousse. Récolter une ortie donne un flacon."},
-  vers:{nom:'Vers de terre',prix:8,texte:'La prochaine récolte de cette plante rapporte 50 % de pièces en plus, hors prime de première récolte.'},
+  vers:{nom:'Vers de terre',prix:8,texte:'La prochaine récolte de cette plante rapporte 25 % de pièces en plus, hors prime de première récolte.'},
   coccinelle:{nom:'Coccinelles',prix:15,i:2,texte:'Elles mangent les pucerons déjà présents. La plante retrouve sa vitesse de pousse.'},
   ruche:{nom:'Ruche',prix:260,i:3,texte:"Sur une tuile libre. Jusqu’à deux cases, même en diagonale, les récoltes gagnent un tiers de leur valeur et 4 points de qualité. Sans effet sur les plantes pollinisées par le vent."},
   hotel:{nom:'Hôtel à insectes',prix:520,texte:'Sur une tuile libre. Empêche les nouvelles attaques de pucerons jusqu’à deux cases, même en diagonale. Pour une plante déjà attaquée, utilise des coccinelles.'},
@@ -77,7 +77,7 @@ const parVent=p=>VENTF.includes(p.famille)||VENT_.test(p.id)||C.familles.find(f=
 const pollinisee=(p,i)=>!parVent(p)&&autour(i,2).some(t=>t.r==='ruche');
 const sousHotel=i=>autour(i,2).some(t=>t.r==='hotel');
 const protegee=i=>i>=0&&(sousHotel(i)||autour(i).some(t=>t.p&&!t.p.mort&&t.p.g>=.32&&GARDIENNE.test(t.p.id)));
-const valeur=(p,q,i)=>Math.round((dureeJ(p,q.n>0)*4.4*(q.soif?1:1.25)+1)*(q.vers?1.5:1)*(pollinisee(p,i)?1.33:1)*(q.inf?.6:1)*(1+.01*talent('sagesse'))*(porte('crapaud')&&p.statut==='toxique'?1.25:1));
+const valeur=(p,q,i)=>Math.round((dureeJ(p,q.n>0)*4.4*(q.soif?1:1.25)+1)*(q.vers?1.25:1)*(pollinisee(p,i)?1.33:1)*(q.inf?.6:1)*(1+.01*talent('sagesse'))*(porte('crapaud')&&p.statut==='toxique'?1.25:1));
 const prixTuile=s=>Math.round(SOLS[s].prix*(1+.06*Math.max(0,nbTuiles()-4))/5)*5;
 const prixGraine=p=>SACHET[p.rarete]||50;
 const ruches=()=>possede().filter(t=>t.r==='ruche').length+(JA.soins.ruche||0);
@@ -229,7 +229,7 @@ function soin(k,i){
   else if(k==='vers')q.vers=1;
   else{avancer(JA.tuiles[i]);q.inf=0;q.puc=Date.now()+pucerons()}
   garderJ();majJardin();navigator.vibrate?.(12);
-  envol(i,k==='purin'?'+4 qualité':k==='vers'?'+50 %':I('coccinelle'));
+  envol(i,k==='purin'?'+4 qualité':k==='vers'?'+25 %':I('coccinelle'));
 }
 const ligneGraine=(p,fin,cl='')=>`<img src="img/vignettes/${p.id}.webp" alt=""><span><b>${esc(p.nom)}</b><small>${VIE[p.vie].nom}, ${enJours(dureeJ(p)*(saison(p)?.8:1))}${saison(p)?', de saison':''}</small></span>${fin}`;
 const iconeSoin=k=>SOINS[k]?.i!==undefined?`<i class="item" style="background-position:${SOINS[k].i*25}% 0"></i>`:`<i class="item j-accessoire" style="background-image:url(img/jardin/${k}.webp)"></i>`;
@@ -259,7 +259,7 @@ function ouvrirTuile(i){
   }
   const q=t.p,p=P[q.id],e=etat(t),E=essaiG(t),essai=E||possiblesG().find(l=>l.includes(t));if(e.mure)return E&&!pretG(E)?ouvrirG(E):recolter(i);
   const reste=(1-q.g)*pousseMs(p)*(q.inf?2:1),tient=(q.eau+VIE[p.vie].tient*HEURE-Date.now()),cout=Math.ceil(manque(t));
-  const infos=[q.inf?'Des pucerons la ralentissent, et sa récolte sera maigre.':sousHotel(i)?'L’hôtel à insectes la protège des pucerons.':protegee(i)?'Une voisine aromatique éloigne les pucerons.':'',pollinisee(p,i)?'Les abeilles de la ruche la visitent.':'',q.vers?'Vers de terre : +50 % de pièces à la prochaine récolte.':'',GARDIENNE.test(p.id)?'Son odeur éloigne les pucerons des tuiles voisines.':'',e.sec?`Elle ne pousse plus. Sans eau, elle meurt dans ${temps(tient)}.`:''].filter(Boolean);
+  const infos=[q.inf?'Des pucerons la ralentissent, et sa récolte sera maigre.':sousHotel(i)?'L’hôtel à insectes la protège des pucerons.':protegee(i)?'Une voisine aromatique éloigne les pucerons.':'',pollinisee(p,i)?'Les abeilles de la ruche la visitent.':'',q.vers?'Vers de terre : +25 % de pièces à la prochaine récolte.':'',GARDIENNE.test(p.id)?'Son odeur éloigne les pucerons des tuiles voisines.':'',e.sec?`Elle ne pousse plus. Sans eau, elle meurt dans ${temps(tient)}.`:''].filter(Boolean);
   boiteJ(`<div class="fiche-p ${q.mort?'morte':e.sec?'seche':''}"><span class="pot t-${t.s}">${solSeul(t.s)}${plante(t)}</span><div><h2 id="choixt">${esc(p.nom)}</h2><p class="petit">${VIE[p.vie].nom}, tuile ${S.nom}${saison(p)?', de saison':''}</p>${q.mort?'':`<p class="petit">Récolte : environ ${sous(valeur(p,q,i))}</p>`}</div></div>
   ${q.mort?`<p>${typo('Elle a eu soif trop longtemps. Arrache-la pour libérer la tuile.')}</p>`:`<div class="mesure"><span>Pousse</span><div class="jauge"><i style="width:${Math.round(q.g*100)}%"></i></div><b>${temps(reste)}</b></div><div class="mesure"><span>Eau</span><div class="jauge bleue"><i style="width:${Math.round(e.h*100)}%"></i></div><b>${e.sec?'à sec':temps(q.eau-Date.now())}</b></div>
   ${qualiteJ(p,q,i)}

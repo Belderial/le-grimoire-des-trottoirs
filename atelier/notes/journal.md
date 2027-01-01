@@ -4,6 +4,7 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 
 ## Versions
 
+- Essai-41 du 1er janvier 2027. La barre du RPG ne remplace plus « Cartes / Progression » dans le grimoire. Vers de terre à +25 % au lieu de +50 %. Format du jardin inchangé.
 - Essai-38 du 1er janvier 2027. Une trouvaille retirée reprend les médailles qu’elle seule justifiait, et les médailles existantes sont revues une fois. Nouvel essai `medailles`. Format du jardin inchangé, champ `revu` ajouté.
 - 1er janvier 2027, atelier seulement, l’appli ne change pas. Notes rangées par thème dans `atelier/notes` (elles remplacent `SUITE.md` et `GUIDE.md`), `AGENTS.md` ne demande plus qu’une note par tâche. Nouveaux `tester.py` et `lot.py`. Essais `libre` et `repiquage` remis à jour : ils attendaient le quiz d’avant l’essai-35 et six Orchidacées.
 - Essai-36 du 31 décembre 2026. 447 cartes, 68 familles, 76 guides (plus les deux pages de terrain intégrées), 150 mots de glossaire et 724 photos. Les listes de `passation` et l’index du code sont à jour. Les captures de `passation` montrent encore l’essai-25.

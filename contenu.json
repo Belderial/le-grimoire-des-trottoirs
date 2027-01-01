@@ -1,7 +1,7 @@
 {
- "version": "essai-40",
+ "version": "essai-41",
  "date": "2027-01-01",
- "nouveautes": "Une récolte géante donne maintenant une seule plante géante, rangée à part dans ton panier, avec sa fiche multicolore et son propre filtre. Sa feuille devient multicolore dans l'arbre des récoltes.",
+ "nouveautes": "La barre Personnage, Jardin, Quêtes ne s'affiche plus dans le grimoire : tu y retrouves Cartes et Progression. Les vers de terre donnent maintenant 25 % de pièces en plus, au lieu de 50 %.",
  "familles": [
   {
    "nom": "Équisétacées",
