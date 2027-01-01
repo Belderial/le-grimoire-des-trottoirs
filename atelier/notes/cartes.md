@@ -19,7 +19,7 @@ Un lot commencé peut être déposé tel quel dans `atelier/lots/` et repris dan
 
 - `id` : le nom latin de l'inventaire, en minuscules avec des tirets. Ne change jamais.
 - `plantnet`, obligatoire : le nom scientifique complet de l'adresse de la fiche Pl@ntNet, auteur compris, espaces non encodés (`Juncus inflexus L.`). Il diffère parfois de `latin`. Vérifier la fiche avant chaque ajout.
-- `type` : herbe, arbuste, grimpante, liane. `vie` : annuelle, bisannuelle, vivace, ligneuse.
+- `type` : herbe, arbuste, grimpante, liane. `vie` : annuelle, bisannuelle, vivace, ligneuse. `genre` : m, f ou mp, le genre du nom français (« Lierre géant », « Acanthe molle géante »).
 - `statut` : `comestible` seulement si deux sources indépendantes et fiables sont d'accord, citées dans `sources`. `toxique` dès qu'une source sérieuse le dit. Désaccord ou silence : `inconnu`. Une source de moins vaut mieux qu'une source supposée.
 - `sosie` : `danger` si on peut la confondre avec une toxique, `possible` pour un sosie sans danger, `aucun` sinon. `sosies` : liste de `{"nom","texte","toxique"}`.
 - `signes` : trois, 68 caractères au plus, tous visibles sur la carte dessinée.

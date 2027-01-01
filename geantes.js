@@ -62,7 +62,7 @@ function ouvrirG(L){
   const soif=L.filter(t=>humide(t)<.7),cout=Math.ceil(soif.reduce((s,t)=>s+manque(t),0)),reste=Math.max(...L.map(t=>(1-t.p.g)*pousseMs(p)*(t.p.inf?2:1)));
   const plein=c>=COMPMAX?'Assez de compost':JA.compost?`Ajouter un compost<small>${JA.compost} en réserve</small>`:'Pas de compost';
   const b=boiteJ(`<div class="fiche-p"><span class="pot t-${L[0].s}">${solSeul(L[0].s)}${plante({p:{id:q.id,g:1}})}</span><div><h2 id="choixt">${g?'Essai de récolte géante':'Tenter une récolte géante ?'}</h2><p class="petit">${typo(`${p.nom}, ${mur?'quatre murets à la suite':'quatre tuiles en carré'}`)}</p></div></div>
-  ${g?'':`<p>${typo(`Une clôture entoure les quatre plantes, et tu les récoltes ensemble quand elles sont toutes mûres. Si la géante arrive, la récolte rapporte ${FOISG} fois plus de pièces. Sinon, tu as tes quatre récoltes habituelles.`)}</p>`}
+  ${g?'':`<p>${typo(`Une clôture entoure les quatre plantes, et tu les récoltes ensemble quand elles sont toutes mûres. Si la géante arrive, tu reçois une plante géante et ${FOISG} fois plus de pièces. Sinon, tu as tes quatre récoltes habituelles.`)}</p>`}
   <div class="mesure gj-chance"><span>Chances</span><div class="jauge"><i style="width:${100*chanceG(L)}%"></i></div><b>${pourG(L)}</b></div>
   ${g?`<div class="mesure"><span>Mûres</span><div class="jauge"><i style="width:${25*L.reduce((s,t)=>s+t.p.g,0)}%"></i></div><b>${reste?temps(reste):'toutes'}</b></div>`:''}
   <ul class="rc-plus gj-liste">${pointsG(L).map(([x,t])=>`<li>${typo(t)}<b>+${signeQ(x)}</b></li>`).join('')}</ul>
@@ -78,20 +78,21 @@ function ouvrirG(L){
 }
 /* --- la récolte --- */
 const GAGNES=[],RATES=[];
-/* Un seul tirage pour les quatre. Le panier reçoit toujours quatre plantes, chacune avec sa qualité. */
+/* Un seul tirage pour les quatre. Une géante donne une seule plante géante, sans qualité, rangée dans JA.panierG. Les quatre qualités tirées
+   règlent son prix et comptent pour l'arbre et les statues. Sinon, quatre plantes ordinaires vont au panier. */
 function recolterG(L,seul){
   const p=P[L[0].p.id],ok=Math.random()<chanceG(L),n=TIRES.length;let s=0;for(const t of L)delete t.p.geant;
   for(const t of L)s+=recolter(JA.tuiles.indexOf(t),false,ok?FOISG:1)||0;
-  const q=seul?TIRES.splice(n):TIRES.slice(n);if(seul)NEUFS.length=0;
-  if(ok){JA.geants[p.id]=(JA.geants[p.id]||0)+1;garderJ();GAGNES.push({p,s,q});if(GAGNES.length===1)setTimeout(feteG,700)}
+  const q=seul||ok?TIRES.splice(n):TIRES.slice(n);if(seul)NEUFS.length=0;
+  if(ok){JA.geants[p.id]=(JA.geants[p.id]||0)+1;JA.panierG[p.id]=(JA.panierG[p.id]||0)+1;garderJ();GAGNES.push({p,s});if(GAGNES.length===1)setTimeout(feteG,700)}
   else if(seul)mot(`${p.nom} : pas de géante cette fois. Quatre récoltes, ${s} pièces et 4 déchets. Qualité : ${qualitesG(q)}.`);
   else RATES.push(p.nom);
-  return s;
+  return ok&&!seul?0:s;/* la fête dit déjà ce que rapporte une géante */
 }
 const qualitesG=q=>[3,2,1,0].map(k=>[q.filter(x=>x===k).length,k]).filter(x=>x[0]).map(([x,k])=>`${x} ${(x>1?QUAL[k].s:QUAL[k].nom).toLowerCase()}`).join(', ');
 function feteG(){
   const l=GAGNES.splice(0);if(!l.length)return;navigator.vibrate?.([20,60,20,60,40]);
-  boiteJ(l.map(({p,s,q},i)=>`<div class="gj-fete"><span class="gj-geante" style="background-image:url(img/pousses/${p.id}.webp)"></span><h2 ${i?'':'id="choixt"'}>Récolte géante !</h2><p><b>${esc(p.nom)}</b></p><p>${typo(`${s} pièces, ${FOISG} fois plus que d'habitude. Dans ton panier : ${qualitesG(q)}.`)}</p></div>`).join('')+'<button class="bouton" data-fermer>Magnifique</button>',()=>{});
+  boiteJ(l.map(({p,s},i)=>`<div class="gj-fete"><span class="gj-geante" style="background-image:url(img/pousses/${p.id}.webp)"></span><h2 ${i?'':'id="choixt"'}>Récolte géante !</h2><p><b>${esc(nomG(p))}</b></p><p>${typo(`${s} pièces, ${FOISG} fois plus que d'habitude. Ta plante géante est dans ton panier.`)}</p></div>`).join('')+'<button class="bouton" data-fermer>Magnifique</button>',()=>{});
 }
 /* --- le composteur --- */
 const ortiesP=()=>Object.entries(JA.panier).filter(([id])=>id.startsWith('urtica-'));

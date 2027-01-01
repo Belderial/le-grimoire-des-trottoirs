@@ -43,5 +43,6 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 | essai-25 | 30 déc. | 10 cartes peu communes (298 à 307), avec la seule photo du Muséum. |
 | essai-37 | 1er janv. 2027 | Volet Personnage, origine des points de talent, niveaux et titres retirés, chiffres des volets à jour sans changer d'onglet, paillis à 2 déchets. |
 | essai-39 | 1er janv. 2027 | Récoltes géantes et composteur. Cinq talents remplacés, clés et points gardés. |
+| essai-40 | 1er janv. 2027 | Une géante donne une plante géante, à part dans le panier et multicolore dans l'arbre. Champ `genre`. |
 
 `git log` donne le détail. Il n'y a aucun travail en cours : tout est poussé et en ligne.

@@ -105,89 +105,89 @@ Les anciens jardins passent aux nouveaux prix, avec un petit cadeau. (ligne 36)
 
 `migrer(j)`
 
-Version 3 : les talents coûtent plus cher à faire monter, sans perdre un seul cran, et les récoltes d'avant entrent au panier en qualité normale. (ligne 38)
+Version 3 : les talents coûtent plus cher à faire monter, sans perdre un seul cran, et les récoltes d'avant entrent au panier en qualité normale. (ligne 39)
 
-Version 4 : le jardin devient un îlot. Chaque tuile garde sa plante et reçoit une place permise ; les murets qui manquent sont offerts. (ligne 40)
+Version 4 : le jardin devient un îlot. Chaque tuile garde sa plante et reçoit une place permise ; les murets qui manquent sont offerts. (ligne 41)
 
-Version 5 : rembourser les achats retirés une seule fois. Ne jamais écrêter l'eau déjà gagnée. (ligne 42)
+Version 5 : rembourser les achats retirés une seule fois. Ne jamais écrêter l'eau déjà gagnée. (ligne 43)
 
-Les longs délais de l'ancien tirage repartent au nouveau rythme. (ligne 51)
+Les longs délais de l'ancien tirage repartent au nouveau rythme. (ligne 52)
 
-Les anciennes heures de repos n'ont plus cours. Les niveaux, (ligne 60)
+Les anciennes heures de repos n'ont plus cours. Les niveaux, (ligne 61)
 
 `garderJ`
 
-les règles (ligne 69)
+les règles (ligne 70)
 
 `saison`, `dureeJ`, `pousseMs`, `repart`, `autour`, `parVent`, `pollinisee`, `sousHotel`, `protegee`, `valeur`, `prixTuile`, `prixGraine`, `ruches`, `prixSoin`, `vivantes`, `futsPoses`, `pluieJ`, `capaciteJ`, `placeEau`, `pailleJ`, `boitJ`, `manque`, `pucerons`, `avancer(t,now=Date.now()`, `remplir(now=Date.now()`, `humide`, `etat(t)`
 
-Sous le voile, les heures notées glissent avec le temps : le jardin se réveille comme il s'est endormi. (ligne 111)
+Sous le voile, les heures notées glissent avec le temps : le jardin se réveille comme il s'est endormi. (ligne 112)
 
 `glisserT`, `glisserJ(j,d)`, `avancerTout()`
 
-Chaque plante trouvée dans la vraie vie offre un sachet, une seule fois. (ligne 115)
+Chaque plante trouvée dans la vraie vie offre un sachet, une seule fois. (ligne 116)
 
 `offrir()`, `aFaire`
 
-petits mots (ligne 118)
+petits mots (ligne 119)
 
 `temps`, `enJours`, `sous`, `SOLEIL`, `jauges`
 
-La moitié droite de chaque dessin contient la plante adulte. Seule son échelle varie. (ligne 124)
+La moitié droite de chaque dessin contient la plante adulte. Seule son échelle varie. (ligne 125)
 
 `plante(t)`
 
-Dans le jardin, seule la plante se déplace. Construire garde la tuile entière. (ligne 129)
+Dans le jardin, seule la plante se déplace. Construire garde la tuile entière. (ligne 130)
 
 `repiquage`, `peutRecevoir`, `tuile`, `choisirSol(t)`, `replanter(t)`
 
-L'heure du ciel suit à peu près le soleil de Toulouse. (ligne 151)
+L'heure du ciel suit à peu près le soleil de Toulouse. (ligne 152)
 
 `ciel()`, `pilulePiece`, `bourse`
 
-Ce que chaque tuile libre peut recevoir, en variant les plantes autant que possible. (ligne 155)
+Ce que chaque tuile libre peut recevoir, en variant les plantes autant que possible. (ligne 156)
 
 `semis()`, `outils()`
 
-la page du jardin (ligne 164)
+la page du jardin (ligne 165)
 
 `tempsPaillis`, `etatPaillis`, `conseil`, `vueJardin(a)`, `majJardin()`, `boiteJ`
 
-Une pièce qui s'envole, des gouttes qui tombent. (ligne 186)
+Une pièce qui s'envole, des gouttes qui tombent. (ligne 187)
 
 `envol(i,t,cl='')`, `gouttes(i)`, `assoiffees`
 
-L'eau va d'abord aux plus assoiffées. On ne paie que ce qui manque : arroser tôt ne gaspille rien. (ligne 190)
+L'eau va d'abord aux plus assoiffées. On ne paie que ce qui manque : arroser tôt ne gaspille rien. (ligne 191)
 
 `arroser(L)`
 
-Recalculer la place après la pluie, même si le marché est resté ouvert. (ligne 197)
+Recalculer la place après la pluie, même si le marché est resté ouvert. (ligne 198)
 
 `acheterEau(n)`, `recolter(i,seul=true,fois=1)`
 
-Une graine arrive dans une terre à peine humide : il faut l'arroser. (ligne 213)
+Une graine arrive dans une terre à peine humide : il faut l'arroser. (ligne 214)
 
 `semer(i,id)`
 
-Un soin sort de la réserve, ou s'achète sur-le-champ. (ligne 218)
+Un soin sort de la réserve, ou s'achète sur-le-champ. (ligne 219)
 
 `soin(k,i)`, `ligneGraine`, `iconeSoin`, `accessibleSoin`, `boutonSoin`, `nomEquipement`, `dessinEquipement`, `ouvrirEquipement(i)`, `ouvrirTuile(i)`, `deplacer`, `changer(i)`
 
-Une autre nature de sol doit convenir aux voisines, et ne pas priver un trottoir de son muret. (ligne 278)
+Une autre nature de sol doit convenir aux voisines, et ne pas priver un trottoir de son muret. (ligne 279)
 
-le marché (ligne 281)
+le marché (ligne 282)
 
 `marchePaillis()`, `marcheEau(n)`, `marcheSoins(n)`, `vueMarche()`, `aideJ`
 
-Les gestes du jardin ; renvoie vrai si le geste était pour lui. (ligne 336)
+Les gestes du jardin ; renvoie vrai si le geste était pour lui. (ligne 337)
 
 `gesteJardin(d)`
 
-ouverture, sauvegarde (ligne 373)
+ouverture, sauvegarde (ligne 374)
 
 `ouvrirJ()`
 
-Un jardin restauré reprend là où il en était : le temps passé dans le fichier ne compte pas. (ligne 375)
+Un jardin restauré reprend là où il en était : le temps passé dans le fichier ne compte pas. (ligne 376)
 
 `rendreJ(l,quand)`
 
@@ -293,15 +293,15 @@ la récolte (ligne 79)
 
 `GAGNES`
 
-Un seul tirage pour les quatre. Le panier reçoit toujours quatre plantes, chacune avec sa qualité. (ligne 81)
+Un seul tirage pour les quatre. Une géante donne une seule plante géante, sans qualité, rangée dans JA.panierG. Les quatre qualités tirées (ligne 81)
 
 `recolterG(L,seul)`, `qualitesG`, `feteG()`
 
-le composteur (ligne 96)
+le composteur (ligne 97)
 
 `ortiesP`, `nbOrties`
 
-La moins belle ortie part la première. L'arbre des récoltes ne change pas. (ligne 99)
+La moins belle ortie part la première. L'arbre des récoltes ne change pas. (ligne 100)
 
 `prendreOrtie()`, `marcheComposteur()`, `gesteGeantes(d)`
 
@@ -650,27 +650,27 @@ Les récoltes : leur qualité, le panier où elles s'accumulent, et l'arbre qui 
 
 `QUAL`
 
-Une plante rare donne moins facilement une belle récolte. (ligne 5)
+Une plante rare donne moins facilement une belle récolte. (ligne 6)
 
 `EXIGE`, `foisX`
 
-Tout ce qui joue, avec ses points. Le hasard ajoute de 0 à 100, le plus souvent autour de 50. (ligne 8)
+Tout ce qui joue, avec ses points. Le hasard ajoute de 0 à 100, le plus souvent autour de 50. (ligne 9)
 
 `pointsQ(p,q,i)`, `baseQ`
 
-La part des tirages sous x, pour la moyenne de trois hasards de 0 à 1. (ligne 14)
+La part des tirages sous x, pour la moyenne de trois hasards de 0 à 1. (ligne 15)
 
 `partQ`, `chancesQ(p,q,i)`
 
-Renvoie la qualité, et si une récolte extrême a été retenue faute de trouvailles. (ligne 17)
+Renvoie la qualité, et si une récolte extrême a été retenue faute de trouvailles. (ligne 18)
 
-`tirerQ(p,q,i)`, `rangerR(p,k)`, `barreQ`
+`tirerQ(p,q,i)`, `noterR(p,k)`, `rangerR(p,k)`, `nomG`, `barreQ`
 
-Dans la fenêtre d'une plante du jardin : ses chances, et ce qui les change. (ligne 21)
+Dans la fenêtre d'une plante du jardin : ses chances, et ce qui les change. (ligne 24)
 
 `qualiteJ(p,q,i)`, `pastilleQ`
 
-la page (ligne 27)
+la page (ligne 30)
 
 `filtreQ`, `stockP`, `vueRecoltes(a)`, `arbreR(L,n)`, `panierR()`, `ficheR(id)`, `gesteRecoltes(d)`
 

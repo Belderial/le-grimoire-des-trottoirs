@@ -5,14 +5,14 @@
 Les noms latins sont ceux de l'inventaire (voir outils/reste.py). Rien n'est invente : ce que l'inventaire ne dit pas reste vide."""
 import collections,glob,importlib,json,os,re,subprocess,sys
 R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'));os.chdir(R);sys.path.insert(0,'atelier')
-ORDRE='id n nom alias latin plantnet famille rarete type statut sosie scene signes sosies usage anecdote guide fleur fruit recolte visible couleurs feuille milieux lieux sources vie photos sansphoto repere pique seve wiki lien car'.split()
+ORDRE='id n nom alias latin plantnet famille rarete type statut sosie scene signes sosies usage anecdote guide fleur fruit recolte visible couleurs feuille milieux lieux sources vie genre photos sansphoto repere pique seve wiki lien car'.split()
 LIBRES={'n','car','alias','guide','photos','sansphoto','repere','pique','seve','wiki','wikiEn','lien','fruit','recolte','fleur','sosies','cadre','photo','_inventaire','caracteres'} # champs qui peuvent rester vides ou absents
 lire=lambda f:json.load(open(f,encoding='utf-8'))
 def ecrire(f,x):
     with open(f,'w',encoding='utf-8') as o:json.dump(x,o,ensure_ascii=False,indent=1)
 slug=lambda s:re.sub(r'[^a-z0-9]+','-',s.lower()).strip('-')
 def permis(P): # le vocabulaire, c'est celui des cartes deja publiees
-    V={k:{p[k] for p in P} for k in('type','statut','sosie','scene','feuille','vie','rarete')}
+    V={k:{p[k] for p in P} for k in('type','statut','sosie','scene','feuille','vie','genre','rarete')}
     V.update({k:{x for p in P for x in p[k]} for k in('milieux','couleurs')})
     c=collections.defaultdict(set)
     for p in P:
@@ -23,7 +23,7 @@ def controler(p,V,C,familles,guides):
     e=[]
     for k in ORDRE:
         if k not in LIBRES and p.get(k) in(None,'',[]):e.append(f'{k} vide')
-    for k in('type','statut','sosie','scene','feuille','vie','rarete'):
+    for k in('type','statut','sosie','scene','feuille','vie','genre','rarete'):
         if p.get(k) and p[k] not in V[k]:e.append(f'{k} « {p[k]} » inconnu, choisir dans {sorted(V[k])}')
     for k in('milieux','couleurs'):
         x=set(p.get(k) or [])-V[k]
@@ -59,7 +59,7 @@ def nouveau(n,noms):
         i=slug(r[0][0]);assert i not in ids,f'{i} a déjà sa carte'
         F.append({'_inventaire':{'famille':r[0][2],'photo':next((x[5] for x in r if x[5]),''),'releves':[x[6] for x in r if len(x[6])>12][:5]},
           'id':i,'nom':r[0][1],'alias':[],'latin':r[0][0],'plantnet':'','famille':fam.get(r[0][2],''),'rarete':collections.Counter(x[3] for x in r).most_common(1)[0][0],'type':'herbe','statut':'inconnu','sosie':'','scene':'',
-          'signes':['','',''],'sosies':[],'usage':[],'anecdote':'','guide':'','fleur':[],'fruit':[],'recolte':[],'visible':[],'couleurs':[],'feuille':'','milieux':[],'lieux':[],'sources':[],'vie':'','photos':[],'caracteres':''})
+          'signes':['','',''],'sosies':[],'usage':[],'anecdote':'','guide':'','fleur':[],'fruit':[],'recolte':[],'visible':[],'couleurs':[],'feuille':'','milieux':[],'lieux':[],'sources':[],'vie':'','genre':'','photos':[],'caracteres':''})
     os.makedirs('atelier/lots',exist_ok=True);ecrire(L,{'familles':[],'plantes':F})
     t=open('atelier/modele_dessin.py',encoding='utf-8').read();tete,corps=t.split('# --- une plante ---\n')
     open(D,'w',encoding='utf-8').write(tete.replace('NUMERO',str(n)).replace('AVANT',str(avant))+''.join(corps.replace('ID',p['id']).replace('NOM',p['nom']).replace('FONCTION','f_'+p['id'].replace('-','_')) for p in F)+"if __name__=='__main__':\n    from multiprocessing import Pool\n    cv2.setNumThreads(1)\n    with Pool() as pool:pool.map(rendre,sys.argv[1:] or list(RECETTES),chunksize=1)\n")
