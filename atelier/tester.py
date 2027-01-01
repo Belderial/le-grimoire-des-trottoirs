@@ -21,11 +21,12 @@ E={
  'jardin':('essai_jardin.py',['360'],[r'^voile 12 j +True',r'^restaure +True',FINI]),
  'ilot':('essai_ilot.py',[],[r"'isolee': 'non', 'diagonale': 'non', 'bloc': 'non', 'ligne': 'oui', 'anneau': 'oui', 'trottoirSeul': 'non', 'trottoirMur': 'oui', 'trottoirCoin': 'oui', 'trottoirTrottoir': 'non', 'boisMur': 'non', 'boisTrottoir': 'non', 'boisPre': 'oui', 'boisMare': 'oui', 'murBois': 'non'",r"'perdues': 0, 'interdites': 0",r"^au hasard {'pertes': 0, 'interdits': 0, 'plan': 0}",r'^sortie .* identique True',FINI]),
  'perso':('essai_perso.py',['REF'],[r'^restaure True True',FINI]),
+ 'medailles':('essai_medailles.py',['REF'],[FINI]),
  'statues':('essai_statues.py',['REF'],[r'^lendemain 0',r'^plafond 6',r'^questions de toutes \[\]',r'^averse \[True\]',FINI]),
  'libre':('essai_libre.py',[],[]),'pluie':('essai_pluie.py',[],[]),'repiquage':('essai_repiquage.py',[],[]),'series':('essai_series.py',[],[]),
  'gagne':('gagne_jeux.py',[],[rf"^{k} \['{k}', True, True" for k in('averse','echoppe','carre','jumelles','faussaire')]+[r'^\[\]$']),
 }
-THEMES={'cartes':['complet','pile','place'],'guides':['quiz','place'],'identifier':['identifier'],'jardin':['jardin','ilot','pluie','repiquage','recoltes'],'jeux':['gagne','series','libre'],'quiz':['quiz','libre','statues'],'rpg':['perso','recoltes','statues']}
+THEMES={'cartes':['complet','pile','place'],'guides':['quiz','place'],'identifier':['identifier'],'jardin':['jardin','ilot','pluie','repiquage','recoltes'],'jeux':['gagne','series','libre'],'quiz':['quiz','libre','statues'],'rpg':['perso','medailles','recoltes','statues']}
 INTERDIT=re.compile(r'^(#/\S+ \[|ERR |EXC )|debord (?!0\b)\d|^erreurs:? \[.+\]',re.M)
 def depart(): # derniere version publiee qui differe de celle qu'on essaie, sinon l'appli n'a rien a mettre a jour
     v=json.load(open('fichiers.json'))['version']

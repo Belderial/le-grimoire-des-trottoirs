@@ -16,6 +16,8 @@
 - Équilibre (essai-22, « assez long et coûteux ») : un cran de talent demande 40 points d'expérience puis 30 de plus à chaque fois, placer un point de médaille coûte `prixPoint` pièces, les objets valent le double de l'essai-20. `versPalier` traduit les anciens points sans perdre un cran. Toute nouvelle échelle doit passer par `migrer` de la même façon.
 - Sauter le quiz du jour, ou ne lire aucune page nouvelle des guides, coûte des pièces (`verifierQuiz`, `JA.quiz`, `JA.lect`). Quand tout est lu, la lecture ne coûte plus rien.
 
+- Médailles (essai-38) : `revoirMedailles` reprend celles des quêtes « Trouve… » et « Réunis… » qui ne sont plus remplies, seulement après un retrait ou une correction de trouvaille, et une fois à la mise à jour (`JA.revu`). Une nouvelle quête sur le deck doit commencer par un de ces deux mots. Les points placés restent, les médailles suivantes les remboursent. Essai : `essai_medailles.py`.
+
 ## Trouvailles et récoltes
 
 - `trouvailles.js` : une plante se trouve plusieurs fois, six photos au plus par trouvaille. L'entrée garde sa forme d'origine (`date`, `lieu`, `note`, `photo`) pour la plus ancienne, avec `plus`, `fois`, `k` et `dos` en supplément. Toujours lire par `finds`, `photosMoi`, `nFois`, et écrire par `garderT`.

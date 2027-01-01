@@ -370,7 +370,7 @@ function gesteJardin(d){
   else return false;return true;
 }
 /* --- ouverture, sauvegarde --- */
-async function ouvrirJ(){JA=(await tx('jeu','readonly',s=>s.get('jardin')))||null;if(!JA)JA=neufJ();const v=JA.v;JA=migrer(JA);if(v!==JA.v||!JA.vu)await garderJ();offrir();demarrerP();majBranches();verifierQuiz();if(JA.perso)badges()}
+async function ouvrirJ(){JA=(await tx('jeu','readonly',s=>s.get('jardin')))||null;if(!JA)JA=neufJ();const v=JA.v;JA=migrer(JA);if(v!==JA.v||!JA.vu)await garderJ();offrir();demarrerP();majBranches();verifierQuiz();/* une seule fois, pour les médailles d'avant l'essai-38 */if(!JA.revu)ditRetrait(revoirMedailles());if(JA.perso)badges()}
 /* Un jardin restauré reprend là où il en était : le temps passé dans le fichier ne compte pas. */
 async function rendreJ(l,quand){
   const j=(l||[]).find(x=>x.id==='jardin');if(!j)return 0;const pts=x=>x.gagnees+(x.tuiles.length+(x.reserve?.length||0))*20+(x.perso?8:0)+(x.objets?.length||0)*9+(x.badges?.length||0)*3+Object.values(x.recoltes).reduce((a,b)=>a+b,0);if(JA&&pts(JA)>=pts(j))return 0;

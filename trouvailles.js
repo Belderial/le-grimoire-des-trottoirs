@@ -52,13 +52,13 @@ function trouver(id,o={}){
     if('fermer' in t.dataset)b.close();
     if('date' in t.dataset){const i=$('[name=date]',b);calendrier(i.value,v=>{i.value=v;$('b',t).textContent=jour(v)})}
     if('retirer' in t.dataset){const seul=L0.length<2;demander(seul?`Retirer « ${p.nom} » du deck ?`:'Effacer cette trouvaille ?',`${vieux.photos.length>1?'Ses photos seront effacées':'Sa photo sera effacée'} de l'appli.`,seul?'Retirer':'Effacer','La garder',async()=>{
-      try{if(seul){await tx('trouvailles','readwrite',s=>s.delete(id));D.delete(id);oublier(id)}else await garderT(id,L0.filter(x=>x!==vieux))}catch(x){return rate(x)}b.close();montrer(true)})}};
+      try{if(seul){await tx('trouvailles','readwrite',s=>s.delete(id));D.delete(id);oublier(id)}else await garderT(id,L0.filter(x=>x!==vieux))}catch(x){return rate(x)}const l=revoirMedailles();b.close();montrer(true);ditRetrait(l)})}};
   b.onclose=()=>{lib();reglage('encours','')};
   f.onchange=async()=>{const l=[];for(const x of[...f.files].slice(0,FMAX))try{l.push(await reduire(x))}catch{mot('Une image ne s\'ouvre pas. Essaie une autre photo.')}if(l.length)ajoute(l)};
   $('form',b).onsubmit=async ev=>{ev.preventDefault();if(!ph.length||ok.disabled)return;ok.disabled=true;const d=new FormData(ev.target),x={k:vieux?.k||'t'+Date.now().toString(36),date:d.get('date'),lieu:d.get('lieu').trim(),note:d.get('note').trim(),photos:ph},neuf=!D.has(id);
     try{await garderT(id,vieux?L0.map(y=>y===vieux?x:y):[...L0,x])}catch(x){ok.disabled=false;return rate(x)}
     if(neuf)navigator.storage?.persist?.();VUE_T[id]=x.k+'|0';b.close();await o.apres?.(ph);
-    if(!neuf){montrer(true);badges();return mot(vieux?'Trouvaille modifiée':`Trouvée ${pl(L0.length+1,'fois','fois')}. C'est noté sur sa carte.`)}
+    if(!neuf){const l=vieux?revoirMedailles():[];montrer(true);badges();ditRetrait(l);return mot(vieux?'Trouvaille modifiée':`Trouvée ${pl(L0.length+1,'fois','fois')}. C'est noté sur sa carte.`)}
     const c=$('.scene .carte');scrollTo({top:0,behavior:'smooth'});c?.classList.replace('avant','trouvee');mot(offrir()?'Carte ajoutée à ton deck. Ses graines t\'attendent au jardin.':'Carte ajoutée à ton deck');setTimeout(()=>{if(location.hash.endsWith(id))montrer(true);rappel();badges()},2300)};
   b.showModal();
 }

@@ -1,7 +1,7 @@
 {
- "version": "essai-37",
+ "version": "essai-38",
  "date": "2027-01-01",
- "nouveautes": "Dans RPG, le premier volet s'appelle Personnage et un bouton explique d'où viennent tes points de talent. Les chiffres des onglets se mettent à jour tout de suite. Un paillis demande 2 déchets. En construction : Retour arrière et Récupérer.",
+ "nouveautes": "Retirer ou corriger une trouvaille reprend maintenant les médailles qu'elle seule justifiait, et tes médailles actuelles sont revérifiées une fois. Lectures, quiz, récoltes et talents ne bougent pas. En construction : Retour arrière et Récupérer.",
  "familles": [
   {
    "nom": "Équisétacées",
