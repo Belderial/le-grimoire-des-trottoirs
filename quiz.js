@@ -186,18 +186,18 @@ async function choisirGuide(id,cle){
   actualiserGuides()
 }
 /* --- chapitres lus --- */
-let guet=null,delaiLu=0;const refus=new Set(),DEJALU=new Set();/* relue après avoir été décochée : elle ne compte pas deux fois */
+let guet=null,delaiLu=0;const refus=new Set();
 const pied_=id=>{const l=LU.get(id);return `<p class="fin-lu" id="fin">${l?`<span>${I('coche')}Lu le ${jour(l.quand.slice(0,10))}</span>`:''}<button class="puce" data-lu="${id}">${l?'Marquer comme non lu':'Marquer comme lu'}</button></p>`};
 async function marquer(id,oui){
   verifierQuiz();
-  const x={id,quand:new Date().toISOString()};
+  const x={id,quand:new Date().toISOString()},a=LU.get(id),avant=lectureFaite();
   try{await tx('lus','readwrite',s=>oui?s.put(x):s.delete(id))}
   catch(err){return rate(err)}
   if(oui){
     LU.set(id,x);refus.delete(id);
-    const n=!DEJALU.has(id)&&compterLecture();DEJALU.add(id);
-    mot(`Page lue.${n?' Lecture du jour faite.':''}`)
-  }else{LU.delete(id);refus.add(id);DEJALU.add(id)}
+    compterLecture();
+    mot(`Page lue.${!avant&&lectureFaite()?' Lecture du jour faite.':''}`)
+  }else{LU.delete(id);refus.add(id);retenirHier(a);compterLecture();if(avant&&!lectureFaite())mot('Page non lue. La lecture du jour est à refaire.')}
   const f=$('#fin');if(f&&location.hash==='#/guide/'+id)f.outerHTML=pied_(id);actualiserGuides();navigation();
 }
 /* Un chapitre est lu quand sa fin reste un instant à l'écran. */

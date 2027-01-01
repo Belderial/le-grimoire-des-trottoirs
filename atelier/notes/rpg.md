@@ -15,7 +15,7 @@
 - Essai : `atelier/outils/essai_perso.py [commit]`.
 
 - Équilibre (essai-22, « assez long et coûteux ») : un cran de talent demande 40 points d'expérience puis 30 de plus à chaque fois, placer un point de médaille coûte `prixPoint` pièces, les objets valent le double de l'essai-20. `versPalier` traduit les anciens points sans perdre un cran. Toute nouvelle échelle doit passer par `migrer` de la même façon.
-- Sauter le quiz du jour, ou ne lire aucune page nouvelle des guides, coûte des pièces (`verifierQuiz`, `JA.quiz`, `JA.lect`). Quand tout est lu, la lecture ne coûte plus rien.
+- Sauter le quiz du jour, ou ne lire aucune page nouvelle des guides, coûte des pièces (`verifierQuiz`, `JA.quiz`, `JA.lect`). Quand tout est lu, la lecture ne coûte plus rien. `lectureFaite` exige un chapitre lu aujourd'hui, encore coché, et qui ne l'était pas hier (`JA.lect.hier`).
 
 - Médailles (essai-38) : `revoirMedailles` reprend celles des quêtes « Trouve… » et « Réunis… » qui ne sont plus remplies, seulement après un retrait ou une correction de trouvaille, et une fois à la mise à jour (`JA.revu`). Une nouvelle quête sur le deck doit commencer par un de ces deux mots. Les points placés restent, les médailles suivantes les remboursent. Essai : `essai_medailles.py`, qui part toujours de l’essai-37 (`d8dc4ae`), la dernière version sans `JA.revu`.
 

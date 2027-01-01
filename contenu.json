@@ -1,7 +1,7 @@
 {
- "version": "essai-46",
+ "version": "essai-47",
  "date": "2027-01-01",
- "nouveautes": "Quarante nouvelles cartes, du Lilas à la Fougère d’eau, avec le Laurier-sauce et son faux frère le Laurier-cerise, le Noisetier, la Fleur de la Passion, la Vigne et quatre fougères des murs. Douze familles arrivent, dont celles de l’olivier, des lauriers et des noisetiers. Leurs questions, leurs feuilles dans l’arbre des familles, leurs statues et leurs jeunes plants au jardin sont prêts.",
+ "nouveautes": "Grimoire : Toutes, Trouvées, Progression et Carte sur une seule rangée. Guides : l’étoile ne montre plus que tes chapitres enregistrés, et l’onglet doré nomme les parties d’un chapitre. Identifier : le choix du mois s’ouvre plus vite, la liste montre 30 cartes puis la suite à la demande. Lecture du jour : décocher un chapitre l’annule.",
  "familles": [
   {
    "nom": "Équisétacées",

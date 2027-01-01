@@ -70,9 +70,15 @@ function verifierQuiz(){
   const t=[a.p&&`Révisions incomplètes sur ${pl(a.n,'jour')}`,b.p&&`${pl(b.n,'jour')} sans lecture`].filter(Boolean).join(' · ');
   setTimeout(()=>{bandeau(`${t} : ${pl(p,'pièce envolée','pièces envolées')}.`,a.p?'Quiz':'Lire',()=>location.hash=a.p?'#/quiz':'#/guides');const h=$('#bandeau').innerHTML;setTimeout(()=>{if($('#bandeau').innerHTML===h)$('#bandeau').hidden=true},12e3)},1200);
 }
-function compterLecture(){if(!JA?.lect)return false;const J=jourN(),n=JA.lect.fait!==J;JA.lect.fait=J;garderJ();return n}
+/* La lecture du jour est faite tant qu'un chapitre coché aujourd'hui le reste, et qu'il ne l'était pas déjà hier.
+   `hier` retient les chapitres lus un autre jour puis décochés aujourd'hui : les recocher ne compte pas. */
+const luLe=x=>jourN(+new Date(x.quand)),dejaHier=()=>JA?.lect?.hier?.j===jourN()?JA.lect.hier.l:[];
+const lectureFaite=()=>{const J=jourN(),h=dejaHier();return[...LU.values()].some(x=>luLe(x)===J&&!h.includes(x.id))};
+function suivreLecture(){if(!JA?.lect)return;const J=jourN();if(lectureFaite())JA.lect.fait=J;else if(JA.lect.fait===J)JA.lect.fait=0}
+function compterLecture(){if(!JA?.lect)return;suivreLecture();garderJ()}
+function retenirHier(x){if(JA?.lect&&x&&luLe(x)<jourN())JA.lect.hier={j:jourN(),l:[...dejaHier(),x.id]}}
 function ligneLecture(){
-  const reste=resteALire(),ok=JA.lect?.fait===jourN(),x=perteJour(JA.pieces);
+  const reste=resteALire(),ok=lectureFaite(),x=perteJour(JA.pieces);
   return`<p class="pz-quiz ${ok||!reste?'ok':''}">${I(ok||!reste?'coche':'livre')}<span>${typo(!reste?'Tu as lu tous les guides : plus rien à craindre de ce côté.':ok?'Lecture du jour faite.':`Pas encore de lecture aujourd'hui.${x?` Sans une nouvelle page des guides, ${pl(x,'pièce s\'envolera','pièces s\'envoleront')} à minuit.`:''}`)}</span></p>`;
 }
 function compterQuiz(echeance){

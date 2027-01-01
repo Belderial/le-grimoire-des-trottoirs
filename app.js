@@ -82,9 +82,8 @@ function chercher(q){
 function liste(){
   if(F.q.trim()){const[l,f]=chercher(F.q),d=plat(F.q),au=l.map(p=>[p,(p.alias||[]).find(a=>plat(a).includes(d))]).filter(([p,a])=>a&&!plat(p.nom).includes(d)).slice(0,3);
     return `<h2 class="groupe">${l.length?pl(l.length,'carte'):'Aucune carte'} <button class="puce" data-efface>Effacer</button></h2>${f.length?`<div class="choix">${f.slice(0,4).map(x=>`<a class="puce" href="#/famille/${encodeURIComponent(x.nom)}">${SVG(x.dessin)}Les ${esc(x.nom)}</a>`).join('')}</div>`:''}${au.map(([p,a])=>`<p class="intro">${typo(`« ${a} » est un autre nom : ${p.nom}.`)}</p>`).join('')}${l.length?`<div class="grille">${l.map(p=>carte(p)).join('')}</div>`:'<p class="intro">Essaie un autre nom, un nom latin ou une famille. La plante n\'a peut-être pas encore sa carte.</p>'}`}
-  const l=C.plantes.filter(p=>(F.filtre==='toutes'||(F.filtre==='trouvees')===D.has(p.id))&&(!F.now||p.visible.includes(ce))),R=ranger(l);
-  return `<div class="bascule" role="group" aria-label="Cartes à montrer">${[['toutes','Toutes'],['trouvees','Trouvées'],['avant','À trouver']].map(([k,t])=>`<button data-filtre="${k}" aria-pressed="${F.filtre===k}">${t}</button>`).join('')}</div>
-    <div class="tri"><button class="champ" data-tri aria-haspopup="dialog"><span>Trier par</span> <b>${TRI[F.tri][0]}</b>${I('bas')}</button><button class="puce" data-now aria-pressed="${F.now}">Visibles en ${MOIS[ce-1]}</button>${F.filtre==='trouvees'?`<a class="puce pl-carte" href="#/plan">${I('carte')}Carte</a>`:''}</div>
+  const l=C.plantes.filter(p=>F.filtre==='trouvees'?D.has(p.id):!F.now||p.visible.includes(ce)),R=ranger(l);
+  return `<div class="tri"><button class="champ" data-tri aria-haspopup="dialog"><span>Trier par</span> <b>${TRI[F.tri][0]}</b>${I('bas')}</button>${F.filtre==='trouvees'?'':`<button class="puce" data-now aria-pressed="${F.now}">Visibles en ${MOIS[ce-1]}</button>`}</div>
     ${R.map(g=>{const t=`${typo(g.t)} <small>${g.l.filter(p=>D.has(p.id)).length} sur ${g.l.length}</small>`;return `<section class="rang" data-t="${esc(g.t)}" data-n="${g.l.filter(p=>D.has(p.id)).length} sur ${g.l.length}"><h2 class="groupe colle">${R.length>1||F.tri==='nom'?`<button data-aller aria-haspopup="dialog" title="Aller à une autre catégorie"><span>${t}</span>${I('bas')}</button>`:t}</h2><div class="grille">${g.l.map(p=>carte(p)).join('')}</div></section>`}).join('')||`<p class="intro" style="margin-top:28px">${F.filtre==='trouvees'?'Aucune carte pour l\'instant. Trouve une plante dehors, ouvre sa carte et ajoute ta photo.':'Aucune carte à montrer avec ces réglages.'}</p>`}`;
 }
 /* Un bloc de guide : texte, titre, liste, figures, sosie, cartes, numero d'urgence ou note. */
@@ -134,13 +133,13 @@ function ligneGuide(g,n){
     </aside></article>`
 }
 function listeGuides(){
-  const l=GUIDES().filter(g=>g.partie===G).sort((a,b)=>rangG(a)-rangG(b)),livre=G==='livre',q=motsG(filtresG[G].q),tri=filtresG[G].favoris;
+  const l=GUIDES().filter(g=>g.partie===G).sort((a,b)=>rangG(a)-rangG(b)),livre=G==='livre',q=motsG(filtresG[G].q),seuls=filtresG[G].favoris;
   const lus=l=>l.filter(g=>LU.has(g.id)).length,nb=lus(l),favori=g=>!!CHOIXG.get(g.id)?.favori;
   const haut=`${ligneLecture()}<div class="avance"><span class="t">${nb} ${nb>1?'lus':'lu'} sur ${l.length}</span><div class="jauge"><i style="width:${100*nb/l.length}%"></i></div></div>`;
-  if(q||tri){
-    const r=l.map(g=>({g,n:q?texteGuide(g).split(q).length-1:0})).filter(x=>!q||x.n)
-      .sort((a,b)=>(tri&&favori(b.g)-favori(a.g))||b.n-a.n);
-    return (q?'':haut)+`<p class="intro" role="status">${!r.length?'Aucun chapitre trouvé.':q?pl(r.length,'chapitre trouvé','chapitres trouvés'):pl(l.filter(favori).length,'chapitre enregistré','chapitres enregistrés')}</p>`+r.map(x=>ligneGuide(x.g,x.n)).join('')
+  if(q||seuls){
+    const r=l.filter(g=>!seuls||favori(g)).map(g=>({g,n:q?texteGuide(g).split(q).length-1:0})).filter(x=>!q||x.n)
+      .sort((a,b)=>b.n-a.n);
+    return (q?'':haut)+`<p class="intro" role="status">${r.length?q?pl(r.length,'chapitre trouvé','chapitres trouvés'):pl(r.length,'chapitre enregistré','chapitres enregistrés'):q?`Aucun chapitre trouvé${seuls?' parmi les enregistrés':''}.`:typo('Aucun chapitre enregistré ici. Touche « Pas enregistré » à côté d\'un chapitre pour le garder.')}</p>`+r.map(x=>ligneGuide(x.g,x.n)).join('')
   }
   return haut+(livre?[1,2,3,4]:Object.keys(RAYONS)).map(k=>{
     const a=l.filter(g=>livre?g.niveau===k:rayonG(g)===k);
@@ -192,7 +191,7 @@ const V={
   progression:()=>vueProgression(),
   grimoire(){
     const n=C.plantes.filter(p=>D.has(p.id)).length;
-    return `${teteG()}${voletsG('')}
+    return `${teteG()}${voletsG(F.filtre)}
     <div class="avance"><span class="t">${pl(n,'trouvée')} sur ${C.plantes.length}</span><div class="jauge"><i style="width:${100*n/C.plantes.length}%"></i></div></div>
     <label class="cherche">${I('indice')}<input type="search" id="q" value="${esc(F.q)}" placeholder="Une plante, une famille" aria-label="Chercher une plante ou une famille" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label>
     <div id="liste">${liste()}</div>`;
@@ -256,7 +255,7 @@ const V={
     const filtre=filtresG[G],livre=G==='livre',ici=C.guides.some(g=>g.partie==='livre'&&g.image),texte=livre?'Chercher en botanique':'Chercher dans le carnet';
     return `<h1 class="titre">Guides</h1><div class="bascule" role="group" aria-label="Guides à montrer">${[['livre','Botanique'],['terrain','Terrain']].map(([k,t])=>`<button data-partie="${k}" aria-pressed="${G===k}">${t}</button>`).join('')}</div>
     <label class="cherche cherche-g">${I('indice')}<input type="search" id="rechercheG" value="${esc(filtre.q)}" placeholder="${texte}" aria-label="${texte}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label>
-    <button class="puce tri-g" data-trig aria-pressed="${filtre.favoris}">${I('etoile')}Enregistrés en premier</button>
+    <button class="puce tri-g" data-trig aria-pressed="${filtre.favoris}">${I('etoile')}Enregistrés seulement</button>
     <div id="enteteG" ${filtre.q||filtre.favoris?'hidden':''}>
     ${livre?`${ici?'<div class="couverture"><img src="img/planches/couverture.webp" alt="" width="1000" height="520"></div>':''}<h2 class="grand">Le petit livre des plantes</h2><p class="intro">La botanique en petits chapitres. Commence par les graines, puis grimpe jusqu'aux fruits, la vraie botanique.</p><a class="feuille guide gloss" href="#/glossaire">${I('livre','i gros')}<div><h2>Glossaire</h2><p>${C.glossaire.length} mots de botanique, de l'acaule au xylème.</p></div></a>`:'<h2 class="grand">Le carnet de terrain</h2><p class="intro">Pour reconnaître les pièges, savoir où chercher et cuisiner ta cueillette.</p>'}
     </div><div id="chapitres">${listeGuides()}</div>`},
@@ -286,7 +285,7 @@ try{places=JSON.parse(sessionStorage.getItem('grimoire-places')||'{}')}catch{}
 const noter=()=>{if(!ici)return;delete places[ici.k];places[ici.k]={y:Math.round(scrollY),v:!!$('.tourne.verso')};const k=Object.keys(places);if(k.length>150)delete places[k[0]];try{sessionStorage.setItem('grimoire-places',JSON.stringify(places))}catch{}};
 const regarder=()=>{veilleur.disconnect();document.querySelectorAll('a.carte').forEach(x=>veilleur.observe(x))};
 let ongletActif='';
-function navigation(actif=ongletActif){ongletActif=actif;const vo=$('.pz-volets:not(.pg-volets)'),ou=vo?.querySelector('[aria-current]');if(ou&&JA){const h=voletsP(ou.getAttribute('href').slice(2));if(vo.outerHTML!==h)vo.outerHTML=h}const N={guides:[JA&&!JA.voile&&JA.lect&&JA.lect.fait!==jourN()&&resteALire()?1:0,'page à lire aujourd\'hui'],quiz:[aRevoir(),'à revoir'],perso:[aFaire()+placables(),'à faire']};$('#menu').innerHTML=MENU.map(([k,i,t])=>{const[n,d]=N[k]||[0];return`<a href="#/${k==='perso'?reglage('volet')||'perso':k}" ${k===actif?'aria-current="page"':''}>${I(i)}${t}${n?`<i class="point" aria-label="${n} ${d}">${n>99?'99':n}</i>`:''}</a>`}).join('')}
+function navigation(actif=ongletActif){ongletActif=actif;const vo=$('.pz-volets:not(.pg-volets)'),ou=vo?.querySelector('[aria-current]');if(ou&&JA){const h=voletsP(ou.getAttribute('href').slice(2));if(vo.outerHTML!==h)vo.outerHTML=h}const N={guides:[JA&&!JA.voile&&JA.lect&&!lectureFaite()&&resteALire()?1:0,'page à lire aujourd\'hui'],quiz:[aRevoir(),'à revoir'],perso:[aFaire()+placables(),'à faire']};$('#menu').innerHTML=MENU.map(([k,i,t])=>{const[n,d]=N[k]||[0];return`<a href="#/${k==='perso'?reglage('volet')||'perso':k}" ${k===actif?'aria-current="page"':''}>${I(i)}${t}${n?`<i class="point" aria-label="${n} ${d}">${n>99?'99':n}</i>`:''}</a>`}).join('')}
 function montrer(garde){
   if(JA?.quiz&&JA.quiz.vu<jourN())verifierQuiz();
   const [,r='',a='']=location.hash.split('/'),n=V[r]?r:'grimoire',y=scrollY;stopJ();
@@ -308,7 +307,7 @@ const fond=()=>document.documentElement.scrollHeight-innerHeight,course=()=>defi
 function placer(){const H=fond();defile.hidden=H<innerHeight*.8;if(!defile.hidden&&!prise)curseur.style.transform=`translateY(${borne(scrollY/H,0,1)*course()}px)`}
 function reperes(){
   const h=e=>Math.round(e.getBoundingClientRect().top+scrollY),R=[...document.querySelectorAll('#liste .rang')],A=[...document.querySelectorAll('#arbre a[href^="#/famille/"]')];
-  const l=R.length?R.map(s=>({t:s.dataset.t,y:h(s),s})):A.length?A.map(a=>({t:a.getAttribute('aria-label').replace('Fiche des ',''),y:h(a)-innerHeight*.55})).sort((a,b)=>a.y-b.y):[...document.querySelectorAll('#vue h2')].map(x=>({t:[...x.childNodes].filter(n=>n.nodeType===3).map(n=>n.data).join('').trim(),y:h(x)-90})).filter(x=>x.t);
+  const l=R.length?R.map(s=>({t:s.dataset.t,y:h(s),s})):A.length?A.map(a=>({t:a.getAttribute('aria-label').replace('Fiche des ',''),y:h(a)-innerHeight*.55})).sort((a,b)=>a.y-b.y):[...document.querySelectorAll(location.hash.startsWith('#/guide/')?'#vue .feuille:not(.suite) :is(h2,h3)':'#vue h2')].map(x=>({t:[...x.childNodes].filter(n=>n.nodeType===3).map(n=>n.data).join('').trim(),y:h(x)-90})).filter(x=>x.t);
   return[{t:'Tout en haut',y:0},...l.filter(x=>x.y>0)];
 }
 function saisir(e){
@@ -380,7 +379,7 @@ document.addEventListener('click',e=>{const o=e.target.closest('#menu a');if(o&&
   if(d.lu)marquer(d.lu,!LU.has(d.lu));
   else if(d.quizguide||d.favori)choisirGuide(d.quizguide||d.favori,d.quizguide?'quiz':'favori');
   else if('trig' in d){const f=filtresG[G];f.favoris=!f.favoris;t.setAttribute('aria-pressed',String(f.favoris));actualiserGuides()}
-  else if(d.filtre){F.filtre=d.filtre;montrer(true)}else if(d.partie){G=d.partie;reglage('partie',G);montrer(true)}else if('now' in d){F.now=!F.now;montrer(true)}
+  else if(d.filtre){F.filtre=d.filtre;F.q='';if(['','#/','#'].includes(location.hash))montrer(true);else{hauts.grimoire=0;location.hash='#/'}}else if(d.partie){G=d.partie;reglage('partie',G);montrer(true)}else if('now' in d){F.now=!F.now;montrer(true)}
   else if('efface' in d){F.q='';montrer(true);$('#q').focus()}
   else if('tri' in d)choisir('Trier par',Object.entries(TRI).map(([k,[t,s]])=>[k,t,s]),F.tri,v=>{F.tri=v;montrer(true)});else if('aller' in d)aller();
   else if('tourne' in d)$('.tourne').classList.toggle('verso');else if('sauver' in d)sauver();else if('restaurer' in d)restaurer();

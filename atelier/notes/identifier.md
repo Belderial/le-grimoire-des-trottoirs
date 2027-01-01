@@ -13,3 +13,4 @@
 - Pl@ntNet : `navigator.share` avec la photo (Pl@ntNet accepte les images partagées sur Android, voir son journal des versions), sinon copie dans les téléchargements. Le lien d'ouverture est un `intent:` ; si Android ne l'ouvre pas, il mène à la page du Play Store.
 - Essai : `atelier/outils/essai_identifier.py [commit]`.
 - Chaque feuille de style a ses propres noms de classe : un nom partagé entre `style.css` et `jeu.css` avait cassé le quiz et les familles. Tout nouveau fichier js ou css s'ajoute à la liste de `construire.py`.
+- Recherche simple : `NS` cartes affichées (30, puis 60 de plus à la demande). Ne pas tout afficher : chaque fenêtre ouverte recalcule toute la page.

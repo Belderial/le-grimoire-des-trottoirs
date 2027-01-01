@@ -15,7 +15,8 @@ function periodes(par,L=trouvaillesP(),auj=aujourdhui()){
   return r;
 }
 const nomP=(k,par,court)=>par==='m'?(court?'janv. févr. mars avr. mai juin juil. août sept. oct. nov. déc.'.split(' ')[+k.slice(5,7)-1]:`${MOIS[+k.slice(5,7)-1]} ${k.slice(0,4)}`):court?`${+k.slice(8)}/${k.slice(5,7)}`:`semaine du ${+k.slice(8)} ${MOIS[+k.slice(5,7)-1]}`;
-const voletsG=k=>`<nav class="pz-volets pg-volets" aria-label="Grimoire">${[['','Cartes'],['progression','Progression']].map(([v,t])=>`<a href="#/${v}" ${v===k?'aria-current="page"':''}>${t}</a>`).join('')}</nav>`;
+/* La rangée du grimoire : deux listes de cartes, puis deux pages. */
+const voletsG=k=>`<nav class="bascule pg-volets" aria-label="Grimoire">${[['toutes','Toutes'],['trouvees','Trouvées']].map(([v,t])=>`<button data-filtre="${v}" aria-pressed="${v===k}">${t}</button>`).join('')}<a href="#/progression" ${k==='progression'?'aria-current="page"':''}>Progression</a><a class="pl-carte" href="#/plan">${I('carte')}Carte</a></nav>`;
 /* Où l'on en est, comparé à la période d'avant : au même jour d'abord, puis en tout. */
 function bilanP(R,par,auj){
   const c=R.at(-1),a=R.at(-2),j=Math.round((jourD(auj)-jourD(c.k))/864e5),q=jourD(a.k);q.setDate(q.getDate()+j);const lim=isoJ(q),m=a.l.filter(x=>x.neuf&&x.date<=lim).length,d=c.n-m,av=par==='m'?'le mois dernier':'la semaine dernière';

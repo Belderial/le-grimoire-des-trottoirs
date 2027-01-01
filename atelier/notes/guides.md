@@ -2,7 +2,7 @@
 
 À lire pour écrire ou modifier un guide, une planche ou le glossaire. Ses questions : `quiz.md`.
 
-- Essai-35. Dans `app.js`, chaque recueil garde sa recherche et son tri en mémoire pendant la navigation. `texteGuide` indexe au premier besoin le titre et le contenu du chapitre, y compris légendes et noms des cartes. Les boutons et le chapitre suivant sont exclus. `listeGuides` trie les résultats par nombre de mentions décroissant. Si « Enregistrés en premier » est actif, il s’applique avant le nombre de mentions.
+- Essai-35. Dans `app.js`, chaque recueil garde sa recherche et son filtre en mémoire pendant la navigation. `texteGuide` indexe au premier besoin le titre et le contenu du chapitre, y compris légendes et noms des cartes. Les boutons et le chapitre suivant sont exclus. `listeGuides` trie les résultats par nombre de mentions décroissant. « Enregistrés seulement » ne montre que les favoris (essai-47).
 - `ligneGuide` sépare le lien de lecture des trois boutons. La fin de lecture continue de cocher « Lu ». La lecture du jour, les quêtes et les mini-jeux consultent toujours `LU`. Les sélections du quiz et des favoris sont indépendantes de la lecture.
 
 Deux recueils, choisis en haut de la page : `partie: livre` (Le petit livre des plantes, botanique) et `partie: terrain` (Le carnet de terrain). 

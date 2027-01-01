@@ -45,6 +45,12 @@ with sync_playwright() as p:
     # personnage, lecture, jeux
     E("JA.badges.push({t:'x',p:3,q:1});JA.pieces=300;garderJ()");va('#/perso');E("document.querySelector('.rc-lignes').scrollIntoView()");att(300);S('perso');a=E("[prixPoint('main'),JA.pieces,gagneP('main')]");g.click('[data-talent=main]');att(200);print('point',a,E("[prixPoint('main'),JA.pieces,gagneP('main')]"));g.click('[data-place=main]');att(300);S('objets');g.keyboard.press('Escape')
     va('#/guides');S('guides');E("JA.pieces=1000;JA.quiz.vu=jourN();JA.lect.vu=jourN()-1;verifierQuiz()");att(1500);print('sans lecture',E("JA.pieces"),g.inner_text('#bandeau'));S('bandeau');E("marquer('toucher',true)");att(300);print('lue',g.inner_text('#mot'),E("JA.lect.fait===jourN()"));E("JA.pieces=1000;JA.quiz.vu=JA.lect.vu=jourN()-2;JA.quiz.fait=JA.lect.fait=0;verifierQuiz()");att(1400);print('les deux',E("JA.pieces"),g.inner_text('#bandeau'))
+    # lecture du jour : décocher l'annule, recocher un chapitre déjà lu hier ne compte pas
+    print('lecture',E("""async()=>{const l=new Map(LU),s={...JA.lect},J=()=>JA.lect.fait===jourN()&&lectureFaite(),r=[];LU.clear();JA.lect={vu:jourN(),fait:0};
+      await marquer('mots',true);r.push(J());await marquer('mots',false);r.push(J());await marquer('mots',true);r.push(J());await marquer('mots',false);
+      LU.set('fleur',{id:'fleur',quand:new Date(Date.now()-864e5).toISOString()});r.push(J());await marquer('fleur',false);await marquer('fleur',true);r.push(J());await marquer('fruit',true);r.push(J());
+      for(const k of['fleur','fruit'])await marquer(k,false);LU.clear();for(const[k,x]of l)LU.set(k,x);JA.lect=s;garderJ();
+      if(r.join()!=='true,false,true,false,false,true')throw Error('lecture du jour '+r);return r}"""))
     E("(async()=>{for(const x of GUIDES())LU.set(x.id,{id:x.id,quand:new Date().toISOString()});JA.pieces=1000;JA.quiz.vu=jourN();JA.lect.vu=jourN()-3;JA.lect.fait=0;verifierQuiz()})()");print('tout lu',E("JA.pieces"))
     va('#/jeux');S('jeux');va('#/jeu/averse');E("document.querySelector('.pz-regles').open=false");S('seuil');E("document.querySelector('[data-jouer]').click()");att(500);E("PJ.brut=50;majBarre()");att(100);S('enjeu');E("finir(true)");att(400);S('bilan');print('bilan',g.inner_text('.bilan .rc-rec'));va('#/quetes');print('medailles',E("JA.badges.map(b=>b.t).join()"))
     # sauvegarde, puis reunion avec un telephone vide et avec un telephone plus avance
