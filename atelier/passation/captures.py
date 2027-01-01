@@ -14,6 +14,6 @@ with sync_playwright() as p:
         if y:g.evaluate('y=>scrollTo(0,y)',y[0]);g.wait_for_timeout(500)
         S(n)
     g.evaluate("location.hash='#/jardin'");g.wait_for_timeout(600);g.click('[data-tuile]:not(.vide):not(.mure)');g.wait_for_timeout(400);S('fiche-plante')
-    for j in('averse','echoppe','carre','jumelles','faussaire'):
+    for j in('averse','echoppe','carre','jumelles','faussaire','verriere','cloche'):
         g.evaluate("location.hash='#/jeux'");g.wait_for_timeout(500);g.evaluate("h=>{location.hash=h}",'#/jeu/'+j);g.wait_for_timeout(600);g.evaluate("document.querySelector('[data-jouer]').click()");g.wait_for_timeout(1500);g.evaluate("document.querySelector('[data-lever]')?.click()");g.wait_for_timeout(1300);S('jeu-'+j);g.evaluate("document.querySelector('[data-quitter]').click()");g.wait_for_timeout(400)
     b.close()

@@ -1,7 +1,7 @@
 {
- "version": "essai-47",
+ "version": "essai-48",
  "date": "2027-01-01",
- "nouveautes": "Grimoire : Toutes, Trouvées, Progression et Carte sur une seule rangée. Guides : l’étoile ne montre plus que tes chapitres enregistrés, et l’onglet doré nomme les parties d’un chapitre. Identifier : le choix du mois s’ouvre plus vite, la liste montre 30 cartes puis la suite à la demande. Lecture du jour : décocher un chapitre l’annule.",
+ "nouveautes": "Deux nouveaux mini-jeux sur les familles botaniques. La verrière : vise, fais ricocher tes bulles et réunis trois plantes de la même famille pour les faire éclater. La cloche : deux cartes se retournent, frappe la cloche si elles sont de la même famille.",
  "familles": [
   {
    "nom": "Équisétacées",

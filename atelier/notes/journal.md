@@ -4,6 +4,7 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 
 ## Versions
 
+- Essai-48 du 1er janvier 2027. Deux mini-jeux sur les familles, La verrière et La cloche (`jeux2.js`). Format du jardin inchangé. Nouvel essai `familles`.
 - Essai-47 du 1er janvier 2027. Rangée unique du grimoire (`voletsG`), favoris seuls dans les guides, 30 cartes au départ dans la recherche simple, lecture du jour annulable (`lectureFaite`). Champ `hier` ajouté à `JA.lect`.
 - Essai-45 du 1er janvier 2027. Cartes 488 à 527 dans `plantes21.py` : 22 peu communes et 18 rares. Trois familles nouvelles avec leurs statues. Photos d’iNaturalist avec le nouvel outil `photos_inat.py`. Sauvegarde inchangée. Jacinthe d’Orient écartée : sa photo du Muséum montre une autre plante.
 - Essai-43 du 1er janvier 2027. Carte : nom des plantes sur les points, selon le zoom, et liste des lieux sous la carte. Sauvegarde inchangée.

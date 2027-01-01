@@ -71,10 +71,10 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
         const a=preparer(k).B;return a.length===6&&a.every((p,i)=>p===l[i])
       })&&D.size===2
     }""")
-    print('Mise à jour, copie automatique, records et prêts communs aux cinq jeux OK')
+    print('Mise à jour, copie automatique, records et prêts communs à tous les jeux OK')
     assert E("""()=>{
       const gains=Object.keys(JEUX).map(k=>gainJeu(k,10));
-      return gains.join()==='15,15,10,15,20'
+      return gains.join()==='15,15,10,15,20,10,15'
     }""")
     assert E("Array.from({length:11},()=>payer({id:'averse',brut:200,lot:100}).net)")==[150,150,150,150,128,105,83,60,38,15,0]
     assert E("""()=>{

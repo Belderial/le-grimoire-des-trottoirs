@@ -17,6 +17,7 @@ Une page, `index.html`, charge des scripts classiques qui partagent la même por
 | `geantes.js` | Récoltes géantes, clôture, composteur (`gj-`) |
 | `statues.js`, `quizjardin.js` | Statues (`st-`), quiz d'une plante (`qj-`) |
 | `jeux.js` | Mini-jeux, gains, préparation, bilan |
+| `jeux2.js` | La verrière (`vr-`) et La cloche (`cl-`), sur les familles |
 | `perso.js` | Personnage, talents, objets, médailles, quiz et lecture du jour (`pz-`) |
 | `identifier.js` | Identifier et album |
 | `trouvailles.js` | Trouvailles multiples, photos, dos de carte (`tr-`) |

@@ -200,6 +200,26 @@ def affiches2():
     im=base('#3a4a7a','#8c9bd0'); fe=Image.new('RGBA',(560,340),'#fbe9d0'); d=ImageDraw.Draw(fe); [d.line((250,70+i*66,536,70+i*66),fill='#d9c09a',width=3) for i in range(4)]
     v=Image.open('img/vignettes/taraxacum-officinale.webp').convert('RGBA').resize((192,330)).crop((0,6,192,288)); fe.alpha_composite(v,(24,24)); [d.text((252,28+i*66),t,font=po(34),fill='#33234f') for i,t in enumerate(('Astéracée','Fleurs bleues','Pleure du lait','Vivace'))]
     st=Image.new('RGBA',(210,84),(0,0,0,0)); e=ImageDraw.Draw(st); e.rounded_rectangle((4,4,205,79),12,outline='#c22a4a',width=7); e.text((105,42),'FAUX',font=po(56),fill='#c22a4a',anchor='mm'); fe.alpha_composite(st.rotate(9,expand=True,resample=Image.BICUBIC),(352,74)); colle(im,fe.rotate(-3,expand=True,resample=Image.BICUBIC),18,14); colle(im,ouvre('faussaire').resize((330,330)),580,76); im.convert('RGB').save(D+'affiche-faussaire.webp',quality=78,method=6)
-T={'ciel':lambda:[ciel('aube','aube',(250,300)),ciel('jour','ete',(800,190)),ciel('soir','crepuscule',(300,330)),ciel('nuit','nuit',(790,190),80)],'butte':lambda:[butte('a','#4f8088',.3)],'client':lambda:garde('clients',np.hstack([client(i) for i in range(6)]),80),'panier':panier,'nuage':nuage,'auvent':auvent,'rideau':rideau,'affiche':affiches,'soins':soins,'faussaire':filou,'affiche2':affiches2}
+def clocheJ(w=420,h=400):
+    """La cloche de bronze du mini-jeu, sur son anneau."""
+    P=lambda k,dx=0:[(210+dx+s*x*k,y) for s,L in ((-1,((28,62),(70,84),(96,140),(108,214),(128,268),(168,312))),(1,((168,312),(128,268),(108,214),(96,140),(70,84),(28,62)))) for x,y in L]
+    L=[lambda c:(c.circ((210,38),26,'#c9a6cf'),c.circ((210,38),13,'#6a2f4c')),lambda c:c.circ((210,338),30,'#8a5a2a'),lambda c:c.fill(chaikin(np.array(P(1)),3),'#d9a04e'),
+       lambda c:c.fill(chaikin(np.array([(x if x<210 else 210-(x-210)*.45,y) for x,y in P(.86)]),3),'#f0c56b'),
+       lambda c:(c.fill([(36,300),(384,300),(392,330),(28,330)],'#b87f38'),c.fill([(98,226),(322,226),(325,238),(95,238)],'#b87f38')),
+       lambda c:[feu(c,210,186,a,62,15,'#8a5a2a','#a8763a') for a in (-150,-90,-30)]]
+    return compo(w,h,L,dy=7)
+def affiches3():
+    from PIL import ImageDraw; W_,H_=900,400; garde('cloche',clocheJ(),82); cl=Image.open(D+'cloche.webp').convert('RGBA')
+    def base(c1,c2): g1,g2=gr(W_,H_); y=np.linspace(0,1,H_)[:,None,None]; a=np.array(h2b(c1))*(1-y)+np.array(h2b(c2))*y; a=np.clip(a*(1+.07*g1[...,None]+.08*g2[...,None]),0,255).astype(np.uint8); return Image.fromarray(a[...,::-1]).convert('RGBA')
+    def bulle(k,t):
+        v=Image.open(f'img/vignettes/{k}.webp').convert('RGBA').crop((40,116,356,432)).resize((t*2,t*2),Image.LANCZOS); m=Image.new('L',(t*2,t*2),0); ImageDraw.Draw(m).ellipse((6,6,t*2-6,t*2-6),fill=255); v.putalpha(m); d=ImageDraw.Draw(v); d.ellipse((6,6,t*2-7,t*2-7),outline='#e9f6f2',width=9); d.arc((34,34,t*2-34,t*2-34),200,250,fill='#ffffff',width=12); return v.resize((t,t),Image.LANCZOS)
+    im=base('#2c5870','#a9cdb8'); d=ImageDraw.Draw(im); [d.line((x,0,x,400),fill='#5f93a0',width=5) for x in range(64,900,128)]; [d.arc((-200,y,1100,y+500),180,360,fill='#5f93a0',width=5) for y in (40,170)]
+    K=('bellis-perennis','trifolium-pratense','papaver-rhoeas','malva-sylvestris','taraxacum-officinale','hedera-helix'); g=R(3)
+    for r,n in enumerate((8,7,3)):
+        for i in range(n): colle(im,bulle(K[(i*2+r*3+i//3)%6],110),12+i*111+(55 if r%2 else 0)+(0 if r<2 else 222),12+r*96) if r<2 or i<2 else None
+    ca=compo(260,260,[lambda c:c.fill([(88,20),(172,20),(178,190),(82,190)],'#a8763a'),lambda c:c.fill([(76,14),(184,14),(184,44),(76,44)],'#f0c56b'),lambda c:c.circ((130,190),66,'#33234f')]); ca=Image.fromarray(ca[...,[2,1,0,3]]).rotate(24,expand=True,resample=Image.BICUBIC); colle(im,ca.resize((230,230)),560,196)
+    colle(im,bulle('bellis-perennis',86),474,262); im.convert('RGB').save(D+'affiche-verriere.webp',quality=78,method=6)
+    im=base('#6a2f4c','#c98a5a'); [colle(im,carte(k,300,r),x,40) for k,x,r in (('bellis-perennis',60,5),('taraxacum-officinale',270,-5))]; colle(im,cl.resize((370,352)),500,26); im.convert('RGB').save(D+'affiche-cloche.webp',quality=78,method=6)
+T={'ciel':lambda:[ciel('aube','aube',(250,300)),ciel('jour','ete',(800,190)),ciel('soir','crepuscule',(300,330)),ciel('nuit','nuit',(790,190),80)],'butte':lambda:[butte('a','#4f8088',.3)],'client':lambda:garde('clients',np.hstack([client(i) for i in range(6)]),80),'panier':panier,'nuage':nuage,'auvent':auvent,'rideau':rideau,'affiche':affiches,'soins':soins,'faussaire':filou,'affiche2':affiches2,'affiche3':affiches3}
 if __name__=='__main__':
     for k in sys.argv[1:] or T: T[k](); print(k)

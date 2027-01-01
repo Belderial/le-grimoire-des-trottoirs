@@ -14,7 +14,7 @@ for x in c['plantes']:
 for x in c['plantes']: assert x.get('genre') in('m','f','mp'),('champ genre : m, f ou mp, pour « géant » ou « géante »',x['id'])
 for x in c['plantes']: assert x.get('vie') in('annuelle','bisannuelle','vivace','ligneuse') and os.path.exists(f"img/pousses/{x['id']}.webp"),('Petit Jardin a besoin du champ vie et de atelier/pousses.py',x['id'])
 json.dump(c,open('contenu.json','w'),ensure_ascii=False,indent=1)
-L=['index.html','style.css','app.js','quiz.js','testeur.js','jardin.js','ilot.js','geantes.js','ilot.css','statues.js','quizjardin.js','progres.js','progres.css','jeux.js','jeu.css','identifier.js','identifier.css','perso.js','perso.css','trouvailles.js','recoltes.js','recoltes.css','plan.js','plan.css','plan.bin','dessins.js','contenu.json','questions.json','jeux.json','manifest.webmanifest']+sorted(os.path.join(d,f) for r in('img','polices') for d,_,fs in os.walk(r) for f in fs)
+L=['index.html','style.css','app.js','quiz.js','testeur.js','jardin.js','ilot.js','geantes.js','ilot.css','statues.js','quizjardin.js','progres.js','progres.css','jeux.js','jeux2.js','jeux2.css','jeu.css','identifier.js','identifier.css','perso.js','perso.css','trouvailles.js','recoltes.js','recoltes.css','plan.js','plan.css','plan.bin','dessins.js','contenu.json','questions.json','jeux.json','manifest.webmanifest']+sorted(os.path.join(d,f) for r in('img','polices') for d,_,fs in os.walk(r) for f in fs)
 for f in re.findall(r'(?:src|href)="([\w.-]+\.(?:js|css|webmanifest))"',open('index.html').read()): assert f in L,('absent du mode hors-ligne',f)
 for x in c['plantes']: assert x.get('plantnet','').strip(),('nom complet de la fiche Pl@ntNet manquant',x['id'])
 for x in c['plantes']: assert x.get('car'),('lancer atelier/caracteres.py',x['id'])

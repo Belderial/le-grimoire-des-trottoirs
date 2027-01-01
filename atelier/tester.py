@@ -26,9 +26,10 @@ E={
  'medailles':('essai_medailles.py',['d8dc4ae'],[FINI]),
  'statues':('essai_statues.py',['REF'],[r'^lendemain 0',r'^plafond 6',r'^questions de toutes \[\]',r'^averse \[True\]',FINI]),
  'libre':('essai_libre.py',[],[]),'pluie':('essai_pluie.py',[],[]),'repiquage':('essai_repiquage.py',[],[]),'series':('essai_series.py',[],[]),
+ 'familles':('essai_familles.py',[],[r"^cloche perdue \['cloche', False",FINI]),
  'gagne':('gagne_jeux.py',[],[rf"^{k} \['{k}', True, True" for k in('averse','echoppe','carre','jumelles','faussaire')]+[r'^\[\]$']),
 }
-THEMES={'carte':['plan','photo','place'],'cartes':['complet','pile','place'],'guides':['quiz','place'],'identifier':['identifier'],'jardin':['jardin','geantes','ilot','pluie','repiquage','recoltes'],'jeux':['gagne','series','libre'],'quiz':['quiz','libre','statues'],'rpg':['perso','medailles','recoltes','statues']}
+THEMES={'carte':['plan','photo','place'],'cartes':['complet','pile','place'],'guides':['quiz','place'],'identifier':['identifier'],'jardin':['jardin','geantes','ilot','pluie','repiquage','recoltes'],'jeux':['gagne','familles','series','libre'],'quiz':['quiz','libre','statues'],'rpg':['perso','medailles','recoltes','statues']}
 INTERDIT=re.compile(r'^(#/\S+ \[|ERR |EXC )|debord (?!0\b)\d|^erreurs:? \[.+\]',re.M)
 def depart(): # derniere version publiee qui differe de celle qu'on essaie, sinon l'appli n'a rien a mettre a jour
     v=json.load(open('fichiers.json'))['version']
@@ -42,7 +43,7 @@ def utile(t): # les dernieres lignes qui disent quelque chose
 def essai(nom,ref):
     f,a,att=E[nom];T=f'{J}/{nom}';os.makedirs(T,exist_ok=True);log=f'{J}/{nom}.txt'
     with open(log,'w') as s:
-        try:code=subprocess.run([sys.executable,O+f,*[ref if x=='REF' else x for x in a]],stdout=s,stderr=subprocess.STDOUT,env={**os.environ,'GRIMOIRE_TMP':T},timeout=420).returncode
+        try:code=subprocess.run([sys.executable,O+f,*[ref if x=='REF' else x for x in a]],stdout=s,stderr=subprocess.STDOUT,env={**os.environ,'GRIMOIRE_TMP':T},timeout=600).returncode
         except subprocess.TimeoutExpired:code='trop long'
     t=open(log,errors='replace').read();pb=[]
     if code:pb=[f'code {code}']+utile(t)

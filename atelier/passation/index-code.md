@@ -342,103 +342,154 @@ Les mini-jeux de Petit Jardin. Ils puisent dans les plantes trouvées et dans le
 
 `TRIS`, `JEUX`, `jx(id)`
 
-Pourcentage de la prochaine partie. Le score reste en points. (ligne 18)
+Pourcentage de la prochaine partie. Le score reste en points. (ligne 20)
 
 `tarifs`, `taux_`, `foisJeu`, `difficulte`
 
-Le score garde son échelle pour les records. Le lot croît à chaque réponse. (ligne 24)
+Le score garde son échelle pour les records. Le lot croît à chaque réponse. (ligne 26)
 
 `creditJeu(points)`, `erreurJeu(points)`, `gainJeu`, `payer({id,brut,lot},ms=0,terminee=true)`
 
-les plantes d'une partie : celles du deck, complétées par les prochaines à trouver (ligne 42)
+les plantes d'une partie : celles du deck, complétées par les prochaines à trouver (ligne 44)
 
 `bassin()`, `lu`, `groupeDe`, `ENTIERE`
 
-Des critères vrais ou faux pour une plante. ch : le chapitre qui ouvre le critère. (ligne 51)
+Des critères vrais ou faux pour une plante. ch : le chapitre qui ouvre le critère. (ligne 53)
 
 `DE`, `criteres()`
 
-le cadre commun (ligne 66)
+le cadre commun (ligne 68)
 
 `barreJ`, `majBarre`, `vueJeux()`, `vueJeu(id)`
 
-La préparation : la partie est tirée au sort avant le départ, et sa fiche dit ce qu'il faut savoir. (ligne 82)
+La préparation : la partie est tirée au sort avant le départ, et sa fiche dit ce qu'il faut savoir. (ligne 84)
 
 `nomJeu`, `preparer(id)`, `cartesP`
 
-Ce qui distingue un panier de l'autre. (ligne 101)
+Ce qui distingue un panier de l'autre. (ligne 104)
 
 `motTri(t,k)`, `ficheJ(id,S)`, `stopJ()`, `dureeP`, `plusTard`, `jouer(id)`
 
-Une boucle qui s'arrête quand l'appli passe derrière. dt en secondes, jamais plus d'un dixième. (ligne 124)
+Une boucle qui s'arrête quand l'appli passe derrière. dt en secondes, jamais plus d'un dixième. (ligne 128)
 
 `boucle(f)`, `faute`
 
-La correction reste à l'écran jusqu'à ce qu'on ait lu. Le chrono attend. (ligne 128)
+La correction reste à l'écran jusqu'à ce qu'on ait lu. Le chrono attend. (ligne 132)
 
 `corriger(o,suite)`, `vignette`, `perdreVie()`
 
-parfait et gagne changent le niveau : le jeu suit la joueuse, dans les deux sens. (ligne 135)
+parfait et gagne changent le niveau : le jeu suit la joueuse, dans les deux sens. (ligne 139)
 
 `finir(gagne,titre)`
 
-Le bilan a sa propre adresse : on y revient après avoir lu une fiche. (ligne 140)
+Le bilan a sa propre adresse : on y revient après avoir lu une fiche. (ligne 144)
 
 `garderB`, `vueBilan()`, `mini`
 
-L'averse (ligne 151)
+L'averse (ligne 155)
 
 `FEM`, `lesTris(B=bassin()`
 
-Un petit deck peut ne fournir aucune des paires habituelles. (ligne 162)
+Un petit deck peut ne fournir aucune des paires habituelles. (ligne 166)
 
-Au moins un tri de plantes par partie ; les chapitres prennent le reste. (ligne 173)
+Au moins un tri de plantes par partie ; les chapitres prennent le reste. (ligne 177)
 
 `averse()`, `manche()`, `tomber()`, `envoyer(k)`
 
-L'échoppe (ligne 206)
+L'échoppe (ligne 210)
 
 `echoppe()`, `etaler`
 
-Une demande a toujours au moins une réponse à l'étal, et jamais plus de cinq. (ligne 216)
+Une demande a toujours au moins une réponse à l'étal, et jamais plus de cinq. (ligne 220)
 
 `demande()`, `arrivee()`, `fileJ()`, `trier`, `partir(c,content)`
 
-Pourquoi cette plante ne convient pas, en deux mots. (ligne 233)
+Pourquoi cette plante ne convient pas, en deux mots. (ligne 237)
 
 `refusE`, `servir(i)`
 
-Le carré secret (ligne 243)
+Le carré secret (ligne 247)
 
 `voisinsC(i,w,h)`
 
-Compte les solutions, deux au plus : une grille juste n'en a qu'une. (ligne 245)
+Compte les solutions, deux au plus : une grille juste n'en a qu'une. (ligne 249)
 
 `solutions(w,h,nb,total)`, `themeC(n,B)`, `carre()`, `dessineC()`, `caseC(i)`, `raisonC`, `prendre(c,g)`
 
-Les jumelles et le faussaire : dix manches contre la montre (ligne 287)
+Les jumelles et le faussaire : dix manches contre la montre (ligne 291)
 
 `MONTRE`, `chrono(rate)`, `prime`, `tourSuivant(f)`, `genre_`
 
-Les photos où la plante se voit bien : on en tire une au hasard à chaque manche. (ligne 293)
+Les photos où la plante se voit bien : on en tire une au hasard à chaque manche. (ligne 297)
 
 `nettes`, `photosJeu(p)`, `jumelles()`
 
-Deux planches de même taille, une seule espèce en commun. Éviter les sosies si le choix le permet. (ligne 304)
+Deux planches de même taille, une seule espèce en commun. Éviter les sosies si le choix le permet. (ligne 308)
 
 `tourJ()`, `jugerJ(id)`
 
-Les étiquettes d'une plante : la vraie, et une fausse quand elle est sans ambiguïté. (ligne 331)
+Les étiquettes d'une plante : la vraie, et une fausse quand elle est sans ambiguïté. (ligne 335)
 
 `FEUILLE`, `etiquettes(p)`, `faussaire()`, `RUSES`, `tourF()`, `jugerF(i)`
 
-les indices (ligne 363)
+les indices (ligne 367)
 
 `loupe()`
 
-Les gestes des mini-jeux ; renvoie vrai si le geste était pour eux. (ligne 373)
+Les gestes des mini-jeux ; renvoie vrai si le geste était pour eux. (ligne 378)
 
 `gesteJeux(d)`
+
+
+## jeux2.js
+
+La verrière et la cloche : deux mini-jeux sur les familles botaniques. Cadre, gains et bilan dans jeux.js. (ligne 2)
+
+les familles d'une partie : celles du bassin, complétées par des cartes prêtées (ligne 4)
+
+n familles, de m à x plantes chacune. Les cartes prêtées viennent des plus communes. (ligne 5)
+
+`famillesJ(B,n,m,x)`, `preparerF`, `ficheF(S)`
+
+La verrière (ligne 24)
+
+`VR_N`, `vrPos`, `vrVoisins`, `vrCle`, `vrGroupe(k,ok)`, `vrTrajet(a)`
+
+La case libre la plus proche, accrochée au toit ou à une bulle. (ligne 46)
+
+Les familles qu'un tir peut rejoindre maintenant, ricochets compris. (ligne 55)
+
+`vrAtteintes()`, `vrTirage()`, `verriere()`, `vrMesure()`
+
+Dix rangs et le canon doivent tenir dans la hauteur, même sur un petit écran. (ligne 90)
+
+Une bulle de verre prête à coller : la plante, un bord clair, un reflet. (ligne 93)
+
+`vrSprite(p)`
+
+Le décor : un toit de fer et de verre, dessiné une fois. (ligne 104)
+
+`vrMur()`, `vrMire`, `vrPied(t)`, `vrEchange()`, `vrTirer(a)`, `vrEclater(k,chute)`, `vrPoser(v)`
+
+Sous la ligne, les bulles se brisent et coûtent un cœur. Le toit remonte. (ligne 151)
+
+`vrPas(dt)`, `vrDessin()`
+
+le toit qui descend (ligne 176)
+
+le canon, puis la bulle dans sa gueule (ligne 186)
+
+La cloche (ligne 200)
+
+`cloche()`
+
+Jamais plus de quatre paires de suite du même genre. (ligne 205)
+
+`tourCl()`, `clFamilles`, `jugerCl(frappe)`
+
+L'indice des deux jeux. Renvoie faux s'il ne sert à rien maintenant. (ligne 244)
+
+`loupeF()`
 
 
 ## perso.js
@@ -501,37 +552,41 @@ Une page des guides encore jamais lue compte pour la lecture du jour. Quand tout
 
 Les jours passés sans quiz ou sans lecture se paient à la première ouverture, trois jours au plus. (ligne 65)
 
-`verifierQuiz()`, `compterLecture()`, `ligneLecture()`, `compterQuiz(echeance)`, `ligneQuiz()`
+`verifierQuiz()`
 
-dessiner. Tout tient dans un cadre de 200 x 290 : les objets se posent au même endroit, portés ou non (ligne 90)
+La lecture du jour est faite tant qu'un chapitre coché aujourd'hui le reste, et qu'il ne l'était pas déjà hier. (ligne 73)
+
+`luLe`, `lectureFaite`, `suivreLecture()`, `compterLecture()`, `retenirHier(x)`, `ligneLecture()`, `compterQuiz(echeance)`, `ligneQuiz()`
+
+dessiner. Tout tient dans un cadre de 200 x 290 : les objets se posent au même endroit, portés ou non (ligne 96)
 
 `teinter`, `zP`, `zF`, `PEAUX`
 
-Chaque coupe : ce qui passe derrière la tête, et devant. (ligne 95)
+Chaque coupe : ce qui passe derrière la tête, et devant. (ligne 101)
 
 `COUPES`, `TENUES`, `VISAGES`
 
-Les objets. t : place, x : prix, r : talent demandé, b : bonus, v : le cadre du dessin seul. (ligne 111)
+Les objets. t : place, x : prix, r : talent demandé, b : bonus, v : le cadre du dessin seul. (ligne 117)
 
 `PLACES`, `OBJETS`, `NEUF`
 
-couvre : une capuche ou un chapeau cache le dessus de la coiffure (ligne 138)
+couvre : une capuche ou un chapeau cache le dessus de la coiffure (ligne 144)
 
 `avatar(l,porteL={},cadre='0 -10 200 300',cl='')`, `objetSeul`, `moiAussi`
 
-les trois volets : personnage, jardin, quêtes (ligne 152)
+les trois volets : personnage, jardin, quêtes (ligne 158)
 
 `VOLETS`, `voletsP`, `decor`, `BR`, `vuePerso(a)`
 
-créer son personnage (ligne 166)
+créer son personnage (ligne 172)
 
 `creerP()`
 
-les objets (ligne 177)
+les objets (ligne 183)
 
 `effetO`, `ouvertO`, `ouvrirPlace(k)`
 
-Le merle dépose une graine par jour, d'une plante déjà trouvée. (ligne 186)
+Le merle dépose une graine par jour, d'une plante déjà trouvée. (ligne 192)
 
 `merleJ()`, `gestePerso(d)`
 
@@ -683,9 +738,13 @@ La progression : ce qu'on a trouvé, semaine par semaine ou mois par mois. Une p
 
 Les périodes, de la première trouvaille à aujourd'hui, quatre au moins. (ligne 11)
 
-`periodes(par,L=trouvaillesP()`, `nomP`, `voletsG`
+`periodes(par,L=trouvaillesP()`, `nomP`
 
-Où l'on en est, comparé à la période d'avant : au même jour d'abord, puis en tout. (ligne 19)
+La rangée du grimoire : deux listes de cartes, puis deux pages. (ligne 18)
+
+`voletsG`
+
+Où l'on en est, comparé à la période d'avant : au même jour d'abord, puis en tout. (ligne 20)
 
 `bilanP(R,par,auj)`, `vueProgression()`, `gesteProgres(d)`
 
@@ -785,77 +844,77 @@ La recherche ignore les accents, connait les autres noms, les noms latins et les
 
 `groupe`, `plat`, `chercher(q)`, `liste()`
 
-Un bloc de guide : texte, titre, liste, figures, sosie, cartes, numero d'urgence ou note. (ligne 90)
+Un bloc de guide : texte, titre, liste, figures, sosie, cartes, numero d'urgence ou note. (ligne 89)
 
 `lien`, `sosie`, `secours`
 
-Une planche du petit livre : l'image porte des pastilles numérotées, la légende les explique. (ligne 94)
+Une planche du petit livre : l'image porte des pastilles numérotées, la légende les explique. (ligne 93)
 
 `planche`
 
-Planches de terrain : reprendre les photos et crédits des cartes. (ligne 96)
+Planches de terrain : reprendre les photos et crédits des cartes. (ligne 95)
 
 `vuesTerrain(l)`, `bloc`
 
-Deux recueils : le petit livre des plantes (botanique) et le carnet de terrain. (ligne 105)
+Deux recueils : le petit livre des plantes (botanique) et le carnet de terrain. (ligne 104)
 
 `G`, `RAYONS`, `NIV`, `GUIDES`
 
-Chaque recueil garde sa recherche quand on passe de l'un à l'autre. (ligne 110)
+Chaque recueil garde sa recherche quand on passe de l'un à l'autre. (ligne 109)
 
 `filtresG`, `motsG`, `texteGuide(g)`, `ligneGuide(g,n)`, `listeGuides()`, `actualiserGuides()`
 
-Le glossaire : un mot, sa définition, le chapitre qui en parle. (ligne 155)
+Le glossaire : un mot, sa définition, le chapitre qui en parle. (ligne 154)
 
 `GQ`, `lexique()`
 
-Les quêtes : difficulté, nom, énoncé, où l'on en est, but. Le nom sert de clé aux médailles : ne jamais le changer. (ligne 161)
+Les quêtes : difficulté, nom, énoncé, où l'on en est, but. Le nom sert de clé aux médailles : ne jamais le changer. (ligne 160)
 
 `listeQuetes()`
 
-L'arbre des familles : une feuille par plante. Il sert deux fois, pour les trouvailles et pour les récoltes. (ligne 174)
+L'arbre des familles : une feuille par plante. Il sert deux fois, pour les trouvailles et pour les récoltes. (ligne 173)
 
 `dessinArbre(o_)`, `teteG`, `V`, `MENU`
 
-Chaque page de l'historique garde sa place : la flèche retour ramène exactement où l'on était. (ligne 282)
+Chaque page de l'historique garde sa place : la flèche retour ramène exactement où l'on était. (ligne 281)
 
 `hauts`, `noter`, `regarder`, `ongletActif`, `navigation(actif=ongletActif)`, `montrer(garde)`
 
-se repérer dans les longues pages : un onglet doré à faire glisser, et le nom de la catégorie (ligne 305)
+se repérer dans les longues pages : un onglet doré à faire glisser, et le nom de la catégorie (ligne 304)
 
 `defile`, `fond`, `placer()`, `reperes()`, `saisir(e)`, `glisser(e)`
 
-La bulle dit la catégorie, avec l'initiale des cartes quand la catégorie est longue. (ligne 325)
+La bulle dit la catégorie, avec l'initiale des cartes quand la catégorie est longue. (ligne 324)
 
 `dire()`, `lacher`
 
-Toucher le titre d'une catégorie ouvre la liste des autres. (ligne 333)
+Toucher le titre d'une catégorie ouvre la liste des autres. (ligne 332)
 
 `filer(e,marge=0)`, `aller()`
 
-fenêtres de choix, aux couleurs du grimoire (ligne 340)
+fenêtres de choix, aux couleurs du grimoire (ligne 339)
 
 `choisir(titre,options,actuel,fait,cl='')`, `demander(titre,texte,oui,non,fait)`, `calendrier(v,fait)`
 
-ajouter une trouvaille (ligne 352)
+ajouter une trouvaille (ligne 351)
 
 `poser`, `reduire(f)`
 
-L'appareil photo s'ouvre dans l'appli. Passer par celui du telephone ferme l'appli quand la memoire manque, et la photo est perdue. (ligne 355)
+L'appareil photo s'ouvre dans l'appli. Passer par celui du telephone ferme l'appli quand la memoire manque, et la photo est perdue. (ligne 354)
 
 `viser()`, `rappel`, `bandeau(t,b,f)`
 
-sauvegarde : un .zip sans compression, lisible sur un ordinateur (ligne 369)
+sauvegarde : un .zip sans compression, lisible sur un ordinateur (ligne 368)
 
 `TC`, `zip(l)`, `dezip(f)`, `sauver()`, `restaurer()`
 
-gestes (ligne 376)
+gestes (ligne 375)
 
 `deja`
 
-Une fiche se ferme en la glissant vers le bas, à partir de son haut. (ligne 392)
+Une fiche se ferme en la glissant vers le bas, à partir de son haut. (ligne 391)
 
-demarrage (ligne 398)
+demarrage (ligne 397)
 
-La copie précède la migration du jardin, y compris les remboursements. (ligne 405)
+La copie précède la migration du jardin, y compris les remboursements. (ligne 404)
 

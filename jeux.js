@@ -8,7 +8,9 @@ const JEUX={
   echoppe:{nom:'L\'échoppe',texte:'Des clients pressés à l\'étal. Sers-les avant qu\'ils partent.',mult:1.5,regle:['Le client entouré d\'or parle : touche la plante qu\'il demande.','Touche un autre client pour le servir avant.','Quand il parle de couleur, les images se cachent : il reste les noms.','La loupe garde trois plantes possibles, mais il paie moitié prix.']},
   carre:{nom:'Le carré secret',texte:'Aide-toi des chiffres pour retrouver toutes les plantes demandées.',mult:1,regle:['Un chiffre compte les plantes cherchées dans les huit cases autour de lui.','Touche une plante pour la cueillir. Avec « Écarter », tu notes celles que tu élimines.','La loupe révèle une case, contre deux points.']},
   jumelles:{nom:'Les jumelles',texte:'Deux planches de plantes. Une seule est sur les deux.',mult:1.5,regle:['En haut, de vraies photos, qui changent d\'une fois à l\'autre. En bas, les cartes du grimoire.','Une seule plante est sur les deux planches : touche-la, en haut ou en bas.','La loupe écarte des plantes sur chaque planche.']},
-  faussaire:{nom:'Le faussaire',texte:'Il a glissé un mensonge dans chaque fiche d\'herbier. Démasque-le.',mult:2,regle:['Chaque fiche porte quatre étiquettes. Une seule est fausse : touche-la.','Dix fiches, et le temps file un peu.','La loupe valide deux étiquettes vraies.']}};
+  faussaire:{nom:'Le faussaire',texte:'Il a glissé un mensonge dans chaque fiche d\'herbier. Démasque-le.',mult:2,regle:['Chaque fiche porte quatre étiquettes. Une seule est fausse : touche-la.','Dix fiches, et le temps file un peu.','La loupe valide deux étiquettes vraies.']},
+  verriere:{nom:'La verrière',texte:'Réunis trois plantes de la même famille pour faire éclater leurs bulles.',mult:1,regle:['Glisse le doigt pour viser, relâche pour tirer. Les murs font ricocher la bulle.','Trois bulles de la même famille qui se touchent éclatent. Celles qui ne tiennent plus au toit tombent et valent double.','Touche la bulle « Ensuite » pour l\'échanger avec celle du canon.','Après plusieurs tirs sans éclat, le toit descend. Une bulle sous la ligne rouge coûte un cœur.','La loupe fait briller la famille à viser, mais l\'éclat rapporte moitié moins.']},
+  cloche:{nom:'La cloche',texte:'Deux cartes se retournent. Même famille ? Frappe la cloche !',mult:1.5,regle:['Deux piles se retournent ensemble, à intervalles réguliers.','Si les deux plantes sont de la même famille, frappe la cloche avant les cartes suivantes. Sinon, ne touche à rien.','Une fausse alerte ou une paire manquée coûte un cœur. Plus tu frappes vite, plus tu marques.','La loupe écrit les deux familles, mais la paire ne rapporte qu\'un point.']}};
 function jx(id){
   const j=JA.jeux[id]??={};
   j.n??=0;j.niv??=1;j.las??=0;j.rec??=0;
@@ -69,7 +71,7 @@ const majBarre=()=>{const b=$('.jbar');if(b)b.innerHTML=barreJ()};
 function vueJeux(){
   avancerTout();const l=Object.entries(JEUX).sort((a,b)=>a[1].mult-b[1].mult),ouverts=TRIS.filter(t=>lu(t.ch)).length;
   return`<div class="barre"><a class="rond" href="#/jardin" data-retour aria-label="Retour">${I('retour')}</a><div class="jbourse"><span class="pilule">${I('piece')}<b>${JA.pieces}</b></span></div></div><h1 class="titre">Mini-jeux</h1><p class="intro">${typo('Les jeux difficiles rapportent plus de pièces. Une erreur retire la moitié de ce qu’aurait rapporté une bonne réponse, sans toucher à ta bourse. Les gains baissent dès la 5ᵉ partie du même jeu. Après la 10ᵉ, un jeu ne rapporte plus de pièces. Pour qu’un jeu redonne des pièces, il faut jouer à d’autres jeux.')}</p>
-  ${l.map(([k,j])=>{const f=taux_(k),e=jx(k);return`<a class="feuille affiche" href="#/jeu/${k}"><img src="img/jardin/affiche-${k}.webp" alt="" style="object-position:${{averse:'29%',echoppe:'72%',carre:'7%',jumelles:'79%',faussaire:'93%'}[k]||'50%'} 50%"><div class="aff"><div><h2>${typo(j.nom)}</h2><p>${typo(j.texte)}</p></div><p class="j-difficulte">${difficulte(j)}</p><p class="rc-rec">${I('etoile')}Meilleur score · ${e.rec}</p><div class="terre"><div class="jauge ${f<100?'lasse':''}"><i style="width:${f}%"></i></div><span>${f===100?'Plein tarif':f?`${f} % des gains`:'0 pièce'}</span></div></div></a>`}).join('')}
+  ${l.map(([k,j])=>{const f=taux_(k),e=jx(k);return`<a class="feuille affiche" href="#/jeu/${k}"><img src="img/jardin/affiche-${k}.webp" alt="" style="object-position:${{averse:'29%',echoppe:'72%',carre:'7%',jumelles:'79%',faussaire:'93%',verriere:'38%',cloche:'88%'}[k]||'50%'} 50%"><div class="aff"><div><h2>${typo(j.nom)}</h2><p>${typo(j.texte)}</p></div><p class="j-difficulte">${difficulte(j)}</p><p class="rc-rec">${I('etoile')}Meilleur score · ${e.rec}</p><div class="terre"><div class="jauge ${f<100?'lasse':''}"><i style="width:${f}%"></i></div><span>${f===100?'Plein tarif':f?`${f} % des gains`:'0 pièce'}</span></div></div></a>`}).join('')}
   <p class="intro">${typo(`Tes lectures comptent : ${pl(ouverts,'tri ouvert','tris ouverts')} sur ${TRIS.length} dans L'averse, et de nouvelles demandes à l'échoppe à chaque chapitre lu.`)}</p>`;
 }
 function vueJeu(id){
@@ -94,6 +96,7 @@ function preparer(id){
     if(S.crit.length<4)S.crit.push(...B.slice(0,4).map(nomJeu));
     S.dits=S.crit;
   }else if(id==='carre')Object.assign(S,themeC(niv,B));
+  else if(id==='verriere'||id==='cloche')Object.assign(S,preparerF(id,niv,B));
   else{S.sac=melange(B).slice(0,10);if(id==='faussaire')S.vues=melange(S.sac).slice(0,6)}
   return PREP[id]=S;
 }
@@ -111,6 +114,7 @@ function ficheJ(id,S){
   if(id==='averse')return S.tris.map((t,i)=>{const g=!t.plantes&&C.guides.find(x=>x.id===t.ch);return`<section class="feuille pz-prep"><h3>${typo(`Tri ${i+1} : ${t.a} ou ${t.b} ?`)}</h3>${t.plantes?'':`<p>${typo(t.x.txt)}</p>`}<div class="pz-face">${[t.A,t.B].map((l,k)=>`<div><b class="pz-t">${typo(k?t.b:t.a)}</b>${t.plantes?`${motTri(t,k)?`<p>${typo(motTri(t,k))}</p>`:''}${cartesP(l.slice(0,4))}`:`<p>${typo(l.slice(0,4).join(', '))}</p>`}</div>`).join('')}</div>${g?`<p class="petit">À relire : <a href="#/guide/${g.id}">${typo(g.titre)}</a></p>`:t.t==='g'?'<p class="petit">À relire : <a href="#/guide/deux">Une feuille ou deux ?</a></p>':''}</section>`}).join('');
   if(id==='echoppe')return`<section class="feuille pz-prep"><h3>Ce que les clients vont demander</h3><ul>${(S.dits.length?S.dits:S.crit.slice(0,8)).map(c=>`<li><b>${typo(maj(c.un?c.nom:c.dit))}.</b> ${c.aide?typo(c.aide)+' ':''}${typo(`Par exemple : ${S.B.filter(c.ok).slice(0,3).map(p=>p.nom).join(', ')}.`)}</li>`).join('')}</ul></section><section class="feuille pz-prep"><h3>Quelques plantes de l'étal</h3>${cartesP(melange(S.B).slice(0,8),'quatre')}</section>`;
   if(id==='carre'){const c=S.crit,f=c.un&&C.familles.find(x=>x.nom===c.un),g=c.k==='mono'?groupe('mono'):c.k==='foug'?groupe('fougeres'):null,T=S.B.filter(c.ok),s=(f||g)?.signes;return`<section class="feuille pz-prep"><h3>${typo(`Tu chercheras : ${c.nom}`)}</h3>${c.aide?`<p>${typo(c.aide)}</p>`:''}${s?`<ul>${s.map(x=>`<li>${typo(x)}</li>`).join('')}</ul>`:`<p>${typo(`${maj(c.dit)}.`)}</p>`}<p class="petit">${typo('Voici des exemples à repérer dans la grille.')}</p>${cartesP([...T.filter(p=>D.has(p.id)),...T.filter(p=>!D.has(p.id))].slice(0,4),'quatre')}${f?`<p class="petit">À relire : <a href="#/famille/${encodeURIComponent(f.nom)}">la fiche des ${esc(f.nom)}</a></p>`:''}</section>`}
+  if(id==='verriere'||id==='cloche')return ficheF(S);
   if(id==='jumelles')return`<section class="feuille pz-prep"><h3>Les plantes de la partie</h3><p>${typo('La photo, puis la carte. Les photos peuvent changer pendant le jeu.')}</p><div class="pz-paires">${S.sac.map(p=>`<a href="#/carte/${p.id}"><img src="${photosJeu(p)[0]}" alt="" loading="lazy"><img src="img/vignettes/${p.id}.webp" alt=""><span>${typo(p.nom)}</span></a>`).join('')}</div></section>`;
   return`<section class="feuille pz-prep"><h3>Six fiches à connaître</h3><p>${typo('Le faussaire changera un détail sur chacune : famille, floraison, feuille, durée de vie…')}</p><div class="pz-fiches">${S.vues.map(p=>`<a href="#/carte/${p.id}"><img src="img/vignettes/${p.id}.webp" alt=""><span><b>${typo(p.nom)}</b><small>${typo([p.famille,VIE[p.vie].nom.toLowerCase(),p.fleur.length?`en fleur ${p.fleur.length>1?`de ${MOIS[p.fleur[0]-1]} à ${MOIS[p.fleur.at(-1)-1]}`:`en ${MOIS[p.fleur[0]-1]}`}`:'',FEUILLE[p.feuille]?.toLowerCase()].filter(Boolean).join(', '))}.</small></span>${I('suite')}</a>`).join('')}</div></section>`;
 }
@@ -119,11 +123,11 @@ const dureeP=S=>Math.min(6*6e4,Math.max(0,Date.now()-S.debut-(S.arret||0)));
 const plusTard=(f,ms)=>{const S=PJ;S.minuteurs.push(setTimeout(()=>{if(PJ===S)f()},ms))};
 function jouer(id){
   stopJ();const Z=preparer(id);delete PREP[id];PJ={id,Z,record:jx(id).rec,niv:Z.niv,vies:3,loupes:3+(porte('verre')?1:0),brut:0,lot:0,fautes:new Map(),minuteurs:[],fait:0,pause:false,debut:Date.now()};document.body.classList.add('enjeu');$('#mot').classList.remove('vu');scrollTo(0,0);
-  $('#vue').innerHTML=`<div class="jeu ${id}"><div class="jbar"></div><div class="table"></div></div>`;({averse,echoppe,carre,jumelles,faussaire})[id]();majBarre();placer();
+  $('#vue').innerHTML=`<div class="jeu ${id}"><div class="jbar"></div><div class="table"></div></div>`;({averse,echoppe,carre,jumelles,faussaire,verriere,cloche})[id]();majBarre();placer();
 }
 /* Une boucle qui s'arrête quand l'appli passe derrière. dt en secondes, jamais plus d'un dixième. */
 function boucle(f){let av=0;const S=PJ,pas=t=>{if(PJ!==S)return;const dt=av?Math.min(.1,(t-av)/1000):0;av=t;if(!S.pause&&!S.bloc)f(dt);S.raf=requestAnimationFrame(pas)};S.raf=requestAnimationFrame(pas)}
-document.addEventListener('visibilitychange',()=>{if(!document.hidden||!PJ||PJ.fini||PJ.pause||PJ.id==='carre')return;PJ.pause=true;PJ.gel=Date.now();$('.table')?.insertAdjacentHTML('beforeend','<button class="voile" data-reprendre><b>Pause</b><span>Touche pour reprendre</span></button>')});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden||!PJ||PJ.fini||PJ.pause||PJ.id==='carre'||PJ.id==='verriere')return;PJ.pause=true;PJ.gel=Date.now();$('.table')?.insertAdjacentHTML('beforeend','<button class="voile" data-reprendre><b>Pause</b><span>Touche pour reprendre</span></button>')});
 const faute=(nom,texte,href)=>{if(!PJ.fautes.has(nom))PJ.fautes.set(nom,{nom,texte,href})};
 /* La correction reste à l'écran jusqu'à ce qu'on ait lu. Le chrono attend. */
 function corriger(o,suite){
@@ -363,7 +367,8 @@ function jugerF(i){
 /* --- les indices --- */
 function loupe(){
   const S=PJ;if(!S||!S.loupes||S.bloc||S.pause)return;
-  if(S.id==='averse'){if(!S.c||S.aide)return;S.aide=true;const p=document.querySelectorAll('.panier')[S.it[1]];p.classList.add('montre');plusTard(()=>p.classList.remove('montre'),1400)}
+  if(S.id==='verriere'||S.id==='cloche'){if(!loupeF())return}
+  else if(S.id==='averse'){if(!S.c||S.aide)return;S.aide=true;const p=document.querySelectorAll('.panier')[S.it[1]];p.classList.add('montre');plusTard(()=>p.classList.remove('montre'),1400)}
   else if(S.id==='echoppe'){const c=S.clients[S.actif];if(!c||c.aide)return;const o=melange(S.etal.filter(c.d.ok)).slice(0,1),n=melange(S.etal.filter(p=>!c.d.ok(p))).slice(0,2);c.aide=[...o,...n].map(p=>p.id);trier(c)}
   else if(S.id==='jumelles'){S.aide=S.c.id;document.querySelectorAll('.planche-j').forEach(z=>melange([...z.children].filter(b=>b.dataset.jum!==S.c.id&&!b.classList.contains('hors'))).slice(0,Math.min(2,z.children.length-2)).forEach(b=>b.classList.add('hors')))}
   else if(S.id==='faussaire'){S.aide=S.p.id;melange([...document.querySelectorAll('[data-fait]')].filter(b=>!S.et[b.dataset.fait].faux&&!b.classList.contains('vrai-e'))).slice(0,2).forEach(b=>{b.classList.add('vrai-e');b.disabled=true})}
@@ -387,6 +392,8 @@ function gesteJeux(d){
   else if(d.jum){if(!PJ.bloc&&!PJ.pause)jugerJ(d.jum)}
   else if(d.fait!==undefined){if(!PJ.bloc&&!PJ.pause)jugerF(+d.fait)}
   else if(d.mode){PJ.mode=d.mode;dessineC()}
+  else if('echange' in d)vrEchange();
+  else if('frapper' in d)jugerCl(true);
   else return false;return true;
 }
 document.addEventListener('keydown',e=>{if(PJ?.id==='averse'&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){e.preventDefault();envoyer(e.key==='ArrowRight'?1:0)}});
