@@ -1,7 +1,7 @@
 {
- "version": "essai-48",
+ "version": "essai-49",
  "date": "2027-01-01",
- "nouveautes": "Deux nouveaux mini-jeux sur les familles botaniques. La verrière : vise, fais ricocher tes bulles et réunis trois plantes de la même famille pour les faire éclater. La cloche : deux cartes se retournent, frappe la cloche si elles sont de la même famille.",
+ "nouveautes": "La verrière : plus de trajet affiché, et le toit descend avec le temps. Il faut 10 plantes trouvées. Le carré secret passe à 36 cases et demande 18 plantes trouvées. La cloche montre toujours les familles à la fin du temps. Les cartes prêtées sont les mêmes dans tous les mini-jeux.",
  "familles": [
   {
    "nom": "Équisétacées",

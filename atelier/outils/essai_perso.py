@@ -36,6 +36,7 @@ with sync_playwright() as p:
     va('#/quiz/botanique');E("async()=>{while(!SE.fin){classer(3)}}");print('seance',E("[SE.total,JA.quiz.fait===jourN(),JA.pieces]"));E("JA.quiz.vu=jourN()-0;verifierQuiz()");va('#/quiz');S('quizfait')
     # les cinq jeux
     for k in ('averse','echoppe','carre','jumelles','faussaire'):
+        if k=='carre':E("MIN_J.carre=0") # de fausses trouvailles donneraient des medailles
         va('#/jeu/'+k);E("document.querySelector('.pz-regles').open=false;document.querySelector('.pz-prep').scrollIntoView()");att(500);S('prep-'+k);t=E("document.querySelector('.pz-prep').textContent");l=g.locator('.pz-prep a[href^="#/"]').first
         if l.count():
             l.click();att(400);g.go_back();att(500);assert E("document.querySelector('.pz-prep').textContent")==t,k

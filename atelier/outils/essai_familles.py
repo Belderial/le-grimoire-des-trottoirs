@@ -19,25 +19,38 @@ with sync_playwright() as p:
         g.click('[data-jouer]')
         try:g.wait_for_function("PJ&&!PJ.bloc",timeout=9000)
         except Exception:print(err,E("[location.hash,!!PJ,PJ?.bloc,PJ?.G?.size,document.querySelector('#vue').innerText.slice(0,200)]"));raise
-    # tirages : toujours assez de familles, chaque famille assez fournie, sans rien ecrire dans les trouvailles
-    V="""()=>{for(let n=1;n<=6;n++)for(let i=0;i<40;i++)for(const k of['verriere','cloche']){const Z=preparerF(k,n,bassin()),v=k==='verriere',N=v?[4,4,5,5,6,6][n-1]:[3,4,5,5,6,7][n-1];if(Z.F.length!==N||new Set(Z.F.map(f=>f.nom)).size!==N||Z.F.some(f=>f.l.length<(v?1:2)||f.l.some(p=>p.famille!==f.nom)||new Set(f.l).size!==f.l.length))return k+n}return D.size}"""
-    assert E(V)==0,E(V)
+    # petit deck : jeux fermes, et les memes cartes pretees partout
+    for n in(0,4,9,17):
+        E(f"D.clear();C.plantes.filter(p=>p.rarete!=='CC').slice(0,{n}).forEach(p=>D.set(p.id,{{id:p.id}}))")
+        for k,m in(('verriere',10),('carre',18)):
+            g.goto(B+'#/jeux');att(80);g.goto(B+'#/jeu/'+k);att(150);assert (g.locator('[data-jouer]').count()==0)==(n<m),(k,n);E(f"jouer('{k}')");assert E("!!PJ")==(n>=m);E("stopJ()")
+        if n==4:S('ferme');g.goto(B+'#/jeux');att(200);S('jeux')
+        assert E("(()=>{const B=new Set(bassin());for(let i=0;i<60;i++)for(let v=1;v<7;v++)if(preparerF('cloche',v,bassin()).F.some(f=>f.l.some(p=>!B.has(p))))return 0;return 1})()"),n
+    E("D.clear()");assert E("bassin().length===6&&!manqueJ('cloche')");lance('cloche');assert E("PJ.L.every(([a,b])=>a!==b&&PJ.Z.B.includes(a)&&PJ.Z.B.includes(b))&&PJ.L.filter(([a,b])=>a.famille===b.famille).length===11");E("stopJ()")
+    # une manche sans rien frapper : les deux familles s'affichent quand meme
+    lance('cloche');E("PJ.c=PJ.L.find(([a,b])=>a.famille!==b.famille);PJ.r=.05");g.wait_for_function("document.querySelector('.cl-dit').textContent==='Deux familles différentes'");assert E("[...document.querySelectorAll('.cl-pile small')].every(s=>s.textContent)&&PJ.vies===3");S('passee');g.wait_for_function("PJ.n===1&&!PJ.bloc");E("stopJ()")
+    E("C.plantes.slice(0,24).forEach(p=>D.set(p.id,{id:p.id}))")
+    # le carre : 36 cases, une seule solution, jamais deux fois la meme plante
+    for v in range(1,7):
+        for n in(18,24,60):
+            E(f"D.clear();C.plantes.slice(0,{n}).forEach(p=>D.set(p.id,{{id:p.id}}));jx('carre').niv={v}");lance0=E("(()=>{const t=performance.now();delete PREP.carre;jouer('carre');const S=PJ,q=S.cases.filter(c=>c.p),z=[S.w,S.h,S.unique,new Set(q.map(c=>c.p)).size===q.length&&q.every(c=>!!c.oui===!!S.crit.ok(c.p)),q.length,S.reste,Math.round(performance.now()-t)];return z})()")
+            assert lance0[0]==6 and lance0[1]>=6 and lance0[2] and lance0[3],lance0
+            if n!=24:print('carre niveau',v,'deck',n,lance0)
+            if (v,n)in((1,18),(6,60)):att(300);S(f'carre{v}');z=E("[...document.querySelectorAll('.grille-c button')].map(b=>{const r=b.getBoundingClientRect();return[r.width,r.height]}).sort((a,b)=>a[0]-b[0])[0]");assert z[0]>=44 and z[1]>=44,z
+            E("stopJ()")
+    E("D.clear();C.plantes.slice(0,24).forEach(p=>D.set(p.id,{id:p.id}))")
     g.goto(B+'#/jeu/verriere');att(400);S('prep-verriere')
     # un vrai geste de doigt, ricochet compris ; relacher sous le canon annule
-    lance('verriere');S('verriere');n=E("PJ.G.size");q=g.locator('.vr-toile').bounding_box();cx=q['x']+q['width']/2;cy=q['y']+E("PJ.cy")
-    g.mouse.move(cx,cy-60);g.mouse.down();g.mouse.move(cx+150,cy-95);att(80);assert E("PJ.vise&&PJ.traj.P.length>2"),'pas de ricochet';S('ricochet');g.mouse.move(cx,cy+30);g.mouse.up();att(200);assert E("!PJ.vol&&PJ.G.size")==n
+    lance("verriere");S("verriere");E("PJ.r=99");n=E("PJ.G.size");q=g.locator('.vr-toile').bounding_box();cx=q['x']+q['width']/2;cy=q['y']+E("PJ.cy")
+    g.mouse.move(cx,cy-60);g.mouse.down();g.mouse.move(cx+150,cy-95);att(80);assert E("PJ.vise&&vrTrajet(PJ.angle).P.length>2&&!PJ.traj"),'pas de ricochet';S('ricochet');g.mouse.move(cx,cy+30);g.mouse.up();att(200);assert E("!PJ.vol&&PJ.G.size")==n
     av=E("[PJ.a.id,PJ.b.id]");g.click('[data-echange]');assert E("[PJ.b.id,PJ.a.id]")==av
     g.click('[data-loupe]');att(80);assert E("PJ.aide&&PJ.loupes")==2;S('loupe')
     g.mouse.move(cx,cy-60);g.mouse.down();g.mouse.move(cx+150,cy-95);g.mouse.up();g.wait_for_function("!PJ.vol");assert E("PJ.G.size")!=n and not E("PJ.aide")
-    # tirs perdus : le toit descend, les coeurs partent, la partie finit. Le chemin annonce est toujours tenu.
-    mini=9;vu=0
-    for i in range(120):
-        if not E("!!PJ"):break
-        r=E("()=>{const S=PJ;if(S.bloc||S.vol)return null;let m=null;for(let i=5;i<=85;i++){const a=Math.PI*i/90,t=vrTrajet(a);if(!t.but)continue;S.G.set(t.but,S.a);const n=vrGroupe(t.but,p=>p.famille===S.a.famille).size;S.G.delete(t.but);if(!m||n<m.n)m={n,a}}vrTirer(m.a);return 1}");att(60)
-        if r:g.wait_for_function("!PJ||!PJ.vol")
-        if i==3:S('rate')
-        if E("PJ?.desc")and not vu:vu=1;S('toit')
-    att(1300);print('verriere perdue',E("[BILAN.id,BILAN.gagne,BILAN.L.length>0,location.hash]"),'toit',vu);S('bilan-verriere')
+    # sans rien faire : le toit descend tout seul, les coeurs partent, la partie finit ; en pause, le temps s'arrete
+    E("PJ.tps=.5;PJ.r=.5");g.wait_for_function("PJ.desc>0");S('toit')
+    E("Object.defineProperty(document,'hidden',{value:true,configurable:true});document.dispatchEvent(new Event('visibilitychange'))");r=E("[PJ.r,PJ.desc]");att(900);assert E("[PJ.r,PJ.desc]")==r and E("PJ.pause");E("delete document.hidden");g.click('[data-reprendre]')
+    g.wait_for_function("!PJ",timeout=60000)
+    att(1300);print('verriere perdue',E("[BILAN.id,BILAN.gagne,BILAN.L.length>0,location.hash]"));S('bilan-verriere')
     for niv in range(1,7):
         lance('verriere',niv);tirs=0
         for i in range(400):
@@ -58,7 +71,7 @@ with sync_playwright() as p:
         if niv==1:S('cloche')
         E("PJ.tps=.5;if(PJ.r>.5)PJ.r=.5");pris=0
         assert E("PJ.L.length===24&&PJ.L.filter(([a,b])=>a.famille===b.famille).length===11&&PJ.L.every(([a,b])=>a!==b)")
-        for i in range(900):
+        for i in range(2400):
             if not E("!!PJ"):break
             if E("!PJ.bloc&&PJ.r!==undefined&&PJ.c[0].famille===PJ.c[1].famille"):
                 g.click('[data-frapper]');pris+=1
@@ -66,9 +79,9 @@ with sync_playwright() as p:
             att(40)
         print('cloche niveau',niv,E("[BILAN.gagne,BILAN.parfait,BILAN.brut,BILAN.net]"),'frappes',pris)
         assert E("BILAN.id==='cloche'&&BILAN.gagne&&BILAN.parfait") and pris==11
-    lance('cloche',2);E("PJ.L=PJ.L.map(()=>PJ.L.find(([a,b])=>a.famille!==b.famille));PJ.c=PJ.L[0]");g.click('[data-loupe]');att(60);assert E("PJ.aide&&[...document.querySelectorAll('.cl-pile small')].every(s=>s.textContent)")
+    lance('cloche',2);E("PJ.r=60;PJ.L=PJ.L.map(()=>PJ.L.find(([a,b])=>a.famille!==b.famille));PJ.c=PJ.L[0]");g.click('[data-loupe]');att(60);assert E("PJ.aide&&[...document.querySelectorAll('.cl-pile small')].every(s=>s.textContent)")
     g.click('[data-frapper]');att(80);assert E("PJ.vies")==2;E("jugerCl(true)");assert E("PJ.vies")==2;g.wait_for_selector('[data-suite]');att(450);S('fausse');g.click('[data-suite]');att(100);E("jugerCl(true)");assert E("PJ.vies")==2
-    g.wait_for_function("!PJ.bloc");E("PJ.c=(f=>[f.l[0],f.l[1]])(PJ.Z.F[0]);PJ.r=.1");g.wait_for_selector('[data-suite]');assert E("PJ.vies")==1;S('manquee');att(450);g.click('[data-suite]');g.wait_for_function("!PJ.bloc")
+    g.wait_for_function("!PJ.bloc");E("PJ.c=(f=>[f.l[0],f.l[1]])(PJ.Z.F[0]);PJ.r=.1");g.wait_for_selector('[data-suite]');assert E("PJ.vies")==1;S('manquee');att(1200);g.click('[data-suite]');g.wait_for_function("!PJ.bloc")
     E("Object.defineProperty(document,'hidden',{value:true,configurable:true});document.dispatchEvent(new Event('visibilitychange'))");r=E("PJ.r");att(500);assert E("PJ.pause&&PJ.r")==r;E("delete document.hidden");g.click('[data-reprendre]');att(200);assert E("PJ.r")<r
     g.click('[data-frapper]');g.wait_for_timeout(900);E("document.querySelector('[data-suite]')?.click()");att(1500);print('cloche perdue',E("[BILAN?.id,BILAN?.gagne,BILAN?.L.length]"))
     # tous les formats, puis un deck complet (en memoire seulement)
@@ -79,7 +92,7 @@ with sync_playwright() as p:
             assert all(t>=0 and bb<=h+1 and l>=0 and d<=w+1 and bb>t for t,bb,l,d in z),(k,w,h,z)
             if k=='verriere':assert E("PJ.d*7<=PJ.W+1&&PJ.ligne<PJ.cy-PJ.d*.4"),(w,h)
             E("PJ.brut=PJ.lot=0;stopJ()")
-    g.set_viewport_size({'width':360,'height':740});E("C.plantes.forEach(p=>D.set(p.id,{id:p.id}))");n=E("D.size");assert E(V)==n
+    g.set_viewport_size({'width':360,'height':740});E("C.plantes.forEach(p=>D.set(p.id,{id:p.id}))");
     lance('verriere',6);S('verriere-n6');E("PJ.brut=PJ.lot=0;stopJ()");lance('cloche',6);S('cloche-n6');E("PJ.brut=PJ.lot=0;stopJ()")
     b.close()
 print('erreurs',err)

@@ -360,83 +360,91 @@ Des critères vrais ou faux pour une plante. ch : le chapitre qui ouvre le crit�
 
 le cadre commun (ligne 68)
 
-`barreJ`, `majBarre`, `vueJeux()`, `vueJeu(id)`
+`barreJ`, `majBarre`
 
-La préparation : la partie est tirée au sort avant le départ, et sa fiche dit ce qu'il faut savoir. (ligne 84)
+Ce qui manque pour ouvrir un jeu, ou rien. Le carré montre chaque plante une seule fois : il en faut au moins la moitié de ses 36 cases. (ligne 71)
+
+`MIN_J`, `manqueJ(id)`, `vueJeux()`, `vueJeu(id)`
+
+La préparation : la partie est tirée au sort avant le départ, et sa fiche dit ce qu'il faut savoir. (ligne 91)
 
 `nomJeu`, `preparer(id)`, `cartesP`
 
-Ce qui distingue un panier de l'autre. (ligne 104)
+Ce qui distingue un panier de l'autre. (ligne 111)
 
 `motTri(t,k)`, `ficheJ(id,S)`, `stopJ()`, `dureeP`, `plusTard`, `jouer(id)`
 
-Une boucle qui s'arrête quand l'appli passe derrière. dt en secondes, jamais plus d'un dixième. (ligne 128)
+Une boucle qui s'arrête quand l'appli passe derrière. dt en secondes, jamais plus d'un dixième. (ligne 135)
 
 `boucle(f)`, `faute`
 
-La correction reste à l'écran jusqu'à ce qu'on ait lu. Le chrono attend. (ligne 132)
+La correction reste à l'écran jusqu'à ce qu'on ait lu. Le chrono attend. (ligne 139)
 
 `corriger(o,suite)`, `vignette`, `perdreVie()`
 
-parfait et gagne changent le niveau : le jeu suit la joueuse, dans les deux sens. (ligne 139)
+parfait et gagne changent le niveau : le jeu suit la joueuse, dans les deux sens. (ligne 146)
 
 `finir(gagne,titre)`
 
-Le bilan a sa propre adresse : on y revient après avoir lu une fiche. (ligne 144)
+Le bilan a sa propre adresse : on y revient après avoir lu une fiche. (ligne 151)
 
 `garderB`, `vueBilan()`, `mini`
 
-L'averse (ligne 155)
+L'averse (ligne 162)
 
 `FEM`, `lesTris(B=bassin()`
 
-Un petit deck peut ne fournir aucune des paires habituelles. (ligne 166)
+Un petit deck peut ne fournir aucune des paires habituelles. (ligne 173)
 
-Au moins un tri de plantes par partie ; les chapitres prennent le reste. (ligne 177)
+Au moins un tri de plantes par partie ; les chapitres prennent le reste. (ligne 184)
 
 `averse()`, `manche()`, `tomber()`, `envoyer(k)`
 
-L'échoppe (ligne 210)
+L'échoppe (ligne 217)
 
 `echoppe()`, `etaler`
 
-Une demande a toujours au moins une réponse à l'étal, et jamais plus de cinq. (ligne 220)
+Une demande a toujours au moins une réponse à l'étal, et jamais plus de cinq. (ligne 227)
 
 `demande()`, `arrivee()`, `fileJ()`, `trier`, `partir(c,content)`
 
-Pourquoi cette plante ne convient pas, en deux mots. (ligne 237)
+Pourquoi cette plante ne convient pas, en deux mots. (ligne 244)
 
 `refusE`, `servir(i)`
 
-Le carré secret (ligne 247)
+Le carré secret (ligne 254)
 
 `voisinsC(i,w,h)`
 
-Compte les solutions, deux au plus : une grille juste n'en a qu'une. (ligne 249)
+Compte les solutions, deux au plus : une grille juste n'en a qu'une. (ligne 256)
 
-`solutions(w,h,nb,total)`, `themeC(n,B)`, `carre()`, `dessineC()`, `caseC(i)`, `raisonC`, `prendre(c,g)`
+`solutions(w,h,nb,total)`, `themeC(n,B)`
 
-Les jumelles et le faussaire : dix manches contre la montre (ligne 291)
+Six colonnes, six rangs, sept aux derniers niveaux si l'écran et le deck suivent. Le reste des cases porte un chiffre. (ligne 264)
+
+`carre()`, `dessineC()`, `caseC(i)`, `raisonC`, `prendre(c,g)`
+
+Les jumelles et le faussaire : dix manches contre la montre (ligne 298)
 
 `MONTRE`, `chrono(rate)`, `prime`, `tourSuivant(f)`, `genre_`
 
-Les photos où la plante se voit bien : on en tire une au hasard à chaque manche. (ligne 297)
+Les photos où la plante se voit bien : on en tire une au hasard à chaque manche. (ligne 304)
 
 `nettes`, `photosJeu(p)`, `jumelles()`
 
-Deux planches de même taille, une seule espèce en commun. Éviter les sosies si le choix le permet. (ligne 308)
+Deux planches de même taille, une seule espèce en commun. Éviter les sosies si le choix le permet. (ligne 315)
 
 `tourJ()`, `jugerJ(id)`
 
-Les étiquettes d'une plante : la vraie, et une fausse quand elle est sans ambiguïté. (ligne 335)
+Les étiquettes d'une plante : la vraie, et une fausse quand elle est sans ambiguïté. (ligne 342)
 
 `FEUILLE`, `etiquettes(p)`, `faussaire()`, `RUSES`, `tourF()`, `jugerF(i)`
 
-les indices (ligne 367)
+les indices (ligne 374)
 
 `loupe()`
 
-Les gestes des mini-jeux ; renvoie vrai si le geste était pour eux. (ligne 378)
+Les gestes des mini-jeux ; renvoie vrai si le geste était pour eux. (ligne 385)
 
 `gesteJeux(d)`
 
@@ -445,49 +453,55 @@ Les gestes des mini-jeux ; renvoie vrai si le geste était pour eux. (ligne 378)
 
 La verrière et la cloche : deux mini-jeux sur les familles botaniques. Cadre, gains et bilan dans jeux.js. (ligne 2)
 
-les familles d'une partie : celles du bassin, complétées par des cartes prêtées (ligne 4)
+les familles d'une partie, tirées dans bassin() comme pour tous les jeux : aucun prêt à part (ligne 4)
 
-n familles, de m à x plantes chacune. Les cartes prêtées viennent des plus communes. (ligne 5)
+n familles de x plantes au plus. Avec deux=1, les familles d'au moins deux plantes passent d'abord, les autres servent d'intruses. (ligne 5)
 
-`famillesJ(B,n,m,x)`, `preparerF`, `ficheF(S)`
+`famillesJ(B,n,x,deux)`, `preparerF`, `ficheF(S)`
 
-La verrière (ligne 24)
+La verrière (ligne 16)
 
 `VR_N`, `vrPos`, `vrVoisins`, `vrCle`, `vrGroupe(k,ok)`, `vrTrajet(a)`
 
-La case libre la plus proche, accrochée au toit ou à une bulle. (ligne 46)
+La case libre la plus proche, accrochée au toit ou à une bulle. (ligne 39)
 
-Les familles qu'un tir peut rejoindre maintenant, ricochets compris. (ligne 55)
+Les familles qu'un tir peut rejoindre maintenant, ricochets compris. (ligne 48)
 
 `vrAtteintes()`, `vrTirage()`, `verriere()`, `vrMesure()`
 
-Dix rangs et le canon doivent tenir dans la hauteur, même sur un petit écran. (ligne 90)
+Dix rangs et le canon doivent tenir dans la hauteur, même sur un petit écran. (ligne 83)
 
-Une bulle de verre prête à coller : la plante, un bord clair, un reflet. (ligne 93)
+Une bulle de verre prête à coller : la plante, un bord clair, un reflet. (ligne 86)
 
 `vrSprite(p)`
 
-Le décor : un toit de fer et de verre, dessiné une fois. (ligne 104)
+Le décor : un toit de fer et de verre, dessiné une fois. (ligne 97)
 
-`vrMur()`, `vrMire`, `vrPied(t)`, `vrEchange()`, `vrTirer(a)`, `vrEclater(k,chute)`, `vrPoser(v)`
+`vrMur()`, `vrPied(t)`, `vrEchange()`, `vrTirer(a)`, `vrEclater(k,chute)`, `vrPoser(v)`
 
-Sous la ligne, les bulles se brisent et coûtent un cœur. Le toit remonte. (ligne 151)
+Sous la ligne, les bulles se brisent et coûtent un cœur. Le toit remonte. Renvoie ce qu'il faut dire. (ligne 142)
 
-`vrPas(dt)`, `vrDessin()`
+`vrLigne()`
 
-le toit qui descend (ligne 176)
+Le temps écoulé, le toit descend d'un rang. Pendant un vol, il attend que la bulle soit posée. (ligne 151)
 
-le canon, puis la bulle dans sa gueule (ligne 186)
+`vrDescend()`, `vrPas(dt)`, `vrDessin()`
 
-La cloche (ligne 200)
+le toit qui descend (ligne 167)
+
+le canon, puis la bulle dans sa gueule (ligne 173)
+
+La cloche (ligne 187)
 
 `cloche()`
 
-Jamais plus de quatre paires de suite du même genre. (ligne 205)
+Jamais plus de quatre paires de suite du même genre. (ligne 192)
 
 `tourCl()`, `clFamilles`, `jugerCl(frappe)`
 
-L'indice des deux jeux. Renvoie faux s'il ne sert à rien maintenant. (ligne 244)
+Rien à frapper : on montre quand même les deux familles, pour la prochaine fois. (ligne 222)
+
+L'indice des deux jeux. Renvoie faux s'il ne sert à rien maintenant. (ligne 232)
 
 `loupeF()`
 

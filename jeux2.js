@@ -1,30 +1,23 @@
 'use strict';
 /* La verrière et la cloche : deux mini-jeux sur les familles botaniques. Cadre, gains et bilan dans jeux.js. */
 
-/* --- les familles d'une partie : celles du bassin, complétées par des cartes prêtées --- */
-/* n familles, de m à x plantes chacune. Les cartes prêtées viennent des plus communes. */
-function famillesJ(B,n,m,x){
-  const G=new Map(),prets=[];for(const p of B)G.set(p.famille,[...G.get(p.famille)||[],p]);
-  const pleines=melange([...G]).filter(([,l])=>l.length>=m).slice(0,n).map(([nom,l])=>({nom,l:melange(l).slice(0,x)}));
-  const R=['CC','C'],reste=f=>C.plantes.filter(p=>p.famille===f&&R.includes(p.rarete)&&!B.includes(p)).sort((a,b)=>R.indexOf(a.rarete)-R.indexOf(b.rarete));
-  const suite=[...melange([...G.keys()]),...melange(C.familles.map(f=>f.nom).filter(f=>!G.has(f)))];
-  for(const nom of suite){
-    if(pleines.length>=n)break;if(pleines.some(f=>f.nom===nom))continue;
-    const a=G.get(nom)||[],q=reste(nom).slice(0,m-a.length);if(a.length+q.length<m)continue;
-    pleines.push({nom,l:[...a,...q]});prets.push(...q);
-  }
-  return{F:pleines,prets};
+/* --- les familles d'une partie, tirées dans bassin() comme pour tous les jeux : aucun prêt à part --- */
+/* n familles de x plantes au plus. Avec deux=1, les familles d'au moins deux plantes passent d'abord, les autres servent d'intruses. */
+function famillesJ(B,n,x,deux){
+  const G=new Map();for(const p of B)G.set(p.famille,[...G.get(p.famille)||[],p]);
+  const L=melange([...G]),l=deux?[...L.filter(f=>f[1].length>1).slice(0,n),...L.filter(f=>f[1].length<2)]:L;
+  return{F:l.slice(0,deux?Math.max(n,4):n).map(([nom,q])=>({nom,l:melange(q).slice(0,x)}))};
 }
-const preparerF=(id,niv,B)=>id==='verriere'?famillesJ(B,[4,4,5,5,6,6][niv-1],1,[2,2,3,3,4,4][niv-1]):famillesJ(B,[3,4,5,5,6,7][niv-1],2,[3,3,4,4,5,6][niv-1]);
+const preparerF=(id,niv,B)=>id==='verriere'?famillesJ(B,[4,4,5,5,6,6][niv-1],[2,2,3,3,4,4][niv-1]):famillesJ(B,[3,4,5,5,6,7][niv-1],[3,3,4,4,5,6][niv-1],1);
 function ficheF(S){
-  const pr=S.prets.filter(p=>!D.has(p.id));
-  return`<section class="feuille pz-prep"><h3>Les familles de la partie</h3>${S.F.map(f=>`<div class="vr-fam"><a href="#/famille/${encodeURIComponent(f.nom)}"><b>${typo(f.nom)}</b></a><p>${typo(C.familles.find(x=>x.nom===f.nom).signe)}</p>${cartesP(f.l,'quatre')}</div>`).join('')}${pr.length?`<p class="petit">${typo(`${pl(pr.length,'carte prêtée','cartes prêtées')} pour cette partie : ${pr.map(p=>p.nom).join(', ')}.`)}</p>`:''}</section>`;
+  return`<section class="feuille pz-prep"><h3>Les familles de la partie</h3>${S.F.map(f=>`<div class="vr-fam"><a href="#/famille/${encodeURIComponent(f.nom)}"><b>${typo(f.nom)}</b></a><p>${typo(C.familles.find(x=>x.nom===f.nom).signe)}</p>${cartesP(f.l,'quatre')}</div>`).join('')}</section>`;
 }
 
 /* === La verrière ===
    S.G : les bulles, clé « rang,colonne ». Les rangs impairs sont décalés d'une demi-bulle et en comptent une de moins.
-   Le toit descend de S.desc rangs. vrTrajet calcule tout le vol d'avance : le pointillé et la bulle suivent le même chemin. */
-const VR_N=7,VR_H=.866,VR_RANGS=10,VR_ESSAIS=[7,6,6,5,5,4];
+   Le toit descend de S.desc rangs. vrTrajet calcule tout le vol d'avance, mais rien ne l'annonce à l'écran.
+   S.r : les secondes avant que le toit descende encore. */
+const VR_N=7,VR_H=.866,VR_RANGS=10,VR_TEMPS=[18,16,15,13,12,11];
 const vrPos=(r,c)=>{const S=PJ;return{x:S.x0+S.d*(.5+c+(r%2?.5:0)),y:S.desc*S.h+S.d/2+r*S.h}};
 const vrVoisins=(r,c)=>{const k=r%2?0:-1;return[[r,c-1],[r,c+1],[r-1,c+k],[r-1,c+k+1],[r+1,c+k],[r+1,c+k+1]].filter(([a,b])=>a>=0&&b>=0&&b<VR_N-(a%2))};
 const vrCle=k=>k.split(',').map(Number);
@@ -64,16 +57,16 @@ function vrTirage(){
   const n=au(poids)||S.F[0].nom;return au(S.F.find(f=>f.nom===n).l);
 }
 function verriere(){
-  const S=PJ;Object.assign(S,{F:S.Z.F,G:new Map(),desc:0,rates:0,max:VR_ESSAIS[S.niv-1],a:null,b:null,angle:Math.PI/2,eclats:[],sale:true,bloc:true});
+  const S=PJ;Object.assign(S,{F:S.Z.F,G:new Map(),desc:0,tps:VR_TEMPS[S.niv-1],r:VR_TEMPS[S.niv-1],a:null,b:null,angle:Math.PI/2,eclats:[],sale:true,bloc:true});
   for(let r=0;r<[5,5,6,6,6,7][S.niv-1];r++)for(let c=0;c<VR_N-(r%2);c++){
     const v=vrVoisins(r,c).map(x=>S.G.get(x.join())).filter(Boolean),k=r+','+c;
     /* Des paires et des trios au départ, jamais de grand bloc : une partie demande une vingtaine de tirs. */
     for(let e=0;e<12;e++){const f=v.length&&Math.random()<.3?au(v).famille:au(S.F).nom;S.G.set(k,au(S.F.find(x=>x.nom===f).l));if(vrGroupe(k,p=>p.famille===f).size<=3)break}
   }
   S.total=S.G.size;
-  $('.table').innerHTML=`<canvas class="vr-toile" aria-label="La verrière. Glisse le doigt pour viser, relâche pour tirer."></canvas><button class="vr-suivante" data-echange aria-label="Échanger avec la bulle suivante"><small>Ensuite</small><img alt=""></button><div class="vr-essais"></div><div class="vr-pied" aria-live="polite"><b></b><p></p></div>`;
+  $('.table').innerHTML=`<canvas class="vr-toile" aria-label="La verrière. Glisse le doigt pour viser, relâche pour tirer."></canvas><button class="vr-suivante" data-echange aria-label="Échanger avec la bulle suivante"><small>Ensuite</small><img alt=""></button><div class="vr-temps"><small>Le toit descend</small>${MONTRE}</div><div class="vr-pied" aria-live="polite"><b></b><p></p></div>`;
   const t=$('.vr-toile');
-  const vise=e=>{const q=t.getBoundingClientRect(),x=e.clientX-q.left-S.cx,y=S.cy-(e.clientY-q.top);S.vise=y>S.d*.35;if(S.vise){S.angle=Math.min(Math.PI-.14,Math.max(.14,Math.atan2(y,x)));vrMire()}S.sale=true};
+  const vise=e=>{const q=t.getBoundingClientRect(),x=e.clientX-q.left-S.cx,y=S.cy-(e.clientY-q.top);S.vise=y>S.d*.35;if(S.vise){S.angle=Math.min(Math.PI-.14,Math.max(.14,Math.atan2(y,x)))}S.sale=true};
   t.addEventListener('pointerdown',e=>{if(PJ!==S||S.bloc||S.pause||S.vol||!e.isPrimary)return;S.doigt=e.pointerId;try{t.setPointerCapture(e.pointerId)}catch{}vise(e)});
   t.addEventListener('pointermove',e=>{if(PJ===S&&S.doigt===e.pointerId)vise(e)});
   t.addEventListener('pointerup',e=>{if(PJ!==S||S.doigt!==e.pointerId)return;S.doigt=null;const v=S.vise;S.vise=false;S.sale=true;if(v&&!S.pause)vrTirer(S.angle)});
@@ -112,16 +105,15 @@ function vrMur(){
   x.setLineDash([9,7]);x.strokeStyle='#a31f45';x.lineWidth=3;x.beginPath();x.moveTo(S.x0,S.ligne+2);x.lineTo(S.x0+b,S.ligne+2);x.stroke();
   return S.mur=c;
 }
-const vrMire=()=>{const S=PJ;S.traj=vrTrajet(S.angle);const b=S.traj.touche&&S.G.get(S.traj.touche);vrPied(b?`Tu vises : ${b.nom}`:'Tu vises le toit')};
 function vrPied(t){
   const S=PJ,z=$('.vr-pied');if(!z)return;z.firstChild.textContent=S.a?`${S.a.nom} · ${S.a.famille}`:'';z.lastChild.innerHTML=typo(t);
   const i=$('.vr-suivante img');if(S.b&&i.dataset.id!==S.b.id){i.dataset.id=S.b.id;i.src=vignette(S.b);i.alt=S.b.nom}
-  const e=$('.vr-essais'),n=S.max-S.rates;e.innerHTML=`<small>${pl(n,'essai')}</small><span>${Array.from({length:S.max},(_,i)=>`<i class="${i<n?'':'vr-use'}"></i>`).join('')}</span>`;e.setAttribute('aria-label',`Le toit descend après ${pl(n,'tir')} sans éclat`);S.sale=true;
+  S.sale=true;
 }
 function vrEchange(){const S=PJ;if(S.bloc||S.pause||S.vol||!S.b)return;[S.a,S.b]=[S.b,S.a];navigator.vibrate?.(8);vrPied('Bulles échangées.')}
 function vrTirer(a){
   const S=PJ;if(S.bloc||S.pause||S.vol)return;const t=vrTrajet(a);if(!t.but)return;
-  S.vol={p:S.a,P:t.P,i:0,x:t.P[0].x,y:t.P[0].y,but:t.but,v:Math.max(900,S.H*1.9),possible:vrAtteintes().has(S.a.famille)};S.angle=a;S.sale=true;
+  S.vol={p:S.a,P:t.P,i:0,x:t.P[0].x,y:t.P[0].y,but:t.but,v:Math.max(900,S.H*1.9)};S.angle=a;S.sale=true;
 }
 function vrEclater(k,chute){
   const S=PJ,p=S.G.get(k),q=vrPos(...vrCle(k));S.G.delete(k);
@@ -137,31 +129,30 @@ function vrPoser(v){
     creditJeu(Math.max(1,Math.floor(g.size*pts))+tombe.length*2);navigator.vibrate?.(tombe.length?[12,40,24]:12);
     dit=`${f} : ${noms.join(', ')}.${tombe.length?` ${pl(tombe.length,'bulle tombe','bulles tombent')} avec !`:''}`;
   }else{
-    S.rates++;navigator.vibrate?.(6);
-    if(g.size===1&&v.possible){
-      /* Elle ne touche aucune parente, alors que c'était possible. */
-      const b=vrVoisins(...vrCle(v.but)).map(x=>S.G.get(x.join())).find(Boolean);erreurJeu(3);
-      faute(v.p.nom,`est de la famille des ${f}.`,'#/carte/'+v.p.id);
-      dit=b?`${b.nom} est de la famille des ${b.famille}. Cherche des ${f}.`:`Cherche des ${f}.`;
-    }else dit=g.size===2?`Deux ${f} ensemble. Encore une et elles éclatent.`:'Aucune parente à portée cette fois.';
+    navigator.vibrate?.(6);const b=vrVoisins(...vrCle(v.but)).map(x=>S.G.get(x.join())).find(Boolean);
+    dit=g.size===2?`Deux ${f} ensemble. Encore une et elles éclatent.`:b?`${b.nom} est de la famille des ${b.famille}. Cherche des ${f}.`:`Cherche des ${f}.`;
   }
   S.aide=false;S.fait=Math.max(0,1-S.G.size/S.total);
   if(!S.G.size){majBarre();S.bloc=true;S.a=null;vrPied(dit);return plusTard(()=>finir(true),900)}
-  if(S.rates>=S.max){S.rates=0;S.desc++;dit+=' Le toit descend.'}
-  /* Sous la ligne, les bulles se brisent et coûtent un cœur. Le toit remonte. */
-  const bas=[...S.G.keys()].filter(k=>vrPos(...vrCle(k)).y+S.d/2>S.ligne+2);
-  if(bas.length){
-    const r=Math.min(...bas.map(k=>vrCle(k)[0]));[...S.G.keys()].filter(k=>vrCle(k)[0]>=r-1).forEach(k=>vrEclater(k,true));S.desc=Math.max(0,S.desc-2);S.rates=0;
-    dit='Les bulles ont passé la ligne : un cœur en moins. Le toit remonte.';
-    if(perdreVie()){S.bloc=true;vrPied(dit);return plusTard(()=>finir(false),1100)}
-    if(!S.G.size){S.bloc=true;S.a=null;vrPied(dit);return plusTard(()=>finir(true),900)}
-  }
+  dit=vrLigne()||dit;if(S.fini||S.bloc)return;
   const la=new Set([...S.G.values()].map(p=>p.famille));S.a=la.has(S.b.famille)?S.b:vrTirage();S.b=vrTirage();
   if(S.remesure){S.remesure=false;vrMesure()}
   majBarre();vrPied(dit);
 }
+/* Sous la ligne, les bulles se brisent et coûtent un cœur. Le toit remonte. Renvoie ce qu'il faut dire. */
+function vrLigne(){
+  const S=PJ,bas=[...S.G.keys()].filter(k=>vrPos(...vrCle(k)).y+S.d/2>S.ligne+2);if(!bas.length)return'';
+  for(const k of bas){const p=S.G.get(k);faute(p.nom,`est de la famille des ${p.famille}.`,'#/carte/'+p.id)}
+  const r=Math.min(...bas.map(k=>vrCle(k)[0])),dit='Les bulles ont passé la ligne : un cœur en moins. Le toit remonte.';
+  [...S.G.keys()].filter(k=>vrCle(k)[0]>=r-1).forEach(k=>vrEclater(k,true));S.desc=Math.max(0,S.desc-2);S.r=S.tps;S.sale=true;S.fait=Math.max(0,1-S.G.size/S.total);
+  const mort=perdreVie();if(mort||!S.G.size){S.bloc=true;S.a=null;vrPied(dit);plusTard(()=>finir(!mort),1100)}
+  return dit;
+}
+/* Le temps écoulé, le toit descend d'un rang. Pendant un vol, il attend que la bulle soit posée. */
+function vrDescend(){const S=PJ;S.desc++;S.r=S.tps;navigator.vibrate?.(20);const t=vrLigne();if(!S.bloc)vrPied(t||'Le toit descend d\'un cran.')}
 function vrPas(dt){
-  const S=PJ;
+  const S=PJ;S.r-=dt;if(S.r<=0&&!S.vol&&S.a){vrDescend();if(PJ!==S||S.bloc)return}
+  $('.montre-t i')?.style.setProperty('--r',Math.max(0,S.r/S.tps));$('.montre-t')?.classList.toggle('presse',S.r<S.tps*.3);
   if(S.vol){
     const v=S.vol;let l=v.v*dt;S.sale=true;
     while(l>0&&v.i<v.P.length-1){const q=v.P[v.i+1],e=Math.hypot(q.x-v.x,q.y-v.y);if(e<=l){l-=e;v.x=q.x;v.y=q.y;v.i++}else{v.x+=(q.x-v.x)*l/e;v.y+=(q.y-v.y)*l/e;l=0}}
@@ -178,10 +169,6 @@ function vrDessin(){
   for(const[k,p]of S.G){
     const q=vrPos(...vrCle(k)),ok=S.aide&&p.famille===S.a?.famille;x.globalAlpha=S.aide&&!ok?.4:1;bulle(p,q.x,q.y);x.globalAlpha=1;
     if(ok){x.strokeStyle='#ffe27a';x.lineWidth=4;x.beginPath();x.arc(q.x,q.y,R*.93,0,7);x.stroke()}
-  }
-  if(S.vise&&S.traj&&!S.vol){
-    x.strokeStyle='#fff0d8';x.lineWidth=4;x.lineCap='round';x.setLineDash([1,12]);x.beginPath();S.traj.P.forEach((q,i)=>i?x.lineTo(q.x,q.y):x.moveTo(q.x,q.y));x.stroke();x.setLineDash([]);
-    if(S.traj.but){const q=vrPos(...vrCle(S.traj.but));x.fillStyle='rgba(255,240,216,.35)';x.strokeStyle='#fff0d8';x.lineWidth=2.5;x.beginPath();x.arc(q.x,q.y,R*.9,0,7);x.fill();x.stroke()}
   }
   /* le canon, puis la bulle dans sa gueule */
   x.save();x.translate(S.cx,S.cy);x.rotate(Math.PI/2-S.angle);
@@ -206,7 +193,7 @@ function cloche(){
   for(let i=4;i<bons.length;i++)if(bons.slice(i-4,i).every(x=>x===bons[i])){const j=bons.findIndex((x,j)=>j>i&&x!==bons[i]);if(j>0)[bons[i],bons[j]]=[bons[j],bons[i]]}
   for(const b of bons){
     const av=L.at(-1)||[],neuf=p=>!av.includes(p);let l;
-    const a=au(T.filter(neuf).length?T.filter(neuf):T);
+    const U=b?T.filter(p=>F.find(f=>f.nom===p.famille).l.length>1):T,a=au(U.filter(neuf).length?U.filter(neuf):U);
     if(b)l=F.find(f=>f.nom===a.famille).l.filter(p=>p!==a);
     else{l=T.filter(p=>p.famille!==a.famille);const s=l.filter(p=>p.feuille===a.feuille||p.couleurs.some(c=>a.couleurs.includes(c)));if(S.niv>=3&&s.length&&Math.random()<.6)l=s}
     L.push(melange([a,au(l.filter(neuf).length?l.filter(neuf):l)]));
@@ -231,15 +218,16 @@ function jugerCl(frappe){
   const S=PJ,[a,b]=S.c,meme=a.famille===b.famille,ims=[[vignette(a),`${a.nom} · ${a.famille}`],[vignette(b),`${b.nom} · ${b.famille}`]],signe=p=>C.familles.find(f=>f.nom===p.famille).signe;
   if(frappe){if(S.bloc||S.pause||S.r===undefined)return;const c=$('.cl-cloche');c.classList.remove('cl-sonne');void c.offsetWidth;c.classList.add('cl-sonne')}
   const g=S.aide?1:prime();S.r=undefined;S.bloc=true;
-  if(!meme&&!frappe)return tourSuivant(tourCl);
   clFamilles();
+  /* Rien à frapper : on montre quand même les deux familles, pour la prochaine fois. */
+  if(!meme&&!frappe){$('.cl-dit').textContent='Deux familles différentes';return plusTard(()=>tourSuivant(tourCl),1500)}
   if(meme&&frappe){creditJeu(g);navigator.vibrate?.([14,50,10]);const d=$('.cl-dit');d.textContent=a.famille;d.classList.add('cl-bon');majBarre();return plusTard(()=>tourSuivant(tourCl),1300)}
   if(frappe){
     erreurJeu(g);faute(a.nom,`est de la famille des ${a.famille}.`,'#/carte/'+a.id);faute(b.nom,`est de la famille des ${b.famille}.`,'#/carte/'+b.id);perdreVie();
     return plusTard(()=>corriger({titre:'Deux familles différentes',textes:[`${a.famille} : ${signe(a)}`,`${b.famille} : ${signe(b)}`],ims},()=>tourSuivant(tourCl)),500);
   }
   faute(a.nom,`et ${b.nom} sont de la même famille : ${a.famille}.`,'#/carte/'+a.id);perdreVie();
-  plusTard(()=>corriger({titre:'Il fallait frapper',textes:[`Deux ${a.famille}. ${signe(a)}`],ims},()=>tourSuivant(tourCl)),500);
+  plusTard(()=>corriger({titre:'Il fallait frapper',textes:[`Deux ${a.famille}. ${signe(a)}`],ims,garde:700},()=>tourSuivant(tourCl)),500);
 }
 /* L'indice des deux jeux. Renvoie faux s'il ne sert à rien maintenant. */
 function loupeF(){
@@ -251,6 +239,6 @@ document.addEventListener('keydown',e=>{
   if(PJ?.id==='cloche'&&(e.key===' '||e.key==='Enter')&&!e.repeat&&!e.target.closest?.('button,dialog')){e.preventDefault();jugerCl(true)}
   if(PJ?.id!=='verriere'||PJ.bloc||PJ.pause||PJ.vol||e.target.closest?.('button,dialog'))return;
   const d={ArrowLeft:.03,ArrowRight:-.03}[e.key];
-  if(d){e.preventDefault();PJ.vise=true;PJ.angle=Math.min(Math.PI-.14,Math.max(.14,PJ.angle+d));vrMire()}
+  if(d){e.preventDefault();PJ.vise=true;PJ.angle=Math.min(Math.PI-.14,Math.max(.14,PJ.angle+d));PJ.sale=true}
   else if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();PJ.vise=false;vrTirer(PJ.angle)}
 });
