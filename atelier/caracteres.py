@@ -715,6 +715,58 @@ lepidium-virginicum p=dr h=2 s=gl,ve d=al c=si b=de,en a=pe,se n=pn y=ra q=4 u=l
 symphytum-bulbosum p=dr h=1,2 s=ac,ve d=al c=si b=en a=pe,dk n=pn y=ra q=5 u=so i=sc f=te x=rh,bu
 anredera-cordifolia p=gr h=4 s=gl d=al c=si b=en a=pe n=pn y=ra q=5 u=so,li i=gr,ep f=ba,ak x=ch,bu,rh o=ar
 azolla-filiculoides p=aq h=1 s=gl d=al c=ab,si b=en a=se y=nu q=0 f=sp
+# Lot23
+conium-maculatum p=dr h=3,4 t=ro,cn s=gl d=al c=bi b=dc a=pe,ga y=ra q=5 u=li i=om f=di o=fe x=ta
+hyoscyamus-niger p=dr h=2,3 t=ro s=ve d=al c=si b=lo,dc a=se,em n=pn y=ra q=5 u=so i=gr,so f=cp o=fe
+datura-metel p=dr h=2,3 t=ro s=gl d=al c=si b=en,lo a=pe n=pn y=ra q=5 u=so i=so f=cp o=fe
+nicotiana-glauca p=li,dr h=3,4 t=ro s=gl d=al c=si b=en a=pe n=pn y=ra q=5 u=so i=pa f=cp
+papaver-somniferum p=dr h=2,3 t=ro s=gl e=bl d=al c=si b=de,lo a=em n=pn y=ra q=4 u=li i=so f=cp
+aristolochia-rotunda p=dr,et h=1,2 t=ro s=gl d=al c=si b=en a=em,se n=pm y=bi i=so f=cp o=fe
+ilex-aquifolium p=li h=3,4 t=ro s=gl d=al c=si b=ep,en a=pe n=pn y=ra q=4 i=gl,cy f=dr,ba
+tanacetum-vulgare p=dr h=2,3 t=cn,ro s=gl d=al c=pe,bi b=dc,de a=se y=ra i=ca,co k=tu f=ak o=ar x=rh
+asclepias-syriaca p=dr h=3,4 t=ro s=ve e=bl d=op c=si b=en a=pe n=pn y=ra q=5 u=so i=om f=fo o=ar x=rh
+allium-triquetrum p=dr,to h=1,2 t=tr s=gl d=ba c=si b=en a=ga n=pa y=ra q=6 i=om f=cp o=ai x=bu
+allium-tuberosum p=to h=1,2 t=ro,cn s=gl d=ba c=si b=en a=ga n=pa y=ra q=6 i=om f=cp o=ai x=bu,rh
+asparagus-acutifolius p=gr,li,dr h=2,3 t=ro,cn s=ac,ep d=ve,al c=ab b=en a=se y=ra q=6 i=so,gl f=ba o=ar x=rh
+rosmarinus-officinalis p=li h=2,3 t=ca,ro s=to,gl d=op c=si b=en a=se y=bi q=5 u=so i=gr,ve f=te o=ar
+thymus-vulgaris p=li,to h=1,2 t=ca,ro s=ve,to d=op c=si b=en a=se,pe y=bi q=5 u=so i=ca,ep,ve f=te o=ar
+thymus-pulegioides p=et,to h=1 t=ca s=gl,ve d=op c=si b=en a=pe y=bi q=5 u=so i=ca,ve f=te o=ar x=st
+lavandula-stoechas p=li h=2,3 t=ca,ro s=to d=op c=si b=en a=se y=bi q=5 u=so i=ep f=te o=ar
+marrubium-vulgare p=dr h=2 t=ca s=to,ve d=op c=si b=cr a=pe n=pn y=bi q=5 u=so i=ve,gl f=te o=ar
+fragaria-vesca p=ro,et h=1 t=ro s=ve d=ba c=tr b=de a=pe n=pn y=ra q=5 u=li i=cy f=ak x=st,sp
+potentilla-sterilis p=ro,et h=1 t=ro s=ve d=ba c=tr b=de a=pe n=pn y=ra q=5 u=li i=so,cy f=ak x=sp,st
+coriandrum-sativum p=dr h=2 t=ro,cn s=gl d=al c=pe,bi b=dc,lo a=ga,pe y=ra,bi q=5 u=li i=om f=di o=ar
+apium-graveolens p=dr h=2,3 t=cn s=gl d=al c=pe b=de,lo a=pe,ga y=ra q=5 u=li i=om f=di o=ar
+tribulus-terrestris p=et h=1 t=ro s=ve d=op c=pe b=en a=pe y=ra q=5 u=li i=so f=cp x=sp
+butomus-umbellatus p=aq,dr h=3 t=ro s=gl d=ba c=si b=en a=ga n=pa y=ra q=6 u=li i=om f=fo x=rh
+lilium-candidum p=dr h=3 t=ro s=gl d=al,ba c=si b=en a=se n=pa y=ra q=6 u=li i=gr f=cp o=ar x=bu
+hemerocallis-fulva p=to h=2,3 t=ro s=gl d=ba c=si b=en a=ga n=pa y=ra q=6 u=so,li i=cy,gr f=cp x=rh
+# Lot24
+campsis-radicans p=gr,li h=4 t=ro s=gl d=op c=pe b=de a=pe n=pn y=bi q=5 u=so i=cy,gr f=cp
+tradescantia-fluminensis p=et h=1,2 t=ro s=gl d=al c=si b=en a=ga n=pa y=ra q=3 u=li i=cy f=cp x=st
+tradescantia-virginiana p=dr,to h=2 t=ro s=gl d=al c=si b=en a=ga n=pa y=ra q=3 u=li i=om,cy f=cp
+sempervivum-tectorum p=ro h=1,2 t=ro s=ve,gl d=ba,al c=si b=en a=se y=ra q=+ u=li i=cy f=fo x=ch,st
+geranium-sanguineum p=to,et h=1,2 t=ro s=ve d=op c=si,pa b=dc,lo a=pe n=pm y=ra q=5 u=li i=so f=be x=rh,sp
+hibiscus-trionum p=dr h=1,2 t=ro s=ve d=al c=si,pa b=lo,dc a=pe n=pm y=ra q=5 u=li i=so f=cp x=sp
+abutilon-theophrasti p=dr h=3,4 t=ro s=ve,to d=al c=si b=cr,de,en a=pe n=pm y=ra q=5 u=li i=so f=fo,cp x=sp
+catananche-coerulea p=dr,ro h=2,3 t=ro s=ve d=ba,al c=si b=en,de a=se n=pa y=ra i=ca k=li f=ak,ai
+fagopyrum-esculentum p=dr h=2 t=ro s=gl d=al c=si b=en a=pe,se n=pm y=ra q=5 u=li i=gr,co f=ak x=oc
+trifolium-incarnatum p=dr h=1,2 t=ro s=ve d=al c=tr b=en,de a=pe n=pn y=bi q=5 i=ep f=go x=sp
+lathyrus-tuberosus p=gr,et h=2,3 t=ca s=gl d=al c=pe b=en a=pe y=bi q=5 i=gr f=go o=ar x=vr,sp,ch
+helianthemum-nummularium p=et,li h=1,2 t=ro s=ve d=op c=si b=en a=pe n=pn y=ra q=5 u=li i=cy,gr f=cp x=sp
+phlomis-fruticosa p=li h=3 t=ca s=to d=op c=si b=en,cr a=pe n=pn y=bi q=5 u=so i=ve f=te o=ar
+filipendula-vulgaris p=ro,dr h=2,3 t=ro,cn s=gl d=ba,al c=pe b=dc,de a=pe y=ra q=6,5 u=li i=pa,co f=ak x=sp,ch
+hypericum-androsaemum p=li h=2,3 t=ro,cn s=gl d=op c=si b=en a=se n=pn y=ra q=5 u=li i=cy,co f=ba,cp o=ar
+geranium-columbinum p=et,dr h=1,2 t=ro s=ve d=op c=si,pa b=dc a=pe n=pm y=ra q=5 u=li i=so,cy f=be x=sp
+orchis-anthropophora p=dr h=1,2 t=ro s=gl d=ba,al c=si b=en a=ga,em n=pa y=bi i=ep f=cp x=bu
+himantoglossum-robertianum p=dr h=2 t=ro s=gl d=ba,al c=si b=en a=ga,em n=pa y=bi i=ep f=cp o=ar x=bu,ep
+serapias-lingua p=dr h=1,2 t=ro s=gl d=al,ba c=si b=en a=ga n=pa y=bi i=ep f=cp x=bu,st
+cornus-mas p=li h=4 t=ro s=ve d=op c=si b=en a=pe n=pn y=ra q=4 u=li i=om f=dr
+hyacinthus-orientalis p=dr h=1,2 t=ro s=gl d=ba c=si b=en a=ga n=pa y=ra q=6 u=so i=gr f=cp o=ar x=bu
+berberis-vulgaris p=li h=3,4 t=cn,ro s=ep d=al c=si b=de,ep a=pe n=pn y=ra q=6 u=li i=gr f=ba
+sparganium-erectum p=aq,dr h=2,3 t=ro s=gl d=al,ba c=si b=en a=ga n=pa y=nu q=0 i=gl f=ak,dr x=rh
+potentilla-recta p=dr h=2 t=ro s=ve d=al c=pa b=de a=pe n=pn y=ra q=5 u=li i=cy,co f=ak x=sp
+athyrium-filix-foemina p=to h=2,3 t=ro s=gl,ac d=ba c=bi b=de,dc a=pe y=nu q=0 f=sp x=rh
 '''
 def lire(m):return {k:v.split(',') for k,v in (x.split('=') for x in m)}
 CAR={};com={}
