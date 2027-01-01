@@ -1,10 +1,10 @@
 """Verifie que le retour arriere ramene au meme endroit, que l'onglet dore defile et que les categories restent en haut. Images dans /tmp/grimoire/place.jpg"""
-import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T="/tmp/grimoire";os.makedirs(T,exist_ok=True)
+import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T=os.environ.get("GRIMOIRE_TMP","/tmp/grimoire");os.makedirs(T,exist_ok=True)
 import http.server,threading,functools,cv2,numpy as np
 from playwright.sync_api import sync_playwright
 class H(http.server.SimpleHTTPRequestHandler):
     def log_message(s,*a): pass
-srv=http.server.ThreadingHTTPServer(('127.0.0.1',8133),functools.partial(H,directory=R)); threading.Thread(target=srv.serve_forever,daemon=True).start(); B='http://127.0.0.1:8133/'
+srv=http.server.ThreadingHTTPServer(('127.0.0.1',8134),functools.partial(H,directory=R)); threading.Thread(target=srv.serve_forever,daemon=True).start(); B='http://127.0.0.1:8134/'
 er=[]; I=[]
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']); x=b.new_context(viewport={'width':393,'height':851},device_scale_factor=1.3,has_touch=True,is_mobile=True,locale='fr-FR',timezone_id='Europe/Paris'); g=x.new_page(); g.on('pageerror',lambda e:er.append(str(e)[:300]))

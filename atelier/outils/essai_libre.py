@@ -67,6 +67,9 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     g.wait_for_selector('.carte')
     g.context.set_offline(True)
     g.reload();g.wait_for_selector('.carte')
+    # Depuis l'essai-35, un chapitre n'entre dans le quiz que si elle le choisit.
+    assert E("aRevoir()===10&&![...CHOIXG.values()].some(x=>x.quiz)")
+    E("for(const id of ['carte','fleur'])CHOIXG.set(id,{id,quiz:Date.now(),maj:Date.now()})")
     assert E("JA.pieces===400&&JA.jeux.carre.niv===4&&JA.jeux.carre.rec===42&&D.size===4&&RV.size===13&&aRevoir()===11")
     assert E("async()=>{const c=(await tx('copies','readonly',s=>s.getAll())).at(-1);return c.revisions.length===13&&c.jeu[0].jour.p===117}")
     aller('jeux')

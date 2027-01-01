@@ -1,5 +1,5 @@
 """Essai du quiz et des chapitres lus : on part de la version en ligne (HEAD) avec des trouvailles, on met a jour, on lit, on repond, le temps passe, on sauvegarde, on restaure."""
-import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T="/tmp/grimoire";os.makedirs(T,exist_ok=True)
+import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T=os.environ.get("GRIMOIRE_TMP","/tmp/grimoire");os.makedirs(T,exist_ok=True)
 import http.server,threading,functools,shutil,subprocess,zipfile,json,sys
 from playwright.sync_api import sync_playwright
 REF=sys.argv[1] if len(sys.argv)>1 else 'HEAD'

@@ -1,5 +1,5 @@
 """Essai des trouvailles multiples, de l'album vers la carte, des recoltes et de leur qualite, de la lecture du jour. Part de la version en ligne avec une progression, met a jour. python3 essai_recoltes.py [commit]"""
-import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T="/tmp/grimoire";os.makedirs(T,exist_ok=True)
+import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T=os.environ.get("GRIMOIRE_TMP","/tmp/grimoire");os.makedirs(T,exist_ok=True)
 import http.server,threading,functools,shutil,subprocess,sys,zipfile,json
 from playwright.sync_api import sync_playwright
 REF=sys.argv[1] if len(sys.argv)>1 else 'HEAD'

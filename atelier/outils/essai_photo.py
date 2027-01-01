@@ -1,5 +1,5 @@
 """Essai du viseur, de la galerie, du brouillon et d une photo de 12 Mpx."""
-import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T="/tmp/grimoire";os.makedirs(T,exist_ok=True)
+import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T=os.environ.get("GRIMOIRE_TMP","/tmp/grimoire");os.makedirs(T,exist_ok=True)
 import http.server,threading,functools
 from playwright.sync_api import sync_playwright
 class H(http.server.SimpleHTTPRequestHandler):

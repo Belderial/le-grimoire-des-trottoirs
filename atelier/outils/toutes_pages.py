@@ -1,8 +1,9 @@
+import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))
 import http.server,threading,functools
 from playwright.sync_api import sync_playwright
 class H(http.server.SimpleHTTPRequestHandler):
     def log_message(s,*a): pass
-srv=http.server.ThreadingHTTPServer(('127.0.0.1',8152),functools.partial(H,directory='/home/claude/le-grimoire-des-trottoirs')); threading.Thread(target=srv.serve_forever,daemon=True).start();B='http://127.0.0.1:8152/';er=[]
+srv=http.server.ThreadingHTTPServer(('127.0.0.1',8152),functools.partial(H,directory=R)); threading.Thread(target=srv.serve_forever,daemon=True).start();B='http://127.0.0.1:8152/';er=[]
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']);g=b.new_page(viewport={'width':360,'height':760});g.on('pageerror',lambda e:er.append(str(e)));g.goto(B);g.wait_for_selector('#menu a')
     # tous les enfants d'une feuille restent dedans, sur toutes les pages

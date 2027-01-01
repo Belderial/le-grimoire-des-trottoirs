@@ -1,5 +1,5 @@
 """Pile de photos : affichage, doigt dans les deux sens, boutons, defilement vertical, credits."""
-import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T="/tmp/grimoire";os.makedirs(T,exist_ok=True)
+import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T=os.environ.get("GRIMOIRE_TMP","/tmp/grimoire");os.makedirs(T,exist_ok=True)
 import http.server,threading,functools,json
 from playwright.sync_api import sync_playwright
 import cv2,numpy as np

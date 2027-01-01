@@ -1,5 +1,5 @@
 """Essai complet : hors ligne, trouvailles, sauvegarde, restauration, mise a jour sans perte."""
-import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T="/tmp/grimoire";os.makedirs(T,exist_ok=True)
+import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T=os.environ.get("GRIMOIRE_TMP","/tmp/grimoire");os.makedirs(T,exist_ok=True)
 import http.server,threading,functools,shutil,os,json,subprocess,zipfile,io,re,sys
 from playwright.sync_api import sync_playwright
 W=T+'/srv'; A=W+'/le-grimoire-des-trottoirs'; shutil.rmtree(W,ignore_errors=True); shutil.copytree(R,A,ignore=shutil.ignore_patterns('.git'))

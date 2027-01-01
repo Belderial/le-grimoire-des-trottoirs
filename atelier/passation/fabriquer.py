@@ -38,7 +38,8 @@ annexe=lambda t:re.sub(r'^(#+) ',r'#\1 ',t,flags=re.M)
 fiche='## Une fiche complète\n\n```json\n'+json.dumps(next(p for p in C['plantes'] if p.get('photos')and p['n']>262),ensure_ascii=False,indent=1)+'\n```\n'
 cap='<h1>Annexe A. Captures de l\'appli</h1><p>Prises en mode testeur : d\'où le bandeau rouge, absent de la vraie partie.</p><div class="caps">'+''.join(f'<figure><img src="data:image/webp;base64,{base64.b64encode(open(p,"rb").read()).decode()}"><figcaption>{os.path.basename(p)[:-5].replace("-"," ")}</figcaption></figure>' for p in sorted(glob.glob(D+'captures/*.webp'),key=os.path.getmtime))+'</div>'
 prive=md(lire(sys.argv[2])) if len(sys.argv)>2 else ''
-corps=prive+md(lire(D+'GUIDE.md'))+cap+'<h1>Annexe B. Notes de travail détaillées (SUITE.md)</h1>'+md(re.sub(r'^# .*\n','',annexe(lire('atelier/SUITE.md'))))+'<h1>Annexe C. Le contenu</h1>'+md(fiche)+''.join(md(annexe(lire(D+x))) for x in('cartes-faites.md','cartes-restantes.md','guides.md'))+'<h1>Annexe D. Le code</h1>'+md(annexe(lire(D+'index-code.md')))
+note=lambda n:lire(f'atelier/notes/{n}.md');haut='projet code cartes guides quiz identifier rpg jardin dessin tests'.split()
+corps=prive+md(lire('AGENTS.md'))+''.join(md(note(n)) for n in haut)+cap+'<h1>Annexe B. Journal</h1>'+md(re.sub(r'^# .*\n','',annexe(note('journal'))))+'<h1>Annexe C. Le contenu</h1>'+md(fiche)+''.join(md(annexe(lire(D+x))) for x in('cartes-faites.md','cartes-restantes.md','guides.md'))+'<h1>Annexe D. Le code</h1>'+md(annexe(lire(D+'index-code.md')))
 T=re.findall(r'<h1>(.*?)</h1>',corps);i=[-1]
 def ancre(m):i[0]+=1;return f'<h1 id="s{i[0]}">{m[1]}</h1>'
 corps=re.sub(r'<h1>(.*?)</h1>',ancre,corps)

@@ -1,5 +1,5 @@
 """Essai de l'îlot, du mode construction, du mode testeur et des fiches qui glissent. Part d'une version d'avant l'îlot avec un jardin planté. python3 essai_ilot.py [commit]"""
-import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T="/tmp/grimoire";os.makedirs(T,exist_ok=True)
+import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T=os.environ.get("GRIMOIRE_TMP","/tmp/grimoire");os.makedirs(T,exist_ok=True)
 import http.server,threading,functools,shutil,subprocess,sys,json
 from playwright.sync_api import sync_playwright
 REF=sys.argv[1] if len(sys.argv)>1 else '6a2189a'

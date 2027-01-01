@@ -1,5 +1,5 @@
 """Essai du personnage, de la preparation, des corrections, du bilan et de la seance de quiz du jour. Part de la version en ligne avec un jardin, puis met a jour. python3 essai_perso.py [commit]"""
-import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T="/tmp/grimoire";os.makedirs(T,exist_ok=True)
+import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T=os.environ.get("GRIMOIRE_TMP","/tmp/grimoire");os.makedirs(T,exist_ok=True)
 import http.server,threading,functools,shutil,subprocess,sys
 from playwright.sync_api import sync_playwright
 REF=sys.argv[1] if len(sys.argv)>1 else 'HEAD'

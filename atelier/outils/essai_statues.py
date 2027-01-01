@@ -1,5 +1,5 @@
 """Essai du quiz des plantes, des statues, de la couleur cachée dans les mini-jeux et de la progression. python3 essai_statues.py [commit d'avant]"""
-import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T="/tmp/grimoire";os.makedirs(T,exist_ok=True)
+import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T=os.environ.get("GRIMOIRE_TMP","/tmp/grimoire");os.makedirs(T,exist_ok=True)
 import http.server,threading,functools,shutil,subprocess,sys,atexit
 from playwright.sync_api import sync_playwright
 REF=sys.argv[1] if len(sys.argv)>1 else 'c0' ;REF=subprocess.run(['git','-C',R,'log','--format=%h','--grep=essai-23','-1'],capture_output=True,text=True).stdout.strip() if REF=='c0' else REF

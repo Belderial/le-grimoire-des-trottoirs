@@ -1,10 +1,10 @@
 """Joue a Petit Jardin et aux mini-jeux avec une horloge simulee, puis mise a jour, sauvegarde et restauration. Captures dans /tmp/grimoire. Ex. : python3 essai_jardin.py [largeur]"""
-import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T="/tmp/grimoire";os.makedirs(T,exist_ok=True)
+import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T=os.environ.get("GRIMOIRE_TMP","/tmp/grimoire");os.makedirs(T,exist_ok=True)
 import http.server,threading,functools,sys,json,datetime
 from playwright.sync_api import sync_playwright
 class H(http.server.SimpleHTTPRequestHandler):
     def log_message(s,*a): pass
-srv=http.server.ThreadingHTTPServer(('127.0.0.1',8141),functools.partial(H,directory=R)); threading.Thread(target=srv.serve_forever,daemon=True).start(); B='http://127.0.0.1:8141/'
+srv=http.server.ThreadingHTTPServer(('127.0.0.1',8142),functools.partial(H,directory=R)); threading.Thread(target=srv.serve_forever,daemon=True).start(); B='http://127.0.0.1:8142/'
 LG=int(sys.argv[1]) if len(sys.argv)>1 else 393; er=[]
 IDS="bellis-perennis hedera-helix taraxacum-officinale urtica-dioica viola-odorata cymbalaria-muralis lamium-purpureum stellaria-media trifolium-repens plantago-lanceolata senecio-vulgaris chelidonium-majus".split()
 SEME="""async l=>{for(const id of l){const x={id,date:'2026-12-20',lieu:'',note:'',photo:null,maj:Date.now()};await tx('trouvailles','readwrite',s=>s.put(x));D.set(id,x)}for(const id of ['deux','feuilles','lait','vies','fruits','familles']){const x={id,quand:new Date().toISOString()};await tx('lus','readwrite',s=>s.put(x));LU.set(id,x)}}"""

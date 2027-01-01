@@ -1,0 +1,44 @@
+# Journal des versions
+
+Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en haut de la liste.
+
+## Versions
+
+- 1er janvier 2027, atelier seulement, l’appli ne change pas. Notes rangées par thème dans `atelier/notes` (elles remplacent `SUITE.md` et `GUIDE.md`), `AGENTS.md` ne demande plus qu’une note par tâche. Nouveaux `tester.py` et `lot.py`. Essais `libre` et `repiquage` remis à jour : ils attendaient le quiz d’avant l’essai-35 et six Orchidacées.
+- Essai-36 du 31 décembre 2026. 447 cartes, 68 familles, 76 guides (plus les deux pages de terrain intégrées), 150 mots de glossaire et 724 photos. Les listes de `passation` et l’index du code sont à jour. Les captures de `passation` montrent encore l’essai-25.
+- Le jardin reste à la version 7. La migration de l’essai-28 remet uniquement la fatigue des jeux à zéro. Elle garde les records, les niveaux et les statistiques. Les règles ci-dessous tiennent compte de la pluie, du paillis et des soins de l’essai-26, puis de la séparation des déplacements de plantes et de tuiles dans l’essai-27. Le dernier onglet s’appelle désormais RPG. Les adresses des pages et la base restent les mêmes.
+
+- Première vague terminée le 29 décembre 2026 : 261 cartes, soit les 73 plantes très communes et les 188 communes de l'inventaire, sans les arbres.
+- Deuxième vague, 178 peu communes faites. Cartes 262 à 297 dans `plantes13.py`, 298 à 307 dans `plantes14.py` et 308 à 347 dans `plantes15.py`. Chacune des 40 cartes de l’essai-27 a une photo du Muséum et une de Commons. Depuis le retrait des questions de sosies, ces 40 cartes ajoutent 160 questions à mesure des trouvailles et le jardin en propose 200, cinq par espèce. Les chapitres ne changent pas.
+- Essai-30, cartes 348 à 377 dans `plantes16.py`. 30 espèces du Muséum, 16 photos de Boris Presseq et 30 photos de Commons. Six espèces n’ont qu’un seul relevé. Le Trèfle pied-de-lièvre (*Trifolium arvense*) est distinct du Trèfle des champs (*T. campestre*) déjà présent. Le lien du Lamier hybride pointe vers le genre, faute de page française à son nom.
+- Deux familles et leurs statues. Pour les effectifs approximatifs, voir [VicFlora, Linaceae](https://vicflora.rbg.vic.gov.au/flora/taxon/51396cf8-7a7f-412d-8b9a-e60953b3deb5) et [Flora of China, Resedaceae](https://www.iplant.cn/foc/pdf/Resedaceae.pdf). Les fiches donnent les références par espèce. Les quatre statuts comestibles du lot ont deux sources au moins. Les alertes concernant les animaux ou une partie particulière sont précisées dans les usages.
+- Test depuis `7011132` avec partie en cours et redémarrage hors ligne. Les 30 cartes ajoutent automatiquement 120 questions à mesure des trouvailles et 150 au jardin. Les caractères de l’identification sont dans `caracteres.py`. Aucun changement du code de jeu ni de la sauvegarde.
+- Essai-31, cartes 378 à 397 dans `plantes17.py`. Ces 20 espèces ont chacune au moins deux relevés dans l’inventaire. Les 27 photos comprennent 5 clichés du Muséum et 22 de Wikimedia Commons. Pour la Fougère-aigle, deux vues de Commons permettent de détailler la fronde. La Violette de Rivinus a aussi deux vues de Commons. Les références et les crédits figurent dans chaque fiche.
+- Quatre nouvelles familles avec leurs statues. Pour les effectifs approximatifs, voir [Kew, Acanthaceae](https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30000618-2/general-information), [Kew, Alismataceae](https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77126755-1/general-information), [Kew, Dennstaedtiaceae](https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A17434830-1/general-information) et [VicFlora, Commelinaceae](https://vicflora.rbg.vic.gov.au/flora/taxon/0dcf81d2-5157-4998-9f5a-7df2643d1bd9).
+- Test depuis `cf1fd49` avec partie en cours et redémarrage hors ligne. Les 377 fiches précédentes restent identiques. Les 20 nouvelles apportent automatiquement 80 questions de révision au fil des découvertes et 100 questions au jardin. Les caractères pour Identifier sont dans `caracteres.py`. Aucun changement du format de sauvegarde.
+- Essai-34, cartes 398 à 437 dans `plantes18.py`. Ces 40 plantes peu communes appartiennent à des familles déjà présentes. Les 44 photos comprennent un cliché du Muséum (Faux millet) et 43 de Wikimedia Commons. Six fiches n’ont qu’un seul lieu. Le deuxième relevé de Sisymbre officinal ne précise pas l’année.
+- `reste.py` regroupe [Ophrys aranifera et Ophrys sphegodes selon Kew](https://powo.science.kew.org/taxon/647758-1) sur la carte 398. Les deux noms permettent de la retrouver. Les fiches donnent les références pour les quatre plantes classées comestibles.
+- Mise à jour depuis `4dc8252` avec une partie en cours et redémarrage hors ligne. Les 397 fiches précédentes restent identiques. Les 40 nouvelles apportent 160 questions de révision au fil des découvertes et 200 questions au jardin. Caractères d’identification dans `caracteres.py`.
+- Essai-36, cartes 438 à 447, `plantes19.py`. Les 15 taxons de l’inventaire sous Amaranthaceae, Chenopodiaceae et Chenopodiacées ont leur carte. 2 PC, 6 R et 2 RR ajoutées. 3 photos du Muséum et 17 de Wikimedia Commons. Un seul relevé pour quatre espèces. L’identifiant 443 reprend le nom de l’inventaire et le nom affiché suit [Kew](https://powo.science.kew.org/taxon/77401500-1). L’article de Wikipédia existe en anglais. La feuille de l’amarante penchée est corrigée selon [Flora Helvetica](https://www.infoflora.ch/fr/flore/amaranthus-deflexus.html).
+- Les dix cartes apportent 40 questions de révision et 50 au jardin. Mise à jour depuis `913d2a7` avec partie en cours. Les identifiants précédents restent inchangés.
+- `python3 atelier/outils/reste.py PC` donne encore 59 plantes hors arbres, dont 15 avec photo du Muséum. Ne pas doubler le Jonc glauque, n° 249. `reste.py` regroupe Juncus inflexus avec [Juncus glaucus, synonyme selon Kew](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77242800-1). La carte garde son identifiant. Après les peu communes viendront les rares (`R`, `RR`), les champignons et les arbres, sur demande.
+- Prévu plus tard : des cartes d'avertissement pour les sosies dangereux.
+
+## Jusqu'à l'essai-25
+
+| Version | Date | Contenu |
+|---|---|---|
+| départ | 28 déc. 2026 | Dix styles essayés sur une carte. Elle choisit le n° 10, « théâtre de papier ». |
+| essai-1 et suivants | 28 déc. | 12 premières cartes, photos, sauvegarde, hors ligne. Correction d'un plantage au retour de l'appareil photo. |
+| jusqu'à essai-15 | 28 et 29 déc. | 261 cartes : toutes les plantes très communes et communes. Arbre des familles, quêtes, petit livre de botanique, glossaire, quiz, retour à la bonne place. |
+| essai-16, 17 | 29 déc. | Petit Jardin et cinq mini-jeux, équilibre à vingt minutes par jour. |
+| essai-18 | 29 déc. | Vraies photos, empilées dans les fiches. |
+| essai-19 | 29 déc. | Onglet Identifier, album à identifier plus tard, passage vers Pl@ntNet. |
+| essai-20 | 29 déc. | Personnage, talents, objets, préparation des jeux, quiz du jour. |
+| essai-21 | 29 déc. | 36 cartes peu communes (262 à 297), 19 guides de terrain. |
+| essai-22 | 29 déc. | Plusieurs trouvailles par plante, récoltes, qualités, arbre des récoltes, lecture du jour. |
+| essai-23 | 30 déc. | Le jardin devient un îlot, mode construction, mode testeur. |
+| essai-24 | 30 déc. | Quiz d'une plante du jardin, statues des familles, page Progression, couleurs cachées dans les jeux. |
+| essai-25 | 30 déc. | 10 cartes peu communes (298 à 307), avec la seule photo du Muséum. |
+
+`git log` donne le détail. Il n'y a aucun travail en cours : tout est poussé et en ligne.
