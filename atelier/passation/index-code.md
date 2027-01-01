@@ -2,6 +2,13 @@
 
 Fonctions et constantes globales de chaque fichier, dans l'ordre, avec les commentaires du code. Écrit par `atelier/passation/fabriquer.py`.
 
+## reprise.js
+
+Reprendre sans attendre. Android ferme souvent l'appli dès qu'on la quitte, pour libérer sa mémoire : au retour, elle redémarre. (ligne 2)
+
+`REP`
+
+
 ## testeur.js
 
 Mode testeur : une partie d'essai, dans une autre base et d'autres réglages. La vraie partie n'est ni lue ni écrite pendant ce temps. (ligne 2)
@@ -115,79 +122,81 @@ Les longs délais de l'ancien tirage repartent au nouveau rythme. (ligne 52)
 
 Les anciennes heures de repos n'ont plus cours. Les niveaux, (ligne 61)
 
+Version 8 : la loupe de laiton n'existe plus. Celle qu'on possédait est remboursée, une seule fois. (ligne 67)
+
 `garderJ`
 
-les règles (ligne 70)
+les règles (ligne 76)
 
 `saison`, `dureeJ`, `pousseMs`, `repart`, `autour`, `parVent`, `pollinisee`, `sousHotel`, `protegee`, `valeur`, `prixTuile`, `prixGraine`, `ruches`, `prixSoin`, `vivantes`, `futsPoses`, `pluieJ`, `capaciteJ`, `placeEau`, `pailleJ`, `boitJ`, `manque`, `pucerons`, `avancer(t,now=Date.now()`, `remplir(now=Date.now()`, `humide`, `etat(t)`
 
-Sous le voile, les heures notées glissent avec le temps : le jardin se réveille comme il s'est endormi. (ligne 112)
+Sous le voile, les heures notées glissent avec le temps : le jardin se réveille comme il s'est endormi. (ligne 118)
 
 `glisserT`, `glisserJ(j,d)`, `avancerTout()`
 
-Chaque plante trouvée dans la vraie vie offre un sachet, une seule fois. (ligne 116)
+Chaque plante trouvée dans la vraie vie offre un sachet, une seule fois. (ligne 122)
 
-`offrir()`, `aFaire`
+`offrir()`
 
-petits mots (ligne 119)
+Rien au jardin sans sa carte : une plante retirée du deck emporte ses graines et ses pieds. La retrouver offrira un nouveau sachet. (ligne 124)
+
+`retirerIntrus()`, `aFaire`
+
+petits mots (ligne 131)
 
 `temps`, `enJours`, `sous`, `SOLEIL`, `jauges`
 
-La moitié droite de chaque dessin contient la plante adulte. Seule son échelle varie. (ligne 125)
+La moitié droite de chaque dessin contient la plante adulte. Seule son échelle varie. (ligne 137)
 
 `plante(t)`
 
-Dans le jardin, seule la plante se déplace. Construire garde la tuile entière. (ligne 130)
+Dans le jardin, seule la plante se déplace. Construire garde la tuile entière. (ligne 142)
 
 `repiquage`, `peutRecevoir`, `tuile`, `choisirSol(t)`, `replanter(t)`
 
-L'heure du ciel suit à peu près le soleil de Toulouse. (ligne 152)
+L'heure du ciel suit à peu près le soleil de Toulouse. (ligne 164)
 
-`ciel()`, `pilulePiece`, `bourse`
+`ciel()`, `pilulePiece`, `bourse`, `outils()`
 
-Ce que chaque tuile libre peut recevoir, en variant les plantes autant que possible. (ligne 156)
-
-`semis()`, `outils()`
-
-la page du jardin (ligne 165)
+la page du jardin (ligne 175)
 
 `tempsPaillis`, `etatPaillis`, `conseil`, `vueJardin(a)`, `majJardin()`, `boiteJ`
 
-Une pièce qui s'envole, des gouttes qui tombent. (ligne 187)
+Une pièce qui s'envole, des gouttes qui tombent. (ligne 197)
 
 `envol(i,t,cl='')`, `gouttes(i)`, `assoiffees`
 
-L'eau va d'abord aux plus assoiffées. On ne paie que ce qui manque : arroser tôt ne gaspille rien. (ligne 191)
+L'eau va d'abord aux plus assoiffées. On ne paie que ce qui manque : arroser tôt ne gaspille rien. (ligne 201)
 
 `arroser(L)`
 
-Recalculer la place après la pluie, même si le marché est resté ouvert. (ligne 198)
+Recalculer la place après la pluie, même si le marché est resté ouvert. (ligne 208)
 
 `acheterEau(n)`, `recolter(i,seul=true,fois=1)`
 
-Une graine arrive dans une terre à peine humide : il faut l'arroser. (ligne 214)
+Une graine arrive dans une terre à peine humide : il faut l'arroser. (ligne 224)
 
 `semer(i,id)`
 
-Un soin sort de la réserve, ou s'achète sur-le-champ. (ligne 219)
+Un soin sort de la réserve, ou s'achète sur-le-champ. (ligne 229)
 
 `soin(k,i)`, `ligneGraine`, `iconeSoin`, `accessibleSoin`, `boutonSoin`, `nomEquipement`, `dessinEquipement`, `ouvrirEquipement(i)`, `ouvrirTuile(i)`, `deplacer`, `changer(i)`
 
-Une autre nature de sol doit convenir aux voisines, et ne pas priver un trottoir de son muret. (ligne 279)
+Une autre nature de sol doit convenir aux voisines, et ne pas priver un trottoir de son muret. (ligne 289)
 
-le marché (ligne 282)
+le marché (ligne 292)
 
 `marchePaillis()`, `marcheEau(n)`, `marcheSoins(n)`, `vueMarche()`, `aideJ`
 
-Les gestes du jardin ; renvoie vrai si le geste était pour lui. (ligne 337)
+Les gestes du jardin ; renvoie vrai si le geste était pour lui. (ligne 347)
 
 `gesteJardin(d)`
 
-ouverture, sauvegarde (ligne 374)
+ouverture, sauvegarde (ligne 383)
 
 `ouvrirJ()`
 
-Un jardin restauré reprend là où il en était : le temps passé dans le fichier ne compte pas. (ligne 376)
+Un jardin restauré reprend là où il en était : le temps passé dans le fichier ne compte pas. (ligne 385)
 
 `rendreJ(l,quand)`
 
@@ -348,103 +357,107 @@ Pourcentage de la prochaine partie. Le score reste en points. (ligne 20)
 
 Le score garde son échelle pour les records. Le lot croît à chaque réponse. (ligne 26)
 
-`creditJeu(points)`, `erreurJeu(points)`, `gainJeu`, `payer({id,brut,lot},ms=0,terminee=true)`
+`creditJeu(points)`, `erreurJeu(points)`
 
-les plantes d'une partie : celles du deck, complétées par les prochaines à trouver (ligne 44)
+Pendant la partie, on montre le lot seul. Le multiplicateur et la série s'appliquent à la fin, et calculJ les écrit. (ligne 35)
+
+`lotJ`, `gainJeu`, `calculJ`, `payer({id,brut,lot},ms=0,terminee=true)`
+
+les plantes d'une partie : celles du deck, complétées par les prochaines à trouver (ligne 47)
 
 `bassin()`, `lu`, `groupeDe`, `ENTIERE`
 
-Des critères vrais ou faux pour une plante. ch : le chapitre qui ouvre le critère. (ligne 53)
+Des critères vrais ou faux pour une plante. ch : le chapitre qui ouvre le critère. (ligne 56)
 
 `DE`, `criteres()`
 
-le cadre commun (ligne 68)
+le cadre commun (ligne 71)
 
 `barreJ`, `majBarre`
 
-Ce qui manque pour ouvrir un jeu, ou rien. Le carré montre chaque plante une seule fois : il en faut au moins la moitié de ses 36 cases. (ligne 71)
+Ce qui manque pour ouvrir un jeu, ou rien. Le carré montre chaque plante une seule fois : il en faut au moins la moitié de ses 36 cases. (ligne 74)
 
 `MIN_J`, `manqueJ(id)`, `vueJeux()`, `vueJeu(id)`
 
-La préparation : la partie est tirée au sort avant le départ, et sa fiche dit ce qu'il faut savoir. (ligne 91)
+La préparation : la partie est tirée au sort avant le départ, et sa fiche dit ce qu'il faut savoir. (ligne 94)
 
 `nomJeu`, `preparer(id)`, `cartesP`
 
-Ce qui distingue un panier de l'autre. (ligne 111)
+Ce qui distingue un panier de l'autre. (ligne 114)
 
 `motTri(t,k)`, `ficheJ(id,S)`, `stopJ()`, `dureeP`, `plusTard`, `jouer(id)`
 
-Une boucle qui s'arrête quand l'appli passe derrière. dt en secondes, jamais plus d'un dixième. (ligne 135)
+Une boucle qui s'arrête quand l'appli passe derrière. dt en secondes, jamais plus d'un dixième. (ligne 138)
 
 `boucle(f)`, `faute`
 
-La correction reste à l'écran jusqu'à ce qu'on ait lu. Le chrono attend. (ligne 139)
+La correction reste à l'écran jusqu'à ce qu'on ait lu. Le chrono attend. (ligne 142)
 
 `corriger(o,suite)`, `vignette`, `perdreVie()`
 
-parfait et gagne changent le niveau : le jeu suit la joueuse, dans les deux sens. (ligne 146)
+parfait et gagne changent le niveau : le jeu suit la joueuse, dans les deux sens. (ligne 149)
 
 `finir(gagne,titre)`
 
-Le bilan a sa propre adresse : on y revient après avoir lu une fiche. (ligne 151)
+Le bilan a sa propre adresse : on y revient après avoir lu une fiche. (ligne 154)
 
 `garderB`, `vueBilan()`, `mini`
 
-L'averse (ligne 162)
+L'averse (ligne 165)
 
 `FEM`, `lesTris(B=bassin()`
 
-Un petit deck peut ne fournir aucune des paires habituelles. (ligne 173)
+Un petit deck peut ne fournir aucune des paires habituelles. (ligne 176)
 
-Au moins un tri de plantes par partie ; les chapitres prennent le reste. (ligne 184)
+Au moins un tri de plantes par partie ; les chapitres prennent le reste. (ligne 187)
 
 `averse()`, `manche()`, `tomber()`, `envoyer(k)`
 
-L'échoppe (ligne 217)
+L'échoppe (ligne 220)
 
 `echoppe()`, `etaler`
 
-Une demande a toujours au moins une réponse à l'étal, et jamais plus de cinq. (ligne 227)
+Une demande a toujours au moins une réponse à l'étal, et jamais plus de cinq. (ligne 230)
 
 `demande()`, `arrivee()`, `fileJ()`, `trier`, `partir(c,content)`
 
-Pourquoi cette plante ne convient pas, en deux mots. (ligne 244)
+Pourquoi cette plante ne convient pas, en deux mots. (ligne 247)
 
 `refusE`, `servir(i)`
 
-Le carré secret (ligne 254)
+Le carré secret (ligne 257)
 
 `voisinsC(i,w,h)`
 
-Compte les solutions, deux au plus : une grille juste n'en a qu'une. (ligne 256)
+Compte les solutions, deux au plus : une grille juste n'en a qu'une. (ligne 259)
 
 `solutions(w,h,nb,total)`, `themeC(n,B)`
 
-Six colonnes, six rangs, sept aux derniers niveaux si l'écran et le deck suivent. Le reste des cases porte un chiffre. (ligne 264)
+Six colonnes, six rangs, sept aux derniers niveaux si l'écran et le deck suivent. Le reste des cases porte un chiffre. (ligne 267)
 
 `carre()`, `dessineC()`, `caseC(i)`, `raisonC`, `prendre(c,g)`
 
-Les jumelles et le faussaire : dix manches contre la montre (ligne 298)
+Les jumelles et le faussaire : dix manches contre la montre (ligne 301)
 
 `MONTRE`, `chrono(rate)`, `prime`, `tourSuivant(f)`, `genre_`
 
-Les photos où la plante se voit bien : on en tire une au hasard à chaque manche. (ligne 304)
+Les photos où la plante se voit bien : on en tire une au hasard à chaque manche. (ligne 307)
 
 `nettes`, `photosJeu(p)`, `jumelles()`
 
-Deux planches de même taille, une seule espèce en commun. Éviter les sosies si le choix le permet. (ligne 315)
+Deux planches de même taille, une seule espèce en commun. Éviter les sosies si le choix le permet. (ligne 318)
 
 `tourJ()`, `jugerJ(id)`
 
-Les étiquettes d'une plante : la vraie, et une fausse quand elle est sans ambiguïté. (ligne 342)
+Les étiquettes d'une plante : la vraie, et une fausse quand elle est sans ambiguïté. (ligne 345)
 
 `FEUILLE`, `etiquettes(p)`, `faussaire()`, `RUSES`, `tourF()`, `jugerF(i)`
 
-les indices (ligne 374)
+les indices (ligne 377)
 
 `loupe()`
 
-Les gestes des mini-jeux ; renvoie vrai si le geste était pour eux. (ligne 385)
+Les gestes des mini-jeux ; renvoie vrai si le geste était pour eux. (ligne 388)
 
 `gesteJeux(d)`
 
@@ -584,23 +597,23 @@ Les objets. t : place, x : prix, r : talent demandé, b : bonus, v : le cadre du
 
 `PLACES`, `OBJETS`, `NEUF`
 
-couvre : une capuche ou un chapeau cache le dessus de la coiffure (ligne 144)
+couvre : une capuche ou un chapeau cache le dessus de la coiffure (ligne 143)
 
 `avatar(l,porteL={},cadre='0 -10 200 300',cl='')`, `objetSeul`, `moiAussi`
 
-les trois volets : personnage, jardin, quêtes (ligne 158)
+les trois volets : personnage, jardin, quêtes (ligne 157)
 
 `VOLETS`, `voletsP`, `decor`, `BR`, `vuePerso(a)`
 
-créer son personnage (ligne 172)
+créer son personnage (ligne 171)
 
 `creerP()`
 
-les objets (ligne 183)
+les objets (ligne 182)
 
 `effetO`, `ouvertO`, `ouvrirPlace(k)`
 
-Le merle dépose une graine par jour, d'une plante déjà trouvée. (ligne 192)
+Le merle dépose une graine par jour, d'une plante déjà trouvée. (ligne 191)
 
 `merleJ()`, `gestePerso(d)`
 
@@ -908,27 +921,29 @@ Toucher le titre d'une catégorie ouvre la liste des autres. (ligne 332)
 
 fenêtres de choix, aux couleurs du grimoire (ligne 339)
 
-`choisir(titre,options,actuel,fait,cl='')`, `demander(titre,texte,oui,non,fait)`, `calendrier(v,fait)`
+showModal fige toute la page : avec des centaines de cartes, le téléphone met des secondes, surtout si un service d'accessibilité est actif. Ici, un simple fond couvre la page, sans la recalculer. (ligne 340)
 
-ajouter une trouvaille (ligne 351)
+`ouvrirVite(b)`, `choisir(titre,options,actuel,fait,cl='')`, `demander(titre,texte,oui,non,fait)`, `calendrier(v,fait)`
+
+ajouter une trouvaille (ligne 360)
 
 `poser`, `reduire(f)`
 
-L'appareil photo s'ouvre dans l'appli. Passer par celui du telephone ferme l'appli quand la memoire manque, et la photo est perdue. (ligne 354)
+L'appareil photo s'ouvre dans l'appli. Passer par celui du telephone ferme l'appli quand la memoire manque, et la photo est perdue. (ligne 363)
 
 `viser()`, `rappel`, `bandeau(t,b,f)`
 
-sauvegarde : un .zip sans compression, lisible sur un ordinateur (ligne 368)
+sauvegarde : un .zip sans compression, lisible sur un ordinateur (ligne 377)
 
 `TC`, `zip(l)`, `dezip(f)`, `sauver()`, `restaurer()`
 
-gestes (ligne 375)
+gestes (ligne 384)
 
 `deja`
 
-Une fiche se ferme en la glissant vers le bas, à partir de son haut. (ligne 391)
+Une fiche se ferme en la glissant vers le bas, à partir de son haut. (ligne 400)
 
-demarrage (ligne 397)
+demarrage (ligne 406)
 
-La copie précède la migration du jardin, y compris les remboursements. (ligne 404)
+La copie précède la migration du jardin, y compris les remboursements. (ligne 413)
 

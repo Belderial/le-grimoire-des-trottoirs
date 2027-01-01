@@ -5,7 +5,7 @@
 const METAL=['cuivre','bronze vert','argent','or'];
 Object.defineProperty(SOLS,'statue',{value:{nom:'Statue',texte:'',seche:40,boit:0,prix:0,sol:0,eau:0}});/* hors des listes : on ne la vend pas avec les sols */
 const plantesB=n=>C.plantes.filter(p=>p.famille===n),brancheQ=n=>{const l=plantesB(n);return l.length&&l.every(p=>JA.meill[p.id]!==undefined)?Math.min(...l.map(p=>JA.meill[p.id])):-1};
-const statueDe=n=>possede().find(t=>t.st===n),prixStatue=n=>Math.min(800,120+25*plantesB(n).length),nbTuiles=()=>possede().filter(t=>t.s!=='statue'&&t.s!=='tonneau').length;
+const statueDe=n=>possede().find(t=>t.st===n),prixStatue=n=>Math.round(Math.min(800,120+25*plantesB(n).length)*(porte('chat')?.75:1)),nbTuiles=()=>possede().filter(t=>t.s!=='statue'&&t.s!=='tonneau').length;
 const imgStatue=n=>`img/statues/${n.normalize('NFD').replace(/[^\x00-\x7f]/g,'').toLowerCase()}.webp`;
 /* Une branche complète, ou qui change de couleur : renvoie ce qu'il faut en dire. */
 function majBranche(n){

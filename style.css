@@ -140,3 +140,5 @@ dl.feuille{margin:0 0 14px;gap:14px}dl.feuille dt{font:21px/1.2 Macondo;color:#6
 .chapitre button .i{width:17px;height:17px;stroke-width:2.2}
 @media(min-width:420px){.chapitre img,.chapitre .dessin,.chapitre .gros{width:74px;height:74px}.chapitre p{font-size:16px}.chapitre h2{font-size:23px}.chapitre aside{flex-basis:118px}}
 @media(max-width:350px){.chapitre img,.chapitre .dessin,.chapitre .gros{width:42px;height:42px}.chapitre h2{font-size:19px}}
+/* la liste ouverte sans figer la page (ouvrirVite) */
+#fondchoix{position:fixed;inset:0;z-index:40;background:rgba(18,10,31,.72);touch-action:none}#fondchoix[hidden]{display:none}#choix.vif{position:fixed;inset:0;z-index:41}

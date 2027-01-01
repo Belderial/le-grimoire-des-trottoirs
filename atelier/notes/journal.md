@@ -58,5 +58,6 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 | essai-53 | 1er janv. 2027 | 50 cartes (718 à 767) dans `plantes27.py`, avec `herbe27` pour les herbes ; 1 famille : Anacardiacées. Photo du Muséum du souchet brun écartée (douteuse, on dirait un souchet vigoureux). Restent 48 cartes sans les arbres. |
 | essai-54 | 1er janv. 2027 | Crédits de photos iNaturalist en `http:` affichés « Wikimedia Commons » : adresses corrigées. |
 | essai-55 | 1er janv. 2027 | 48 cartes (768 à 815) dans `plantes28.py` : fin des plantes, restent 36 arbres. 8 familles et un groupe, `gymno` (conifères). Photo du Muséum du bouleau pubescent écartée (feuilles de bouleau verruqueux). Canche à tiges nombreuses : photo d'une observation pas encore confirmée. Laîche cuivrée et Laîche d'Otruba : une seule espèce, deux noms dans l'inventaire. |
+| essai-56 | 1er janv. 2027 | Retrait d'une trouvaille répercuté au jardin, loupe de laiton supprimée, chat noir sur les statues, multiplicateur montré à la fin, liste des raretés rapide, reprise sans écran d'attente. |
 
 `git log` donne le détail. Il n'y a aucun travail en cours : tout est poussé et en ligne.

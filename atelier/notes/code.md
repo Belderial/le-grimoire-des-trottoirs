@@ -9,6 +9,7 @@ Une page, `index.html`, charge des scripts classiques qui partagent la même por
 | Fichier | Rôle |
 |---|---|
 | `app.js` | Démarrage, base, cartes, pages (`V`), navigation, photos, sauvegarde, quêtes (`listeQuetes`), arbre |
+| `reprise.js` | Chargé juste après le menu. Quand Android tue l'appli en arrière-plan, remontre aussitôt le dernier écran (sessionStorage), que `montrer` remplace |
 | `testeur.js` | Mode testeur. Chargé en premier : il choisit la base et le préfixe des réglages |
 | `dessins.js` | Petits dessins SVG (`DESSINS`) |
 | `quiz.js` | Quiz, FSRS, chapitres lus, `jourN` (la journée change à minuit) |
@@ -48,7 +49,7 @@ Une page, `index.html`, charge des scripts classiques qui partagent la même por
 | `choixGuides` | `id` | Chapitre choisi pour le quiz (`quiz`, date ou 0) et `favori` |
 | `copies` | `quand` | Copies de sécurité avant mise à jour |
 
-**L'objet `JA`** (version 7, forme de départ dans `neufJ()`). `pieces`, `gagnees`, `ton` (tonneau : niveau, eau, heure), `tuiles` et `reserve`, `graines`, `offerts` (sachets déjà donnés), `recoltes`, `panier`, `meill` (meilleure qualité, de 0 à 3), `branches` (couleur des statues), `jeux`, `soins`, `voile`, `perso`, `xp`, `pts`, `badges`, `objets`, `quiz`, `lect`, `quizP`. Une tuile : `s` sol, `x`, `y`, `p` plante ou `null`, `r` ruche, `st` famille d'une statue, `gel` heure de mise en réserve. Une plante : `id`, `seme`, `t` dernière heure calculée, `g` pousse de 0 à 1, `eau` heure où elle aura soif, `n` récoltes, `soif`, `inf` pucerons, `puc` prochaine attaque, `comp`, `fert`, `purin`, `quiz`, `mort`.
+**L'objet `JA`** (version 8, forme de départ dans `neufJ()`). `pieces`, `gagnees`, `ton` (tonneau : niveau, eau, heure), `tuiles` et `reserve`, `graines`, `offerts` (sachets déjà donnés), `recoltes`, `panier`, `meill` (meilleure qualité, de 0 à 3), `branches` (couleur des statues), `jeux`, `soins`, `voile`, `perso`, `xp`, `pts`, `badges`, `objets`, `quiz`, `lect`, `quizP`. Une tuile : `s` sol, `x`, `y`, `p` plante ou `null`, `r` ruche, `st` famille d'une statue, `gel` heure de mise en réserve. Une plante : `id`, `seme`, `t` dernière heure calculée, `g` pousse de 0 à 1, `eau` heure où elle aura soif, `n` récoltes, `soif`, `inf` pucerons, `puc` prochaine attaque, `comp`, `fert`, `purin`, `quiz`, `mort`.
 
 **Le temps.** Rien ne tourne en arrière-plan. `avancer(tuile, maintenant)` calcule tout à partir des heures notées, à l'ouverture.
 
@@ -74,6 +75,7 @@ Une page, `index.html`, charge des scripts classiques qui partagent la même por
 - **Clé d'une quête** : son nom. Le renommer redonnerait la médaille.
 - **Ordre des légendes** des planches de `PLQ` : la mémoire du quiz s'y rattache.
 - **Retour de l'appareil photo** : Android peut tuer l'appli pendant la prise. `encours` permet de reprendre. Garder ce chemin.
+- **`showModal` sur la page des cartes** : il fige tout le document, des secondes sur un téléphone. `choisir` passe par `ouvrirVite`, sans `showModal` ni `overflow` sur `html`.
 - **Mémoire du téléphone** : la grille ne charge que les images proches de l'écran. Ne pas charger toutes les cartes à la fois.
 - **Photos déformées** : toujours garder les proportions, `cadre` réserve la place.
 - **Question sur la couleur des fleurs** : cacher l'image, sinon la réponse se voit.

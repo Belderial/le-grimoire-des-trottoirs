@@ -51,8 +51,8 @@ function trouver(id,o={}){
     if('galerie' in t.dataset){const d=new FormData($('form',b));reglage('encours',JSON.stringify({id,k:o.k,quand:Date.now(),date:d.get('date'),lieu:d.get('lieu'),note:d.get('note'),geo:ch.lire()}));f.value='';f.click()}
     if('fermer' in t.dataset)b.close();
     if('date' in t.dataset){const i=$('[name=date]',b);calendrier(i.value,v=>{i.value=v;$('b',t).textContent=jour(v)})}
-    if('retirer' in t.dataset){const seul=L0.length<2;demander(seul?`Retirer « ${p.nom} » du deck ?`:'Effacer cette trouvaille ?',`${vieux.photos.length>1?'Ses photos seront effacées':'Sa photo sera effacée'} de l'appli.`,seul?'Retirer':'Effacer','La garder',async()=>{
-      try{if(seul){await tx('trouvailles','readwrite',s=>s.delete(id));D.delete(id);oublier(id)}else await garderT(id,L0.filter(x=>x!==vieux))}catch(x){return rate(x)}const l=revoirMedailles();b.close();montrer(true);ditRetrait(l)})}};
+    if('retirer' in t.dataset){const seul=L0.length<2;demander(seul?`Retirer « ${p.nom} » du deck ?`:'Effacer cette trouvaille ?',`${vieux.photos.length>1?'Ses photos seront effacées':'Sa photo sera effacée'} de l'appli.${seul&&(JA.graines[id]||possede().some(t=>t.p?.id===id))?' Ses graines et ses pieds quitteront aussi ton jardin.':''}`,seul?'Retirer':'Effacer','La garder',async()=>{
+      try{if(seul){await tx('trouvailles','readwrite',s=>s.delete(id));D.delete(id);oublier(id);retirerIntrus()}else await garderT(id,L0.filter(x=>x!==vieux))}catch(x){return rate(x)}const l=revoirMedailles();b.close();montrer(true);ditRetrait(l)})}};
   b.onclose=()=>{lib();reglage('encours','')};
   f.onchange=async()=>{const l=[];for(const x of[...f.files].slice(0,FMAX))try{l.push(await reduire(x))}catch{mot('Une image ne s\'ouvre pas. Essaie une autre photo.')}if(l.length)ajoute(l)};
   $('form',b).onsubmit=async ev=>{ev.preventDefault();if(!ph.length||ok.disabled)return;ok.disabled=true;if(ch.attendre()){await ch.attendre();if(!b.open)return}const d=new FormData(ev.target),x={k:vieux?.k||'t'+Date.now().toString(36),date:d.get('date'),lieu:d.get('lieu').trim(),note:d.get('note').trim(),photos:ph,...(ch.lire()?{geo:ch.lire()}:{})},neuf=!D.has(id);

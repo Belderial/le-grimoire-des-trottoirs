@@ -15,13 +15,15 @@ def ouvrir(p,sw='block',quand=datetime.datetime(2026,12,29,11,0)):
     return b,g
 def aller(g,h): g.evaluate("h=>location.hash=h",h); g.wait_for_timeout(350)
 vue=lambda g,n:g.screenshot(path=f'{T}/j-{n}.png')
+# semer chaque tuile libre, la graine la plus nombreuse d'abord, en variant les plantes
+TOUT="""()=>{JA.tuiles.forEach((t,i)=>{if(t.p||t.r||t.st)return;const n=x=>JA.tuiles.filter(u=>u.p?.id===x).length,id=Object.keys(JA.graines).filter(x=>P[x].milieux.includes(t.s)).sort((a,b)=>JA.graines[b]-JA.graines[a]||n(a)-n(b))[0];if(id)semer(i,id)});majJardin()}"""
 def etat(g): return g.evaluate("JSON.stringify(JA.tuiles.map(t=>[t.s,t.p&&t.p.id,t.p&&+t.p.g.toFixed(2),t.p&&+humide(t).toFixed(2),t.p&&t.p.mort||0]))")
 def saut(g,h):
     for _ in range(int(h//6)): g.clock.fast_forward(6*3600*1000)
     g.wait_for_timeout(250)
 def essai(p):
     b,g=ouvrir(p); g.goto(B); g.wait_for_selector('.carte'); g.evaluate(SEME,IDS); aller(g,'#/jardin'); assert g.evaluate('JA.pieces')==100 and len(json.loads(g.evaluate('JSON.stringify(JA.graines)')))==12
-    g.evaluate("window.PUC=pucerons"); g.locator('[data-semer]').click(); g.wait_for_timeout(200); print('semees      ',etat(g)); g.evaluate("JA.ton.eau=300"); g.locator('[data-arroser]').click(); g.wait_for_timeout(400); print('arrosees    ',etat(g),'eau',g.evaluate('Math.round(JA.ton.eau)'))
+    g.evaluate("window.PUC=pucerons"); g.evaluate(TOUT); g.wait_for_timeout(200); print('semees      ',etat(g)); g.evaluate("JA.ton.eau=300"); g.locator('[data-arroser]').click(); g.wait_for_timeout(400); print('arrosees    ',etat(g),'eau',g.evaluate('Math.round(JA.ton.eau)'))
     g.evaluate("JA.tuiles.forEach(t=>t.p.puc=Date.now()+99*JOUR);JA.pieces=900;garderJ()"); saut(g,24); print('+1 jour     ',etat(g)); g.locator('[data-arroser]').click(); g.wait_for_timeout(400)
     if g.locator('[data-seau]').count(): print('il manque   ',g.locator('[data-seau]').inner_text()); g.locator('[data-seau]').click(); g.wait_for_timeout(300)
     print('arrosees    ',etat(g),'pieces',g.evaluate('JA.pieces')); saut(g,30); g.evaluate("JA.ton.eau=200"); g.locator('[data-arroser]').click(); g.wait_for_timeout(300); saut(g,30); print('+3,5 jours  ',etat(g)); vue(g,'mure')

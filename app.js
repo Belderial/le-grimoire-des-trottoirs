@@ -294,11 +294,11 @@ function montrer(garde){
   if(!history.state?.k)history.replaceState({k:Date.now().toString(36)+Math.random().toString(36).slice(2,5),p:ici?ici.p+1:0},'');
   ici=history.state;
   if(n!=='jardin'||a)repiquage=null;
-  $('#vue').innerHTML=V[n](decodeURIComponent(a));regarder();if(n==='plan')ouvrirPlan(decodeURIComponent(a));
+  const rep=REPRIS?.a===location.hash;REPRIS=null;$('#vue').innerHTML=V[n](decodeURIComponent(a));regarder();if(n==='plan')ouvrirPlan(decodeURIComponent(a));
   const actif={grimoire:'',progression:'',plan:'',carte:'',sauvegarde:'',guide:'guides',glossaire:'guides',famille:'familles',groupe:'familles',jardin:'perso',quetes:'perso',bilan:'perso',marche:'perso',jeux:'perso',jeu:'perso',recoltes:'perso',indices:'identifier',album:'identifier'}[n]??n;
   if(!garde&&['perso','jardin','quetes'].includes(n)&&!a)reglage('volet',n);if(n!=='perso')BR=null;navigation(actif);
   if(la?.v)$('.tourne')?.classList.add('verso');
-  scrollTo(0,garde?y:la?la.y:ONGLETS.includes(n)&&!(n==='quiz'&&a)?hauts[n]||0:0);avant=n;placer();guetter(n==='guide'?decodeURIComponent(a):null);
+  scrollTo(0,garde||rep?y:la?la.y:ONGLETS.includes(n)&&!(n==='quiz'&&a)?hauts[n]||0:0);avant=n;if(rep)for(const c of document.querySelectorAll('a.carte')){const r=c.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)for(const i of c.querySelectorAll('img:not([src])'))i.src=i.dataset.src}placer();guetter(n==='guide'?decodeURIComponent(a):null);
   if(n==='sauvegarde')navigator.storage?.persisted?.().then(ok=>{const s=$('#stock');if(s)s.textContent=ok?'Ton téléphone protège les données de l\'appli.':'Installe l\'appli sur l\'écran d\'accueil pour que le téléphone protège tes données.'});
 }
 /* --- se repérer dans les longues pages : un onglet doré à faire glisser, et le nom de la catégorie --- */
@@ -337,9 +337,18 @@ function aller(){
   const la=R.findLastIndex(s=>s.getBoundingClientRect().top<=60);choisir('Aller à',R.map((s,i)=>[String(i),s.dataset.t,s.dataset.n]),String(la),i=>filer(R[i]),R.length>9?'duo':'');
 }
 /* --- fenêtres de choix, aux couleurs du grimoire --- */
+/* showModal fige toute la page : avec des centaines de cartes, le téléphone met des secondes, surtout si un service d'accessibilité est actif. Ici, un simple fond couvre la page, sans la recalculer.
+   Par-dessus une autre fenêtre, showModal reste nécessaire. */
+function ouvrirVite(b){
+  if($('dialog[open]'))return b.showModal();
+  const f=$('#fondchoix');f.hidden=false;f.onclick=()=>b.close();b.classList.add('vif');b.show();
+  let w=null;try{w=new CloseWatcher();w.onclose=()=>b.close()}catch{}
+  const t=e=>{if(e.key==='Escape')b.close()};if(!w)addEventListener('keydown',t);
+  b.addEventListener('close',()=>{f.hidden=true;b.classList.remove('vif');removeEventListener('keydown',t);w?.destroy()},{once:true});
+}
 function choisir(titre,options,actuel,fait,cl=''){
   const b=$('#choix');b.innerHTML=`<h2 id="choixt">${typo(titre)}</h2><div class="options ${cl}">${options.map(([v,t,s])=>`<button data-v="${v}" ${v===actuel?'aria-current="true"':''}><span>${typo(t)}${s?`<small>${typo(s)}</small>`:''}</span>${v===actuel?I('coche'):''}</button>`).join('')}</div>`;
-  b.onclick=e=>{const t=e.target.closest('[data-v]');if(t){b.close();fait(t.dataset.v)}else if(e.target===b)b.close()};b.showModal();$('[aria-current]',b)?.focus({preventScroll:true});$('[aria-current]',b)?.scrollIntoView({block:'nearest'});
+  b.onclick=e=>{const t=e.target.closest('[data-v]');if(t){b.close();fait(t.dataset.v)}else if(e.target===b)b.close()};ouvrirVite(b);$('[aria-current]',b)?.focus({preventScroll:true});$('[aria-current]',b)?.scrollIntoView({block:'nearest'});
 }
 function demander(titre,texte,oui,non,fait){const b=$('#choix');b.innerHTML=`<h2 id="choixt">${typo(titre)}</h2><p>${typo(texte)}</p><div class="deux"><button class="bouton doux" data-non>${non}</button><button class="bouton mal" data-oui>${oui}</button></div>`;b.onclick=e=>{const t=e.target.closest('button');if(t||e.target===b)b.close();if(t&&'oui' in t.dataset)fait()};b.showModal()}
 function calendrier(v,fait){

@@ -24,12 +24,13 @@ E={
  'geantes':('essai_geantes.py',['REF'],[r'^restaure identique True',FINI]),
  'perso':('essai_perso.py',['REF'],[r'^restaure True True',FINI]),
  'medailles':('essai_medailles.py',['d8dc4ae'],[FINI]),
+ 'retrait':('essai_retrait.py',['ef5ba06'],[FINI]),
  'statues':('essai_statues.py',['REF'],[r'^lendemain 0',r'^plafond 6',r'^questions de toutes \[\]',r'^averse \[True\]',FINI]),
  'libre':('essai_libre.py',[],[]),'pluie':('essai_pluie.py',[],[]),'repiquage':('essai_repiquage.py',[],[]),'series':('essai_series.py',[],[]),
  'familles':('essai_familles.py',[],[r"^cloche perdue \['cloche', False",FINI]),
  'gagne':('gagne_jeux.py',[],[rf"^{k} \['{k}', True, True" for k in('averse','echoppe','carre','jumelles','faussaire')]+[r'^\[\]$']),
 }
-THEMES={'carte':['plan','photo','place'],'cartes':['complet','pile','place'],'guides':['quiz','place'],'identifier':['identifier'],'jardin':['jardin','geantes','ilot','pluie','repiquage','recoltes'],'jeux':['gagne','familles','series','libre'],'quiz':['quiz','libre','statues'],'rpg':['perso','medailles','recoltes','statues']}
+THEMES={'carte':['plan','photo','place'],'cartes':['complet','pile','place'],'guides':['quiz','place'],'identifier':['identifier'],'jardin':['jardin','geantes','ilot','pluie','repiquage','recoltes','retrait'],'jeux':['gagne','familles','series','libre'],'quiz':['quiz','libre','statues'],'rpg':['retrait','perso','medailles','recoltes','statues']}
 INTERDIT=re.compile(r'^(#/\S+ \[|ERR |EXC )|debord (?!0\b)\d|^erreurs:? \[.+\]',re.M)
 def depart(): # derniere version publiee qui differe de celle qu'on essaie, sinon l'appli n'a rien a mettre a jour
     v=json.load(open('fichiers.json'))['version']

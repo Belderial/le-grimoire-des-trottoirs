@@ -48,7 +48,7 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     g.wait_for_function('navigator.serviceWorker.controller',timeout=60000)
     E("""async()=>{
       const n=Date.now(),photo=await(await fetch('img/photos/hedera-helix.webp')).blob();
-      await garderT('hedera-helix',[{k:'unique',date:'2026-12-29',lieu:'Essai',note:'Note',photos:[photo]}]);
+      await garderT('hedera-helix',[{k:'unique',date:'2026-12-29',lieu:'Essai',note:'Note',photos:[photo]}]);await garderT('bellis-perennis',[{k:'paquerette',date:'2026-12-29',lieu:'Essai',note:'',photos:[photo]}]);
       offrir();JA.pieces=8500;JA.gagnees=8400;JA.ton={niv:3,eau:900,t:n};JA.soins={compost:3};
       JA.tuiles[2].p={id:'bellis-perennis',seme:n,t:n,g:.6,eau:n+27*HEURE,n:1,comp:1,puc:n+JOUR};
       JA.reserve.push({s:'haie',gel:n,p:{...JA.tuiles[2].p,id:'hedera-helix'}});
@@ -60,9 +60,9 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     g.wait_for_selector('#bandeau .bouton:visible',timeout=90000)
     with g.expect_navigation(wait_until='load'): g.click('#bandeau .bouton')
     g.wait_for_selector('.carte')
-    assert E('JA.v===7 && JA.pieces===9825 && JA.ton.eau===900 && JA.jeux.averse.n===17 && JA.panier["bellis-perennis"][2]===1')
+    assert E('JA.v===8 && JA.pieces===9825 && JA.ton.eau===900 && JA.jeux.averse.n===17 && JA.panier["bellis-perennis"][2]===1')
     assert E("JA.tuiles[2].p.g===.6 && !JA.tuiles[2].p.comp && JA.reserve[0].p.g===.6 && JA.meill['bellis-perennis']===2")
-    assert E("D.size===1 && photosMoi(D.get('hedera-helix')).length===1")
+    assert E("D.size===2 && photosMoi(D.get('hedera-helix')).length===1")
     assert E("async()=>{const j=(await tx('copies','readonly',s=>s.getAll())).at(-1).jeu[0];return j.v===4&&j.soins.compost===3&&j.ton.niv===3}")
     g.context.set_offline(True)
     g.reload();g.wait_for_selector('.carte')

@@ -32,14 +32,17 @@ function creditJeu(points){
 function erreurJeu(points){
   PJ.lot=Math.max(0,PJ.lot-points*.25);
 }
-const gainJeu=(id,lot)=>lot>0&&taux_(id)?Math.max(1,Math.round(lot*JEUX[id].mult*taux_(id)/100)):0;
+/* Pendant la partie, on montre le lot seul. Le multiplicateur et la série s'appliquent à la fin, et calculJ les écrit. */
+const lotJ=lot=>lot>0?Math.max(1,Math.round(lot)):0;
+const gainJeu=(id,lot)=>lot>0&&taux_(id)?Math.max(1,Math.round(lotJ(lot)*JEUX[id].mult*taux_(id)/100)):0;
+const calculJ=(l,mult,f,net)=>{const x=l*mult*f/100;return`${pl(l,'pièce')} ${foisJeu(mult)}${f<100?` × ${f} %`:''} = ${Number.isInteger(x)?net:`${virg(x)}, arrondi à ${net}`}`};
 function payer({id,brut,lot},ms=0,terminee=true){
   const j=jx(id),f=taux_(id),mult=JEUX[id].mult,net=gainJeu(id,lot),rec=brut>j.rec,d=aujourdhui();
-  if(!terminee&&brut<=0&&lot<=0)return{f,mult,net,rec:false};
+  if(!terminee&&brut<=0&&lot<=0)return{f,mult,net,lot:lotJ(lot),rec:false};
   j.las++;j.n++;if(rec)j.rec=brut;
   if(terminee)for(const k of Object.keys(JEUX))if(k!==id&&jx(k).las>0)jx(k).las--;
   JA.pieces+=net;JA.gagnees+=net;
-  if(JA.jour?.d!==d)JA.jour={d,ms:0,p:0,n:0};JA.jour.ms+=ms;JA.jour.p+=net;JA.jour.n++;garderJ();return{f,mult,net,rec:rec&&j.n>1};
+  if(JA.jour?.d!==d)JA.jour={d,ms:0,p:0,n:0};JA.jour.ms+=ms;JA.jour.p+=net;JA.jour.n++;garderJ();return{f,mult,net,lot:lotJ(lot),rec:rec&&j.n>1};
 }
 /* --- les plantes d'une partie : celles du deck, complétées par les prochaines à trouver --- */
 function bassin(){
@@ -66,7 +69,7 @@ function criteres(){
   return l.filter(c=>!c.ch||lu(c.ch));
 }
 /* --- le cadre commun --- */
-const barreJ=()=>{const S=PJ;return`<button class="rond" data-quitter aria-label="Arrêter la partie">${I('croix')}</button><span class="coeurs" aria-label="${pl(S.vies,'vie')}">${[1,2,3].map(i=>`<i class="${i<=S.vies?'':'perdu'}">${I('coeur')}</i>`).join('')}</span><span class="pilule ${S.record&&S.brut>S.record?'rc-bat':''}" aria-label="${pl(Math.max(0,S.brut),'point')}${S.record?`, meilleur score ${S.record}`:''}">${I('etoile')}<b>${Math.max(0,S.brut)}</b>${S.record&&S.brut<=S.record?`<small>/ ${S.record}</small>`:''}</span><span class="pilule lot" aria-label="Lot de la partie, ${pl(gainJeu(S.id,S.lot),'pièce')}">${I('piece')}<b>${gainJeu(S.id,S.lot)}</b></span><button class="pilule loupe" data-loupe ${S.loupes&&!S.bloc?'':'disabled'} aria-label="Indice, il en reste ${S.loupes}">${I('indice')}<b>${S.loupes}</b></button>`};
+const barreJ=()=>{const S=PJ;return`<button class="rond" data-quitter aria-label="Arrêter la partie">${I('croix')}</button><span class="coeurs" aria-label="${pl(S.vies,'vie')}">${[1,2,3].map(i=>`<i class="${i<=S.vies?'':'perdu'}">${I('coeur')}</i>`).join('')}</span><span class="pilule ${S.record&&S.brut>S.record?'rc-bat':''}" aria-label="${pl(Math.max(0,S.brut),'point')}${S.record?`, meilleur score ${S.record}`:''}">${I('etoile')}<b>${Math.max(0,S.brut)}</b>${S.record&&S.brut<=S.record?`<small>/ ${S.record}</small>`:''}</span><span class="pilule lot" aria-label="Lot de la partie, ${pl(lotJ(S.lot),'pièce')} avant le multiplicateur">${I('piece')}<b>${lotJ(S.lot)}</b></span><button class="pilule loupe" data-loupe ${S.loupes&&!S.bloc?'':'disabled'} aria-label="Indice, il en reste ${S.loupes}">${I('indice')}<b>${S.loupes}</b></button>`};
 const majBarre=()=>{const b=$('.jbar');if(b)b.innerHTML=barreJ()};
 /* Ce qui manque pour ouvrir un jeu, ou rien. Le carré montre chaque plante une seule fois : il en faut au moins la moitié de ses 36 cases. */
 const MIN_J={carre:18,verriere:10};
@@ -77,13 +80,13 @@ function manqueJ(id){
 }
 function vueJeux(){
   avancerTout();const l=Object.entries(JEUX).sort((a,b)=>a[1].mult-b[1].mult),ouverts=TRIS.filter(t=>lu(t.ch)).length;
-  return`<div class="barre"><a class="rond" href="#/jardin" data-retour aria-label="Retour">${I('retour')}</a><div class="jbourse"><span class="pilule">${I('piece')}<b>${JA.pieces}</b></span></div></div><h1 class="titre">Mini-jeux</h1><p class="intro">${typo('Les jeux difficiles rapportent plus de pièces. Une erreur retire la moitié de ce qu’aurait rapporté une bonne réponse, sans toucher à ta bourse. Les gains baissent dès la 5ᵉ partie du même jeu. Après la 10ᵉ, un jeu ne rapporte plus de pièces. Pour qu’un jeu redonne des pièces, il faut jouer à d’autres jeux.')}</p>
+  return`<div class="barre"><a class="rond" href="#/jardin" data-retour aria-label="Retour">${I('retour')}</a><div class="jbourse"><span class="pilule">${I('piece')}<b>${JA.pieces}</b></span></div></div><h1 class="titre">Mini-jeux</h1><p class="intro">${typo('Les jeux difficiles rapportent plus de pièces : le multiplicateur s’applique à la fin de la partie. Une erreur retire la moitié de ce qu’aurait rapporté une bonne réponse, sans toucher à ta bourse. Les gains baissent dès la 5ᵉ partie du même jeu. Après la 10ᵉ, un jeu ne rapporte plus de pièces. Pour qu’un jeu redonne des pièces, il faut jouer à d’autres jeux.')}</p>
   ${l.map(([k,j])=>{const f=taux_(k),e=jx(k),q=manqueJ(k);return`<a class="feuille affiche ${q?'j-ferme':''}" href="#/jeu/${k}"><img src="img/jardin/affiche-${k}.webp" alt="" style="object-position:${{averse:'29%',echoppe:'72%',carre:'7%',jumelles:'79%',faussaire:'93%',verriere:'38%',cloche:'88%'}[k]||'50%'} 50%"><div class="aff"><div><h2>${typo(j.nom)}</h2><p>${typo(j.texte)}</p></div><p class="j-difficulte">${difficulte(j)}</p><p class="rc-rec">${I('etoile')}Meilleur score · ${e.rec}</p>${q?`<p class="petit">${typo(q)}</p>`:`<div class="terre"><div class="jauge ${f<100?'lasse':''}"><i style="width:${f}%"></i></div><span>${f===100?'Plein tarif':f?`${f} % des gains`:'0 pièce'}</span></div>`}</div></a>`}).join('')}
   <p class="intro">${typo(`Tes lectures comptent : ${pl(ouverts,'tri ouvert','tris ouverts')} sur ${TRIS.length} dans L'averse, et de nouvelles demandes à l'échoppe à chaque chapitre lu.`)}</p>`;
 }
 function vueJeu(id){
   const j=JEUX[id];if(!j)return vueJeux();stopJ();const f=taux_(id),e=jx(id),k=D.size,q=manqueJ(id),S=!q&&preparer(id);
-  return`<div class="barre"><a class="rond" href="#/jeux" data-retour aria-label="Retour">${I('retour')}</a></div><section class="feuille seuil"><img src="img/jardin/affiche-${id}.webp" alt="" width="900" height="400"><h2>${typo(j.nom)}</h2>${q?`<p><b>${typo(q)}</b></p>`:''}<details class="pz-regles" ${e.n<2?'open':''}><summary>Règle du jeu</summary><ul>${j.regle.map(r=>`<li>${typo(r)}</li>`).join('')}</ul></details><p class="rc-rec">${I('etoile')}Meilleur score · ${e.rec}</p><p class="petit">${difficulte(j)} · Pour 20 points, ${j.mult*10} pièces à plein tarif.</p>
+  return`<div class="barre"><a class="rond" href="#/jeux" data-retour aria-label="Retour">${I('retour')}</a></div><section class="feuille seuil"><img src="img/jardin/affiche-${id}.webp" alt="" width="900" height="400"><h2>${typo(j.nom)}</h2>${q?`<p><b>${typo(q)}</b></p>`:''}<details class="pz-regles" ${e.n<2?'open':''}><summary>Règle du jeu</summary><ul>${j.regle.map(r=>`<li>${typo(r)}</li>`).join('')}</ul></details><p class="rc-rec">${I('etoile')}Meilleur score · ${e.rec}</p><p class="petit">${typo(`${difficulte(j)}. Les pièces gagnées pendant la partie sont multipliées à la fin : 10 pièces deviennent ${j.mult*10}.`)}</p>
   ${f<100?`<p>${typo(`${f?`Tu gagneras ${f} % des pièces.`:'Tu joues pour le score, sans gagner de pièces.'} Pour retrouver le plein tarif, termine encore ${pl(e.las-3,'partie')} sur d’autres jeux.`)}</p>`:''}
   ${!q&&k<6?`<p class="petit">${typo(`Pour jouer avec six plantes, les mini-jeux te prêtent ${pl(6-k,'carte')}. Ton deck reste intact.`)}</p>`:''}</section>
   ${q?'<div class="compte"><a class="bouton" href="#/jeux">Autres jeux</a></div>':`<h2 class="groupe">Avant de jouer</h2>${ficheJ(id,S)}<div class="compte"><button class="bouton" data-jouer="${id}">Jouer</button></div>`}`;
@@ -129,7 +132,7 @@ function stopJ(){if(!PJ)return;cancelAnimationFrame(PJ.raf);PJ.minuteurs.forEach
 const dureeP=S=>Math.min(6*6e4,Math.max(0,Date.now()-S.debut-(S.arret||0)));
 const plusTard=(f,ms)=>{const S=PJ;S.minuteurs.push(setTimeout(()=>{if(PJ===S)f()},ms))};
 function jouer(id){
-  if(manqueJ(id))return;stopJ();const Z=preparer(id);delete PREP[id];PJ={id,Z,record:jx(id).rec,niv:Z.niv,vies:3,loupes:3+(porte('verre')?1:0),brut:0,lot:0,fautes:new Map(),minuteurs:[],fait:0,pause:false,debut:Date.now()};document.body.classList.add('enjeu');$('#mot').classList.remove('vu');scrollTo(0,0);
+  if(manqueJ(id))return;stopJ();const Z=preparer(id);delete PREP[id];PJ={id,Z,record:jx(id).rec,niv:Z.niv,vies:3,loupes:3,brut:0,lot:0,fautes:new Map(),minuteurs:[],fait:0,pause:false,debut:Date.now()};document.body.classList.add('enjeu');$('#mot').classList.remove('vu');scrollTo(0,0);
   $('#vue').innerHTML=`<div class="jeu ${id}"><div class="jbar"></div><div class="table"></div></div>`;({averse,echoppe,carre,jumelles,faussaire,verriere,cloche})[id]();majBarre();placer();
 }
 /* Une boucle qui s'arrête quand l'appli passe derrière. dt en secondes, jamais plus d'un dixième. */
@@ -154,7 +157,7 @@ function finir(gagne,titre){
 const garderB=()=>{try{sessionStorage.setItem('grimoire-bilan',JSON.stringify(BILAN))}catch{}};
 function vueBilan(){
   const B=BILAN;if(!B)return vueJeux();const{id,gagne,parfait,L}=B,moi=moiAussi('42 10 116 124','');
-  return`<div class="barre"><a class="rond" href="#/jeux" data-retour aria-label="Retour">${I('retour')}</a><div class="jbourse"><span class="pilule">${I('piece')}<b>${JA.pieces}</b></span></div></div><section class="feuille bilan"><div class="${moi?'pz-heros':''}">${moi}<div><h2>${typo(B.titre||(parfait?'Sans une faute !':gagne?'Bien joué !':'La partie s\'arrête là'))}</h2><p class="gain">${I('piece')}<b>+${B.net}</b></p></div></div><p class="petit">${typo(`${JEUX[id].nom} · ${foisJeu(B.mult||1)}${B.f<100?` · ${B.f} % des gains`:''}${parfait?`. Le sans-faute vaut ${pl(B.prime,'point')}.`:''}`)}</p><p class="rc-rec">${I('etoile')}${typo(B.rec&&B.avantR?`Nouveau record : ${B.brut} ! L'ancien était de ${B.avantR}.`:B.avantR?B.brut===B.avantR?`Tu égales ton record : ${B.avantR}.`:`Score : ${B.brut}. Ton record : ${B.avantR}, à ${pl(B.avantR-B.brut,'point')} de là.`:`Premier score : ${B.brut}. À toi de le battre.`)}</p><div class="actions" style="justify-content:flex-start;margin:0"><button class="bouton" data-rejouer="${id}">Rejouer${taux_(id)<100?` · ${taux_(id)} %`:''}</button><a class="bouton doux" href="#/jeux">Autre jeu</a><a class="bouton doux" href="#/jardin">Jardin</a></div></section>
+  return`<div class="barre"><a class="rond" href="#/jeux" data-retour aria-label="Retour">${I('retour')}</a><div class="jbourse"><span class="pilule">${I('piece')}<b>${JA.pieces}</b></span></div></div><section class="feuille bilan"><div class="${moi?'pz-heros':''}">${moi}<div><h2>${typo(B.titre||(parfait?'Sans une faute !':gagne?'Bien joué !':'La partie s\'arrête là'))}</h2><p class="gain">${I('piece')}<b>+${B.net}</b></p></div></div>${B.lot?`<p class="j-calcul">${typo(calculJ(B.lot,B.mult,B.f,B.net))}</p>`:''}<p class="petit">${typo(`${difficulte(JEUX[id])}${B.f<100?` · ${B.f} % des gains`:''}${parfait?`. Le sans-faute vaut ${pl(B.prime,'point')}.`:''}`)}</p><p class="rc-rec">${I('etoile')}${typo(B.rec&&B.avantR?`Nouveau record : ${B.brut} ! L'ancien était de ${B.avantR}.`:B.avantR?B.brut===B.avantR?`Tu égales ton record : ${B.avantR}.`:`Score : ${B.brut}. Ton record : ${B.avantR}, à ${pl(B.avantR-B.brut,'point')} de là.`:`Premier score : ${B.brut}. À toi de le battre.`)}</p><div class="actions" style="justify-content:flex-start;margin:0"><button class="bouton" data-rejouer="${id}">Rejouer${taux_(id)<100?` · ${taux_(id)} %`:''}</button><a class="bouton doux" href="#/jeux">Autre jeu</a><a class="bouton doux" href="#/jardin">Jardin</a></div></section>
   ${L.length?`<h2 class="groupe">À réviser <small>${B.vus.length} sur ${L.length}</small></h2><section class="feuille pz-fiches">${L.map(x=>{const v=B.vus.includes(x.href),p=x.href.startsWith('#/carte/')&&P[x.href.slice(8)];return`<a href="${x.href}" class="${v?'pz-lue':''}" data-lire="${esc(x.href)}">${p?`<img src="${vignette(p)}" alt="">`:`<span class="pz-mot">${I('lanterne')}</span>`}<span><b>${typo(x.nom)}</b><small>${typo(maj(x.texte.replace(/^: /,'')))}</small></span>${I(v?'coche':'suite')}</a>`}).join('')}</section>`:''}`;
 }
 document.addEventListener('click',e=>{const a=e.target.closest?.('[data-lire]');if(a&&BILAN&&!BILAN.vus.includes(a.dataset.lire)){BILAN.vus.push(a.dataset.lire);garderB()}});
@@ -387,7 +390,7 @@ function gesteJeux(d){
   if(d.jouer)jouer(d.jouer);
   else if(d.rejouer)location.replace('#/jeu/'+d.rejouer);
   else if(!PJ)return false;
-  else if('quitter' in d){const S=PJ;S.pause=true;demander('Arrêter la partie ?',gainJeu(S.id,S.lot)>0?`Tu gardes ${pl(gainJeu(S.id,S.lot),'pièce')}, sans la prime de fin.`:'Tu n\'as encore rien gagné.','Arrêter','Continuer',()=>{if(PJ===S)finir(false,'Partie arrêtée')});$('#choix').addEventListener('close',()=>setTimeout(()=>{if(PJ===S&&!S.fini)S.pause=!!$('.voile')},50),{once:true})}
+  else if('quitter' in d){const S=PJ;S.pause=true;demander('Arrêter la partie ?',gainJeu(S.id,S.lot)>0?`Tu gardes ${calculJ(lotJ(S.lot),JEUX[S.id].mult,taux_(S.id),gainJeu(S.id,S.lot))}, sans la prime de fin.`:'Tu n\'as encore rien gagné.','Arrêter','Continuer',()=>{if(PJ===S)finir(false,'Partie arrêtée')});$('#choix').addEventListener('close',()=>setTimeout(()=>{if(PJ===S&&!S.fini)S.pause=!!$('.voile')},50),{once:true})}
   else if('suite' in d){const S=PJ;if(Date.now()-S.lit<400||!S.suite)return true;S.arret=(S.arret||0)+Date.now()-S.lit;$('.pz-corr')?.remove();S.bloc=false;const f=S.suite;S.suite=null;f();if(PJ===S)majBarre()}
   else if('loupe' in d)loupe();
   else if('reprendre' in d){PJ.arret=(PJ.arret||0)+Date.now()-(PJ.gel||Date.now());$('.voile')?.remove();PJ.pause=false}
