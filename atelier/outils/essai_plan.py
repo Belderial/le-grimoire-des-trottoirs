@@ -26,7 +26,7 @@ with sync_playwright() as p:
     poser(REF);ouvre('#/carte/hedera-helix');g.evaluate("navigator.serviceWorker.ready.then(()=>1)")
     for l in('Rue du Taur','Parc'):g.click('[data-trouver]');g.fill('#boite [name=lieu]',l);photo();g.click('#boite [value=ok]');att(2700)
     avant=g.evaluate("JSON.stringify(finds(D.get('hedera-helix')).map(f=>[f.k,f.date,f.lieu,f.note,f.photos.map(b=>b.size)]))")
-    poser();ouvre('#/');g.evaluate("reg.update()");g.wait_for_selector('#bandeau:not([hidden]) button',timeout=90000);g.click('#bandeau button');g.wait_for_function("typeof vuePlan==='function'&&D.size",timeout=30000);att(800)
+    poser();ouvre('#/');g.evaluate("reg.update()");g.wait_for_selector('#bandeau:not([hidden]) button',timeout=90000);g.click('#bandeau button');g.wait_for_function("v=>typeof C!=='undefined'&&C?.version===v&&D.size&&JA",arg=json.load(open(R+'/contenu.json'))['version'],timeout=30000);att(800)
     assert avant==g.evaluate("JSON.stringify(finds(D.get('hedera-helix')).map(f=>[f.k,f.date,f.lieu,f.note,f.photos.map(b=>b.size)]))"),'trouvailles changees';print('mise a jour : rien de perdu')
     # 2. placer une ancienne trouvaille a la main : pas de bouton de position, la rue ecrite est retrouvee
     ouvre('#/carte/hedera-helix');assert g.locator('[data-situer]').count()==2
@@ -53,6 +53,9 @@ with sync_playwright() as p:
     vif=g.evaluate("()=>{const c=document.querySelector('.pl-toile'),d=c.getContext('2d').getImageData(c.width/2,c.height/2,1,1).data;return[...d].slice(0,3)}");assert vif==[212,42,92],vif;print('point mis en avant',vif)
     for n in range(7):g.click('[data-pzmoins]')
     att(600);g.screenshot(path=T+'/8.png')
+    # la liste mene au point, qui reste marque au retour d'une fiche
+    assert g.locator('.pl-liste button').count()==3;g.locator('.pl-liste button',has_text='Violette').first.click();att(900);z=g.evaluate("[VUEP.ici,VUEP.v.s,scrollY]");assert z[0].startswith('viola-odorata|') and z[1]>=.9 and z[2]==0,z;g.screenshot(path=T+'/8.png')
+    m=g.locator('.pl-toile').bounding_box();g.touchscreen.tap(m['x']+m['width']/2,m['y']+m['height']/2);att(600);assert g.url.endswith('#/carte/viola-odorata'),g.url;g.go_back();att(700);assert g.evaluate("VUEP.ici")==z[0];print('liste vers point OK')
     # 5. hors ligne, sauvegarde, effacement, restauration
     x.set_offline(True);srv.shutdown();g.reload();g.wait_for_selector('.pl-toile');att(900);assert g.evaluate("!!PLAN&&!document.querySelector('.pl-dit:not([hidden])')");print('hors ligne OK')
     tout=lambda:g.evaluate("JSON.stringify(lieuxT().map(p=>[p.id,p.k,p.geo]).sort())");L=tout();g.goto(B+'#/sauvegarde');att()

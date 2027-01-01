@@ -1,7 +1,7 @@
 {
- "version": "essai-42",
+ "version": "essai-43",
  "date": "2027-01-01",
- "nouveautes": "Une carte de tes trouvailles ! Quand tu trouves une plante, ajoute ta position ou choisis l'endroit sur la carte. Dans le grimoire, « Trouvées » a un bouton « Carte ». Sur chaque fiche, « Lieu » montre où tu l'as trouvée, et tu peux placer tes anciennes trouvailles à la main.",
+ "nouveautes": "Sur la carte de tes trouvailles, chaque point porte le nom de sa plante, plus grand quand tu zoomes. Sous la carte, une liste t'amène au point que tu cherches.",
  "familles": [
   {
    "nom": "Équisétacées",

@@ -47,7 +47,7 @@ function planche_(cv,{v,points=()=>[],touche,bouge}){
   function noms(la,w,h){
     const s=v.s,pris=[],X=x=>(x-v.x)*s+w/2,Y=y=>(y-v.y)*s+h/2;f.setTransform(R,0,0,R,0,0);f.textAlign='center';f.textBaseline='middle';
     const libre=(x,y,l,e)=>!pris.some(p=>Math.abs(p[0]-x)<(p[2]+l)/2+4&&Math.abs(p[1]-y)<(p[3]+e)/2+3),ecrire=(t,x,y,a,coul,g)=>{f.save();f.translate(x,y);f.rotate(a);f.strokeStyle='rgba(255,246,228,.92)';f.lineWidth=3.4;f.strokeText(t,0,0);f.fillStyle=coul;f.fillText(t,0,0);f.restore()};
-    for(const[x,y,n,r]of[...PLAN.lieux].sort((a,b)=>a[3]-b[3])){if(r===0?s>.3||s<.02&&n!=='Toulouse':r===1?s<.06:s<.28)continue;const a=X(x),b=Y(y);if(a<0||b<0||a>w||b>h)continue;
+    for(const[x,y,n,r]of[...PLAN.lieux].sort((a,b)=>a[3]-b[3])){if(r===0?s>(n==='Toulouse'?.045:.3)||s<.02&&n!=='Toulouse':r===1?s<.06:s<.28)continue;const a=X(x),b=Y(y);if(a<0||b<0||a>w||b>h)continue;
       f.font=r?'italic 13px Spectral':`${n==='Toulouse'?22:16}px Macondo`;const l=f.measureText(n).width;if(!libre(a,b,l,16))continue;pris.push([a,b,l,16]);ecrire(n,a,b,0,r?'#3f5a24':COULP.encre)}
     const vus=new Map();
     for(const k of[8,6,0,1,2]){if(k===1&&s<.3||k===2&&s<.75||k===0&&s<.04||k>5&&s<.05)continue;const e=k===2?12:13;f.font=`${k>5?'italic ':''}${e}px Spectral`;
@@ -61,7 +61,20 @@ function planche_(cv,{v,points=()=>[],touche,bouge}){
     const k=v.s/pf.s,w=W*(1+2*B)*k,h=H*(1+2*B)*k;c.setTransform(R,0,0,R,0,0);c.fillStyle=COULP.terre;c.fillRect(0,0,W,H);c.drawImage(fond,W/2+(pf.x-v.x)*v.s-w/2,H/2+(pf.y-v.y)*v.s-h/2,w,h);
     for(const p of[...points()].sort((a,b)=>!!a.ici-!!b.ici)){const[x,y]=ecran(p.geo);if(x<-20||y<-20||x>W+20||y>H+20)continue;const r=p.ici?14:7.5;
       c.beginPath();c.arc(x,y,r+(p.ici?7:0),0,7);if(p.ici){c.fillStyle='rgba(212,42,92,.28)';c.fill();c.beginPath();c.arc(x,y,r,0,7)}c.fillStyle=p.ici?'#d42a5c':'#6b3f8f';c.fill();c.lineWidth=p.ici?3.5:2;c.strokeStyle='#fff6e4';c.stroke();
-      if(p.ici){c.font='18px Macondo';c.textAlign='center';c.lineWidth=4.5;c.strokeText(p.nom,x,y-28);c.fillStyle=COULP.encre;c.fillText(p.nom,x,y-28)}}
+    }
+    c.textAlign='center';c.textBaseline='middle';c.lineJoin='round';for(const e of etiquettes()){const[x,y]=ecran(e.p.geo);if(x<-150||y<-40||x>W+150||y>H+40)continue;c.font=e.font;c.lineWidth=e.t/4;c.strokeStyle='rgba(255,246,228,.95)';c.strokeText(e.p.nom,x+e.dx,y+e.dy);c.fillStyle=e.p.ici?'#a31f45':COULP.encre;c.fillText(e.p.nom,x+e.dx,y+e.dy)}
+  }
+  /* Le nom des plantes, au-dessus de leur point. L'écriture grandit avec le zoom. Si la place est prise, le nom passe dessous ou à côté, sinon il attend qu'on zoome.
+     Le calcul ne dépend que du zoom : rien ne saute quand la carte glisse. */
+  let eti={s:0,l:[]};
+  function etiquettes(){
+    const L=points(),cle=L.find(p=>p.ici);if(eti.s===v.s&&eti.L===L&&eti.cle===cle)return eti.l;
+    const t0=Math.round(Math.max(8.5,Math.min(20,16+2.4*Math.log2(v.s/.5)))*2)/2,Q=[...L].sort((a,b)=>!!b.ici-!!a.ici).map(p=>{const[x,y]=versXY(p.geo);return{p,x:x*v.s,y:y*v.s,r:p.ici?21:8}}),pris=Q.map(q=>[q.x,q.y,q.r*1.5,q.r*1.5]),l=[];
+    for(const q of Q){if(l.some(e=>e.p.id===q.p.id&&Math.hypot(e.x-q.x,e.y-q.y)<40))continue;
+      const t=t0+(q.p.ici?3:0),font=`${t}px Macondo`;c.font=font;const w=c.measureText(q.p.nom).width,h=t*1.05,e=q.r+h/2+1,g=q.r+w/2+3;
+      const libre=([dx,dy])=>!pris.some((b,i)=>Q[i]!==q&&Math.abs(b[0]-q.x-dx)<(b[2]+w)/2&&Math.abs(b[1]-q.y-dy)<(b[3]+h)/2),o=[[0,-e],[0,e],[g,0],[-g,0]].find(libre)||(q.p.ici?[0,-e]:null);
+      if(o){pris.push([q.x+o[0],q.y+o[1],w,h]);l.push({...q,dx:o[0],dy:o[1],font,t})}}
+    eti={s:v.s,L,cle,l};return l;
   }
   const voir=()=>{rq||=requestAnimationFrame(image)},remuer=()=>{const D=3e4;v.x=Math.max(-D,Math.min(D,v.x));v.y=Math.max(-D,Math.min(D,v.y));voir();clearTimeout(att);att=setTimeout(()=>{if(cv.isConnected){peindre();voir()}bouge?.()},140)};
   const zoom=(k,x=W/2,y=H/2)=>{const s=Math.max(MIN,Math.min(MAX,v.s*k)),q=1/v.s-1/s;v.x+=(x-W/2)*q;v.y+=(y-H/2)*q;v.s=s;remuer()};
@@ -73,7 +86,7 @@ function planche_(cv,{v,points=()=>[],touche,bouge}){
     if(D.size===1&&bouge_<7)return;D.set(e.pointerId,b);if(o){const d=Math.hypot(a[0]-o[0],a[1]-o[1]),n=Math.hypot(b[0]-o[0],b[1]-o[1]);v.x-=(b[0]-a[0])/2/v.s;v.y-=(b[1]-a[1])/2/v.s;zoom(n/Math.max(1,d),(b[0]+o[0])/2,(b[1]+o[1])/2)}else{v.x-=(b[0]-a[0])/v.s;v.y-=(b[1]-a[1])/v.s;remuer()}};
   cv.onpointerup=cv.onpointercancel=e=>{const a=D.get(e.pointerId);D.delete(e.pointerId);if(a&&e.type==='pointerup'&&!D.size&&bouge_<7&&Date.now()-t0<600)touche?.(...a,v.x+(a[0]-W/2)/v.s,v.y+(a[1]-H/2)/v.s)};
   cv.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(-e.deltaY/400),...ou(e))},{passive:false});
-  return{v,zoom,voir,ecran,aller(x,y,s){v.x=x;v.y=y;if(s)v.s=s;remuer()}};
+  return{v,zoom,voir,ecran,etiquettes,aller(x,y,s){v.x=x;v.y=y;if(s)v.s=s;remuer()}};
 }
 const loupesP='<div class="pl-zoom"><button type="button" class="rond" data-pzplus aria-label="Agrandir">+</button><button type="button" class="rond" data-pzmoins aria-label="Réduire">−</button></div>';
 /* --- la page « Carte » : un point par lieu de trouvaille --- */
@@ -82,18 +95,21 @@ function vuePlan(a){
   const l=lieuxT(),n=[...D.values()].reduce((s,e)=>s+(P[e.id]?finds(e).length:0),0)-l.length;
   return`<div class="barre"><a class="rond" href="#/" data-retour aria-label="Retour">${I('retour')}</a><h1 class="t">Carte de mes trouvailles</h1><span class="pl-vide"></span></div>
   <div class="pl-cadre"><canvas class="pl-toile" role="img" aria-label="${esc(`Carte de Toulouse, ${pl(l.length,'lieu','lieux')} de trouvaille`)}"></canvas>${loupesP}<p class="pl-dit" hidden></p></div>
-  <p class="pl-bilan">${typo(l.length?`${pl(l.length,'lieu','lieux')}. Touche un point pour ouvrir sa fiche.`:'Aucun lieu pour l\'instant.')}${n?` ${typo(`${pl(n,'trouvaille')} sans lieu : ajoute-le depuis la fiche de la plante.`)}`:''}</p>`;
+  <p class="pl-bilan">${typo(l.length?`${pl(l.length,'lieu','lieux')}. Touche un point pour ouvrir sa fiche.`:'Aucun lieu pour l\'instant.')}${n?` ${typo(`${pl(n,'trouvaille')} sans lieu : ajoute-le depuis la fiche de la plante.`)}`:''}</p>
+  ${l.length?`<div class="pl-liste">${l.sort((a,b)=>a.nom.localeCompare(b.nom,'fr')||b.f.date.localeCompare(a.f.date)).map(p=>`<button data-versplan="${esc(p.id+'|'+p.k)}"><img src="img/vignettes/${p.id}.webp" alt="" loading="lazy" width="34" height="58"><span><b>${typo(p.nom)}</b><small>${esc(ouAu(p.f))}</small></span>${I('epingle')}</button>`).join('')}</div>`:''}`;
 }
 /* Le cadre qui montre tous les points. */
 function cadrer(l,w,h){const q=l.map(p=>versXY(p.geo)),X=q.map(a=>a[0]),Y=q.map(a=>a[1]),x0=Math.min(...X),x1=Math.max(...X),y0=Math.min(...Y),y1=Math.max(...Y);return{x:(x0+x1)/2,y:(y0+y1)/2,s:Math.max(.011,Math.min(.8,(w-70)/(x1-x0||1),(h-90)/(y1-y0||1)))}}
 async function ouvrirPlan(arg){
   const cv=$('.pl-toile'),dit=$('.pl-dit');try{await Promise.all([chargerPlan(),document.fonts.load('18px Macondo'),document.fonts.load('italic 13px Spectral')])}catch{if(cv.isConnected){dit.hidden=false;dit.textContent='La carte ne s\'ouvre pas. Ferme l\'appli et rouvre-la.'}return}
-  if(!cv.isConnected)return;const L=lieuxT().map(p=>({...p,ici:arg===p.id+'|'+p.k})),vise=L.find(p=>p.ici),r=cv.getBoundingClientRect();
+  if(!cv.isConnected)return;const marque=VUEP.arg===arg&&VUEP.ici||arg,L=lieuxT().map(p=>({...p,ici:marque===p.id+'|'+p.k})),vise=L.find(p=>p.ici),r=cv.getBoundingClientRect();
   /* En revenant d'une fiche, on retrouve la carte comme on l'avait laissée. */
-  if(VUEP.arg!==arg||!VUEP.v){const[x,y]=vise?versXY(vise.geo):[300,-400];VUEP={arg,v:vise?{x,y,s:.9}:L.length?cadrer(L,r.width,r.height):{x,y,s:.06}}}
+  if(VUEP.arg!==arg||!VUEP.v||arg&&!vise){const[x,y]=vise?versXY(vise.geo):[300,-400];VUEP={arg,v:vise?{x,y,s:.9}:L.length?cadrer(L,r.width,r.height):{x,y,s:.06}}}
   const C=planche_(cv,{v:VUEP.v,points:()=>L,touche(x,y){
     const q=L.map(p=>{const[a,b]=C.ecran(p.geo);return[Math.hypot(a-x,b-y),p]}).filter(z=>z[0]<(z[1].ici?30:24)).sort((a,b)=>a[0]-b[0]),ids=[...new Map(q.map(([,p])=>[p.id,p])).values()],go=id=>location.hash='#/carte/'+id;
     if(ids.length===1)go(ids[0].id);else if(ids.length)choisir('Quelle plante ?',ids.slice(0,40).map(p=>[p.id,p.nom,ouAu(p.f)]),null,go)}});
+  /* Depuis la liste : remonter à la carte, sur ce point. */
+  const li=$('.pl-liste');if(li)li.onclick=e=>{const k=e.target.closest('button')?.dataset.versplan,p=L.find(p=>p.id+'|'+p.k===k);if(!p)return;for(const q of L)q.ici=q===p;VUEP.ici=k;C.aller(...versXY(p.geo),Math.max(C.v.s,.9));scrollTo({top:0,behavior:'smooth'})};
   cv.parentElement.onclick=e=>{const d=e.target.closest('button')?.dataset;if(d)'pzplus' in d?C.zoom(1.7):C.zoom(1/1.7)};
 }
 /* --- choisir un endroit : le plan glisse sous une épingle fixe. Renvoie le lieu, ou null. --- */

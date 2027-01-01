@@ -4,6 +4,7 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 
 ## Versions
 
+- Essai-43 du 1er janvier 2027. Carte : nom des plantes sur les points, selon le zoom, et liste des lieux sous la carte. Sauvegarde inchangée.
 - Essai-42 du 1er janvier 2027. Carte hors ligne des trouvailles (`plan.js`, `plan.bin`, `atelier/plan.py`), position du téléphone ou choix à la main. Champ `geo` ajouté aux trouvailles, rien d'autre ne change de forme. Nouvel essai `plan`.
 - Essai-41 du 1er janvier 2027. La barre du RPG ne remplace plus « Cartes / Progression » dans le grimoire. Vers de terre à +25 % au lieu de +50 %. Format du jardin inchangé.
 - Essai-38 du 1er janvier 2027. Une trouvaille retirée reprend les médailles qu’elle seule justifiait, et les médailles existantes sont revues une fois. Nouvel essai `medailles`. Format du jardin inchangé, champ `revu` ajouté.
