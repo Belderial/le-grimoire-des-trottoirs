@@ -27,3 +27,6 @@
 .bilan .pz-heros>div{display:grid;gap:6px}
 #menu a:last-child{flex:1.16}
 .pz-voies .pz-don{color:#6b3f8f;font-weight:600}
+
+.pz-volets a{flex:1 1 auto}
+.pz-dou{width:100%;margin:0 0 12px}.pz-src,.pz-tot{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}.pz-src li{display:flex;gap:12px;align-items:center;justify-content:space-between}.pz-src small{display:block;opacity:.85}.pz-src em{flex:none;font:20px/1 Macondo}

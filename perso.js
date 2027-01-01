@@ -12,7 +12,6 @@ const virg=x=>String(x).replace('.',',');
 const talentDe=p=>p.statut==='toxique'?'ruse':['liane','grimpante'].includes(p.type)||['Poacées','Cypéracées','Joncacées'].includes(p.famille)||p.milieux.includes('eau')?'agilite':p.statut==='comestible'?(repart(p)?'main':'vigueur'):'sagesse';
 /* Ce que chaque talent change dans le jeu : affiché avant le choix de la voie. */
 const VOIES={vigueur:['Voie du chaudron','Dans les mini-jeux, une erreur coûte un cœur. Chaque point donne 2 % de chances de le garder.'],ruse:['Voie des poisons','Tu as trois indices par mini-jeu. Tous les cinq points, tu en as un de plus.'],agilite:['Voie des lianes','Chaque point allonge de 1,5 % le temps donné dans les mini-jeux.'],main:['Voie du potager','Chaque point ajoute 1,5 % de pièces à tes récoltes du jardin, et aide à obtenir de belles plantes.'],sagesse:['Voie des grimoires','Chaque point réduit de 3 % les pièces perdues quand tu sautes un quiz ou une lecture. Tous les deux points, un quiz sans faute rapporte une pièce de plus.']};
-const RANGS=[[1,'Graine'],[3,'Germe'],[6,'Jeune pousse'],[10,'Rosette'],[15,'Bouton'],[21,'Fleur'],[28,'Fruit mûr'],[36,'Vieux chêne']];
 /* Un cran demande 40 points d'expérience, puis 30 de plus à chaque fois. versPalier traduit l'ancienne échelle (15, puis 10 de plus) sans rien perdre. */
 const PAS0=40,PAS1=30,palier=x=>{let n=0,c=PAS0;while(n<15&&x>=c){x-=c;n++;c+=PAS1}return{n,x,c}};
 const versPalier=x=>{let n=0,c=15,s=0;while(n<15&&x>=c){x-=c;s+=PAS0+PAS1*n;n++;c+=10}return n<15?s+Math.floor(x/c*(PAS0+PAS1*n)):s};
@@ -23,7 +22,19 @@ const talent=k=>!JA?.perso?0:Math.min(PMAX,gagneP(k)+(JA.perso.voie===k?2:0)+por
 const libresP=()=>Math.max(0,JA.badges.reduce((s,b)=>s+b.p,0)-Object.values(JA.pts).reduce((a,b)=>a+b,0));
 /* Les points qu'on peut placer tout de suite, avec les pièces qu'on a. */
 const placables=()=>JA?.perso&&Object.keys(TALENTS).some(k=>gagneP(k)<PMAX&&JA.pieces>=prixPoint(k))?libresP():0;
-const niveauP=()=>1+Math.floor(Object.keys(TALENTS).reduce((s,k)=>s+gagneP(k),0)/3),rangP=(n=niveauP())=>RANGS.findLast(r=>n>=r[0])[1];
+/* D'où viennent les points : les médailles les plus anciennes paient d'abord, les plus récentes restent à placer.
+   Rien de plus à enregistrer, et les points d'avant sont expliqués aussi. */
+function partsP(){let n=Object.values(JA.pts).reduce((a,b)=>a+b,0);return[...JA.badges].sort((a,b)=>a.q-b.q).map(b=>{const u=Math.min(n,b.p);n-=u;return{b,u,r:b.p-u}})}
+function ouvrirPoints(){
+  const S=partsP(),Q=new Map(listeQuetes().map(x=>[x[1],x[2]])),jour=q=>new Date(q).toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});
+  const liste=(L,c)=>`<ul class="pz-src">${L.map(x=>`<li><span><b>${typo(x.b.t)}</b><small>${typo(`${Q.has(x.b.t)?Q.get(x.b.t)+' ':''}Médaille du ${jour(x.b.q)}.`)}</small></span><em>${x[c]<x.b.p?`${x[c]} sur ${x.b.p}`:`+${x.b.p}`}</em></li>`).join('')}</ul>`;
+  const neufs=S.filter(x=>x.r).reverse(),vieux=S.filter(x=>x.u).reverse(),r=libresP(),pose=Object.entries(TALENTS).filter(([k])=>JA.pts[k]).map(([k,t])=>`${t.nom} ${JA.pts[k]}`).join(', ');
+  const talents=Object.entries(TALENTS).map(([k,t])=>{const o=portes().reduce((s,i)=>s+(OBJETS[i]?.b?.[k]||0),0),l=[[palier(JA.xp[k]||0).n,'par tes récoltes'],[JA.pts[k]||0,'de médailles'],[JA.perso.voie===k?2:0,'de ta voie'],[o,'de tes objets']].filter(x=>x[0]).map(x=>x.join(' '));return`<li><b>${t.nom} ${talent(k)} :</b> ${l.join(', ')||'rien encore'}.</li>`}).join('');
+  boiteJ(`<h2 id="choixt">D'où viennent mes points ?</h2><p>${typo('Chaque médaille gagnée dans les quêtes donne des points à placer. Les plus anciens sont utilisés les premiers.')}</p>
+  <h3>${r?`${pl(r,'point')} à placer`:'Aucun point à placer'}</h3>${neufs.length?liste(neufs,'r'):`<p class="petit">${typo('Gagne une médaille dans les quêtes pour en avoir d\'autres.')}</p>`}
+  <h3>Points déjà placés</h3>${vieux.length?`<p class="petit">${typo(`Placés en : ${pose}.`)}</p>${liste(vieux,'u')}`:'<p class="petit">Aucun pour l\'instant.</p>'}
+  <h3>Le total de chaque talent</h3><ul class="pz-tot">${talents}</ul><button class="bouton" data-fermer>Fermer</button>`,()=>{});
+}
 /* Une récolte nourrit le talent de sa plante, d'autant plus qu'elle a été longue à pousser. */
 const xpDe=p=>Math.round(dureeJ(p)*3+2);
 function nourrir(p,f=1){const k=talentDe(p),a=palier(JA.xp[k]||0).n,x=Math.max(1,Math.round(xpDe(p)*f));JA.xp[k]=(JA.xp[k]||0)+x;const n=palier(JA.xp[k]).n;return{k,x,monte:n>a}}
@@ -130,16 +141,16 @@ function avatar(l,porteL={},cadre='0 -10 200 300',cl=''){
 const objetSeul=id=>{const o=OBJETS[id];return`<svg class="pz-ob" viewBox="${o.v}" aria-hidden="true">${zL(o.f()+(o.g?.()||''))}</svg>`};
 const moiAussi=(cadre,cl)=>JA?.perso?avatar(JA.perso.look,JA.perso.porte,cadre,cl):'';
 /* --- les trois volets : personnage, jardin, quêtes --- */
-const VOLETS=[['perso','RPG'],['jardin','Jardin'],['quetes','Quêtes']];
+const VOLETS=[['perso','Personnage'],['jardin','Jardin'],['quetes','Quêtes']];
 const voletsP=k=>`<nav class="pz-volets" aria-label="RPG">${VOLETS.map(([v,t])=>{const n=v==='jardin'?aFaire():v==='perso'?placables():0;return`<a href="#/${v}" ${v===k?'aria-current="page"':''}>${t}${n?`<i>${n>99?'99':n}</i>`:''}</a>`}).join('')}</nav>`;
 const decor=h=>`<div class="pz-scene" style="background-image:url(img/jardin/ciel-${ciel()}.webp)"><img class="pz-butte" src="img/jardin/butte-a.webp" alt="">${h}<img class="pz-rideau" src="img/jardin/rideau.webp" alt=""></div>`;
 let BR=null;
 function vuePerso(a){
   if(a==='creer'||!JA.perso)return creerP();
-  const h=JA.perso,n=niveauP(),r=libresP(),s=RANGS.find(x=>x[0]>n);
-  return voletsP('perso')+decor(avatar(h.look,h.porte))+`<section class="feuille pz-carte"><div><h2>${esc(h.nom)}</h2><p>${typo(`${rangP(n)}, niveau ${n}`)}</p><p class="petit">${VOIES[h.voie][0]}${s?typo(`. ${s[1]} au niveau ${s[0]}.`):''}</p></div><a class="bouton doux" href="#/perso/creer">Changer d'allure</a></section>
+  const h=JA.perso,r=libresP();
+  return voletsP('perso')+decor(avatar(h.look,h.porte))+`<section class="feuille pz-carte"><div><h2>${esc(h.nom)}</h2><p>${VOIES[h.voie][0]}</p></div><a class="bouton doux" href="#/perso/creer">Changer d'allure</a></section>
   <div class="rc-lignes">${ligneQuiz()}${ligneLecture()}</div>
-  <h2 class="groupe">Talents ${r?`<small class="pz-pts">${pl(r,'point')} à placer</small>`:''}</h2><section class="feuille pz-talents">${Object.entries(TALENTS).map(([k,t])=>{const v=talent(k),q=palier(JA.xp[k]||0),max=q.n>=15;return`<div style="--c:${t.teinte}"><span class="pz-ic">${I(t.icone)}</span><div><p><b>${t.nom}</b><em>${v}</em></p><div class="jauge"><i style="width:${max?100:100*q.x/q.c}%"></i></div><p class="petit">${typo(t.dit(v))}.</p></div>${r&&gagneP(k)<PMAX?`<button class="rc-pt" data-talent="${k}" ${JA.pieces<prixPoint(k)?'disabled':''} aria-label="Ajouter un point en ${t.nom} pour ${prixPoint(k)} pièces">+<small>${I('piece')}${prixPoint(k)}</small></button>`:''}</div>`}).join('')}</section>
+  <h2 class="groupe">Talents ${r?`<small class="pz-pts">${pl(r,'point')} à placer</small>`:''}</h2><button class="bouton doux pz-dou" data-dou>D'où viennent mes points ?</button><section class="feuille pz-talents">${Object.entries(TALENTS).map(([k,t])=>{const v=talent(k),q=palier(JA.xp[k]||0),max=q.n>=15;return`<div style="--c:${t.teinte}"><span class="pz-ic">${I(t.icone)}</span><div><p><b>${t.nom}</b><em>${v}</em></p><div class="jauge"><i style="width:${max?100:100*q.x/q.c}%"></i></div><p class="petit">${typo(t.dit(v))}.</p></div>${r&&gagneP(k)<PMAX?`<button class="rc-pt" data-talent="${k}" ${JA.pieces<prixPoint(k)?'disabled':''} aria-label="Ajouter un point en ${t.nom} pour ${prixPoint(k)} pièces">+<small>${I('piece')}${prixPoint(k)}</small></button>`:''}</div>`}).join('')}</section>
   <h2 class="groupe">Équipement</h2><div class="pz-places">${Object.entries(PLACES).map(([k,t])=>{const o=h.porte[k];return`<button data-place="${k}">${o?objetSeul(o):'<b class="pz-vide">+</b>'}<b>${o?typo(OBJETS[o].nom):t}</b></button>`}).join('')}</div>
   <section class="feuille"><h2>Comment grandir ?</h2><ul><li>${typo('Chaque récolte du jardin fait monter un talent. Plus la plante est lente ou rare, et plus la récolte est belle, plus elle apprend.')}</li>${Object.values(TALENTS).map(t=>`<li><b>${t.nom} :</b> ${typo(t.plantes)}.</li>`).join('')}<li>${typo('Chaque médaille des quêtes donne des points à placer où tu veux : 1, 2, 3 ou 5 selon sa difficulté. Placer un point coûte des pièces, un peu plus à chaque cran.')}</li><li>${typo('Les objets s\'achètent avec les pièces. Les plus beaux demandent un talent assez haut.')}</li></ul></section>`;
 }
@@ -173,6 +184,7 @@ function gestePerso(d){
     const nom=BR.nom.trim();if(!nom){mot('Il lui faut un nom');$('#pznom').scrollIntoView({block:'center'});$('#pznom').focus();return true}if(!BR.voie){mot('Choisis sa voie');$('.pz-voies').scrollIntoView({block:'center',behavior:'smooth'});return true}
     const neuf=!JA.perso;if(neuf)JA.perso={nom,voie:BR.voie,look:BR.look,porte:{},cree:Date.now()};else Object.assign(JA.perso,{nom,look:BR.look});BR=null;garderJ();if(neuf)badges();if(location.hash==='#/perso'||location.hash==='#/perso/'){montrer(true);scrollTo(0,0)}else location.replace('#/perso');if(neuf&&!libresP())mot(`Bienvenue, ${nom}`)}
   else if(d.talent){const x=prixPoint(d.talent);if(libresP()&&gagneP(d.talent)<PMAX&&JA.pieces>=x){JA.pieces-=x;JA.pts[d.talent]=(JA.pts[d.talent]||0)+1;garderJ();navigator.vibrate?.(12);montrer(true)}}
+  else if('dou' in d)ouvrirPoints();
   else if(d.place)ouvrirPlace(d.place);
   else return false;return true;
 }

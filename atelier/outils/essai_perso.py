@@ -25,7 +25,7 @@ with sync_playwright() as p:
     print('apres mise a jour',E("[C.version,D.size,JA.pieces,JA.tuiles.length,LU.size,JSON.stringify(JA.recoltes),JSON.stringify(JA.xp),JSON.stringify(JA.quiz)]"))
     g.click('#menu a:last-child');att(500);S('creer');bord();E("scrollTo(0,520)");att(200);S('creer2');E("scrollTo(0,1150)");att(200);S('creer3')
     g.click('[data-naitre]');att(300);g.fill('#pznom','Mélisse');g.click('[data-allure=coupe][data-v=nattes]');g.click('[data-allure=visage][data-v=lunettes]');assert g.input_value('#pznom')=='Mélisse'
-    g.click('[data-naitre]');att(300);g.click('[data-voie=ruse]');g.click('[data-naitre]');att(700);print('ne',E("[location.hash,JA.perso.nom,JA.perso.look.coupe,niveauP(),libresP(),JA.badges.map(b=>b.t).join()]"));S('perso');bord()
+    g.click('[data-naitre]');att(300);g.click('[data-voie=ruse]');g.click('[data-naitre]');att(700);print('ne',E("[location.hash,JA.perso.nom,JA.perso.look.coupe,libresP(),JA.badges.map(b=>b.t).join()]"));S('perso');bord()
     n=E("libresP()");g.click('[data-talent=main]');att(200);assert E("libresP()")==n-1 and E("talent('main')")>=1
     E("scrollTo(0,760)");att(300);S('perso2');g.click('[data-place=tete]');att(300);S('objets');av_=E('JA.pieces');g.click('[data-objet=foulard]');att(300);assert E("porte('foulard')&&JA.pieces")==av_-120
     # tous les objets portes, une tenue apres l'autre

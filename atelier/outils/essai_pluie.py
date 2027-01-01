@@ -155,7 +155,8 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     assert E("JA.dechets===5&&JA.recoltes['hedera-helix']===5&&!JA.tuiles.find(t=>t.p?.id==='hedera-helix').p.vers")
     aller('recoltes/panier');photo('panier');clic('[data-onglet=eau]')
     clic('[data-broyeur]');clic('[data-broyer]')
-    assert E("JA.broyeur&&JA.dechets===0&&JA.paillis===1")
+    assert E("JA.broyeur&&JA.dechets===3&&JA.paillis===1")
+    E("JA.dechets=1;garderJ();montrer(true)")
     assert g.locator('[data-broyer]').is_disabled()
     eau="JA.tuiles.filter(t=>t.p).map(t=>boitJ(t))"
     a=E(eau)

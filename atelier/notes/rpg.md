@@ -4,8 +4,9 @@
 
 ## Le personnage
 
-- `perso.js`, `perso.css` (classes en `pz-`). Tout est dans JA, avec le jardin : `perso` (nom, voie, look, porte), `xp`, `pts`, `badges`, `objets`, `quiz`, `merle`. L'onglet RPG a trois volets : RPG, jardin (`#/jardin`), quêtes (`#/quetes`).
+- `perso.js`, `perso.css` (classes en `pz-`). Tout est dans JA, avec le jardin : `perso` (nom, voie, look, porte), `xp`, `pts`, `badges`, `objets`, `quiz`, `merle`. L'onglet RPG a trois volets : personnage (`#/perso`), jardin (`#/jardin`), quêtes (`#/quetes`).
 - Cinq talents, vingt au plus. Une récolte nourrit le talent de sa plante (`talentDe`), quinze crans au plus par cette voie. Une médaille donne 1, 2, 3 ou 5 points à placer. Le nom d'une quête sert de clé à sa médaille : ne jamais le changer.
+- Niveaux et titres (« Graine », « Germe ») retirés à sa demande à l'essai-37. `partsP` dit d'où vient chaque point : les médailles les plus anciennes paient d'abord, rien n'est enregistré en plus. `navigation()` rafraîchit aussi les chiffres des volets.
 - Un objet : une entrée dans `OBJETS`, avec son dessin dans le cadre commun de 200 x 290. Les effets spéciaux passent par `porte('id')`.
 - Quiz du jour (son idée) : une séance ne rapporte rien, un jour sauté coûte 12 % des pièces, entre 20 et 100, trois jours au plus. Rien si rien n'était à réviser, ni sous le voile d'hivernage. Il faut revoir toutes les questions dues des deux paquets avant minuit, heure locale. Même limite pour la lecture. Depuis l’essai-32, `jourN` suit la date locale, y compris pour le quiz du jardin. On vérifie les échéances avant de marquer un guide ou de classer une réponse, même si la séance a commencé la veille. Le compteur, le message et le calcul rétrospectif utilisent `aRevoir(J)`. Les révisions passent en premier. Les nouvelles questions et l’entraînement libre sont facultatifs. L’obligation de lecture reste distincte.
 - Préparation : `preparer(id)` tire la partie avant le départ, `ficheJ` la présente, `jouer` l'utilise. Un nouveau jeu doit avoir les deux.
