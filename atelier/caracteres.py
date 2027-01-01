@@ -920,6 +920,55 @@ alopecurus-pratense p=to,dr h=2,3 s=gl d=al c=si b=en a=ga n=pa y=nu q=0 i=ep f=
 aira-caryophyllea p=dr,to h=1,2 s=gl d=al,ba c=si b=en a=ga n=pa y=nu q=0 i=pa f=cy r=1 l=m
 gaudinia-fragilis p=to,dr h=2 s=ve d=al c=si b=en a=ga n=pa y=nu q=0 i=ep f=cy r=1 l=m
 eleusine-tristachya p=to h=1,2 s=gl d=al,ba c=si b=en a=ga n=pa y=nu q=0 i=do f=cy r=0 l=m,p
+# Lot28
+trachycarpus-fortunei p=li h=3,4 t=ro s=gl d=ba c=pa,si b=lo,dc a=pe n=pa,pm y=ra q=3 i=pa f=dr
+catalpa-bignonioides p=li h=3,4 t=ro s=gl,ve d=op,ve c=si b=en a=pe n=pn,pm y=bi q=5 u=so i=pa f=cp o=fe
+albizia-julibrissin p=li h=3,4 t=ro s=gl d=al c=bi b=en a=pe n=pn y=ra q=5 u=so i=ca,gl f=go
+cercis-siliquastrum p=li h=3,4 t=ro s=gl d=al c=si b=en a=pe n=pm y=bi q=5 u=li i=gr,gl f=go
+gleditsia-triacanthos p=li h=3,4 t=ro s=ep d=al c=pe,bi b=de,en a=pe n=pn y=ra q=3,4,5 u=li i=gr f=go
+triticum-compactum p=dr h=2,3 t=ro s=gl d=al c=si b=en a=ga n=pa y=nu q=0 i=ep f=cy r=1,0 l=m
+brachypodium-distachyon p=to,dr h=1,2 t=ro s=gl,ve d=al c=si b=en a=ga n=pa y=nu q=0 i=ep f=cy r=1 l=m
+brachypodium-pinnatum p=dr,to h=2,3 t=ro s=ve d=al c=si b=en a=ga n=pa y=nu q=0 i=ep,gr f=cy x=rh r=1 l=m
+festuca-arundinacea p=to h=3,4 t=ro s=gl d=al c=si b=en a=ga n=pa y=nu q=0 i=pa f=cy r=0,1 l=m
+carex-divisa p=dr h=1,2 t=tr s=gl d=al,ba c=si b=en a=ga n=pa y=nu q=0 i=ep f=ak x=rh
+carex-cuprina p=to,dr h=2,3 t=tr s=ac,gl d=al,ba c=si b=en a=ga n=pa y=nu q=0 i=ep f=ak
+carex-muricata p=to h=2 t=tr s=gl d=al,ba c=si b=en a=ga n=pa y=nu q=0 i=ep f=ak
+poa-infirma p=to h=1 t=ro s=gl d=al,ba c=si b=en a=ga n=pa y=nu q=0 i=pa f=cy r=0 l=m
+eragrostis-minor p=to,et h=1,2 t=ro s=ve d=al c=si b=en a=ga n=pa y=nu q=0 i=pa f=cy r=0 l=p
+juglans-regia p=li h=3,4 t=ro s=gl d=al c=pe b=en a=pe n=pn y=nu q=0 i=ep,gr f=dr o=ar
+broussonetia-papyrifera p=li h=3,4 t=ro s=ve,ac e=bl d=al,op c=si b=de,lo a=pe n=pm y=nu q=0 i=ca,ep f=dr
+prunus-dulcis p=li h=3,4 t=ro s=gl d=al c=si b=de a=pe n=pn y=ra q=5 u=li i=so f=dr
+prunus-avium p=li h=3,4 t=ro s=gl d=al c=si b=de a=pe n=pn y=ra q=5 u=li i=om f=dr
+prunus-cerasifera p=li h=3,4 t=ro s=gl d=al c=si b=de a=pe n=pn y=ra q=5 u=li i=so f=dr
+koelreutereria-paniculata p=li h=3,4 t=ro s=gl d=al c=pe,bi b=de,dc a=pe n=pn y=bi q=4 u=li i=pa f=cp
+tilia-platiphyllos p=li h=3,4 t=ro s=ve d=al c=si b=de a=pe n=pm,pn y=ra q=5 u=li i=co,cy f=ak o=ar
+betula-pubescens p=li h=3,4 t=ro s=ve,gl d=al c=si b=de a=pe n=pn y=nu q=0 i=ep,gr f=ak
+equisetum-x-moorei p=dr h=2,3 t=cn s=ac d=ve c=ab y=nu q=0 i=ep f=sp x=rh
+aira-multiculmis p=to,dr h=1,2 t=ro s=gl d=al,ba c=si b=en a=ga n=pa y=nu q=0 i=pa f=cy r=1 l=m
+carex-paniculata p=to h=2,3 t=tr s=ac,gl d=al,ba c=si b=en a=ga n=pa y=nu q=0 i=pa,ep f=ak
+setaria-parviflora p=to,dr h=2,3 t=ro s=gl d=al c=si b=en a=ga n=pa y=nu q=0 i=ep f=cy x=rh r=1,0 l=p
+cyperus-flavescens p=to h=1 t=tr s=gl d=ba c=si b=en a=ga n=pa y=nu q=0 i=gl,om f=ak
+alopecurus-geniculatus p=et,dr h=1,2 t=ro s=gl d=al c=si b=en a=ga n=pa y=nu q=0 i=ep f=cy x=st r=1,0 l=m
+cotoneaster-spp p=li h=1,2,3 t=ro s=gl,ve d=al c=si b=en a=pe n=pn y=ra q=5 u=li i=so,co f=dr,ba
+prunus-persica p=li h=3,4 t=ro s=gl d=al c=si b=de a=pe n=pn y=ra q=5 u=li i=so f=dr
+cylindropuntia-sp p=li h=2,3 t=ro s=ep d=al c=ab y=ra q=+ u=li i=so f=ba x=ch
+opuntia-sp p=li h=2,3,4 t=ro s=ep d=al c=ab y=ra q=+ u=li i=so f=ba x=ch
+sophora-japonica p=li h=3,4 t=ro s=gl d=al c=pe b=en a=pe n=pn y=bi q=5 u=li i=pa f=go
+brachypodium-phoenicoides p=to,dr h=2,3 t=ro s=gl d=al c=si b=en a=ga n=pa y=nu q=0 i=ep,gr f=cy x=rh r=0,1 l=m
+catabrosa-aquatica p=et,aq,dr h=2 t=ro s=gl d=al c=si b=en a=ga n=pa y=nu q=0 i=pa f=cy x=st r=0 l=m
+festuca-ovina p=to h=1,2 t=ro s=gl d=ba c=si b=en a=ga n=pa y=nu q=0 i=pa f=cy r=1 l=m
+polypogon-viridis p=et,to h=1,2 t=ro s=gl d=al c=si b=en a=ga n=pa y=nu q=0 i=pa,ep f=cy x=st r=0 l=m
+setaria-viridis-ssp-pycnocoma p=to,dr h=2,3 t=ro s=ac,gl d=al c=si b=en a=ga n=pa y=nu q=0 i=ep f=cy r=1 l=p
+stipa-caudata p=to h=2,3 t=ro s=gl,ac d=ba,al c=si b=en a=ga n=pa y=nu q=0 i=pa f=cy r=1 l=m
+juglans-nigra p=li h=3,4 t=ro s=gl,ve d=al c=pe b=de a=pe n=pn y=nu q=0 i=ep,gr f=dr o=ar
+lamium-purpureum-f-blanche p=dr h=1 t=ca s=ve d=op c=si b=cr,de a=pe n=pn y=bi u=so i=ve f=te o=fe
+lavandula-sp p=li,to h=1,2 t=ca s=to d=op c=si b=en a=se n=pn y=bi u=so i=ep,ve f=te o=ar
+eucalyptus-sp p=li h=3,4 t=ro s=gl d=op,al c=si b=en a=se,pe n=pn y=ra q=0,+ i=so,om f=cp o=ar
+plantago-maritima-ssp-serpentina p=ro h=1,2 t=ro s=gl,ve d=ba c=si b=en,de a=se n=pa y=ra q=4 u=so i=ep f=cp
+aquilegia-sp p=dr,ro h=2 t=ro s=gl,ve d=ba,al c=bi,tr b=lo,cr a=pe n=pm y=ra q=5 u=li i=so,cy f=fo x=ep
+prunus-armeniaca p=li h=3,4 t=ro s=gl d=al c=si b=de,cr a=pe n=pn y=ra q=5 u=li i=so f=dr
+citrus-sp p=li h=1,2,3 t=ro,ca s=gl,ep d=al c=si b=en,de a=pe n=pn y=ra q=5,4 u=li i=so,gr f=ba o=ar
+taxus-baccata p=li h=3,4 t=ro s=gl d=al c=si b=en a=pe n=pa y=nu q=0 i=so f=ba,ak
 '''
 def lire(m):return {k:v.split(',') for k,v in (x.split('=') for x in m)}
 CAR={};com={}

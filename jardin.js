@@ -73,7 +73,7 @@ const dureeJ=(p,repousse)=>VIE[p.vie].j*(LENT[p.rarete]||2)*(repousse?.5:1);
 const pousseMs=p=>dureeJ(p)*(saison(p)?.8:1)*JOUR;
 const repart=p=>p.vie==='vivace'||p.vie==='ligneuse';
 const autour=(i,r=1)=>{const m=JA.tuiles[i];return m?JA.tuiles.filter(t=>t!==m&&Math.abs(t.x-m.x)<=r&&Math.abs(t.y-m.y)<=r):[]};
-const parVent=p=>VENTF.includes(p.famille)||VENT_.test(p.id)||C.familles.find(f=>f.nom===p.famille).groupe==='fougeres';
+const parVent=p=>VENTF.includes(p.famille)||VENT_.test(p.id)||C.familles.find(f=>f.nom===p.famille).groupe.match(/fougeres|gymno/);
 const pollinisee=(p,i)=>!parVent(p)&&autour(i,2).some(t=>t.r==='ruche');
 const sousHotel=i=>autour(i,2).some(t=>t.r==='hotel');
 const protegee=i=>i>=0&&(sousHotel(i)||autour(i).some(t=>t.p&&!t.p.mort&&t.p.g>=.32&&GARDIENNE.test(t.p.id)));

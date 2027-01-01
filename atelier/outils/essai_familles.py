@@ -73,7 +73,7 @@ with sync_playwright() as p:
         assert E("PJ.L.length===24&&PJ.L.filter(([a,b])=>a.famille===b.famille).length===11&&PJ.L.every(([a,b])=>a!==b)")
         for i in range(2400):
             if not E("!!PJ"):break
-            if E("!PJ.bloc&&PJ.r!==undefined&&PJ.c[0].famille===PJ.c[1].famille"):
+            if E("!!PJ&&!PJ.bloc&&PJ.r!==undefined&&PJ.c[0].famille===PJ.c[1].famille"):
                 g.click('[data-frapper]');pris+=1
                 if pris==1:att(200);S('sonne')
             att(40)

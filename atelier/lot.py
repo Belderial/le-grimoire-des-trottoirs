@@ -58,7 +58,7 @@ def nouveau(n,noms):
         r=[x for x in J if x[0].lower()==q.lower()];assert r,f'« {q} » absent de l\'inventaire, orthographe exacte avec outils/reste.py'
         i=slug(r[0][0]);assert i not in ids,f'{i} a déjà sa carte'
         F.append({'_inventaire':{'famille':r[0][2],'photo':next((x[5] for x in r if x[5]),''),'releves':[x[6] for x in r if len(x[6])>12][:5]},
-          'id':i,'nom':r[0][1],'alias':[],'latin':r[0][0],'plantnet':'','famille':fam.get(r[0][2],''),'rarete':collections.Counter(x[3] for x in r).most_common(1)[0][0],'type':'herbe','statut':'inconnu','sosie':'','scene':'',
+          'id':i,'nom':r[0][1] or '','alias':[],'latin':r[0][0],'plantnet':'','famille':fam.get(r[0][2],''),'rarete':collections.Counter(x[3] for x in r).most_common(1)[0][0],'type':'herbe','statut':'inconnu','sosie':'','scene':'',
           'signes':['','',''],'sosies':[],'usage':[],'anecdote':'','guide':'','fleur':[],'fruit':[],'recolte':[],'visible':[],'couleurs':[],'feuille':'','milieux':[],'lieux':[],'sources':[],'vie':'','genre':'','photos':[],'caracteres':''})
     os.makedirs('atelier/lots',exist_ok=True);ecrire(L,{'familles':[],'plantes':F})
     t=open('atelier/modele_dessin.py',encoding='utf-8').read();tete,corps=t.split('# --- une plante ---\n')

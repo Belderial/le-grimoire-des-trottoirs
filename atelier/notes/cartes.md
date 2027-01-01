@@ -28,7 +28,7 @@ Un lot commencé peut être déposé tel quel dans `atelier/lots/` et repris dan
 - `couleurs` : blanc, bleu, jaune, noir, orange, rose, rouge, vert, violet. `milieux` : trottoir, pelouse, mur, haie, sous-bois, eau. `feuille` : aucune, coeur, decoupee, etoile, fleche, lame, lobee, main, ovale, plume, ronde, spatule, trefle. `scene` : colline, ville, mur, canal, la même que dans le dessin.
 - `photos` : liste de `{"f":"<id>-c1","par":auteur,"lic":licence,"src":nom du fichier Commons (sans « File: ») ou adresse https complète de l'observation iNaturalist,"cadre":[largeur,hauteur]}`. Images dans `img/photos/<id>-c1.webp`, 900 px au plus, sans déformer. La photo du Muséum est `img/photos/<id>.webp`, sans entrée dans `photos`.
 - Au besoin : `sansphoto` (vrai sans photo du Muséum), `repere` (où regarder si la photo montre plusieurs espèces), `pique`, `seve` (latex blanc ou orange), `guide` (id d'un guide), `wiki` (page de Wikipédia si elle n'a pas le nom latin pour titre ; vérifier qu'elle existe).
-- Nouvelle famille : une entrée dans `familles` du lot, avec `nom`, `latin`, `groupe` (fougeres, apart, mono, eudi), `signe`, `surnom`, `dessin` (un nom de `dessins.js`), `nombre`, `texte`, `signes`, `celebres`, `prudence`, `anecdote`, et `apres` : la famille qui la précède dans l'ordre de l'évolution.
+- Nouvelle famille : une entrée dans `familles` du lot, avec `nom`, `latin`, `groupe` (fougeres, gymno pour les conifères, apart, mono, eudi), `signe`, `surnom`, `dessin` (un nom de `dessins.js`), `nombre`, `texte`, `signes`, `celebres`, `prudence`, `anecdote`, et `apres` : la famille qui la précède dans l'ordre de l'évolution.
 
 Textes : tutoiement, phrases courtes, mots simples, guillemets « », pas de tiret long.
 
@@ -78,6 +78,8 @@ Ambiances : `crepuscule`, `aube`, `hiver`, `ete` pour les comestibles et les inc
 | `epidense(c,p,a,L,R,((c1,c2),))`, `noeud15(c,p,rayon,n,couleurs)` | épi serré ; boule de petits grains |
 | `boule(c,x,y,r,couleur)`, `ell_(c,x,y,rx,ry,couleur)`, `trait16(c,p,z,couleur,w)`, `poils(c,q,n)` | baie, tache, trait, poils |
 | `rayon16(p,angle,longueur)`, `di(q,j)` | le point à cette distance ; la direction de la tige `q` au point `j` |
+
+Arbres : `arbre28(F,f,js)` (rameaux de bois, `f` dessine chaque feuille), `fp28` (feuille avec pétiole), `plume28` (feuille en plume), `bipenne28`, `pompon28`, `fruit28`, dans `plantes28.py`. Dans `feuille`, `pet` est un point, pas une longueur.
 
 Herbes : `herbe27(F,Q,…)` (touffe et chaumes), puis `etages27` (panicule), `cylindre27` (épi en queue) ou `epi27`, dans `plantes27.py`.
 
