@@ -53,5 +53,6 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 | essai-39 | 1er janv. 2027 | Récoltes géantes et composteur. Cinq talents remplacés, clés et points gardés. |
 | essai-40 | 1er janv. 2027 | Une géante donne une plante géante, à part dans le panier et multicolore dans l'arbre. Champ `genre`. |
 | essai-46 | 1er janv. 2027 | 40 cartes (528 à 567), 12 familles. Photos du Muséum écartées, car fausses ou douteuses : Galéopsis et Menthe poivrée. La Jacinthe d’Orient reste à faire, avec des photos sûres. |
+| essai-51 | 1er janv. 2027 | 50 cartes (618 à 667), 2 familles : Pittosporacées, Pontédériacées. Wikipédia freine les lectures en série : espacer de 15 s. |
 
 `git log` donne le détail. Il n'y a aucun travail en cours : tout est poussé et en ligne.
