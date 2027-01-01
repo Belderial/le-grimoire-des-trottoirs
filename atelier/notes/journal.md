@@ -56,5 +56,6 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 | essai-51 | 1er janv. 2027 | 50 cartes (618 à 667), 2 familles : Pittosporacées, Pontédériacées. Wikipédia freine les lectures en série : espacer de 15 s. |
 | essai-52 | 1er janv. 2027 | 50 cartes (668 à 717) dans `plantes26.py`. Photo du Muséum du myriophylle verticillé écartée (myriophylle en épi). Prêle de Moore et espèces « sp. » laissées de côté. |
 | essai-53 | 1er janv. 2027 | 50 cartes (718 à 767) dans `plantes27.py`, avec `herbe27` pour les herbes ; 1 famille : Anacardiacées. Photo du Muséum du souchet brun écartée (douteuse, on dirait un souchet vigoureux). Restent 48 cartes sans les arbres. |
+| essai-54 | 1er janv. 2027 | Crédits de photos iNaturalist en `http:` affichés « Wikimedia Commons » : adresses corrigées. |
 
 `git log` donne le détail. Il n'y a aucun travail en cours : tout est poussé et en ligne.

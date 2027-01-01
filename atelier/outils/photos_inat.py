@@ -22,7 +22,7 @@ def chercher(nom):
         for o in json.loads(lire(A+f"observations?taxon_id={t['id']}&quality_grade=research&photo_license=cc-by,cc0,cc-by-sa&order_by=votes&per_page=30{lieu}"))['results']:
             q=(o['user'].get('name') or o['user']['login']).strip()
             for p in o['photos'][:2]:
-                if p['license_code'] in LIC and p['url'] not in [x['url'] for x in L] and n.get(q,0)<3:n[q]=n.get(q,0)+1;L.append({'src':o['uri'],'par':q,'lic':LIC[p['license_code']],'url':p['url']})
+                if p['license_code'] in LIC and p['url'] not in [x['url'] for x in L] and n.get(q,0)<3:n[q]=n.get(q,0)+1;L.append({'src':f"https://www.inaturalist.org/observations/{o['id']}",'par':q,'lic':LIC[p['license_code']],'url':p['url']})
         if len(L)>9:break
         time.sleep(.5)
     return L[:10]
