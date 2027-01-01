@@ -24,7 +24,7 @@ function visite(joue,agrandir){
     if(JA.pieces>=FUTS.grand.prix+150){JA.pieces-=FUTS.grand.prix;ajouter('tonneau','grand')}
     return
   }
-  for(const k of ['trottoir','pelouse','mur','haie','eau'].sort(()=>Math.random()-.5))if(nbTuiles()<MAXT&&JA.pieces>=prixTuile(k)+SOIF*vivantes()*GOUTTE*.5){JA.pieces-=prixTuile(k);ajouter(k);break}
+  for(const k of ['trottoir','pelouse','mur','haie','eau'].sort(()=>Math.random()-.5))if(JA.pieces>=prixTuile(k)+SOIF*vivantes()*GOUTTE*.5){JA.pieces-=prixTuile(k);ajouter(k);break}
 }`,ctx);return ctx}
 const run=(c,x)=>vm.runInContext(x,c);
 console.log('Entretien a taille fixe, plantes toutes soignees\nsols et grands tonneaux | eau, coccinelles, graines, recoltes (pieces par jour) | minutes de jeu pour l\'eau et les soins | apres recoltes');

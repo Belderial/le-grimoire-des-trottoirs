@@ -79,7 +79,7 @@ function ile(T,tuiles,plus=''){
   return`<div class="ile" data-x="${E_.x0}" data-y="${E_.y0}" data-t="${E_.t}" style="--t:${E_.t}px;--h:${E_.h}px;width:${E_.n*E_.t}px;height:${E_.m*E_.h}px">${F}${tuiles(G)}${plus}</div>`;
 }
 function scene(){
-  if(CH)return sceneC();mesurer(JA.tuiles,0);return ile(JA.tuiles,()=>JA.tuiles.map((_,i)=>tuile(i)).join(''),`<div class="gj-signes">${signesG()}</div>`);
+  if(CH)return sceneC();mesurer(JA.tuiles,0);return ile(JA.tuiles,G=>JA.tuiles.map((_,i)=>tuile(i,G)).join(''),`<div class="gj-signes">${signesG()}</div>`);
 }
 /* Redessine tout l'îlot sans que l'endroit regardé bouge. */
 function redessiner(){

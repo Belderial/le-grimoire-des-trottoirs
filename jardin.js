@@ -1,7 +1,7 @@
 'use strict';
 /* Petit Jardin. Le temps passe pour de vrai : tout se calcule à partir des heures notées, même appli fermée.
    L'état tient dans un seul objet, JA, rangé dans le tiroir « jeu » de la base. On y ajoute des champs, on n'en retire jamais. */
-const HEURE=36e5,JOUR=24*HEURE,MAXT=TEST?400:40;
+const HEURE=36e5,JOUR=24*HEURE;
 /* seche : heures avant d'avoir soif. boit : appétit en eau, comparé au trottoir. */
 const SOLS={
   trottoir:{nom:'Trottoir',texte:'Plein soleil, sol sec',seche:40,boit:1,prix:90,sol:3,eau:1},
@@ -142,7 +142,7 @@ function plante(t){
 /* Dans le jardin, seule la plante se déplace. Construire garde la tuile entière. */
 let repiquage=null;
 const peutRecevoir=t=>!t.p&&!t.st&&!t.r&&P[repiquage.p.id].milieux.includes(t.s);
-const tuile=i=>{const t=JA.tuiles[i];return tuileH(t,grille(JA.tuiles),`data-tuile="${i}"`,!repiquage?'':t===repiquage?'il-prise':peutRecevoir(t)?'il-accueil':'il-indispo')};
+const tuile=(i,G=grille(JA.tuiles))=>{const t=JA.tuiles[i];return tuileH(t,G,`data-tuile="${i}"`,!repiquage?'':t===repiquage?'il-prise':peutRecevoir(t)?'il-accueil':'il-indispo')};
 function choisirSol(t){
   repiquage=t;
   if(!JA.tuiles.some(peutRecevoir)){
@@ -191,7 +191,7 @@ function vueJardin(a){
 }
 function majJardin(){
   avancerTout();const b=$('.jbourse');if(b)b.innerHTML=bourse();if(CH)return navigation();const a=$('.te-bas [data-onglet]');if(a)a.innerHTML=I('goutte')+etatPaillis();const r=$('.il-cadre');
-  if(r){r.querySelectorAll('[data-tuile]').forEach(x=>{const h=tuile(+x.dataset.tuile),d=document.createElement('div');d.innerHTML=h;if(d.firstChild.outerHTML!==x.outerHTML)x.replaceWith(d.firstChild)});const sg=$('.gj-signes'),hg=signesG();if(sg&&sg.dataset.h!==hg){sg.innerHTML=hg;sg.dataset.h=hg}$('.joutils').innerHTML=outils();$('.conseil')?.remove();r.insertAdjacentHTML('afterend',conseil(!D.size&&!Object.keys(JA.graines).length))}navigation();
+  if(r){const G=grille(JA.tuiles);r.querySelectorAll('[data-tuile]').forEach(x=>{const h=tuile(+x.dataset.tuile,G),d=document.createElement('div');d.innerHTML=h;if(d.firstChild.outerHTML!==x.outerHTML)x.replaceWith(d.firstChild)});const sg=$('.gj-signes'),hg=signesG();if(sg&&sg.dataset.h!==hg){sg.innerHTML=hg;sg.dataset.h=hg}$('.joutils').innerHTML=outils();$('.conseil')?.remove();r.insertAdjacentHTML('afterend',conseil(!D.size&&!Object.keys(JA.graines).length))}navigation();
 }
 const boiteJ=(h,f)=>{const b=$('#choix');b.innerHTML=h;b.onclick=e=>{const t=e.target.closest('button,a');if(e.target===b)return b.close();if(!t)return;if('fermer' in t.dataset)return b.close();f(t.dataset,b,t)};if(!b.open)b.showModal();b.scrollTop=0;return b};
 /* Une pièce qui s'envole, des gouttes qui tombent. */
@@ -202,7 +202,7 @@ const assoiffees=()=>JA.tuiles.map((t,i)=>[t,i]).filter(([t])=>t.p&&!t.p.mort&&h
 function arroser(L){
   avancerTout();const n=Date.now(),a=[];let reste=0;const B=L.map(i=>[i,manque(JA.tuiles[i])]).filter(x=>x[1]>0);
   for(const[i,b]of B){const t=JA.tuiles[i],f=Math.min(1,JA.ton.eau/b);if(f>0){JA.ton.eau=Math.max(0,JA.ton.eau-b*f);const h=humide(t);t.p.eau=n+(h+(1-h)*f)*SOLS[t.s].seche*HEURE;a.push(i)}reste+=b*(1-f)}
-  garderJ();majJardin();a.forEach((i,k)=>setTimeout(()=>gouttes(i),k*60));if(a.length)navigator.vibrate?.(12);
+  garderJ();majJardin();a.forEach((i,k)=>setTimeout(()=>gouttes(i),k*Math.min(60,2400/a.length)));if(a.length)navigator.vibrate?.(12);
   if(reste>=1){const m=Math.ceil(reste),x=Math.min(m,placeEau(),Math.floor(JA.pieces/GOUTTE));boiteJ(`<h2 id="choixt">Il manque de l’eau</h2><p>${typo(`Il manque ${pl(m,'goutte')} pour arroser tout le monde.`)}</p><div class="deux">${x>0?`<button class="bouton" data-seau>${pl(x,'goutte')} ${sous(x*GOUTTE)}</button>`:'<button class="bouton doux" data-fermer>Plus tard</button>'}<a class="bouton ${x>0?'doux':''}" href="#/jeux">Mini-jeux</a></div>`,(d,b)=>{b.close();if('seau' in d&&acheterEau(x))arroser(L)})}
 }
 /* Recalculer la place après la pluie, même si le marché est resté ouvert. */
@@ -337,7 +337,7 @@ function vueMarche(){
   offrir();avancerTout();const L={graines:'Graines',tuiles:'Tuiles',eau:'Eau',soins:'Soins',statues:'Statues'},T=possede().filter(t=>!t.st&&t.s!=='tonneau').map(t=>t.s),n=vivantes();let h='';
   if(onglet==='graines'){const l=C.plantes.filter(p=>D.has(p.id)).sort((a,b)=>a.nom.localeCompare(b.nom,'fr'));
     h=`<p class="intro">${typo('Les graines des plantes que tu as trouvées dehors. Chaque nouvelle trouvaille offre son premier sachet.')}</p>${l.length?`<div class="sachets feuille">${l.map(p=>{const ok=p.milieux.some(m=>T.includes(m));return`<button data-graine="${p.id}" ${JA.pieces<prixGraine(p)?'disabled':''}>${ligneGraine(p,sous(prixGraine(p)))}<em class="${ok?'':'non'}">${p.milieux.map(m=>SOLS[m].nom).join(', ')}${GARDIENNE.test(p.id)?', éloigne les pucerons':''}${JA.graines[p.id]?` <i class="nb">${JA.graines[p.id]}</i>`:''}</em></button>`}).join('')}</div>`:'<section class="feuille"><p>Trouve une première plante : ses graines arriveront ici.</p></section>'}`}
-  else if(onglet==='tuiles')h=`<p class="intro">${typo(T.length<MAXT?`Tu as ${T.length} tuiles sur ${MAXT}. Une tuile achetée va dans ta réserve : pose-la contre ton îlot avec « Construire ».`:'Ton jardin est complet. Tu peux encore changer une tuile vide en la touchant.')}</p>${Object.entries(SOLS).map(([k,s])=>{const n=C.plantes.filter(p=>D.has(p.id)&&p.milieux.includes(k)).length,x=prixTuile(k);return`<section class="feuille offre">${solSeul(k)}<div><h2>${s.nom}</h2><p class="petit">${typo(s.texte)}.</p>${jauges(k)}${REGLE[k]?`<p class="petit">${typo(REGLE[k])}</p>`:''}<p class="petit">${n?`${pl(n,'de tes plantes y pousse','de tes plantes y poussent')}`:'Aucune de tes plantes n\'y pousse encore'}${T.filter(y=>y===k).length?`, tu en as ${T.filter(y=>y===k).length}`:''}</p><button class="bouton" data-tuileneuve="${k}" ${JA.pieces<x||T.length>=MAXT?'disabled':''}>Acheter ${sous(x)}</button>${JA.voile?'':(a=>a?`<button class="bouton doux" data-placer="${k}">Placer<i class="nb">${a}</i></button>`:'')(JA.reserve.filter(t=>t.s===k).length)}</div></section>`}).join('')}`;
+  else if(onglet==='tuiles')h=`<p class="intro">${typo(`Tu as ${pl(T.length,'tuile')}. Ton jardin peut grandir autant que tu veux. Une tuile achetée va dans ta réserve : pose-la contre ton îlot avec « Construire ».`)}</p>${Object.entries(SOLS).map(([k,s])=>{const n=C.plantes.filter(p=>D.has(p.id)&&p.milieux.includes(k)).length,x=prixTuile(k);return`<section class="feuille offre">${solSeul(k)}<div><h2>${s.nom}</h2><p class="petit">${typo(s.texte)}.</p>${jauges(k)}${REGLE[k]?`<p class="petit">${typo(REGLE[k])}</p>`:''}<p class="petit">${n?`${pl(n,'de tes plantes y pousse','de tes plantes y poussent')}`:'Aucune de tes plantes n\'y pousse encore'}${T.filter(y=>y===k).length?`, tu en as ${T.filter(y=>y===k).length}`:''}</p><button class="bouton" data-tuileneuve="${k}" ${JA.pieces<x?'disabled':''}>Acheter ${sous(x)}</button>${JA.voile?'':(a=>a?`<button class="bouton doux" data-placer="${k}">Placer<i class="nb">${a}</i></button>`:'')(JA.reserve.filter(t=>t.s===k).length)}</div></section>`}).join('')}`;
   else if(onglet==='statues')h=marcheStatues();
   else if(onglet==='eau')h=marcheEau(n);
   else h=marcheSoins(n);
@@ -356,7 +356,7 @@ function gesteJardin(d){
   else if(d.onglet){onglet=d.onglet;location.hash='#/marche'}
   else if(d.rayon){onglet=d.rayon;montrer(true);scrollTo(0,0)}
   else if(d.graine){const p=P[d.graine],x=prixGraine(p);if(JA.pieces<x)return true;JA.pieces-=x;JA.graines[p.id]=(JA.graines[p.id]||0)+1;garderJ();montrer(true);mot(`Un sachet de graines : ${p.nom}`)}
-  else if(d.tuileneuve){const x=prixTuile(d.tuileneuve);if(JA.pieces<x||nbTuiles()>=MAXT)return true;JA.pieces-=x;ajouterReserve({s:d.tuileneuve,p:null,gel:Date.now()});garderJ();montrer(true);mot(`${SOLS[d.tuileneuve].nom} : une de plus dans ta réserve`)}
+  else if(d.tuileneuve){const x=prixTuile(d.tuileneuve);if(JA.pieces<x)return true;JA.pieces-=x;ajouterReserve({s:d.tuileneuve,p:null,gel:Date.now()});garderJ();montrer(true);mot(`${SOLS[d.tuileneuve].nom} : une de plus dans ta réserve`)}
   else if('eau' in d){if(acheterEau(+d.eau))montrer(true)}
   else if(d.tonneau){
     const f=FUTS[d.tonneau];if(!f||JA.pieces<f.prix)return true;
