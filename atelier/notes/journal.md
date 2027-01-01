@@ -59,5 +59,6 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 | essai-54 | 1er janv. 2027 | Crédits de photos iNaturalist en `http:` affichés « Wikimedia Commons » : adresses corrigées. |
 | essai-55 | 1er janv. 2027 | 48 cartes (768 à 815) dans `plantes28.py` : fin des plantes, restent 36 arbres. 8 familles et un groupe, `gymno` (conifères). Photo du Muséum du bouleau pubescent écartée (feuilles de bouleau verruqueux). Canche à tiges nombreuses : photo d'une observation pas encore confirmée. Laîche cuivrée et Laîche d'Otruba : une seule espèce, deux noms dans l'inventaire. |
 | essai-56 | 1er janv. 2027 | Retrait d'une trouvaille répercuté au jardin, loupe de laiton supprimée, chat noir sur les statues, multiplicateur montré à la fin, liste des raretés rapide, reprise sans écran d'attente. |
+| essai-57 | 1er janv. 2027 | Identifier montre de nouveau toutes les cartes, ajoutées par paquets, et ses fenêtres s'ouvrent sans figer la page. |
 
 `git log` donne le détail. Il n'y a aucun travail en cours : tout est poussé et en ligne.

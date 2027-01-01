@@ -30,3 +30,4 @@
 #epingle button:last-child{color:var(--or);font-size:15px}
 #epingle button:disabled{opacity:.42}
 #epingle button:focus-visible{outline-offset:-3px}
+#grilleI{align-content:start}

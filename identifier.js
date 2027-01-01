@@ -1,7 +1,7 @@
 'use strict';
 /* L'onglet Identifier : la recherche simple (couleur, forme, endroit, mois), l'avancée (les mots des botanistes)
    et l'album des photos à identifier plus tard. Les caractères des plantes viennent d'atelier/caracteres.py. */
-const Q={couleurs:null,feuille:null,milieux:null,mois:null},QA={};let MODE='simple',ET=null,QM='',NS=30;const AL=new Map(),AU=new Map();
+const Q={couleurs:null,feuille:null,milieux:null,mois:null},QA={};let MODE='simple',ET=null,QM='',SUITE=null;const AL=new Map(),AU=new Map();
 /* --- petits dessins, sur 48 x 48 --- */
 const V1='#6fa877',V2='#8fc08d',FL='#e79ab8',ORD='#f0c56b',ENC='#33234f',PAPI='#fffaf0';
 const dF=(x,y,a,l=14,w=5,c=V1)=>`<path transform="translate(${x} ${y}) rotate(${a})" d="M0 0C${-w} ${-l*.3} ${-w*.8} ${-l*.75} 0 ${-l}C${w*.8} ${-l*.75} ${w} ${-l*.3} 0 0z" fill="${c}"/>`;
@@ -183,6 +183,21 @@ function vueIdentifier(){
   return `<h1 class="titre">Identifier</h1>${ET?etude():`<section class="chambre"><button class="bouton" data-prise>${I('photo')}Photographier pour plus tard</button><div class="chambre-b"><a class="bouton doux" href="#/album">${I('album')}Album${l.length?`<b>${l.length}</b>`:''}</a><a class="bouton doux" ${PN}>${I('feuille')}Pl@ntNet</a></div></section>`}
     <div class="bascule" role="group" aria-label="Recherche">${[['simple','Simple'],['avance','Avancée']].map(([k,t])=>`<button data-volet="${k}" aria-pressed="${MODE===k}">${t}</button>`).join('')}</div>${MODE==='simple'?simple():avance()}`;
 }
+/* Toutes les cartes, sans faire attendre le doigt : les premières tout de suite, les autres aussitôt après, par paquets.
+   La grille prend d'avance sa hauteur finale, pour que le retour arrière retombe juste. regarder() lance la suite. */
+const PAQUET=30;
+function grilleI(l){SUITE={l,n:PAQUET};return`<div class="grille" id="grilleI">${l.slice(0,PAQUET).map(p=>carte(p)).join('')}</div>`}
+function suiteI(){
+  const S=SUITE,g=$('#grilleI');SUITE=null;if(!S||!g||S.l.length<=S.n)return;
+  const c=getComputedStyle(g),col=c.gridTemplateColumns.split(' ').length,e=parseFloat(c.rowGap),h=g.firstElementChild.getBoundingClientRect().height;
+  g.style.minHeight=`${Math.ceil(S.l.length/col)*(h+e)-e}px`;
+  const pas=()=>{
+    if(!g.isConnected)return;
+    const k=g.childElementCount;g.insertAdjacentHTML('beforeend',S.l.slice(S.n,S.n+PAQUET).map(p=>carte(p)).join(''));S.n+=PAQUET;
+    for(const x of[...g.children].slice(k))veilleur.observe(x);
+    if(S.n<S.l.length)setTimeout(pas,16);else g.style.minHeight='';
+  };setTimeout(pas,60);
+}
 function simple(){
   const op=(k,l)=>l.map(([v,t])=>`<button class="puce" data-indice="${k}" data-v="${v}" aria-pressed="${Q[k]===v}">${t}</button>`).join(''),dispo=(k,o)=>Object.entries(o).filter(([v])=>C.plantes.some(p=>[].concat(p[k]).includes(v)));
   const r=C.plantes.filter(p=>COMMUNS.every(k=>Q[k]==null||accord(p,k,Q[k])));
@@ -192,7 +207,7 @@ function simple(){
     <h2>Endroit</h2><div class="choix">${op('milieux',dispo('milieux',LIEU))}</div>
     <h2>Mois</h2><div class="choix"><button class="champ" data-mois aria-haspopup="dialog"><b>${Q.mois?maj(MOIS[Q.mois-1]):'N\'importe quand'}</b>${I('bas')}</button></div>
     <h2 class="groupe" id="res">${r.length?pl(r.length,'carte possible','cartes possibles'):'Aucune carte'} ${COMMUNS.some(k=>Q[k])?'<button class="puce" data-vider>Effacer</button>':''}</h2>
-    ${r.length?`<div class="grille">${r.slice(0,NS).map(p=>carte(p)).join('')}</div>${r.length>NS?`<p class="intro haut">Encore ${pl(r.length-NS,'carte')}. Ajoute un indice pour réduire la liste.</p><div class="choix"><button class="puce" data-suitesimple>En voir plus</button></div>`:''}`:'<p class="intro">Retire un indice, ou essaie la recherche avancée : elle montre aussi les cartes qui collent à un détail près.</p>'}`;
+    ${r.length?`${grilleI(r)}`:'<p class="intro">Retire un indice, ou essaie la recherche avancée : elle montre aussi les cartes qui collent à un détail près.</p>'}`;
 }
 function avance(){
   const herbe=!['couleurs','k','u'].some(k=>choixK(k)!=null)&&(QA.a==='ga'||QA.n==='pa'||QA.p==='to'||QA.r!=null||QA.l!=null||['Poacées'].includes(QA.famille)||QA.t==='tr');
@@ -202,10 +217,10 @@ function avance(){
     <div class="compte"><button class="bouton" data-resultats></button></div><div id="trouves">${trouves()}</div>`;
 }
 function trouves(){
-  const{oui,presque,K}=fouille(),n=K.length+(QM.trim()?1:0),max=60;setTimeout(()=>{const b=$('[data-resultats]');if(b)b.innerHTML=`${oui.length?pl(oui.length,'carte possible','cartes possibles'):'Aucune carte'}${I('bas')}`});
+  const{oui,presque,K}=fouille(),n=K.length+(QM.trim()?1:0);setTimeout(()=>{const b=$('[data-resultats]');if(b)b.innerHTML=`${oui.length?pl(oui.length,'carte possible','cartes possibles'):'Aucune carte'}${I('bas')}`});
   return `<h2 class="groupe" id="res">${oui.length?pl(oui.length,'carte possible','cartes possibles'):'Aucune carte'} ${n?'<button class="puce" data-vider>Tout effacer</button>':''}</h2>
     ${K.length?`<div class="mis-l">${K.map(k=>`<button data-oter="${k}" aria-label="Retirer : ${esc(titreK(k))}, ${esc(nomme(k,choixK(k)))}">${typo(nomme(k,choixK(k)))}${I('croix')}</button>`).join('')}</div>`:''}
-    ${oui.length?`<div class="grille">${oui.slice(0,max).map(p=>carte(p)).join('')}</div>${oui.length>max?`<p class="intro haut">Et ${oui.length-max} autres. Ajoute un indice pour réduire la liste.</p>`:''}`:'<p class="intro">Aucune carte ne colle à tout. Regarde celles d\'en dessous, ou retire l\'indice dont tu es la moins sûre.</p>'}
+    ${oui.length?`${grilleI(oui)}`:'<p class="intro">Aucune carte ne colle à tout. Regarde celles d\'en dessous, ou retire l\'indice dont tu es la moins sûre.</p>'}
     ${n>2&&presque.length&&oui.length<13?`<h2 class="groupe">À un détail près</h2><div class="grille">${presque.slice(0,12).map(([p,k])=>`<div class="pres">${carte(p)}<p>${typo(titreK(k))} : ${typo(montreP(p,k)?.map(v=>k==='mois'?'':nomme(k,v).toLowerCase()).filter(Boolean).join(' ou ')||(k==='mois'?'pas en ce moment':'non'))}</p></div>`).join('')}</div>`:''}`;
 }
 /* La fenêtre d'un caractère : un dessin, le mot, ce qu'il veut dire, et combien de cartes il laisse. */
@@ -213,7 +228,7 @@ function ouvrirCle(k){
   const c=CAR[k],b=$('#choix'),L=fouille(k).oui,v=choixK(k),n=o=>L.filter(p=>accord(p,k,o)).length,gu=C.guides.find(g=>g.id===c.l),court=['mois','milieux','couleurs'].includes(k);
   b.innerHTML=`<h2 id="choixt">${titreK(k)}</h2><p>${typo(c.q)}</p>${c.d?`<p class="petit">${typo(c.d)}</p>`:''}<div class="options cles-o ${court?'duo':''}">${options(k).map(([o,t,d,i])=>{const m=n(o);return`<button data-v="${esc(o)}" ${String(v)===o?'aria-current="true"':''} class="${m?'':'rien'}">${i}<span>${typo(t)}${d.trim()?`<small>${typo(d)}</small>`:''}</span><em aria-label="${m} cartes">${m}</em></button>`}).join('')}</div><div class="deux">${gu?`<a class="bouton doux" href="#/guide/${gu.id}">Lire le chapitre</a>`:'<span></span>'}<button class="bouton doux" data-v="">${v!=null?'Retirer':'Je ne sais pas'}</button></div>`;
   b.onclick=e=>{const t=e.target.closest('[data-v]');if(t){const x=t.dataset.v||null;b.close();const y=String(v)===x?null:x;if(COMMUNS.includes(k))Q[k]=y;else if(y==null)delete QA[k];else QA[k]=y;garderE();montrer(true)}else if(e.target===b||e.target.closest('a'))b.close()};
-  b.showModal();b.scrollTop=0;
+  ouvrirVite(b);b.scrollTop=0;
 }
 /* Sur la fiche d'une plante : ses caractères, avec les mots de la recherche avancée. */
 const fiche=p=>`<details class="feuille botaniste"><summary><h2>Sa fiche de botaniste</h2>${I('bas')}</summary><dl>${Object.entries(CAR).filter(([k])=>!['mois','famille','milieux','couleurs'].includes(k)&&montreP(p,k)?.length).map(([k,c])=>`<div><dt>${titreK(k)}</dt><dd>${montreP(p,k).map(v=>{const o=options(k).find(x=>x[0]===String(v));return o?`<b>${typo(o[1])}</b>${o[2].trim()?` <span>${typo(o[2])}</span>`:''}`:''}).join('<br>')}</dd></div>`).join('')}</dl><p class="petit">Quand il y a deux réponses, la plante peut montrer l'une ou l'autre.</p></details>`;
@@ -296,8 +311,6 @@ const copier=e=>enregistrer(e.photos[vuA],`grimoire-${e.date}-${e.id.slice(-4)}-
 function agrandir(e,i){const d=$('#loupe');d.innerHTML=`<div><img src="${photoA(e,i)}" alt="Plante à identifier"></div><button class="rond" aria-label="Fermer">${I('croix')}</button><p>Touche la photo pour la grossir</p>`;d.onclick=x=>{if(x.target.closest('button'))return d.close();const z=$('div',d),r=z.getBoundingClientRect(),g=!d.classList.contains('zoome'),fx=(x.clientX-r.left)/r.width,fy=(x.clientY-r.top)/r.height;d.classList.toggle('zoome',g);if(g){z.scrollLeft=fx*z.scrollWidth-r.width/2;z.scrollTop=fy*z.scrollHeight-r.height/2}};d.classList.remove('zoome');d.showModal()}
 /* --- gestes --- */
 function gesteIdentifier(d){
-  if('suitesimple' in d){NS+=60;montrer(true);return true}
-  if(d.indice||'vider' in d||'mois' in d)NS=30;/* toutes les cartes d'un coup : deux à trois secondes d'attente au toucher */
   if(d.volet){MODE=d.volet;garderE();montrer(true)}
   else if(d.indice){Q[d.indice]=Q[d.indice]===d.v?null:d.v;garderE();montrer(true)}
   else if('vider' in d){COMMUNS.forEach(k=>Q[k]=null);if(MODE==='avance'){Object.keys(QA).forEach(k=>delete QA[k]);QM=''}garderE();montrer(true)}

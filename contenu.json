@@ -1,7 +1,7 @@
 {
- "version": "essai-56",
+ "version": "essai-57",
  "date": "2027-01-01",
- "nouveautes": "Une plante retirée du deck quitte aussi le jardin, avec ses graines. La liste des raretés s’ouvre tout de suite. Les pièces des mini-jeux se multiplient à la fin, sous tes yeux. Plus de prime de première récolte ni de bouton « Semer ». Le chat noir rend les statues moins chères, et la loupe de laiton est remboursée si tu l’avais.",
+ "nouveautes": "Dans « Identifier », toutes les cartes sont de nouveau affichées, sans bouton « En voir plus », et les listes s’ouvrent vite.",
  "familles": [
   {
    "nom": "Équisétacées",

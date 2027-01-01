@@ -283,7 +283,7 @@ const MENU=[['','livre','Grimoire'],['identifier','indice','Identifier'],['famil
 const hauts={},ONGLETS=['grimoire','identifier','familles','guides','quiz','perso','jardin','quetes'];let avant='',ici=null,places={};
 try{places=JSON.parse(sessionStorage.getItem('grimoire-places')||'{}')}catch{}
 const noter=()=>{if(!ici)return;delete places[ici.k];places[ici.k]={y:Math.round(scrollY),v:!!$('.tourne.verso')};const k=Object.keys(places);if(k.length>150)delete places[k[0]];try{sessionStorage.setItem('grimoire-places',JSON.stringify(places))}catch{}};
-const regarder=()=>{veilleur.disconnect();document.querySelectorAll('a.carte').forEach(x=>veilleur.observe(x))};
+const regarder=()=>{veilleur.disconnect();document.querySelectorAll('a.carte').forEach(x=>veilleur.observe(x));suiteI()};
 let ongletActif='';
 function navigation(actif=ongletActif){ongletActif=actif;const vo=$('.pz-volets:not(.pg-volets)'),ou=vo?.querySelector('[aria-current]');if(ou&&JA){const h=voletsP(ou.getAttribute('href').slice(2));if(vo.outerHTML!==h)vo.outerHTML=h}const N={guides:[JA&&!JA.voile&&JA.lect&&!lectureFaite()&&resteALire()?1:0,'page à lire aujourd\'hui'],quiz:[aRevoir(),'à revoir'],perso:[aFaire()+placables(),'à faire']};$('#menu').innerHTML=MENU.map(([k,i,t])=>{const[n,d]=N[k]||[0];return`<a href="#/${k==='perso'?reglage('volet')||'perso':k}" ${k===actif?'aria-current="page"':''}>${I(i)}${t}${n?`<i class="point" aria-label="${n} ${d}">${n>99?'99':n}</i>`:''}</a>`}).join('')}
 function montrer(garde){

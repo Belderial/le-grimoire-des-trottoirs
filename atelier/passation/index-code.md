@@ -650,29 +650,33 @@ Le tri : toutes les cartes d'accord, puis celles qu'un seul détail écarte. (li
 
 la page (ligne 174)
 
-`garderE`, `reprendreE()`, `PN`, `photoA`, `parDate`, `etude`, `vueIdentifier()`, `simple()`, `avance()`, `trouves()`
+`garderE`, `reprendreE()`, `PN`, `photoA`, `parDate`, `etude`, `vueIdentifier()`
 
-La fenêtre d'un caractère : un dessin, le mot, ce qu'il veut dire, et combien de cartes il laisse. (ligne 211)
+Toutes les cartes, sans faire attendre le doigt : les premières tout de suite, les autres aussitôt après, par paquets. (ligne 186)
+
+`PAQUET`, `grilleI(l)`, `suiteI()`, `simple()`, `avance()`, `trouves()`
+
+La fenêtre d'un caractère : un dessin, le mot, ce qu'il veut dire, et combien de cartes il laisse. (ligne 226)
 
 `ouvrirCle(k)`
 
-Sur la fiche d'une plante : ses caractères, avec les mots de la recherche avancée. (ligne 218)
+Sur la fiche d'une plante : ses caractères, avec les mots de la recherche avancée. (ligne 233)
 
 `fiche`, `celle`
 
-l'album (ligne 221)
+l'album (ligne 236)
 
 `vuA`
 
-Photo flottante de l'album, hors de #vue pour rester en place entre les pages. (ligne 223)
+Photo flottante de l'album, hors de #vue pour rester en place entre les pages. (ligne 238)
 
 `epingle`, `epingler(photo)`, `vueAlbum(id)`, `nomsA(e)`, `rangerA`, `rate`, `ajouterA(l,id)`
 
-Le téléphone ouvre sa fenêtre de partage : Pl@ntNet y reçoit la photo. (ligne 289)
+Le téléphone ouvre sa fenêtre de partage : Pl@ntNet y reçoit la photo. (ligne 304)
 
 `partager(e)`, `copier`, `agrandir(e,i)`
 
-gestes (ligne 297)
+gestes (ligne 312)
 
 `gesteIdentifier(d)`
 

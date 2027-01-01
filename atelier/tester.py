@@ -18,6 +18,7 @@ E={
  'place':('essai_place.py',[],[r'retours .* OK$',r'^verso garde 1',r'^onglet actif remonte 0',FINI]),
  'quiz':('essai_quiz.py',['REF'],[r'^efface : \[0, 0, 0, 0\]',r'^restaure : .* identique True True',FINI]),
  'identifier':('essai_identifier.py',['REF'],[r'^efface \[0, 0\]',r"^restaure \[2, 1, True, 'Quai'\]",r"^vide \[0, '#/album'\]",FINI]),
+ 'toutes':('essai_toutes.py',[],[FINI]),
  'recoltes':('essai_recoltes.py',['REF'],[r'^restaure identique True',r'^retiree False 0',FINI]),
  'jardin':('essai_jardin.py',['360'],[r'^voile 12 j +True',r'^restaure +True',FINI]),
  'ilot':('essai_ilot.py',[],[r"'isolee': 'non', 'diagonale': 'non', 'bloc': 'non', 'ligne': 'oui', 'anneau': 'oui', 'trottoirSeul': 'non', 'trottoirMur': 'oui', 'trottoirCoin': 'oui', 'trottoirTrottoir': 'non', 'boisMur': 'non', 'boisTrottoir': 'non', 'boisPre': 'oui', 'boisMare': 'oui', 'murBois': 'non'",r"'perdues': 0, 'interdites': 0",r"^au hasard {'pertes': 0, 'interdits': 0, 'plan': 0}",r'^sortie .* identique True',FINI]),
@@ -30,7 +31,7 @@ E={
  'familles':('essai_familles.py',[],[r"^cloche perdue \['cloche', False",FINI]),
  'gagne':('gagne_jeux.py',[],[rf"^{k} \['{k}', True, True" for k in('averse','echoppe','carre','jumelles','faussaire')]+[r'^\[\]$']),
 }
-THEMES={'carte':['plan','photo','place'],'cartes':['complet','pile','place'],'guides':['quiz','place'],'identifier':['identifier'],'jardin':['jardin','geantes','ilot','pluie','repiquage','recoltes','retrait'],'jeux':['gagne','familles','series','libre'],'quiz':['quiz','libre','statues'],'rpg':['retrait','perso','medailles','recoltes','statues']}
+THEMES={'carte':['plan','photo','place'],'cartes':['complet','pile','place'],'guides':['quiz','place'],'identifier':['identifier','toutes','place'],'jardin':['jardin','geantes','ilot','pluie','repiquage','recoltes','retrait'],'jeux':['gagne','familles','series','libre'],'quiz':['quiz','libre','statues'],'rpg':['retrait','perso','medailles','recoltes','statues']}
 INTERDIT=re.compile(r'^(#/\S+ \[|ERR |EXC )|debord (?!0\b)\d|^erreurs:? \[.+\]',re.M)
 def depart(): # derniere version publiee qui differe de celle qu'on essaie, sinon l'appli n'a rien a mettre a jour
     v=json.load(open('fichiers.json'))['version']
