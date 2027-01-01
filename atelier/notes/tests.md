@@ -7,7 +7,7 @@
 | Commande | Quand | Durée |
 |---|---|---|
 | `tester.py legere` | texte, couleur, petit réglage | 40 s |
-| `tester.py legere quiz` | une fonction : ajouter son thème (cartes, guides, identifier, jardin, jeux, quiz, rpg) | 1 à 4 min |
+| `tester.py legere quiz` | une fonction : ajouter son thème (carte pour le plan, cartes, guides, identifier, jardin, jeux, quiz, rpg) | 1 à 4 min |
 | `tester.py complete` | tout ce qui touche à la sauvegarde, et chaque lot de cartes | 6 à 7 min, à lancer en arrière-plan |
 
 - Un journal complet par essai dans `/tmp/grimoire-essais/<nom>.txt`, avec ses captures dans le dossier du même nom. Ne lire que la fin : `tail -20`.

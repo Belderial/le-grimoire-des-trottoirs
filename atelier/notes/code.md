@@ -20,11 +20,13 @@ Une page, `index.html`, charge des scripts classiques qui partagent la même por
 | `perso.js` | Personnage, talents, objets, médailles, quiz et lecture du jour (`pz-`) |
 | `identifier.js` | Identifier et album |
 | `trouvailles.js` | Trouvailles multiples, photos, dos de carte (`tr-`) |
+| `plan.js` | Carte hors ligne des trouvailles, choix d'un lieu (`pl-`) |
 | `recoltes.js` | Qualités, panier, arbre des récoltes (`rc-`) |
 | `progres.js` | Progression (`pg-`) |
 | `sw.js` | Service worker : hors ligne, ne retélécharge que les fichiers dont l'empreinte change |
 | `contenu.json` | Plantes, familles, groupes, guides, glossaire, version |
 | `questions.json`, `jeux.json` | Écrits par `atelier/questions.py` et `atelier/tris.py`. Ne pas modifier à la main |
+| `plan.bin` | Rues, parcs, eau et communes en mètres. Écrit par `atelier/plan.py` (Licence Ouverte 2.0), sans rapport avec ses trouvailles |
 | `fichiers.json` | Écrit par `construire.py` : la liste et les empreintes |
 
 **Le rendu.** `V[page](argument)` renvoie du HTML, `montrer()` le place dans `#vue` à chaque changement de `#/…`. `montrer(true)` redessine sans bouger le défilement. Un seul écouteur de clic dans `app.js` lit les attributs `data-…` et les passe aux fonctions `geste…` de chaque fichier, qui renvoient vrai si le geste était pour elles. Pour une nouvelle page : une entrée dans `V`, une dans la table `actif` de `montrer`, et le script dans `index.html` et dans la liste `L` de `construire.py`.
@@ -37,7 +39,7 @@ Une page, `index.html`, charge des scripts classiques qui partagent la même por
 
 | Tiroir | Clé | Contenu |
 |---|---|---|
-| `trouvailles` | `id` | `date`, `lieu`, `note`, `photo` (Blob), `plus` (autres photos), `fois` (autres trouvailles), `k`, `dos`, `maj` |
+| `trouvailles` | `id` | `date`, `lieu`, `note`, `photo` (Blob), `plus` (autres photos), `fois` (autres trouvailles), `k`, `dos`, `maj`, `geo` (`la`, `lo`, et `p` la précision si le téléphone l'a donnée ; aussi dans chaque `fois`) |
 | `lus` | `id` | `quand` |
 | `revisions` | `id` | FSRS : `s` stabilité, `f` difficulté, `d` jour dû, `der` dernier jour, `n`, `e`, `h` |
 | `jeu` | `id` | Une seule entrée, `jardin` : l'objet `JA` |
@@ -65,6 +67,7 @@ Une page, `index.html`, charge des scripts classiques qui partagent la même por
 
 - **Deux noms globaux identiques** : l'appli ne démarre plus. `construire.py` arrête tout, lire son message.
 - **Deux classes CSS identiques** dans deux feuilles : `.non`, `.tete` puis `.prise` ont cassé d'autres pages, dont l'appareil photo. Toujours préfixer.
+- **Deux gestes du même nom** : `data-placer`, `data-plus` étaient pris, le premier fichier qui répond gagne. Chercher `d.nom` avant d'en créer un.
 - **Fichier oublié dans `construire.py`** : il manque hors ligne.
 - **L'ordre de `JA.tuiles` change** à chaque construction. Ne jamais garder un index.
 - **Clé d'une quête** : son nom. Le renommer redonnerait la médaille.

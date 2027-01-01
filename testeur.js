@@ -16,7 +16,7 @@ function partieTest(moi){
   j.badges=[{t:'Mode testeur',p:80,q:n}];
   j.perso=moi?JSON.parse(JSON.stringify(moi)):{nom:'Testeuse',voie:'main',look:NEUF(),porte:{},cree:n};
   const fois=Array.from({length:3},(_,k)=>({k:'t'+k,date,lieu:'',note:'',photos:[]}));
-  return{jeu:[j],trouvailles:C.plantes.map(p=>({id:p.id,date,lieu:'',note:'',photo:null,fois,maj:n})),lus:GUIDES().map(g=>({id:g.id,quand:new Date(n).toISOString()})),revisions:[],choixGuides:[],album:[],copies:[]};
+  return{jeu:[j],trouvailles:C.plantes.map((p,i)=>({id:p.id,date,lieu:'',note:'',photo:null,...(i%6?{}:{geo:{la:+(43.604+.035*Math.sin(i*2.4)*Math.sqrt(i/450)).toFixed(5),lo:+(1.443+.045*Math.cos(i*2.4)*Math.sqrt(i/450)).toFixed(5)}}),fois,maj:n})),lus:GUIDES().map(g=>({id:g.id,quand:new Date(n).toISOString()})),revisions:[],choixGuides:[],album:[],copies:[]};
 }
 async function entrerTest(){
   await garderJ();const X=partieTest(JA.perso),b=await ouvrirB('grimoire-trottoirs-essai');

@@ -1,7 +1,7 @@
 {
- "version": "essai-41",
+ "version": "essai-42",
  "date": "2027-01-01",
- "nouveautes": "La barre Personnage, Jardin, Quêtes ne s'affiche plus dans le grimoire : tu y retrouves Cartes et Progression. Les vers de terre donnent maintenant 25 % de pièces en plus, au lieu de 50 %.",
+ "nouveautes": "Une carte de tes trouvailles ! Quand tu trouves une plante, ajoute ta position ou choisis l'endroit sur la carte. Dans le grimoire, « Trouvées » a un bouton « Carte ». Sur chaque fiche, « Lieu » montre où tu l'as trouvée, et tu peux placer tes anciennes trouvailles à la main.",
  "familles": [
   {
    "nom": "Équisétacées",

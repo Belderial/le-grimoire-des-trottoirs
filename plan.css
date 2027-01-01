@@ -1,0 +1,17 @@
+/* La carte des trouvailles (pl-). */
+.pl-cadre{position:relative;overflow:hidden;background:#f3e0c2}.pl-toile{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+main .pl-cadre{margin:0 -16px;height:calc(100dvh - 240px - env(safe-area-inset-top) - env(safe-area-inset-bottom));min-height:320px;box-shadow:var(--ombre)}
+.barre .t{font-size:21px;text-align:center}.pl-vide{width:46px}.pl-bilan{margin:12px 0 0}
+.pl-zoom{position:absolute;right:10px;bottom:12px;display:grid;gap:10px}.pl-zoom .rond{font:28px/1 Spectral}
+.pl-dit{position:absolute;inset:40% 20px auto;text-align:center;color:var(--encre)}
+.pl-carte{text-decoration:none}
+#endroit{width:100vw;height:100dvh;max-width:none;max-height:none;border:0;border-radius:0;margin:0;padding:0;background:var(--nuit);color:var(--creme);overflow:hidden}
+#endroit[open]{display:grid;grid-template-rows:auto 1fr auto auto}#endroit .pl-cadre{min-height:0}
+.pl-haut{position:relative;padding:calc(12px + env(safe-area-inset-top)) 16px 0;z-index:2}.pl-haut h2{font-size:23px}
+.pl-trouve{position:absolute;left:16px;right:16px;top:calc(100% - 6px);background:var(--creme);color:var(--encre);border-radius:12px;box-shadow:var(--ombre);overflow:hidden}.pl-trouve[hidden]{display:none}.pl-trouve button{display:block;width:100%;min-height:46px;padding:8px 14px;border:0;border-bottom:1px solid #dcc6a4;background:none;text-align:left}.pl-trouve p{padding:12px 14px}
+.pl-epingle{position:absolute;left:50%;top:50%;width:38px;height:52px;transform:translate(-50%,-95.500%);pointer-events:none;filter:drop-shadow(0 2px 3px rgba(20,8,35,.5))}.pl-epingle path{fill:#d42a5c;stroke:#fff6e4;stroke-width:2.500}.pl-epingle circle{fill:#fff6e4}
+.pl-rue{padding:12px 16px 0;text-align:center;min-height:38px;font-weight:600}#endroit .deux{padding:12px 16px calc(14px + env(safe-area-inset-bottom))}
+.pl-champ{display:grid;gap:7px}.pl-ou{display:flex;align-items:center;gap:8px;overflow-wrap:anywhere}.pl-ou span{flex:1}.pl-ou .rond{width:44px;height:44px;flex:none}.pl-champ .bouton{padding:8px 12px;font-size:17px;width:100%}
+.pl-fois{list-style:none;margin:0;padding:0;display:grid}.pl-fois li{display:flex;align-items:center;gap:10px;justify-content:space-between;padding:8px 0;border-top:1px solid #dcc6a4}.pl-fois b{font-weight:600}.pl-fois small{display:block;font-size:15px;overflow-wrap:anywhere}.pl-fois .bouton{padding:8px 13px;font-size:17px;min-height:46px;flex:none;text-decoration:none}
+#endroit h2{color:var(--creme)}#endroit .cherche{display:flex;font-weight:400}#endroit .cherche input{background:none;box-shadow:none}
+.feuille .pl-fois{padding:0}

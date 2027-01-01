@@ -13,7 +13,7 @@ Lire **une** note, celle de la tâche, puis seulement les fonctions concernées.
 | Quiz, questions | `atelier/notes/quiz.md` |
 | Identifier, album | `atelier/notes/identifier.md` |
 | Jardin, îlot, mini-jeux, prix | `atelier/notes/jardin.md` |
-| Personnage, trouvailles, récoltes, statues, progression | `atelier/notes/rpg.md` |
+| Personnage, trouvailles, carte des lieux, récoltes, statues, progression | `atelier/notes/rpg.md` |
 | Nouvelle page, navigation, base, sauvegarde | `atelier/notes/code.md` |
 | Image autre qu'une carte | `atelier/notes/dessin.md` |
 | Idée à proposer, goûts, ce qui reste à faire | `atelier/notes/projet.md` |

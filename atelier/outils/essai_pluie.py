@@ -106,7 +106,7 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     gain="valeur(P['hedera-helix'],JA.tuiles[0].p,0)"
     avant=E(gain)
     clic('[data-soin=vers]')
-    assert abs(E(gain)-avant*1.5)<=1
+    assert abs(E(gain)-avant*1.25)<=1
     for i,k in [(1,'hotel'),(3,'ruche')]:
         clic('[data-tuile="%s"]'%i);clic('[data-abri='+k+']')
     photo('abris')

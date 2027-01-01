@@ -1,10 +1,10 @@
 'use strict';
 /* Les trouvailles. Une plante peut être trouvée plusieurs fois, et chaque trouvaille porte jusqu'à six photos.
    La plus ancienne reste écrite comme avant à la racine de l'entrée (date, lieu, note, photo), ses autres photos dans « plus »,
-   les trouvailles suivantes dans « fois ». Une entrée d'une ancienne version se lit donc telle quelle.
+   les trouvailles suivantes dans « fois ». « geo » est leur lieu sur la carte (plan.js). Une entrée d'une ancienne version se lit donc telle quelle.
    « dos » dit quelle photo est au dos de la carte : « clé|rang ». */
 const FMAX=6;
-const finds=e=>e?[{k:e.k||'0',date:e.date,lieu:e.lieu,note:e.note,photos:[e.photo,...(e.plus||[])].filter(Boolean)},...(e.fois||[])]:[];
+const finds=e=>e?[{k:e.k||'0',date:e.date,lieu:e.lieu,note:e.note,photos:[e.photo,...(e.plus||[])].filter(Boolean),...(e.geo?{geo:e.geo}:{})},...(e.fois||[])]:[];
 const nFois=id=>D.has(id)?1+(D.get(id).fois?.length||0):0;
 /* Toutes ses photos, la trouvaille la plus récente d'abord. */
 const photosMoi=e=>{const L=finds(e);return L.map((f,n)=>f.photos.map((b,j)=>({b,j,k:f.k,ref:f.k+'|'+j,f,n:n+1}))).reverse().flat()};
@@ -15,7 +15,7 @@ const url=e=>{const x=e&&photoDos(e);return x?urlF(e.id,x):''};
 const poidsT=e=>finds(e).reduce((s,f)=>s+f.photos.reduce((a,b)=>a+b.size,0),0);
 /* L'entrée à ranger. La photo du dos suit son image, même si les rangs changent. */
 function entree(id,L,dos){
-  L=[...L].sort((a,b)=>a.date.localeCompare(b.date));const[a,...r]=L,x={id,k:a.k,date:a.date,lieu:a.lieu,note:a.note,photo:a.photos[0]||null,plus:a.photos.slice(1),fois:r,maj:Date.now()};
+  L=[...L].sort((a,b)=>a.date.localeCompare(b.date));const[a,...r]=L,x={id,k:a.k,date:a.date,lieu:a.lieu,note:a.note,photo:a.photos[0]||null,plus:a.photos.slice(1),fois:r,maj:Date.now(),...(a.geo?{geo:a.geo}:{})};
   const d=dos&&photosMoi(x).find(y=>y.b===dos);if(d)x.dos=d.ref;return x;
 }
 async function garderT(id,L,dos=photoDos(D.get(id)||{})?.b){const x=entree(id,L,dos);await tx('trouvailles','readwrite',s=>s.put(x));oublier(id);D.set(id,x);return x}
@@ -27,7 +27,7 @@ function mesTrouvailles(id){
   const e=D.get(id);if(!e)return'';const L=photosMoi(e),n=nFois(id),nue=finds(e).filter(f=>!f.photos.length),d=photoDos(e)?.ref;
   return`<section class="feuille tr-moi" data-de="${id}"><h2>Mes trouvailles <small>${n>1?`${n} fois`:'une fois'}</small></h2>
   ${L.length?tirages(L.map(x=>({img:urlF(id,x),libre:1,leg:`<b>${enieme(x.n)}</b>, le ${esc(ouAu(x.f))}${x.f.photos.length>1?`, photo ${x.j+1} sur ${x.f.photos.length}`:''}${x.ref===d&&L.length>1?'. <i>Au dos de la carte.</i>':''}${x.f.note?`<span>${esc(x.f.note)}</span>`:''}`})),P[id].nom,`${id}|${e.maj}`,Math.max(0,L.findIndex(x=>x.ref===VUE_T[id]))):nue.map(f=>`<p>Le ${esc(ouAu(f))}</p>`).join('')}
-  <div class="tr-gestes">${L.length?`<button class="bouton doux" data-tgalerie>${I('album')}Copier dans la galerie</button>`:''}<button class="bouton doux" data-tmodif>Modifier</button>${L.length>1?'<button class="bouton doux" data-tdos>Mettre au dos</button>':''}</div>${JA?.meill?.[id]!==undefined?`<p class="petit">${typo(`Au jardin : ${pl(JA.recoltes[id]||0,'récolte')}, la plus belle de qualité ${QUAL[JA.meill[id]].nom.toLowerCase()}.`)}</p>`:''}</section>`;
+  ${listeLieux(id)}<div class="tr-gestes">${L.length?`<button class="bouton doux" data-tgalerie>${I('album')}Copier dans la galerie</button>`:''}<button class="bouton doux" data-tmodif>Modifier</button>${L.length>1?'<button class="bouton doux" data-tdos>Mettre au dos</button>':''}</div>${JA?.meill?.[id]!==undefined?`<p class="petit">${typo(`Au jardin : ${pl(JA.recoltes[id]||0,'récolte')}, la plus belle de qualité ${QUAL[JA.meill[id]].nom.toLowerCase()}.`)}</p>`:''}</section>`;
 }
 const VUE_T={};
 /* La photo montrée en ce moment dans « Mes trouvailles ». */
@@ -40,22 +40,22 @@ function trouver(id,o={}){
   let ph=[...(o.photos||vieux?.photos||[])].slice(0,FMAX),vues=[];
   const lib=()=>{vues.forEach(u=>URL.revokeObjectURL(u));vues=[]},rang=L0.length+1;
   b.innerHTML=`<form method="dialog"><div><h2>${esc(p.nom)}</h2>${L0.length&&!vieux?`<p class="petit">${typo(`Ce sera ta ${rang}e trouvaille de cette plante.`)}</p>`:''}</div><div class="tr-photos"></div><div class="deux"><button type="button" class="bouton" data-photo>Prendre une photo</button><button type="button" class="bouton doux" data-galerie>Galerie</button></div><input type="file" accept="image/*" multiple hidden>
-  <div class="etiq">Date<input type="hidden" name="date" value="${s.date}"><button type="button" class="champ clair" data-date aria-haspopup="dialog"><b>${jour(s.date)}</b>${I('bas')}</button></div><label>Lieu <input name="lieu" value="${esc(s.lieu)}" placeholder="Rue, parc, quartier" maxlength="120"></label><label>Note <textarea name="note" rows="2" maxlength="600">${esc(s.note)}</textarea></label>
+  <div class="etiq">Date<input type="hidden" name="date" value="${s.date}"><button type="button" class="champ clair" data-date aria-haspopup="dialog"><b>${jour(s.date)}</b>${I('bas')}</button></div><label>Lieu <input name="lieu" value="${esc(s.lieu)}" placeholder="Rue, parc, quartier" maxlength="120"></label><div class="etiq pl-champ"></div><label>Note <textarea name="note" rows="2" maxlength="600">${esc(s.note)}</textarea></label>
   <div class="deux"><button type="button" class="bouton doux" data-fermer>Annuler</button><button class="bouton" value="ok">Garder</button></div>${vieux?`<button type="button" class="bouton mal" data-retirer>${L0.length>1?'Effacer cette trouvaille':'Retirer du deck'}</button>`:''}</form>`;
-  const f=$('input[type=file]',b),ok=$('[value=ok]',b);
+  const f=$('input[type=file]',b),ok=$('[value=ok]',b),ch=champLieu(b,s.geo||null,!vieux);
   const dessine=()=>{lib();$('.tr-photos',b).innerHTML=ph.map((x,i)=>{const u=URL.createObjectURL(x);vues.push(u);return`<span><img class="apercu" src="${u}" alt="Photo ${i+1}">${ph.length>1?`<button type="button" class="rond" data-ote="${i}" aria-label="Retirer la photo ${i+1}">${I('croix')}</button>`:''}</span>`}).join('');$('.tr-photos',b).dataset.n=ph.length;ok.disabled=!ph.length};
   const ajoute=l=>{if(ph.length+l.length>FMAX)mot(`Six photos au plus par trouvaille.`);ph=[...ph,...l].slice(0,FMAX);dessine()};dessine();
-  b.onclick=async ev=>{const t=ev.target.closest('button');if(!t)return;
+  b.onclick=async ev=>{const t=ev.target.closest('button');if(!t||await ch.geste(t.dataset))return;
     if('photo' in t.dataset){t.disabled=true;const r=await viser();t.disabled=false;if(r)ajoute([r])}
     if(t.dataset.ote){ph.splice(+t.dataset.ote,1);dessine()}
-    if('galerie' in t.dataset){const d=new FormData($('form',b));reglage('encours',JSON.stringify({id,k:o.k,quand:Date.now(),date:d.get('date'),lieu:d.get('lieu'),note:d.get('note')}));f.value='';f.click()}
+    if('galerie' in t.dataset){const d=new FormData($('form',b));reglage('encours',JSON.stringify({id,k:o.k,quand:Date.now(),date:d.get('date'),lieu:d.get('lieu'),note:d.get('note'),geo:ch.lire()}));f.value='';f.click()}
     if('fermer' in t.dataset)b.close();
     if('date' in t.dataset){const i=$('[name=date]',b);calendrier(i.value,v=>{i.value=v;$('b',t).textContent=jour(v)})}
     if('retirer' in t.dataset){const seul=L0.length<2;demander(seul?`Retirer « ${p.nom} » du deck ?`:'Effacer cette trouvaille ?',`${vieux.photos.length>1?'Ses photos seront effacées':'Sa photo sera effacée'} de l'appli.`,seul?'Retirer':'Effacer','La garder',async()=>{
       try{if(seul){await tx('trouvailles','readwrite',s=>s.delete(id));D.delete(id);oublier(id)}else await garderT(id,L0.filter(x=>x!==vieux))}catch(x){return rate(x)}const l=revoirMedailles();b.close();montrer(true);ditRetrait(l)})}};
   b.onclose=()=>{lib();reglage('encours','')};
   f.onchange=async()=>{const l=[];for(const x of[...f.files].slice(0,FMAX))try{l.push(await reduire(x))}catch{mot('Une image ne s\'ouvre pas. Essaie une autre photo.')}if(l.length)ajoute(l)};
-  $('form',b).onsubmit=async ev=>{ev.preventDefault();if(!ph.length||ok.disabled)return;ok.disabled=true;const d=new FormData(ev.target),x={k:vieux?.k||'t'+Date.now().toString(36),date:d.get('date'),lieu:d.get('lieu').trim(),note:d.get('note').trim(),photos:ph},neuf=!D.has(id);
+  $('form',b).onsubmit=async ev=>{ev.preventDefault();if(!ph.length||ok.disabled)return;ok.disabled=true;if(ch.attendre()){await ch.attendre();if(!b.open)return}const d=new FormData(ev.target),x={k:vieux?.k||'t'+Date.now().toString(36),date:d.get('date'),lieu:d.get('lieu').trim(),note:d.get('note').trim(),photos:ph,...(ch.lire()?{geo:ch.lire()}:{})},neuf=!D.has(id);
     try{await garderT(id,vieux?L0.map(y=>y===vieux?x:y):[...L0,x])}catch(x){ok.disabled=false;return rate(x)}
     if(neuf)navigator.storage?.persist?.();VUE_T[id]=x.k+'|0';b.close();await o.apres?.(ph);
     if(!neuf){const l=vieux?revoirMedailles():[];montrer(true);badges();ditRetrait(l);return mot(vieux?'Trouvaille modifiée':`Trouvée ${pl(L0.length+1,'fois','fois')}. C'est noté sur sa carte.`)}

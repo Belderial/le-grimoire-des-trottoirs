@@ -2,7 +2,7 @@
   python3 atelier/tester.py legere              construction, puis toutes les pages a 360 px (moins d'une minute)
   python3 atelier/tester.py legere jardin quiz  la meme chose, plus les essais de ces themes
   python3 atelier/tester.py complete            tous les essais (plusieurs minutes : lancer en arriere-plan)
-Themes : cartes guides identifier jardin jeux quiz rpg. Options : --depuis COMMIT (version de depart des mises a jour).
+Themes : carte (le plan) cartes guides identifier jardin jeux quiz rpg. Options : --depuis COMMIT (version de depart des mises a jour).
 Les essais de mise a jour partent tout seuls de la derniere version differente de celle-ci. Journaux dans /tmp/grimoire-essais/."""
 import json,os,re,shutil,subprocess,sys,time
 from concurrent.futures import ThreadPoolExecutor
@@ -14,6 +14,7 @@ E={
  'complet':('essai_complet.py',[],[r'^apres rechargement hors ligne, trouvees: 3$',r'^apres effacement: 0$',r'^apres restauration: 3$',r'^apres mise a jour: cartes \d+ trouvees 3 version essai-2$',FINI]),
  'photo':('essai_photo.py',[],[r'^viseur ferme True',r'^gardee apres rechargement 1',FINI]),
  'pile':('essai_pile.py',[],[r'^photos fautives \[\]',FINI]),
+ 'plan':('essai_plan.py',['REF'],[r'^mise a jour : rien de perdu',r'^hors ligne OK',r'^restaure identique True',FINI]),
  'place':('essai_place.py',[],[r'retours .* OK$',r'^verso garde 1',r'^onglet actif remonte 0',FINI]),
  'quiz':('essai_quiz.py',['REF'],[r'^efface : \[0, 0, 0, 0\]',r'^restaure : .* identique True True',FINI]),
  'identifier':('essai_identifier.py',['REF'],[r'^efface \[0, 0\]',r"^restaure \[2, 1, True, 'Quai'\]",r"^vide \[0, '#/album'\]",FINI]),
@@ -27,7 +28,7 @@ E={
  'libre':('essai_libre.py',[],[]),'pluie':('essai_pluie.py',[],[]),'repiquage':('essai_repiquage.py',[],[]),'series':('essai_series.py',[],[]),
  'gagne':('gagne_jeux.py',[],[rf"^{k} \['{k}', True, True" for k in('averse','echoppe','carre','jumelles','faussaire')]+[r'^\[\]$']),
 }
-THEMES={'cartes':['complet','pile','place'],'guides':['quiz','place'],'identifier':['identifier'],'jardin':['jardin','geantes','ilot','pluie','repiquage','recoltes'],'jeux':['gagne','series','libre'],'quiz':['quiz','libre','statues'],'rpg':['perso','medailles','recoltes','statues']}
+THEMES={'carte':['plan','photo','place'],'cartes':['complet','pile','place'],'guides':['quiz','place'],'identifier':['identifier'],'jardin':['jardin','geantes','ilot','pluie','repiquage','recoltes'],'jeux':['gagne','series','libre'],'quiz':['quiz','libre','statues'],'rpg':['perso','medailles','recoltes','statues']}
 INTERDIT=re.compile(r'^(#/\S+ \[|ERR |EXC )|debord (?!0\b)\d|^erreurs:? \[.+\]',re.M)
 def depart(): # derniere version publiee qui differe de celle qu'on essaie, sinon l'appli n'a rien a mettre a jour
     v=json.load(open('fichiers.json'))['version']

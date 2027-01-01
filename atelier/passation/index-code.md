@@ -690,6 +690,51 @@ Où l'on en est, comparé à la période d'avant : au même jour d'abord, puis e
 `bilanP(R,par,auj)`, `vueProgression()`, `gesteProgres(d)`
 
 
+## plan.js
+
+Le plan hors ligne de Toulouse Métropole, et le lieu de chaque trouvaille. (ligne 2)
+
+`PLAN`, `COULP`, `chargerPlan()`, `versXY`
+
+La rue la plus proche, pour dire l'endroit avec des mots. (ligne 17)
+
+`rueDe(g)`
+
+Les rues, les parcs et les communes qui portent ce nom. (ligne 24)
+
+`endroits(q)`
+
+le dessin. Le fond est peint une fois, plus large que l'écran, puis glissé pendant le geste. (ligne 31)
+
+`planche_(cv,{v,points=()`, `loupesP`
+
+la page « Carte » : un point par lieu de trouvaille (ligne 79)
+
+`lieuxT`, `vuePlan(a)`
+
+Le cadre qui montre tous les points. (ligne 87)
+
+`cadrer(l,w,h)`, `ouvrirPlan(arg)`
+
+En revenant d'une fiche, on retrouve la carte comme on l'avait laissée. (ligne 92)
+
+choisir un endroit : le plan glisse sous une épingle fixe. Renvoie le lieu, ou null. (ligne 99)
+
+`choisirLieu({geo,lieu='',titre='Où l\'as-tu trouvée )`
+
+La position du téléphone. Le GPS marche sans réseau, mais demande parfois vingt secondes. (ligne 114)
+
+`maPosition`
+
+le lieu dans le formulaire d'une trouvaille. Une trouvaille déjà gardée se place à la main. (ligne 116)
+
+`champLieu(b,geo,neuve)`
+
+dans la fiche : chaque trouvaille, avec son lieu ou de quoi l'ajouter (ligne 127)
+
+`listeLieux`, `gestePlan(d)`
+
+
 ## app.js
 
 Le Grimoire des trottoirs. Le contenu (contenu.json) et la progression (base « grimoire-trottoirs ») sont separes : (ligne 2)
