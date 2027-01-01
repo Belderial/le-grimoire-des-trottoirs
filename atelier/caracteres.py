@@ -674,6 +674,47 @@ verbena-bonariensis p=dr h=3,4 t=ca s=ac,ve d=op,ba c=si b=de a=em,se n=pn y=ra,
 berula-erecta p=aq,dr h=2,3 t=cn s=gl d=al,ba c=pe b=de a=ga,pe n=pn y=ra q=5 u=li i=om f=di x=st
 symphytum-tuberosum p=dr h=1,2 t=ro s=ac,ve d=al c=si b=en a=pe,dk n=pn y=ra q=5 u=so i=sc f=te x=rh
 sedum-rupestre p=et h=1,2 t=ro s=gl d=al c=si b=en a=se n=pn y=ra q=6,+ u=li i=cy f=fo x=ch
+# Lot22
+syringa-vulgaris p=li h=3,4 s=gl d=op c=si b=en a=pe n=pn y=ra q=4 u=so i=pa f=cp o=ar
+laurus-nobilis p=li h=3,4 s=gl d=al c=si b=en a=pe n=pn y=ra q=4 u=li i=om,gl f=ba,dr o=ar
+prunus-laurocerasus p=li h=3,4 s=gl d=al c=si b=en,de a=pe n=pn y=ra q=5 u=li i=gr f=dr
+rhamnus-alaternus p=li h=3,4 s=gl d=al c=si b=de,en a=pe n=pn y=nu,ra q=0,5 i=gl,gr f=dr,ba x=sp
+delosperma-cooperi p=et h=1 s=gl d=op c=si b=en a=se y=ra q=+ u=li i=so f=cp x=ch
+araujia-sericifera p=gr h=4 s=ve,gl e=bl d=op c=si b=en a=pe n=pn y=ra q=5 u=so i=cy,so f=fo
+ligustrum-vulgare p=li h=3,4 s=gl,ve d=op c=si b=en a=pe n=pn y=ra q=4 u=so i=pa f=ba o=ar
+polystichum-setiferum p=to h=2,3 s=ac,ve d=ba c=bi b=de a=pe y=nu q=0 f=sp x=rh
+adiantum-capillus-veneris p=to h=1,2 s=gl d=ba c=bi b=lo,cr a=pe y=nu q=0 f=sp x=rh
+anthemis-arvensis p=dr,et h=1,2 s=ve d=al c=bi b=dc a=se y=ra q=+ i=ca k=mi f=ak
+tolpis-barbata p=dr,ro h=1,2 s=ve,gl d=ba,al c=si b=de a=se n=pn y=ra q=+ i=ca k=li f=ak,ai
+corylus-avellana p=li h=3,4 s=ve d=al c=si b=de a=pe n=pn y=nu q=0 i=ep,gr f=ak x=sp
+cyrtomium-falcatum p=to h=2 s=gl,ac d=ba c=pe b=en,de a=pe y=nu q=0 f=sp x=rh
+dryopteris-filix-mas p=to h=2,3 s=ac d=ba c=bi b=de,cr a=pe y=nu q=0 f=sp x=rh
+elaeagnus-x-ebbingei p=li h=3,4 s=ac,gl d=al c=si b=en a=pe n=pn y=ra q=4 u=so i=gl,gr f=dr o=ar
+euphorbia-segetalis p=dr h=2 s=gl e=bl d=al c=si b=en a=se n=pn y=nu q=0 i=om f=cp
+vicia-faba p=dr h=2,3 t=ca s=gl d=al c=pe b=en a=pe n=pn y=bi q=5 i=gr f=go x=sp
+lathyrus-nissolia p=dr h=2 s=gl d=al c=si,ab b=en a=se n=pa y=bi q=5 i=so f=go
+erodium-malacoides p=et,dr,ro h=1,2 s=ve d=ba,op c=si b=de,lo a=pe n=pm,pn y=ra q=5 u=li i=om f=be x=sp
+stachys-annua p=dr h=1,2 t=ca s=gl,ve d=op c=si b=cr,de a=pe n=pn y=bi u=so i=ve f=te
+galeopsis-tetrahit p=dr h=2,3 t=ca s=ve,ac d=op c=si b=de a=pe n=pn y=bi u=so i=ve f=te
+mentha-x-piperita p=dr h=2,3 t=ca s=gl,ve d=op c=si b=de a=pe n=pn y=bi,ra q=4 u=so i=ep,ve f=te o=ar x=rh,st
+sternbergia-lutea p=dr,ro h=1 s=gl d=ba c=si b=en a=se n=pa y=ra q=6 u=so,li i=so f=cp x=bu
+lythrum-hyssopifolia p=dr,et h=1,2 s=gl d=al,op c=si b=en a=se n=pn y=ra q=6 u=li i=so,ep f=cp
+malva-veneta p=dr,li h=3,4 s=to,ve d=al c=si b=lo,cr a=pe n=pm y=ra q=5 u=li i=gl,so f=ak x=sp
+malva-nicaeensis p=et,dr h=2 s=ve d=al c=si b=lo,cr a=pe n=pm y=ra q=5 u=li i=gl,so f=ak x=sp
+passiflora-coerulea p=gr h=4 s=gl d=al c=pa,si b=en,lo a=pe n=pm y=ra q=+ i=so f=ba x=vr,sp
+rosa-rugosa p=li h=3 s=ep d=al c=pe b=de a=pe n=pn y=ra q=5 u=li i=so f=ak,ba o=ar x=sp
+verbascum-phlomoides p=dr,ro h=3,4 s=to d=al,ba c=si b=cr,en a=se,pe n=pn y=ra,bi q=5 u=so i=ep f=cp
+veronica-polita p=et h=1 s=ve d=op,al c=si b=de,cr a=pe n=pn y=ra,bi q=4 u=so i=so f=cp
+solanum-chacoense p=dr h=2,3 s=ve,gl d=al c=pe b=en a=pe n=pn y=ra q=5 u=so i=cy f=ba x=st,rh
+soleirolia-soleirolii p=et h=1 s=ve d=al c=si b=en a=pe n=pn y=nu q=0,4 i=so f=ak
+viola-suavis p=ro h=1 s=ve d=ba c=si b=cr a=pe n=pn y=bi q=5 u=li i=so f=cp o=ar x=st,ep,sp
+vitis-vinifera p=gr,li h=4 s=gl,to d=al c=si b=lo,de a=pe n=pm y=nu,ra q=5 i=pa f=ba x=vr
+asphodelus-fistulosus p=to,dr h=2 s=gl d=ba c=si b=en a=se n=pa y=ra q=6 u=li i=gr,pa f=cp
+calepina-irregularis p=dr,ro h=2 s=gl d=al,ba c=si b=lo,de a=em n=pn y=ra,bi q=4 u=li i=gr f=sl,ak
+lepidium-virginicum p=dr h=2 s=gl,ve d=al c=si b=de,en a=pe,se n=pn y=ra q=4 u=li i=gr f=sl
+symphytum-bulbosum p=dr h=1,2 s=ac,ve d=al c=si b=en a=pe,dk n=pn y=ra q=5 u=so i=sc f=te x=rh,bu
+anredera-cordifolia p=gr h=4 s=gl d=al c=si b=en a=pe n=pn y=ra q=5 u=so,li i=gr,ep f=ba,ak x=ch,bu,rh o=ar
+azolla-filiculoides p=aq h=1 s=gl d=al c=ab,si b=en a=se y=nu q=0 f=sp
 '''
 def lire(m):return {k:v.split(',') for k,v in (x.split('=') for x in m)}
 CAR={};com={}

@@ -1,7 +1,7 @@
 {
- "version": "essai-45",
+ "version": "essai-46",
  "date": "2027-01-01",
- "nouveautes": "Quarante nouvelles cartes, de la Massette à larges feuilles à l’Orpin des rochers, avec le Coucou, le Pavot de Californie, le Bouillon-blanc et l’Ambroisie à signaler. Trois familles arrivent : Typhacées, Balsaminacées et Berbéridacées. Leurs questions, leurs feuilles dans l’arbre des familles et leurs jeunes plants au jardin sont prêts.",
+ "nouveautes": "Quarante nouvelles cartes, du Lilas à la Fougère d’eau, avec le Laurier-sauce et son faux frère le Laurier-cerise, le Noisetier, la Fleur de la Passion, la Vigne et quatre fougères des murs. Douze familles arrivent, dont celles de l’olivier, des lauriers et des noisetiers. Leurs questions, leurs feuilles dans l’arbre des familles, leurs statues et leurs jeunes plants au jardin sont prêts.",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -20,6 +20,25 @@
    "celebres": "Prêle des champs, prêle des marais",
    "prudence": "On ne les mange pas. Plusieurs empoisonnent le bétail.",
    "anecdote": "Leurs spores ont quatre bras. Quand l'air sèche ou s'humidifie, ils s'ouvrent et se referment : au microscope, les spores marchent et sautent.",
+   "guide": "generations"
+  },
+  {
+   "nom": "Salviniacées",
+   "latin": "Salviniaceae",
+   "groupe": "fougeres",
+   "signe": "De petites fougères qui flottent.",
+   "surnom": "Les fougères d’eau",
+   "dessin": "fougere",
+   "nombre": "une vingtaine",
+   "texte": "Des fougères qui ont quitté la terre. Elles flottent sur les eaux calmes et peuvent recouvrir une mare en quelques semaines.",
+   "signes": [
+    "Une plante qui flotte librement",
+    "De toutes petites feuilles serrées",
+    "Jamais de fleurs, seulement des spores"
+   ],
+   "celebres": "Azolla, salvinie des aquariums",
+   "prudence": "On ne jette jamais le contenu d’un aquarium dans une rivière.",
+   "anecdote": "Il y a près de cinquante millions d’années, des azollas ont couvert l’océan Arctique. Il était alors presque aussi tiède qu’un lac d’été.",
    "guide": "generations"
   },
   {
@@ -60,6 +79,44 @@
    "anecdote": "Dans une nappe de fougères-aigles, plusieurs frondes éloignées peuvent appartenir à la même plante."
   },
   {
+   "nom": "Ptéridacées",
+   "latin": "Pteridaceae",
+   "groupe": "fougeres",
+   "signe": "Des fougères à pied noir et brillant.",
+   "surnom": "Les capillaires",
+   "dessin": "fougere",
+   "nombre": "environ 1 200",
+   "texte": "Des fougères des rochers et des murs humides. Les spores se cachent sous le bord replié de la feuille.",
+   "signes": [
+    "Un pied souvent noir et luisant",
+    "Des spores sous le bord replié de la feuille",
+    "Un goût pour les rochers et les murs"
+   ],
+   "celebres": "Capillaire de Montpellier, ptéris des appartements",
+   "prudence": "On ne les mange pas.",
+   "anecdote": "Une fougère de cette famille, Pteris vittata, aspire l’arsenic du sol. On s’en sert pour nettoyer des terrains pollués.",
+   "guide": "generations"
+  },
+  {
+   "nom": "Dryoptéridacées",
+   "latin": "Dryopteridaceae",
+   "groupe": "fougeres",
+   "signe": "De grandes plumes en couronne, au pied écailleux.",
+   "surnom": "Les grandes fougères des bois",
+   "dessin": "fougere",
+   "nombre": "environ 2 100",
+   "texte": "Les fougères qu’on imagine en entendant le mot. Elles poussent en entonnoir, à l’ombre, et même dans les gouttières.",
+   "signes": [
+    "De grandes feuilles en couronne",
+    "Des écailles rousses au pied",
+    "Des pastilles de spores bien rangées sous la feuille"
+   ],
+   "celebres": "Fougère mâle, polystic, fougère-houx",
+   "prudence": "La fougère mâle est toxique. On ne mange aucune de leurs crosses.",
+   "anecdote": "Leurs pastilles brunes sont couvertes d’un petit toit. Chez le polystic il est rond comme un parapluie, chez la fougère mâle en forme de rein.",
+   "guide": "generations"
+  },
+  {
    "nom": "Polypodiacées",
    "latin": "Polypodiaceae",
    "groupe": "fougeres",
@@ -95,6 +152,25 @@
    "celebres": "Cabomba des aquariums, brasénie",
    "prudence": "Rien à manger, et surtout rien à jeter dans une rivière.",
    "anecdote": "Des fossiles très proches d'elles ont plus de cent millions d'années. Leurs fleurs flottaient déjà sous les pattes des dinosaures.",
+   "guide": "histoire"
+  },
+  {
+   "nom": "Lauracées",
+   "latin": "Lauraceae",
+   "groupe": "apart",
+   "signe": "Des feuilles coriaces qui sentent bon quand on les froisse.",
+   "surnom": "Les lauriers",
+   "dessin": "simple",
+   "nombre": "environ 2 800",
+   "texte": "Des arbres et des arbustes des pays chauds, aux feuilles parfumées. Une très vieille famille, ni tout à fait comme les lis, ni tout à fait comme les roses.",
+   "signes": [
+    "Des feuilles épaisses, entières, parfumées",
+    "De petites fleurs jaunâtres",
+    "Un fruit à une seule grosse graine"
+   ],
+   "celebres": "Laurier-sauce, avocatier, cannelier, camphrier",
+   "prudence": "Laurier-cerise et laurier-rose ne sont pas de la famille, et ils sont toxiques.",
+   "anecdote": "L’avocat est un fruit de laurier. Son énorme noyau était peut-être semé par des animaux géants, disparus depuis.",
    "guide": "histoire"
   },
   {
@@ -223,6 +299,25 @@
    "celebres": "Iris, glaïeul, crocus, freesia, safran",
    "prudence": "Le safran est une épice, mais presque tous les autres font vomir. On ne goûte pas.",
    "anecdote": "Iris était la messagère des dieux grecs. Son écharpe, c'était l'arc-en-ciel."
+  },
+  {
+   "nom": "Asphodélacées",
+   "latin": "Asphodelaceae",
+   "groupe": "mono",
+   "signe": "Des étoiles à six pièces sur une tige nue.",
+   "surnom": "Les asphodèles et les aloès",
+   "dessin": "six",
+   "nombre": "environ 1 200",
+   "texte": "Des plantes des lieux secs, à touffe de feuilles et longue hampe de fleurs. Certaines gardent leur eau dans des feuilles épaisses.",
+   "signes": [
+    "Une touffe de feuilles à la base",
+    "Une longue tige nue",
+    "Des fleurs à six pièces, en étoile ou en tube"
+   ],
+   "celebres": "Asphodèle, aloès, hémérocalle",
+   "prudence": "L’aloès du commerce est un produit préparé : on ne mange pas celui du balcon.",
+   "anecdote": "Chez Homère, les morts se promènent dans une prairie d’asphodèles.",
+   "ancien": "Liliacées"
   },
   {
    "nom": "Amaryllidacées",
@@ -521,6 +616,42 @@
    "anecdote": "La fraise est un faux fruit : les vrais sont les petits grains posés dessus."
   },
   {
+   "nom": "Rhamnacées",
+   "latin": "Rhamnaceae",
+   "groupe": "eudi",
+   "signe": "De toutes petites fleurs verdâtres, puis des billes.",
+   "surnom": "Les nerpruns",
+   "dessin": "grappe",
+   "nombre": "environ 950",
+   "texte": "Des arbustes discrets, aux fleurs si petites qu’on les oublie. On remarque surtout leurs fruits.",
+   "signes": [
+    "Des fleurs minuscules, jaune-vert",
+    "Des fruits ronds à quelques noyaux",
+    "Souvent des rameaux épineux"
+   ],
+   "celebres": "Nerprun, bourdaine, jujubier",
+   "prudence": "Beaucoup de leurs baies purgent violemment.",
+   "anecdote": "Les peintres tiraient du nerprun un vert célèbre, le « vert de vessie »."
+  },
+  {
+   "nom": "Élaeagnacées",
+   "latin": "Elaeagnaceae",
+   "groupe": "eudi",
+   "signe": "Des feuilles argentées, couvertes d’écailles brillantes.",
+   "surnom": "Les chalefs",
+   "dessin": "simple",
+   "nombre": "environ 90",
+   "texte": "Des arbustes solides, pour le vent, le sel et les mauvais sols. Leurs reflets d’argent viennent de minuscules écailles.",
+   "signes": [
+    "Des feuilles argentées dessous",
+    "Des rameaux couverts d’écailles",
+    "De petites fleurs sans pétales, parfumées"
+   ],
+   "celebres": "Chalef, olivier de Bohême, argousier",
+   "anecdote": "Leurs racines abritent des microbes qui captent l’azote de l’air. Comme les trèfles, elles fabriquent leur engrais.",
+   "prudence": "Ne goûte pas leurs fruits sans être sûre du nom de l’espèce."
+  },
+  {
    "nom": "Cannabacées",
    "latin": "Cannabaceae",
    "groupe": "eudi",
@@ -555,6 +686,25 @@
    "celebres": "Ortie, ramie",
    "prudence": "L'ortie cuite est un légume. Le pollen de la pariétaire donne souvent des allergies.",
    "anecdote": "Leurs étamines sont pliées comme des ressorts. Quand elles se détendent, un petit nuage de pollen jaillit."
+  },
+  {
+   "nom": "Bétulacées",
+   "latin": "Betulaceae",
+   "groupe": "eudi",
+   "signe": "Des chatons qui pendent en hiver.",
+   "surnom": "Les bouleaux et les noisetiers",
+   "dessin": "dentee",
+   "nombre": "environ 170",
+   "texte": "Des arbres et des arbustes du froid. Ils confient leur pollen au vent, avant d’ouvrir leurs feuilles.",
+   "signes": [
+    "Des chatons qui pendent",
+    "Des feuilles à double rangée de dents",
+    "Un fruit sec, parfois dans une coque"
+   ],
+   "celebres": "Noisetier, bouleau, aulne, charme",
+   "prudence": "Leur pollen est l’un des plus allergisants de la fin de l’hiver.",
+   "anecdote": "Un seul chaton de noisetier lâche plusieurs millions de grains de pollen.",
+   "ancien": "Corylacées"
   },
   {
    "nom": "Cucurbitacées",
@@ -646,6 +796,24 @@
    "celebres": "Violette, pensée",
    "prudence": "Les fleurs de violette et de pensée se mangent. Les racines font vomir.",
    "anecdote": "La violette est la fleur emblème de Toulouse, qui la cristallise dans le sucre."
+  },
+  {
+   "nom": "Passifloracées",
+   "latin": "Passifloraceae",
+   "groupe": "eudi",
+   "signe": "Une couronne de fils au milieu de la fleur.",
+   "surnom": "Les fleurs de la Passion",
+   "dessin": "etoile",
+   "nombre": "environ 1 000",
+   "texte": "Des lianes d’Amérique, aux fleurs extraordinaires. Leurs vrilles tournent sur elles-mêmes jusqu’à toucher un appui.",
+   "signes": [
+    "Une couronne de filaments colorés",
+    "Des vrilles à la base des feuilles",
+    "Une baie pleine de graines"
+   ],
+   "celebres": "Fruit de la Passion, passiflore officinale",
+   "prudence": "Les feuilles de plusieurs espèces sont toxiques.",
+   "anecdote": "Certaines passiflores portent de faux œufs de papillon. La femelle croit la place prise et va pondre ailleurs."
   },
   {
    "nom": "Euphorbiacées",
@@ -869,6 +1037,25 @@
    "guide": "amarantes"
   },
   {
+   "nom": "Aizoacées",
+   "latin": "Aizoaceae",
+   "groupe": "eudi",
+   "signe": "Des soleils à cent pétales sur des feuilles charnues.",
+   "surnom": "Les plantes-cailloux et les ficoïdes",
+   "dessin": "composee",
+   "nombre": "environ 1 800",
+   "texte": "Presque toutes viennent d’Afrique du Sud. Leurs feuilles gonflées d’eau traversent des mois de sécheresse.",
+   "signes": [
+    "Des feuilles épaisses, pleines d’eau",
+    "Des fleurs à très nombreux pétales fins",
+    "Des fleurs qui s’ouvrent au soleil"
+   ],
+   "celebres": "Griffe de sorcière, pourpier de Cooper, plantes-cailloux",
+   "anecdote": "Leurs fruits secs s’ouvrent sous la pluie. Les gouttes éclaboussent les graines au loin.",
+   "ancien": "Mésembryanthémacées, Ficoïdacées",
+   "prudence": "Celles des jardins de ville sont là pour décorer. On ne les goûte pas."
+  },
+  {
    "nom": "Phytolaccacées",
    "latin": "Phytolaccaceae",
    "groupe": "eudi",
@@ -903,6 +1090,24 @@
    "celebres": "Belle de nuit, bougainvillée",
    "prudence": "Rien à cuisiner chez nous.",
    "anecdote": "La bougainvillée fut décrite pendant le voyage de Bougainville. À bord se cachait Jeanne Barret, déguisée en homme : la première femme à faire le tour du monde."
+  },
+  {
+   "nom": "Basellacées",
+   "latin": "Basellaceae",
+   "groupe": "eudi",
+   "signe": "Des lianes à feuilles charnues, en cœur.",
+   "surnom": "Les épinards grimpants",
+   "dessin": "grappe",
+   "nombre": "une vingtaine",
+   "texte": "Une petite famille de lianes des pays chauds. Elles gardent leurs réserves dans des tubercules.",
+   "signes": [
+    "Des feuilles charnues et luisantes",
+    "Des tiges qui s’enroulent",
+    "De petites fleurs en longues grappes"
+   ],
+   "celebres": "Baselle, ulluque des Andes",
+   "anecdote": "Les Andins cultivent l’ulluque, un tubercule jaune, rose ou vert, aussi brillant qu’un bonbon.",
+   "prudence": "La baselle est un légume cultivé. Dehors, on ne goûte pas ses cousines."
   },
   {
    "nom": "Portulacacées",
@@ -1084,6 +1289,24 @@
    "celebres": "Patate douce, volubilis, belle-de-jour",
    "prudence": "La patate douce se mange, les liserons purgent.",
    "anecdote": "La cuscute est une cousine sans feuilles ni racines : un fil orange qui boit la sève des autres."
+  },
+  {
+   "nom": "Oléacées",
+   "latin": "Oleaceae",
+   "groupe": "eudi",
+   "signe": "Quatre pétales soudés, deux étamines, des feuilles par deux.",
+   "surnom": "L’olivier et les lilas",
+   "dessin": "quatre",
+   "nombre": "environ 700",
+   "texte": "Des arbres et des arbustes aux fleurs souvent parfumées. Leur signature tient en deux chiffres : quatre pétales, deux étamines.",
+   "signes": [
+    "Des feuilles presque toujours face à face",
+    "Quatre pétales soudés en tube",
+    "Seulement deux étamines"
+   ],
+   "celebres": "Olivier, lilas, jasmin, frêne, troène, forsythia",
+   "prudence": "Les baies des troènes font vomir.",
+   "anecdote": "Une olive cueillie sur l’arbre est si amère qu’on la recrache. Il faut des semaines dans l’eau salée pour l’adoucir."
   },
   {
    "nom": "Plantaginacées",
@@ -76585,6 +76808,5993 @@
      "ch"
     ]
    }
+  },
+  {
+   "id": "syringa-vulgaris",
+   "n": 528,
+   "nom": "Lilas",
+   "alias": [
+    "Lilas commun"
+   ],
+   "latin": "Syringa vulgaris",
+   "plantnet": "Syringa vulgaris L.",
+   "famille": "Oléacées",
+   "rarete": "PC",
+   "type": "arbuste",
+   "statut": "inconnu",
+   "sosie": "danger",
+   "scene": "colline",
+   "signes": [
+    "Grosses grappes serrées de petites fleurs mauves.",
+    "Chaque fleur s’ouvre en croix, à quatre pétales.",
+    "Feuilles lisses en forme de cœur, face à face."
+   ],
+   "sosies": [
+    {
+     "nom": "Troène commun",
+     "texte": "Fleurs blanches, feuilles étroites, puis des baies noires.",
+     "toxique": true
+    }
+   ],
+   "usage": [
+    "On lit que ses fleurs se mangent en beignets, mais toutes nos sources recopient la même. On se contente de les sentir."
+   ],
+   "anecdote": "Il vient des collines rocheuses des Balkans. Il est arrivé dans les jardins d’Europe à la fin du XVIe siècle, depuis les jardins ottomans.",
+   "guide": "ailleurs",
+   "fleur": [
+    4,
+    5
+   ],
+   "fruit": [
+    7,
+    8,
+    9
+   ],
+   "recolte": [],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "violet",
+    "blanc"
+   ],
+   "feuille": "coeur",
+   "milieux": [
+    "haie"
+   ],
+   "lieux": [
+    "Haies en haut des falaises de Pech David (avril 2019)",
+    "Pech David, près de la voie ferrée (janvier 2013)",
+    "Tertre au-dessus du périphérique, à Ancely (octobre 2020)"
+   ],
+   "sources": [
+    "PFAF, Syringa vulgaris",
+    "Wikipédia, Syringa vulgaris (histoire)"
+   ],
+   "vie": "ligneuse",
+   "genre": "m",
+   "photos": [
+    {
+     "f": "syringa-vulgaris-c1",
+     "par": "Eric Verna",
+     "lic": "CC BY-SA 4.0",
+     "src": "https://www.inaturalist.org/observations/6007592",
+     "cadre": [
+      900,
+      600
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "li"
+    ],
+    "h": [
+     "3",
+     "4"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "op"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "4"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "pa"
+    ],
+    "f": [
+     "cp"
+    ],
+    "o": [
+     "ar"
+    ]
+   },
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "laurus-nobilis",
+   "n": 529,
+   "nom": "Laurier-sauce",
+   "alias": [
+    "Laurier noble",
+    "Laurier d’Apollon"
+   ],
+   "latin": "Laurus nobilis",
+   "plantnet": "Laurus nobilis L.",
+   "famille": "Lauracées",
+   "rarete": "PC",
+   "type": "arbuste",
+   "statut": "comestible",
+   "sosie": "danger",
+   "scene": "ville",
+   "signes": [
+    "Feuilles coriaces, pointues aux deux bouts, une par une.",
+    "Petits bouquets de fleurs jaune pâle, collés aux rameaux.",
+    "Fruits noirs et ovales, gros comme de petites olives."
+   ],
+   "sosies": [
+    {
+     "nom": "Laurier-cerise",
+     "texte": "Feuilles plus grandes et très brillantes, à odeur d’amande. Poison.",
+     "toxique": true
+    },
+    {
+     "nom": "Laurier-rose",
+     "texte": "Feuilles longues et étroites, souvent par trois. Mortel.",
+     "toxique": true
+    }
+   ],
+   "usage": [
+    "Une feuille, fraîche ou séchée, parfume soupes et ragoûts. On la retire avant de servir.",
+    "Froisse toujours une feuille : sans la bonne odeur de cuisine, ce n’est pas lui.",
+    "Chez certaines personnes, la toucher irrite la peau."
+   ],
+   "anecdote": "À Rome, on couronnait de laurier les généraux vainqueurs. Le mot « lauréat » vient de là.",
+   "guide": "assiette",
+   "fleur": [
+    3,
+    4
+   ],
+   "fruit": [
+    9,
+    10,
+    11
+   ],
+   "recolte": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "haie",
+    "mur",
+    "eau"
+   ],
+   "lieux": [
+    "Lisière de bois, île du Ramier (avril 2016)",
+    "Berge de la Garonne, aux Amidonniers (février 2013)",
+    "Sur un mur, rue Henri-Montaut (octobre 2019)"
+   ],
+   "sources": [
+    "PFAF, Laurus nobilis",
+    "Ethnobotanique de Sicile (PMC1858679)",
+    "Plantes sauvages comestibles d’Andalousie, Plants 2023",
+    "Université de Californie, liste des plantes toxiques (peau)"
+   ],
+   "vie": "ligneuse",
+   "genre": "m",
+   "photos": [
+    {
+     "f": "laurus-nobilis-c1",
+     "par": "Thomas Dreux",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/98705620",
+     "cadre": [
+      675,
+      900
+     ]
+    },
+    {
+     "f": "laurus-nobilis-c2",
+     "par": "Crap Fou",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/70396192",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "li"
+    ],
+    "h": [
+     "3",
+     "4"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "4"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "om",
+     "gl"
+    ],
+    "f": [
+     "ba",
+     "dr"
+    ],
+    "o": [
+     "ar"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "prunus-laurocerasus",
+   "n": 530,
+   "nom": "Laurier-cerise",
+   "alias": [
+    "Laurier-palme",
+    "Laurier-amande"
+   ],
+   "latin": "Prunus laurocerasus",
+   "plantnet": "Prunus laurocerasus L.",
+   "famille": "Rosacées",
+   "rarete": "R",
+   "type": "arbuste",
+   "statut": "toxique",
+   "sosie": "possible",
+   "scene": "ville",
+   "signes": [
+    "Très grandes feuilles épaisses et brillantes.",
+    "Épis dressés de petites fleurs blanches.",
+    "Fruits rouges, puis noirs, comme de petites cerises."
+   ],
+   "sosies": [
+    {
+     "nom": "Laurier-sauce",
+     "texte": "Feuilles plus petites et mates, à odeur de cuisine.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Toute la plante peut libérer du cyanure, surtout les feuilles et les noyaux. On ne goûte rien, même si les merles se régalent.",
+    "Ne mets jamais ses feuilles dans un plat à la place du laurier-sauce."
+   ],
+   "anecdote": "Il n’a rien d’un laurier : c’est un cousin du cerisier. Pierre Belon l’a découvert en 1546 à Trébizonde, en Turquie.",
+   "guide": "chimie",
+   "fleur": [
+    4,
+    5
+   ],
+   "fruit": [
+    7,
+    8,
+    9
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "blanc"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "haie",
+    "sous-bois"
+   ],
+   "lieux": [
+    "Bois clairs de l’île du Ramier, près du casino (avril 2016)"
+   ],
+   "sources": [
+    "Université de Californie, liste des plantes toxiques",
+    "PFAF, Prunus laurocerasus (dangers)",
+    "Wikipédia, Laurier-cerise (histoire)"
+   ],
+   "vie": "ligneuse",
+   "genre": "m",
+   "photos": [
+    {
+     "f": "prunus-laurocerasus-c1",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/352061797",
+     "cadre": [
+      900,
+      507
+     ]
+    },
+    {
+     "f": "prunus-laurocerasus-c2",
+     "par": "Christian Oudot",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/57441219",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "li"
+    ],
+    "h": [
+     "3",
+     "4"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en",
+     "de"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "gr"
+    ],
+    "f": [
+     "dr"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "rhamnus-alaternus",
+   "n": 531,
+   "nom": "Nerprun alaterne",
+   "alias": [
+    "Alaterne"
+   ],
+   "latin": "Rhamnus alaternus",
+   "plantnet": "Rhamnus alaternus L.",
+   "famille": "Rhamnacées",
+   "rarete": "PC",
+   "type": "arbuste",
+   "statut": "toxique",
+   "sosie": "possible",
+   "scene": "colline",
+   "signes": [
+    "Petites billes rouges puis noires, serrées aux rameaux.",
+    "Feuilles épaisses, luisantes, à petites dents.",
+    "Feuilles posées une par une le long du rameau."
+   ],
+   "sosies": [
+    {
+     "nom": "Filaire",
+     "texte": "Feuilles semblables, mais toujours face à face.",
+     "toxique": false
+    },
+    {
+     "nom": "Chêne vert",
+     "texte": "Feuilles blanchâtres dessous, et des glands.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Les nerpruns purgent violemment. Leurs baies ne se goûtent pas."
+   ],
+   "anecdote": "Il y a des pieds mâles et des pieds femelles. Seuls les seconds portent des baies.",
+   "guide": "baies",
+   "fleur": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "fruit": [
+    5,
+    6,
+    7
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "jaune",
+    "vert"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "haie",
+    "mur"
+   ],
+   "lieux": [
+    "Haies de Pech David (avril 2005)",
+    "En haut de la digue, près du Pont-Neuf (juin 2016)",
+    "Pont au-dessus du périphérique, route de Seysses (octobre 2020)"
+   ],
+   "sources": [
+    "Université de Californie, liste des plantes toxiques (nerpruns, genre Rhamnus)",
+    "PFAF, Rhamnus alaternus"
+   ],
+   "vie": "ligneuse",
+   "genre": "m",
+   "photos": [
+    {
+     "f": "rhamnus-alaternus-c1",
+     "par": "Adrien Cozannet",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/356220427",
+     "cadre": [
+      675,
+      900
+     ]
+    },
+    {
+     "f": "rhamnus-alaternus-c2",
+     "par": "Roland Godon",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/71296364",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "li"
+    ],
+    "h": [
+     "3",
+     "4"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "de",
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "nu",
+     "ra"
+    ],
+    "q": [
+     "0",
+     "5"
+    ],
+    "i": [
+     "gl",
+     "gr"
+    ],
+    "f": [
+     "dr",
+     "ba"
+    ],
+    "x": [
+     "sp"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "delosperma-cooperi",
+   "n": 532,
+   "nom": "Pourpier de Cooper",
+   "alias": [
+    "Délosperme de Cooper",
+    "Ficoïde de Cooper"
+   ],
+   "latin": "Delosperma cooperi",
+   "plantnet": "Delosperma cooperi (Hook.f.) L.Bolus",
+   "famille": "Aizoacées",
+   "rarete": "PC",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "mur",
+   "signes": [
+    "Soleils rose vif à très nombreux pétales fins.",
+    "Centre clair, presque blanc.",
+    "Petites feuilles charnues, en doigts, en tapis serré."
+   ],
+   "sosies": [
+    {
+     "nom": "Griffe de sorcière",
+     "texte": "Bien plus grosse, à feuilles en triangle longues comme un doigt.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible."
+   ],
+   "anecdote": "Ses fleurs s’ouvrent au soleil et se referment le soir. Elle vient d’Afrique du Sud et supporte pourtant le gel.",
+   "guide": "ailleurs",
+   "fleur": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "rose",
+    "violet"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "mur"
+   ],
+   "lieux": [
+    "Parking des jardins de Borderouge (septembre 2020)",
+    "Trottoir, rue Deque (mai 2020)",
+    "Trottoir, chemin des Linières (août 2019)"
+   ],
+   "sources": [
+    "Wikipédia, Delosperma cooperi",
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+   ],
+   "vie": "vivace",
+   "genre": "m",
+   "photos": [
+    {
+     "f": "delosperma-cooperi-c1",
+     "par": "Samuel Paitreault",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/291525229",
+     "cadre": [
+      675,
+      900
+     ]
+    },
+    {
+     "f": "delosperma-cooperi-c2",
+     "par": "Julien Lepage",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/137302596",
+     "cadre": [
+      900,
+      507
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "et"
+    ],
+    "h": [
+     "1"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "op"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "se"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "+"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "so"
+    ],
+    "f": [
+     "cp"
+    ],
+    "x": [
+     "ch"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "araujia-sericifera",
+   "n": 533,
+   "nom": "Araujia",
+   "alias": [
+    "Araujia porte-soie",
+    "Liane cruelle"
+   ],
+   "latin": "Araujia sericifera",
+   "plantnet": "Araujia sericifera Brot.",
+   "famille": "Apocynacées",
+   "rarete": "R",
+   "type": "liane",
+   "statut": "toxique",
+   "sosie": "possible",
+   "scene": "mur",
+   "signes": [
+    "Fleurs blanches en étoile, rosées au centre.",
+    "Gros fruits verts pendants, comme des avocats sillonnés.",
+    "Feuilles par deux, en long triangle, gris-vert."
+   ],
+   "sosies": [
+    {
+     "nom": "Jasmin étoilé",
+     "texte": "Fleurs en hélice, feuilles luisantes, et fruits minces.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Ses feuilles et ses graines sont toxiques. Son lait blanc irrite la peau et les yeux : lave-toi les mains."
+   ],
+   "anecdote": "La nuit, ses fleurs coincent la trompe des papillons dans leurs fentes à pollen. En anglais, on l’appelle « plante cruelle ».",
+   "guide": "lait",
+   "fleur": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "recolte": [],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "blanc",
+    "rose"
+   ],
+   "feuille": "fleche",
+   "milieux": [
+    "haie",
+    "mur",
+    "trottoir"
+   ],
+   "lieux": [
+    "Haie, rue du Docteur-Marcel-Bouvier (août 2018)",
+    "Cour abandonnée, rue Émile-Zola (septembre 2019)",
+    "Talus grillagé, rue Mirabeau (septembre 2019)"
+   ],
+   "sources": [
+    "NSW WeedWise, Moth vine (gouvernement de Nouvelle-Galles du Sud)",
+    "Université de Californie, UC Weed Science, Cruel vine"
+   ],
+   "vie": "ligneuse",
+   "genre": "m",
+   "photos": [
+    {
+     "f": "araujia-sericifera-c1",
+     "par": "Loïc Chalmandrier",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/313517484",
+     "cadre": [
+      675,
+      900
+     ]
+    },
+    {
+     "f": "araujia-sericifera-c2",
+     "par": "Bastien Le Mort",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/254913096",
+     "cadre": [
+      673,
+      900
+     ]
+    }
+   ],
+   "seve": "blanc",
+   "car": {
+    "p": [
+     "gr"
+    ],
+    "h": [
+     "4"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve",
+     "gl"
+    ],
+    "e": [
+     "bl"
+    ],
+    "d": [
+     "op"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "cy",
+     "so"
+    ],
+    "f": [
+     "fo"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "ligustrum-vulgare",
+   "n": 534,
+   "nom": "Troëne commun",
+   "alias": [
+    "Troène d’Europe"
+   ],
+   "latin": "Ligustrum vulgare",
+   "plantnet": "Ligustrum vulgare L.",
+   "famille": "Oléacées",
+   "rarete": "R",
+   "type": "arbuste",
+   "statut": "toxique",
+   "sosie": "possible",
+   "scene": "colline",
+   "signes": [
+    "Petites grappes blanches au bout des rameaux.",
+    "Grappes de billes noires et luisantes.",
+    "Feuilles étroites et lisses, face à face."
+   ],
+   "sosies": [
+    {
+     "nom": "Cornouiller sanguin",
+     "texte": "Nervures courbes qui suivent le bord, et rameaux rouges.",
+     "toxique": false
+    },
+    {
+     "nom": "Troène luisant",
+     "texte": "Un arbre, à feuilles deux fois plus grandes.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Ses baies font vomir et donnent mal au ventre. Elles attirent les enfants : montre-les pour mieux les laisser."
+   ],
+   "anecdote": "Ses rameaux souples servaient à faire des paniers. Les grives mangent ses baies en hiver sans tomber malades.",
+   "guide": "baies",
+   "fleur": [
+    5,
+    6
+   ],
+   "fruit": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "recolte": [],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "blanc"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "haie",
+    "eau",
+    "trottoir"
+   ],
+   "lieux": [
+    "Lac déversoir, aux Amidonniers (mai 2015)",
+    "Berge du Canal latéral, vers Lalande (juin 2013)",
+    "Trottoir, rue Saint-René (octobre 2020)"
+   ],
+   "sources": [
+    "Université de Californie, liste des plantes toxiques (troènes, genre Ligustrum)",
+    "PFAF, Ligustrum vulgare",
+    "Université de Caroline du Nord, Ligustrum vulgare"
+   ],
+   "vie": "ligneuse",
+   "genre": "m",
+   "photos": [
+    {
+     "f": "ligustrum-vulgare-c1",
+     "par": "Crap Fou",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/28104040",
+     "cadre": [
+      900,
+      675
+     ]
+    },
+    {
+     "f": "ligustrum-vulgare-c2",
+     "par": "Roland Godon",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/338445369",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "li"
+    ],
+    "h": [
+     "3",
+     "4"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl",
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "op"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "4"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "pa"
+    ],
+    "f": [
+     "ba"
+    ],
+    "o": [
+     "ar"
+    ]
+   }
+  },
+  {
+   "id": "polystichum-setiferum",
+   "n": 535,
+   "nom": "Polystic à soies",
+   "alias": [
+    "Polystic à frondes soyeuses"
+   ],
+   "latin": "Polystichum setiferum",
+   "plantnet": "Polystichum setiferum (Forssk.) T.Moore ex Woynar",
+   "famille": "Dryoptéridacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "danger",
+   "scene": "mur",
+   "signes": [
+    "Grandes plumes souples, découpées deux fois.",
+    "Minuscules dents finies par un poil très fin.",
+    "Pied de la feuille couvert d’écailles rousses."
+   ],
+   "sosies": [
+    {
+     "nom": "Fougère mâle",
+     "texte": "Découpes arrondies, sans petit poil au bout. Toxique.",
+     "toxique": true
+    }
+   ],
+   "usage": [
+    "Beaucoup de fougères contiennent des substances dangereuses. On ne la mange pas."
+   ],
+   "anecdote": "Regarde la base de chaque petite découpe : il y a une oreille, comme le pouce d’une moufle.",
+   "guide": "generations",
+   "fleur": [],
+   "fruit": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "plume",
+   "milieux": [
+    "mur",
+    "sous-bois"
+   ],
+   "lieux": [
+    "Sentier nature des Jardins du Muséum (janvier 2020)",
+    "Quai Viguerie, à l’entrée de la passerelle (février 2020)",
+    "Sous le pont Saint-Michel, îlot Sainte-Catherine (mars 2009)"
+   ],
+   "sources": [
+    "PFAF, Dryopteris filix-mas (mise en garde sur les fougères)",
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+   ],
+   "vie": "vivace",
+   "genre": "m",
+   "photos": [
+    {
+     "f": "polystichum-setiferum-c1",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/324890201",
+     "cadre": [
+      900,
+      507
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "to"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ac",
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "ba"
+    ],
+    "c": [
+     "bi"
+    ],
+    "b": [
+     "de"
+    ],
+    "a": [
+     "pe"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "f": [
+     "sp"
+    ],
+    "x": [
+     "rh"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "adiantum-capillus-veneris",
+   "n": 536,
+   "nom": "Capillaire de Montpellier",
+   "alias": [
+    "Cheveu de Vénus"
+   ],
+   "latin": "Adiantum capillus-veneris",
+   "plantnet": "Adiantum capillus-veneris L.",
+   "famille": "Ptéridacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "mur",
+   "signes": [
+    "Petits éventails vert tendre, fins comme du papier.",
+    "Tiges noires et brillantes, minces comme des cheveux.",
+    "Touffe légère qui retombe des murs humides."
+   ],
+   "sosies": [
+    {
+     "nom": "Rue des murailles",
+     "texte": "Plus petite et plus épaisse, à pieds verts.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "On en faisait un sirop, le capillaire. Ce n’est pas une plante à manger, et nos sources appellent à la prudence."
+   ],
+   "anecdote": "L’eau glisse sur ses feuilles sans les mouiller. Son nom Adiantum veut dire « qui ne se mouille pas » en grec.",
+   "guide": "murs",
+   "fleur": [],
+   "fruit": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "ronde",
+   "milieux": [
+    "mur",
+    "eau"
+   ],
+   "lieux": [
+    "Quai Viguerie, derrière un banc de métal (mai 2016)",
+    "Sous les arches de l’usine du Bazacle (septembre 2020)",
+    "Le long d’une gouttière, rue de la Fonderie (janvier 2020)"
+   ],
+   "sources": [
+    "PFAF, Adiantum capillus-veneris",
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+   ],
+   "vie": "vivace",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "adiantum-capillus-veneris-c1",
+     "par": "Thomas Dreux",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/116974922",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "to"
+    ],
+    "h": [
+     "1",
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "ba"
+    ],
+    "c": [
+     "bi"
+    ],
+    "b": [
+     "lo",
+     "cr"
+    ],
+    "a": [
+     "pe"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "f": [
+     "sp"
+    ],
+    "x": [
+     "rh"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "anthemis-arvensis",
+   "n": 537,
+   "nom": "Anthémis des champs",
+   "alias": [
+    "Fausse camomille"
+   ],
+   "latin": "Anthemis arvensis",
+   "plantnet": "Anthemis arvensis L.",
+   "famille": "Astéracées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "colline",
+   "signes": [
+    "Marguerites blanches au cœur jaune très bombé.",
+    "Feuilles découpées en fils, vert un peu gris.",
+    "Une seule fleur au bout de chaque tige."
+   ],
+   "sosies": [
+    {
+     "nom": "Petite camomille",
+     "texte": "Cœur creux quand on l’ouvre, et odeur de pomme.",
+     "toxique": false
+    },
+    {
+     "nom": "Matricaire inodore",
+     "texte": "Fils des feuilles plus longs et plus fins, tige presque lisse.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible. Ne la prends pas pour de la camomille."
+   ],
+   "anecdote": "Ouvre le cœur jaune en deux : il est plein, avec une paillette pointue sous chaque fleur minuscule.",
+   "guide": "marguerites",
+   "fleur": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "fruit": [
+    7,
+    8,
+    9
+   ],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "couleurs": [
+    "blanc",
+    "jaune"
+   ],
+   "feuille": "decoupee",
+   "milieux": [
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Pech David (juin 2019)",
+    "Talus, chemin de Peyre-Escalles (juin 2013)",
+    "Friche des Ponts-Jumeaux (mai 2005)"
+   ],
+   "sources": [
+    "PFAF, Anthemis arvensis",
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+   ],
+   "vie": "annuelle",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "anthemis-arvensis-c1",
+     "par": "Yves Bas",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/85325486",
+     "cadre": [
+      900,
+      675
+     ]
+    },
+    {
+     "f": "anthemis-arvensis-c2",
+     "par": "Tim Johnson",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/340743272",
+     "cadre": [
+      600,
+      900
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "dr",
+     "et"
+    ],
+    "h": [
+     "1",
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "bi"
+    ],
+    "b": [
+     "dc"
+    ],
+    "a": [
+     "se"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "+"
+    ],
+    "i": [
+     "ca"
+    ],
+    "k": [
+     "mi"
+    ],
+    "f": [
+     "ak"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "tolpis-barbata",
+   "n": 538,
+   "nom": "Trépane barbue",
+   "alias": [
+    "Œil-de-Christ"
+   ],
+   "latin": "Tolpis barbata",
+   "plantnet": "Tolpis barbata (L.) Gaertn.",
+   "famille": "Astéracées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "ville",
+   "signes": [
+    "Fleurs jaune pâle au cœur presque noir.",
+    "Fils verts qui dépassent sous la fleur, comme une barbe.",
+    "Feuilles allongées, à quelques dents, surtout à la base."
+   ],
+   "sosies": [
+    {
+     "nom": "Crépide à feuilles de capselle",
+     "texte": "Jaune d’un seul ton, sans tache au centre.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible."
+   ],
+   "anecdote": "Sa barbe est faite de bractées fines comme des fils. C’est elle qui lui donne son nom latin, barbata.",
+   "guide": "pissenlits",
+   "fleur": [
+    5,
+    6,
+    7
+   ],
+   "fruit": [
+    7,
+    8
+   ],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "couleurs": [
+    "jaune",
+    "rouge"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Trottoir de terre, rue André-Melet (juin 2020)",
+    "Friche au bord du périphérique, vers la Cité de l’espace (juin 2013)"
+   ],
+   "sources": [
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+   ],
+   "vie": "annuelle",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "tolpis-barbata-c1",
+     "par": "José Luis Camaño",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/91291833",
+     "cadre": [
+      900,
+      675
+     ]
+    },
+    {
+     "f": "tolpis-barbata-c2",
+     "par": "Elizabete Marchante",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/214542931",
+     "cadre": [
+      506,
+      900
+     ]
+    }
+   ],
+   "repere": "les petites fleurs pâles, à droite du caniveau",
+   "car": {
+    "p": [
+     "dr",
+     "ro"
+    ],
+    "h": [
+     "1",
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve",
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "ba",
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "de"
+    ],
+    "a": [
+     "se"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "+"
+    ],
+    "i": [
+     "ca"
+    ],
+    "k": [
+     "li"
+    ],
+    "f": [
+     "ak",
+     "ai"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "corylus-avellana",
+   "n": 539,
+   "nom": "Noisetier",
+   "alias": [
+    "Coudrier"
+   ],
+   "latin": "Corylus avellana",
+   "plantnet": "Corylus avellana L.",
+   "famille": "Bétulacées",
+   "rarete": "R",
+   "type": "arbuste",
+   "statut": "comestible",
+   "sosie": "possible",
+   "scene": "colline",
+   "signes": [
+    "Longs chatons jaunes qui pendent en hiver.",
+    "Feuilles molles, rondes, dentées, à petite pointe.",
+    "Noisettes dans une collerette verte déchiquetée."
+   ],
+   "sosies": [
+    {
+     "nom": "Orme champêtre",
+     "texte": "Base de la feuille de travers, et jamais de noisettes.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Les noisettes, en septembre, crues ou grillées. Elles sont mûres quand elles tombent toutes seules.",
+    "C’est un allergène connu."
+   ],
+   "anecdote": "Ses chatons s’ouvrent dès janvier. Les fleurs femelles sont de minuscules pinceaux rouges, cachés sur les bourgeons.",
+   "guide": "messagers",
+   "fleur": [
+    1,
+    2,
+    3
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [
+    9,
+    10
+   ],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "jaune",
+    "rouge"
+   ],
+   "feuille": "ronde",
+   "milieux": [
+    "eau",
+    "haie"
+   ],
+   "lieux": [
+    "Talus de la Garonne, à Empalot (février 2017)",
+    "Berge du Canal latéral, après l’Embouchure (septembre 2012)",
+    "Ancien port Garaud (septembre 2012)"
+   ],
+   "sources": [
+    "PFAF, Corylus avellana",
+    "Cuisine sauvage, Noisetier"
+   ],
+   "vie": "ligneuse",
+   "genre": "m",
+   "photos": [
+    {
+     "f": "corylus-avellana-c1",
+     "par": "Yves Bas",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/36886814",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "li"
+    ],
+    "h": [
+     "3",
+     "4"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "de"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "i": [
+     "ep",
+     "gr"
+    ],
+    "f": [
+     "ak"
+    ],
+    "x": [
+     "sp"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "cyrtomium-falcatum",
+   "n": 540,
+   "nom": "Fougère-houx",
+   "alias": [],
+   "latin": "Cyrtomium falcatum",
+   "plantnet": "Cyrtomium falcatum (L.f.) C.Presl",
+   "famille": "Dryoptéridacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "mur",
+   "signes": [
+    "Grandes feuilles raides, vert sombre et brillant.",
+    "Découpes larges, courbées comme des lames de faucille.",
+    "Touffe en entonnoir, sortie d’un mur ou d’un égout."
+   ],
+   "sosies": [
+    {
+     "nom": "Mahonia",
+     "texte": "Un buisson, à feuilles piquantes et fleurs jaunes.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible."
+   ],
+   "anecdote": "Elle vient des côtes du Japon et de Chine. À Toulouse, échappée des pots, elle a poussé dans une bouche d’égout de la rue Matabiau.",
+   "guide": "murs",
+   "fleur": [],
+   "fruit": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "plume",
+   "milieux": [
+    "mur",
+    "trottoir"
+   ],
+   "lieux": [
+    "Bouche d’égout, rue Matabiau (décembre 2017)",
+    "Pont Mange-Pommes, canal du Midi (janvier 2014)",
+    "Haut de façade, rue Benjamin-Constant (mars 2011)"
+   ],
+   "sources": [
+    "PFAF, Cyrtomium falcatum",
+    "Wikipédia, Cyrtomium falcatum (origine)"
+   ],
+   "vie": "vivace",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "cyrtomium-falcatum-c1",
+     "par": "Fabien Piednoir",
+     "lic": "CC BY-SA 4.0",
+     "src": "https://www.inaturalist.org/observations/129002211",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "to"
+    ],
+    "h": [
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl",
+     "ac"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "ba"
+    ],
+    "c": [
+     "pe"
+    ],
+    "b": [
+     "en",
+     "de"
+    ],
+    "a": [
+     "pe"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "f": [
+     "sp"
+    ],
+    "x": [
+     "rh"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "dryopteris-filix-mas",
+   "n": 541,
+   "nom": "Fougère mâle",
+   "alias": [
+    "Dryoptéris fougère mâle"
+   ],
+   "latin": "Dryopteris filix-mas",
+   "plantnet": "Dryopteris filix-mas (L.) Schott",
+   "famille": "Dryoptéridacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "possible",
+   "scene": "colline",
+   "signes": [
+    "Grandes plumes en couronne, découpées deux fois.",
+    "Petites découpes arrondies, sans poil au bout.",
+    "Jeunes feuilles enroulées en crosse, pied écailleux."
+   ],
+   "sosies": [
+    {
+     "nom": "Polystic à soies",
+     "texte": "Chaque petite découpe finit par un poil fin.",
+     "toxique": false
+    },
+    {
+     "nom": "Fougère femelle",
+     "texte": "Découpes plus fines et plus molles, feuille plus légère.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Toute la plante est toxique, surtout la tige souterraine. On ne mange pas ses crosses.",
+    "On en tirait jadis un remède contre les vers, qui a rendu des gens aveugles."
+   ],
+   "anecdote": "Mâle et femelle ne sont que des noms anciens : les deux fougères sont deux espèces. Celle-ci paraissait plus costaude.",
+   "guide": "generations",
+   "fleur": [],
+   "fruit": [
+    7,
+    8,
+    9
+   ],
+   "recolte": [],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "plume",
+   "milieux": [
+    "mur",
+    "trottoir",
+    "sous-bois"
+   ],
+   "lieux": [
+    "Bas de gouttière, rue d’Auriol (octobre 2020)",
+    "Gouttière, allées Jules-Guesde (janvier 2020)",
+    "Près d’un panneau, rue Mascard (août 2019)"
+   ],
+   "sources": [
+    "PFAF, Dryopteris filix-mas (dangers)",
+    "Wikipédia, Dryopteris filix-mas (toxicité)"
+   ],
+   "vie": "vivace",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "dryopteris-filix-mas-c1",
+     "par": "Thomas Dreux",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/88106277",
+     "cadre": [
+      675,
+      900
+     ]
+    },
+    {
+     "f": "dryopteris-filix-mas-c2",
+     "par": "Thomas Dreux",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/250707383",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "to"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ac"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "ba"
+    ],
+    "c": [
+     "bi"
+    ],
+    "b": [
+     "de",
+     "cr"
+    ],
+    "a": [
+     "pe"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "f": [
+     "sp"
+    ],
+    "x": [
+     "rh"
+    ]
+   },
+   "cadre": [
+    675,
+    900
+   ]
+  },
+  {
+   "id": "elaeagnus-x-ebbingei",
+   "n": 542,
+   "nom": "Chalef",
+   "alias": [
+    "Chalef d’Ebbing",
+    "Éléagnus"
+   ],
+   "latin": "Elaeagnus x ebbingei",
+   "plantnet": "Elaeagnus × submacrophylla Servett.",
+   "famille": "Élaeagnacées",
+   "rarete": "R",
+   "type": "arbuste",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "canal",
+   "signes": [
+    "Feuilles vertes dessus, argentées dessous.",
+    "Clochettes crème, cachées sous les feuilles.",
+    "Rameaux brun doré, couverts de fines écailles."
+   ],
+   "sosies": [
+    {
+     "nom": "Olivier de Bohême",
+     "texte": "Feuilles étroites, grises des deux côtés, qui tombent en hiver.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Une seule source décrit ses fruits rouges comme bons. Il en faut deux : on s’abstient."
+   ],
+   "anecdote": "Il fleurit en automne. On sent souvent son parfum sucré avant de voir ses fleurs.",
+   "guide": "couleurs",
+   "fleur": [
+    9,
+    10,
+    11
+   ],
+   "fruit": [
+    3,
+    4,
+    5
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "blanc"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "haie",
+    "eau"
+   ],
+   "lieux": [
+    "Berge du Canal latéral, entre l’Embouchure et Lalande (sans date)",
+    "Canal du Midi, vers le pont de Saouzelong (mai 2016)"
+   ],
+   "sources": [
+    "PFAF, Elaeagnus x ebbingei",
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+   ],
+   "vie": "ligneuse",
+   "genre": "m",
+   "photos": [
+    {
+     "f": "elaeagnus-x-ebbingei-c1",
+     "par": "Josep Gesti",
+     "lic": "CC BY-SA 4.0",
+     "src": "https://www.inaturalist.org/observations/248287192",
+     "cadre": [
+      675,
+      900
+     ]
+    },
+    {
+     "f": "elaeagnus-x-ebbingei-c2",
+     "par": "Chris Procter",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/132516169",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
+   "wiki": "Elaeagnus",
+   "car": {
+    "p": [
+     "li"
+    ],
+    "h": [
+     "3",
+     "4"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ac",
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "4"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "gl",
+     "gr"
+    ],
+    "f": [
+     "dr"
+    ],
+    "o": [
+     "ar"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "euphorbia-segetalis",
+   "n": 543,
+   "nom": "Euphorbe des moissons",
+   "alias": [
+    "Euphorbe des blés"
+   ],
+   "latin": "Euphorbia segetalis",
+   "plantnet": "Euphorbia segetalis L.",
+   "famille": "Euphorbiacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "danger",
+   "scene": "canal",
+   "signes": [
+    "Petites coupes jaune-vert, en ombrelle à cinq rayons.",
+    "Feuilles étroites gris-bleu, serrées sur la tige.",
+    "Tige souvent rougie, qui laisse couler un lait blanc."
+   ],
+   "sosies": [
+    {
+     "nom": "Euphorbe petit-cyprès",
+     "texte": "Feuilles encore plus fines, comme un petit sapin. Toxique aussi.",
+     "toxique": true
+    }
+   ],
+   "usage": [
+    "Toxique, comme toutes les euphorbes. Son lait brûle la peau, la bouche et surtout les yeux."
+   ],
+   "anecdote": "Segetalis veut dire « des moissons ». Ici, elle a quitté les blés pour les quais de la Garonne.",
+   "guide": "lait",
+   "fleur": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "jaune",
+    "vert"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "eau"
+   ],
+   "lieux": [
+    "Trottoir, rue Alfred-de-Musset (septembre 2020)",
+    "Port Saint-Sauveur (mai 2009)",
+    "Garonne, avant le pont de Blagnac (août 2010)"
+   ],
+   "sources": [
+    "Université de Californie, liste des plantes toxiques (euphorbes)"
+   ],
+   "vie": "annuelle",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "euphorbia-segetalis-c1",
+     "par": "Julien Renoult",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/23011409",
+     "cadre": [
+      900,
+      675
+     ]
+    },
+    {
+     "f": "euphorbia-segetalis-c2",
+     "par": "Fabien Piednoir",
+     "lic": "CC BY-SA 4.0",
+     "src": "https://www.inaturalist.org/observations/241324737",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
+   "seve": "blanc",
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "bl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "se"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "i": [
+     "om"
+    ],
+    "f": [
+     "cp"
+    ]
+   },
+   "cadre": [
+    598,
+    900
+   ]
+  },
+  {
+   "id": "vicia-faba",
+   "n": 544,
+   "nom": "Fève",
+   "alias": [
+    "Féverole"
+   ],
+   "latin": "Vicia faba",
+   "plantnet": "Vicia faba L.",
+   "famille": "Fabacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "possible",
+   "scene": "colline",
+   "signes": [
+    "Fleurs blanches marquées d’une tache noire.",
+    "Tige épaisse et carrée, dressée, sans vrille.",
+    "Feuilles gris-vert, à larges folioles ovales."
+   ],
+   "sosies": [
+    {
+     "nom": "Vesce cultivée",
+     "texte": "Tige fine qui s’accroche par des vrilles, fleurs roses.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Les graines jeunes crues, puis cuites quand elles grossissent.",
+    "Attention : chez les personnes atteintes de favisme, une maladie héréditaire, la fève provoque un accident grave."
+   ],
+   "anecdote": "On la cultive depuis plusieurs millénaires. Dans la galette des Rois, c’est une vraie fève qu’on cachait au début.",
+   "guide": "ancetres",
+   "fleur": [
+    3,
+    4,
+    5
+   ],
+   "fruit": [
+    5,
+    6,
+    7
+   ],
+   "recolte": [
+    5,
+    6
+   ],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "couleurs": [
+    "blanc",
+    "noir"
+   ],
+   "feuille": "plume",
+   "milieux": [
+    "pelouse",
+    "eau"
+   ],
+   "lieux": [
+    "Canal du Midi, vers le métro de Ramonville (avril 2018)"
+   ],
+   "sources": [
+    "PFAF, Vicia faba (usages et favisme)",
+    "Cuisine sauvage, Fève"
+   ],
+   "vie": "annuelle",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "vicia-faba-c1",
+     "par": "Aurèle Baretje",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/153490365",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "ca"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "pe"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "bi"
+    ],
+    "q": [
+     "5"
+    ],
+    "i": [
+     "gr"
+    ],
+    "f": [
+     "go"
+    ],
+    "x": [
+     "sp"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "lathyrus-nissolia",
+   "n": 545,
+   "nom": "Gesse de Nissole",
+   "alias": [
+    "Gesse sans vrille"
+   ],
+   "latin": "Lathyrus nissolia",
+   "plantnet": "Lathyrus nissolia L.",
+   "famille": "Fabacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "colline",
+   "signes": [
+    "Petite fleur rose vif au bout d’un long fil.",
+    "Feuilles longues et plates, comme de l’herbe.",
+    "Gousses minces, droites et pâles."
+   ],
+   "sosies": [
+    {
+     "nom": "Graminées",
+     "texte": "Impossible à distinguer sans la fleur rose.",
+     "toxique": false
+    },
+    {
+     "nom": "Vesce cultivée",
+     "texte": "Feuilles en plume et vrilles.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Les graines de plusieurs gesses abîment les nerfs. On ne la goûte pas."
+   ],
+   "anecdote": "Ce ne sont pas de vraies feuilles, mais des pétioles aplatis. Sans fleur, on lui marche dessus sans la voir.",
+   "guide": "herbes",
+   "fleur": [
+    5,
+    6
+   ],
+   "fruit": [
+    6,
+    7
+   ],
+   "recolte": [],
+   "visible": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "couleurs": [
+    "rose",
+    "rouge"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "pelouse",
+    "eau"
+   ],
+   "lieux": [
+    "Bord de l’étang du Chai, domaine de Candie (juin 2013)",
+    "Domaine de Candie, entre le Chai et l’étang (juin 2017)"
+   ],
+   "sources": [
+    "PFAF, Lathyrus pratensis (mise en garde sur les gesses)",
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+   ],
+   "vie": "annuelle",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "lathyrus-nissolia-c1",
+     "par": "Thierry Arbault",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/196017304",
+     "cadre": [
+      600,
+      900
+     ]
+    },
+    {
+     "f": "lathyrus-nissolia-c2",
+     "par": "Thierry Arbault",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/196017304",
+     "cadre": [
+      600,
+      900
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si",
+     "ab"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "se"
+    ],
+    "n": [
+     "pa"
+    ],
+    "y": [
+     "bi"
+    ],
+    "q": [
+     "5"
+    ],
+    "i": [
+     "so"
+    ],
+    "f": [
+     "go"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "erodium-malacoides",
+   "n": 546,
+   "nom": "Érodium fausse mauve",
+   "alias": [
+    "Bec-de-grue fausse mauve"
+   ],
+   "latin": "Erodium malacoides",
+   "plantnet": "Erodium malacoides (L.) L'Hér.",
+   "famille": "Géraniacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "ville",
+   "signes": [
+    "Petites fleurs violettes, à cinq pétales, en bouquet.",
+    "Fruits dressés en long bec fin.",
+    "Feuilles entières en cœur, à bord denté."
+   ],
+   "sosies": [
+    {
+     "nom": "Bec-de-grue",
+     "texte": "Feuilles en plume, très découpées.",
+     "toxique": false
+    },
+    {
+     "nom": "Petite mauve",
+     "texte": "Pas de bec, mais un fruit rond en fromage.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Une source cite ses feuilles, une autre ses fruits. Elles ne sont pas d’accord : on s’abstient."
+   ],
+   "anecdote": "Malacoides veut dire « qui ressemble à une mauve ». Son bec, en séchant, se tord en tire-bouchon et visse la graine en terre.",
+   "guide": "voyages",
+   "fleur": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    11,
+    12
+   ],
+   "couleurs": [
+    "violet",
+    "rose"
+   ],
+   "feuille": "coeur",
+   "milieux": [
+    "pelouse",
+    "trottoir"
+   ],
+   "lieux": [
+    "Sous les pins, rive de l’Hers, à Montaudran (avril 2012)",
+    "Jardins de la Ligne, à Montaudran (mars 2019)"
+   ],
+   "sources": [
+    "PFAF, Erodium malacoides",
+    "Plantes sauvages comestibles d’Andalousie, Plants 2023"
+   ],
+   "vie": "annuelle",
+   "genre": "m",
+   "photos": [
+    {
+     "f": "erodium-malacoides-c1",
+     "par": "Thomas Koffel",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/262727937",
+     "cadre": [
+      675,
+      900
+     ]
+    },
+    {
+     "f": "erodium-malacoides-c2",
+     "par": "Thomas Dreux",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/115349275",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "et",
+     "dr",
+     "ro"
+    ],
+    "h": [
+     "1",
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "ba",
+     "op"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "de",
+     "lo"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pm",
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "om"
+    ],
+    "f": [
+     "be"
+    ],
+    "x": [
+     "sp"
+    ]
+   },
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "stachys-annua",
+   "n": 547,
+   "nom": "Épiaire annuelle",
+   "alias": [
+    "Épiaire jaune annuelle"
+   ],
+   "latin": "Stachys annua",
+   "plantnet": "Stachys annua (L.) L.",
+   "famille": "Lamiacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "colline",
+   "signes": [
+    "Fleurs crème à lèvre jaune pâle, en étages.",
+    "Tige carrée, plusieurs branches dès le bas.",
+    "Feuilles allongées, à dents douces, face à face."
+   ],
+   "sosies": [
+    {
+     "nom": "Épiaire droite",
+     "texte": "Vivace, plus poilue, lèvre marquée de traits pourpres.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible."
+   ],
+   "anecdote": "Jadis commune dans les champs moissonnés, elle y nourrissait les abeilles. Les labours d’été l’ont fait reculer.",
+   "guide": "menthes",
+   "fleur": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "fruit": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "blanc",
+    "jaune"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "pelouse"
+   ],
+   "lieux": [
+    "Falaises de Pech David (juin 2013)",
+    "Pelouses de Pech David, face à Larrey (novembre 2004)"
+   ],
+   "sources": [
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+   ],
+   "vie": "annuelle",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "stachys-annua-c1",
+     "par": "Ane Hos",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/15658754",
+     "cadre": [
+      785,
+      800
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "1",
+     "2"
+    ],
+    "t": [
+     "ca"
+    ],
+    "s": [
+     "gl",
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "op"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "cr",
+     "de"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "bi"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "ve"
+    ],
+    "f": [
+     "te"
+    ]
+   },
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "galeopsis-tetrahit",
+   "n": 548,
+   "nom": "Galéopsis tétrahit",
+   "alias": [
+    "Ortie royale",
+    "Chanvre sauvage"
+   ],
+   "latin": "Galeopsis tetrahit",
+   "plantnet": "Galeopsis tetrahit L.",
+   "famille": "Lamiacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "possible",
+   "scene": "colline",
+   "signes": [
+    "Fleurs roses à deux lèvres, en couronnes.",
+    "Collerettes de longues pointes vertes et piquantes.",
+    "Tige poilue, renflée sous chaque paire de feuilles."
+   ],
+   "sosies": [
+    {
+     "nom": "Grande ortie",
+     "texte": "Feuilles proches, mais elle pique la peau et n’a pas de fleurs roses.",
+     "toxique": false
+    },
+    {
+     "nom": "Lamier pourpre",
+     "texte": "Plus petit, sans pointes piquantes ni nœuds renflés.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Une source la dit toxique pour les nerfs et les muscles. On ne la mange pas."
+   ],
+   "anecdote": "Dans les années 1930, le chercheur Müntzing a recréé cette espèce en croisant deux autres galéopsis. Une première pour une plante sauvage.",
+   "guide": "genomes",
+   "fleur": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "rose",
+    "violet",
+    "blanc"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "trottoir",
+    "haie"
+   ],
+   "lieux": [
+    "Ancienne piste de l’aérodrome de Montaudran (août 2010)"
+   ],
+   "sources": [
+    "PFAF, Galeopsis tetrahit (dangers)"
+   ],
+   "vie": "annuelle",
+   "genre": "m",
+   "photos": [
+    {
+     "f": "galeopsis-tetrahit-c1",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/315007505",
+     "cadre": [
+      602,
+      900
+     ]
+    },
+    {
+     "f": "galeopsis-tetrahit-c2",
+     "par": "Patrick Delhalt",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/91280635",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "ca"
+    ],
+    "s": [
+     "ve",
+     "ac"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "op"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "de"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "bi"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "ve"
+    ],
+    "f": [
+     "te"
+    ]
+   }
+  },
+  {
+   "id": "mentha-x-piperita",
+   "n": 549,
+   "nom": "Menthe poivrée",
+   "alias": [
+    "Menthe anglaise"
+   ],
+   "latin": "Mentha x piperita",
+   "plantnet": "Mentha × piperita L.",
+   "famille": "Lamiacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "danger",
+   "scene": "ville",
+   "signes": [
+    "Épis de petites fleurs mauves au bout des tiges.",
+    "Tige carrée, rougeâtre ou violette.",
+    "Feuilles allongées, dentées, avec un court pétiole."
+   ],
+   "sosies": [
+    {
+     "nom": "Menthe pouliot",
+     "texte": "Petites feuilles ovales, fleurs en boules espacées. Toxique.",
+     "toxique": true
+    }
+   ],
+   "usage": [
+    "Quelques feuilles en tisane, en salade ou dans un dessert.",
+    "Pas pendant une grossesse, ni chez les tout-petits. Pas d’huile essentielle sans avis d’un pharmacien."
+   ],
+   "anecdote": "C’est un hybride de menthe aquatique et de menthe en épi. Ses graines sont presque toujours stériles : elle voyage par ses tiges rampantes.",
+   "guide": "menthes",
+   "fleur": [
+    7,
+    8,
+    9
+   ],
+   "fruit": [],
+   "recolte": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "violet",
+    "rose"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "trottoir",
+    "eau"
+   ],
+   "lieux": [
+    "Trottoir, rue Merens (octobre 2020)"
+   ],
+   "sources": [
+    "PFAF, Mentha x piperita",
+    "Agence européenne des médicaments, feuille de menthe poivrée (tisane)"
+   ],
+   "vie": "vivace",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "mentha-x-piperita-c1",
+     "par": "Terry Instone",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/92895683",
+     "cadre": [
+      675,
+      900
+     ]
+    },
+    {
+     "f": "mentha-x-piperita-c2",
+     "par": "Owen and Carol Fawcett.",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/304722369",
+     "cadre": [
+      506,
+      900
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "wiki": "Menthe poivrée",
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "ca"
+    ],
+    "s": [
+     "gl",
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "op"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "de"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "bi",
+     "ra"
+    ],
+    "q": [
+     "4"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "ep",
+     "ve"
+    ],
+    "f": [
+     "te"
+    ],
+    "o": [
+     "ar"
+    ],
+    "x": [
+     "rh",
+     "st"
+    ]
+   }
+  },
+  {
+   "id": "sternbergia-lutea",
+   "n": 550,
+   "nom": "Vendangeuse",
+   "alias": [
+    "Crocus d’automne jaune",
+    "Narcisse d’automne"
+   ],
+   "latin": "Sternbergia lutea",
+   "plantnet": "Sternbergia lutea (L.) Ker Gawl. ex Spreng.",
+   "famille": "Amaryllidacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "danger",
+   "scene": "canal",
+   "signes": [
+    "Grande fleur jaune d’or, en coupe, à six pétales.",
+    "Une seule fleur par tige, tout près du sol.",
+    "Feuilles vert sombre, longues et plates, en même temps."
+   ],
+   "sosies": [
+    {
+     "nom": "Colchique d’automne",
+     "texte": "Même saison, mais fleur rose, et sans feuilles. Mortel.",
+     "toxique": true
+    },
+    {
+     "nom": "Crocus",
+     "texte": "Fleurit surtout au printemps, feuilles à trait blanc.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "On en extrait la lycorine, le poison du narcisse, qui fait vomir. On laisse le bulbe en terre."
+   ],
+   "anecdote": "Elle s’ouvre à la saison des vendanges, quand presque plus rien ne fleurit. D’où son nom de vendangeuse.",
+   "guide": "calendrier",
+   "fleur": [
+    9,
+    10
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "pelouse",
+    "eau"
+   ],
+   "lieux": [
+    "Bassins du déversoir de l’Embouchure (septembre 2009)",
+    "Pelouses du jardin botanique Henri-Gaussen (octobre 2020)",
+    "Talus de l’île du Ramier (septembre 2008)"
+   ],
+   "sources": [
+    "ACS Pharmacology & Translational Science 2026 (lycorine isolée de Sternbergia lutea)",
+    "Poison Control, États-Unis (lycorine des narcisses)"
+   ],
+   "vie": "vivace",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "sternbergia-lutea-c1",
+     "par": "Léo Souillard",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/314776962",
+     "cadre": [
+      675,
+      900
+     ]
+    },
+    {
+     "f": "sternbergia-lutea-c2",
+     "par": "fmunoz",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/137261321",
+     "cadre": [
+      900,
+      676
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "dr",
+     "ro"
+    ],
+    "h": [
+     "1"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "ba"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "se"
+    ],
+    "n": [
+     "pa"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "6"
+    ],
+    "u": [
+     "so",
+     "li"
+    ],
+    "i": [
+     "so"
+    ],
+    "f": [
+     "cp"
+    ],
+    "x": [
+     "bu"
+    ]
+   },
+   "cadre": [
+    598,
+    900
+   ]
+  },
+  {
+   "id": "lythrum-hyssopifolia",
+   "n": 551,
+   "nom": "Salicaire à feuilles d’hysope",
+   "alias": [],
+   "latin": "Lythrum hyssopifolia",
+   "plantnet": "Lythrum hyssopifolia L.",
+   "famille": "Lythracées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "possible",
+   "scene": "canal",
+   "signes": [
+    "Minuscules fleurs roses, collées une par une à la tige.",
+    "Six pétales fins, un peu chiffonnés.",
+    "Petites feuilles étroites, gris-vert, dressées."
+   ],
+   "sosies": [
+    {
+     "nom": "Salicaire",
+     "texte": "Bien plus grande, à longs épis pourpres serrés.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "En Australie, elle a empoisonné des moutons et des vaches, au foie et aux reins. On ne la goûte pas."
+   ],
+   "anecdote": "Elle attend dans la vase. Dès que l’eau d’une mare se retire, ses graines germent toutes ensemble.",
+   "guide": "dormance",
+   "fleur": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "rose",
+    "violet"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "eau"
+   ],
+   "lieux": [
+    "Douves de l’écluse, sous le pont Saint-Michel (août 2007)",
+    "Rizière des Jardins du Muséum (août 2007)",
+    "Déversoir de Montaudran (août 2010)"
+   ],
+   "sources": [
+    "Australian Veterinary Journal 2009 et 2013 (moutons et bovins)",
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+   ],
+   "vie": "annuelle",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "lythrum-hyssopifolia-c1",
+     "par": "Ben Costamagna",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/233567833",
+     "cadre": [
+      675,
+      900
+     ]
+    },
+    {
+     "f": "lythrum-hyssopifolia-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/179313388",
+     "cadre": [
+      533,
+      800
+     ]
+    }
+   ],
+   "wiki": "Salicaire à feuilles d'hysope",
+   "car": {
+    "p": [
+     "dr",
+     "et"
+    ],
+    "h": [
+     "1",
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al",
+     "op"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "se"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "6"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "so",
+     "ep"
+    ],
+    "f": [
+     "cp"
+    ]
+   },
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "malva-veneta",
+   "n": 552,
+   "nom": "Mauve arborescente",
+   "alias": [
+    "Lavatère arborescente",
+    "Mauve royale"
+   ],
+   "latin": "Malva veneta",
+   "plantnet": "Malva arborea (L.) Webb & Berthel.",
+   "famille": "Malvacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "possible",
+   "scene": "ville",
+   "signes": [
+    "Fleurs rose pourpre, au cœur et aux veines très sombres.",
+    "Tronc dressé, dur comme du bois à la base.",
+    "Grandes feuilles rondes et douces, à lobes peu profonds."
+   ],
+   "sosies": [
+    {
+     "nom": "Grande mauve",
+     "texte": "Plus basse, fleurs plus claires, à rayures violettes.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Jeunes feuilles cuites, ou crues en petite quantité dans une salade. Elles sont un peu poilues."
+   ],
+   "anecdote": "En deux ans, elle peut dépasser deux mètres. Puis elle fleurit, sème des milliers de graines et meurt.",
+   "guide": "mauves",
+   "fleur": [
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    6,
+    7,
+    8
+   ],
+   "recolte": [
+    3,
+    4,
+    5
+   ],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "rose",
+    "violet"
+   ],
+   "feuille": "ronde",
+   "milieux": [
+    "trottoir",
+    "mur"
+   ],
+   "lieux": [
+    "Friche, début de la rue Pradal (mai 2018)",
+    "Immeubles de la rampe du Belvédère (novembre 2019)",
+    "Friche, avenue de Muret (février 2008)"
+   ],
+   "sources": [
+    "PFAF, Lavatera arborea",
+    "Plantes culinaires du pays valencien, Plants 2024"
+   ],
+   "vie": "bisannuelle",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "malva-veneta-c1",
+     "par": "Jacqueline Jeanne",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/209279572",
+     "cadre": [
+      405,
+      900
+     ]
+    },
+    {
+     "f": "malva-veneta-c2",
+     "par": "ju_stine",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/344263553",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
+   "wiki": "Mauve royale",
+   "car": {
+    "p": [
+     "dr",
+     "li"
+    ],
+    "h": [
+     "3",
+     "4"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "to",
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "lo",
+     "cr"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pm"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "gl",
+     "so"
+    ],
+    "f": [
+     "ak"
+    ],
+    "x": [
+     "sp"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "malva-nicaeensis",
+   "n": 553,
+   "nom": "Mauve de Nice",
+   "alias": [],
+   "latin": "Malva nicaeensis",
+   "plantnet": "Malva nicaeensis All.",
+   "famille": "Malvacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "possible",
+   "scene": "ville",
+   "signes": [
+    "Petites fleurs lilas très pâle, presque blanches.",
+    "Fleurs et fruits ronds, blottis au pied des feuilles.",
+    "Feuilles rondes, à cinq lobes doux, et tige poilue."
+   ],
+   "sosies": [
+    {
+     "nom": "Petite mauve",
+     "texte": "Presque pareille : ses fruits sont lisses, non ridés.",
+     "toxique": false
+    },
+    {
+     "nom": "Grande mauve",
+     "texte": "Fleurs bien plus grandes, rayées de violet.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Jeunes feuilles, crues dans une salade ou cuites. Les graines vertes se grignotent.",
+    "Évite les sols riches en engrais : les mauves y stockent des nitrates."
+   ],
+   "anecdote": "Ses fruits ressemblent à de petits fromages ronds coupés en parts. Chaque part est une graine.",
+   "guide": "mauves",
+   "fleur": [
+    4,
+    5,
+    6
+   ],
+   "fruit": [
+    5,
+    6,
+    7
+   ],
+   "recolte": [
+    3,
+    4,
+    5
+   ],
+   "visible": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "couleurs": [
+    "violet",
+    "blanc"
+   ],
+   "feuille": "ronde",
+   "milieux": [
+    "trottoir"
+   ],
+   "lieux": [
+    "Rue Maltens (mai 2018)"
+   ],
+   "sources": [
+    "PFAF, Malva nicaeensis",
+    "Ethnobotanique de Sicile (PMC5813353)"
+   ],
+   "vie": "annuelle",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "malva-nicaeensis-c1",
+     "par": "Santiago Martín-Bravo",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/75579525",
+     "cadre": [
+      900,
+      405
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "et",
+     "dr"
+    ],
+    "h": [
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "lo",
+     "cr"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pm"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "gl",
+     "so"
+    ],
+    "f": [
+     "ak"
+    ],
+    "x": [
+     "sp"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "passiflora-coerulea",
+   "n": 554,
+   "nom": "Fleur de la Passion",
+   "alias": [
+    "Passiflore bleue"
+   ],
+   "latin": "Passiflora coerulea",
+   "plantnet": "Passiflora caerulea L.",
+   "famille": "Passifloracées",
+   "rarete": "R",
+   "type": "liane",
+   "statut": "toxique",
+   "sosie": "aucun",
+   "scene": "mur",
+   "signes": [
+    "Grande fleur blanche à couronne de fils bleus.",
+    "Feuilles en main, à cinq doigts étroits.",
+    "Vrilles enroulées, et fruits orange comme des œufs."
+   ],
+   "sosies": [],
+   "usage": [
+    "Ses feuilles et ses tiges contiennent de quoi libérer du cyanure. Le fruit bien mûr se mange mais il est fade : on l’admire seulement.",
+    "Ce n’est pas la passiflore des tisanes, ni celle du fruit de la Passion."
+   ],
+   "anecdote": "Des missionnaires ont vu dans sa fleur la Passion du Christ : la couronne d’épines, trois clous et cinq plaies.",
+   "guide": "grimpantes",
+   "fleur": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "blanc",
+    "bleu",
+    "violet"
+   ],
+   "feuille": "main",
+   "milieux": [
+    "trottoir",
+    "mur",
+    "haie"
+   ],
+   "lieux": [
+    "Trottoir, rue Raspail (septembre 2020)",
+    "Sous le pont des Catalans (décembre 2007)",
+    "Talus de la voie ferrée, rue Louis-Vitet (mai 2005)"
+   ],
+   "sources": [
+    "Université de Caroline du Nord, Passiflora caerulea (feuilles et tiges toxiques)",
+    "PFAF, Passiflora caerulea"
+   ],
+   "vie": "ligneuse",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "passiflora-coerulea-c1",
+     "par": "zebedeugalinha",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/367560803",
+     "cadre": [
+      900,
+      900
+     ]
+    },
+    {
+     "f": "passiflora-coerulea-c2",
+     "par": "Gianni Del Bufalo bygdb",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/374584078",
+     "cadre": [
+      506,
+      900
+     ]
+    }
+   ],
+   "sansphoto": true,
+   "wiki": "Passiflora caerulea",
+   "car": {
+    "p": [
+     "gr"
+    ],
+    "h": [
+     "4"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "pa",
+     "si"
+    ],
+    "b": [
+     "en",
+     "lo"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pm"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "+"
+    ],
+    "i": [
+     "so"
+    ],
+    "f": [
+     "ba"
+    ],
+    "x": [
+     "vr",
+     "sp"
+    ]
+   }
+  },
+  {
+   "id": "rosa-rugosa",
+   "n": 555,
+   "nom": "Rosier rugueux",
+   "alias": [
+    "Rosier du Japon"
+   ],
+   "latin": "Rosa rugosa",
+   "plantnet": "Rosa rugosa Thunb.",
+   "famille": "Rosacées",
+   "rarete": "R",
+   "type": "arbuste",
+   "statut": "comestible",
+   "sosie": "possible",
+   "scene": "ville",
+   "signes": [
+    "Grandes roses simples, rose vif, au cœur jaune.",
+    "Feuilles gaufrées et luisantes, en plume.",
+    "Tige hérissée d’aiguillons, gros fruits rouges aplatis."
+   ],
+   "sosies": [
+    {
+     "nom": "Églantier",
+     "texte": "Fleurs plus pâles, feuilles lisses, fruits allongés.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Fruits bien mûrs, cuits et passés très fin : les poils autour des graines irritent la bouche et le ventre.",
+    "Ne cueille pas au bord du périphérique."
+   ],
+   "anecdote": "Elle vient des dunes du Japon. Sur les côtes du nord de l’Europe, elle s’étend tant qu’elle chasse les plantes du sable.",
+   "guide": "ailleurs",
+   "fleur": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [
+    9,
+    10
+   ],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "rose",
+    "blanc"
+   ],
+   "feuille": "plume",
+   "milieux": [
+    "haie",
+    "pelouse"
+   ],
+   "lieux": [
+    "Terre-plein, route de Narbonne et avenue de Saouzelong (mai 2017)"
+   ],
+   "sources": [
+    "PFAF, Rosa rugosa",
+    "Molecules 2026, plantes sauvages comestibles de la sous-famille des Rosoideae"
+   ],
+   "vie": "ligneuse",
+   "genre": "m",
+   "photos": [
+    {
+     "f": "rosa-rugosa-c1",
+     "par": "Mattia Aaron Miroddi",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/229705030",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "li"
+    ],
+    "h": [
+     "3"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ep"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "pe"
+    ],
+    "b": [
+     "de"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "so"
+    ],
+    "f": [
+     "ak",
+     "ba"
+    ],
+    "o": [
+     "ar"
+    ],
+    "x": [
+     "sp"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "verbascum-phlomoides",
+   "n": 556,
+   "nom": "Molène faux-phlomis",
+   "alias": [
+    "Faux bouillon-blanc",
+    "Molène faux phlomis"
+   ],
+   "latin": "Verbascum phlomoides",
+   "plantnet": "Verbascum phlomoides L.",
+   "famille": "Scrophulariacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "danger",
+   "scene": "colline",
+   "signes": [
+    "Long épi dressé de grandes fleurs jaunes.",
+    "Larges feuilles douces et laineuses, vert pâle.",
+    "Feuilles de la tige courtes, qui ne coulent pas dessus."
+   ],
+   "sosies": [
+    {
+     "nom": "Bouillon-blanc",
+     "texte": "Ses feuilles se prolongent en ailes le long de la tige.",
+     "toxique": false
+    },
+    {
+     "nom": "Digitale",
+     "texte": "Sa rosette, moins laineuse, trompe la première année. Mortelle.",
+     "toxique": true
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible. Ses poils irritent la gorge."
+   ],
+   "anecdote": "La première année, elle ne fait qu’une rosette. La seconde, elle dresse son épi, fleurit tout l’été et meurt.",
+   "guide": "rugueuses",
+   "fleur": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "jaune"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "pelouse",
+    "eau"
+   ],
+   "lieux": [
+    "Friche au bord du canal du Midi, après le pont-canal (juin 2017)"
+   ],
+   "sources": [
+    "PFAF, Verbascum phlomoides",
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+   ],
+   "vie": "bisannuelle",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "verbascum-phlomoides-c1",
+     "par": "CorentinD",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/139514832",
+     "cadre": [
+      675,
+      900
+     ]
+    },
+    {
+     "f": "verbascum-phlomoides-c2",
+     "par": "Jens-Christian Svenning",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/46524485",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "dr",
+     "ro"
+    ],
+    "h": [
+     "3",
+     "4"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "to"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al",
+     "ba"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "cr",
+     "en"
+    ],
+    "a": [
+     "se",
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra",
+     "bi"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "ep"
+    ],
+    "f": [
+     "cp"
+    ]
+   },
+   "cadre": [
+    675,
+    900
+   ]
+  },
+  {
+   "id": "veronica-polita",
+   "n": 557,
+   "nom": "Véronique luisante",
+   "alias": [
+    "Véronique humble"
+   ],
+   "latin": "Veronica polita",
+   "plantnet": "Veronica polita Fr.",
+   "famille": "Plantaginacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "mur",
+   "signes": [
+    "Petites fleurs bleu vif, à quatre pétales.",
+    "Feuilles en cœur, vert sombre, à grosses dents.",
+    "Tiges couchées, puis relevées au bout."
+   ],
+   "sosies": [
+    {
+     "nom": "Véronique de Perse",
+     "texte": "Fleurs plus grandes, au pétale du bas presque blanc.",
+     "toxique": false
+    },
+    {
+     "nom": "Véronique à feuilles de lierre",
+     "texte": "Feuilles à trois ou cinq lobes, fleurs très pâles.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Une seule source dit ses jeunes feuilles comestibles. Il en faut deux."
+   ],
+   "anecdote": "Sa fleur n’a que deux étamines. L’abeille les attrape pour se poser, et se couvre de pollen.",
+   "guide": "mourons",
+   "fleur": [
+    2,
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "fruit": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "bleu"
+   ],
+   "feuille": "coeur",
+   "milieux": [
+    "trottoir",
+    "mur",
+    "pelouse"
+   ],
+   "lieux": [
+    "Trottoir, rue Lamarck (mars 2010)",
+    "Trottoir, rue de la Cité-Administrative (avril 2007)",
+    "Digue de la Garonne, au Fer à Cheval (février 2007)"
+   ],
+   "sources": [
+    "PFAF, Veronica polita",
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+   ],
+   "vie": "annuelle",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "veronica-polita-c1",
+     "par": "petitcrabe",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/207065520",
+     "cadre": [
+      900,
+      675
+     ]
+    },
+    {
+     "f": "veronica-polita-c2",
+     "par": "Jean Jacques Godon",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/214457732",
+     "cadre": [
+      900,
+      506
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "et"
+    ],
+    "h": [
+     "1"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "op",
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "de",
+     "cr"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra",
+     "bi"
+    ],
+    "q": [
+     "4"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "so"
+    ],
+    "f": [
+     "cp"
+    ]
+   },
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "solanum-chacoense",
+   "n": 558,
+   "nom": "Patate sauvage",
+   "alias": [
+    "Pomme de terre du Chaco"
+   ],
+   "latin": "Solanum chacoense",
+   "plantnet": "Solanum chacoense Bitter",
+   "famille": "Solanacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "danger",
+   "scene": "ville",
+   "signes": [
+    "Étoiles blanches à cinq branches, cœur jaune orangé.",
+    "Feuilles en plume, à folioles ovales.",
+    "Petites boules vertes, comme des tomates naines."
+   ],
+   "sosies": [
+    {
+     "nom": "Pomme de terre",
+     "texte": "Étoile moins découpée, souvent mauve. Ses parties vertes empoisonnent aussi.",
+     "toxique": true
+    },
+    {
+     "nom": "Morelle noire",
+     "texte": "Feuilles entières, fleurs minuscules, baies noires.",
+     "toxique": true
+    }
+   ],
+   "usage": [
+    "Feuilles, baies et petits tubercules contiennent des poisons amers. On ne mange rien."
+   ],
+   "anecdote": "Son poison arrête le doryphore, l’insecte qui dévore les champs de pommes de terre. Les chercheurs la croisent pour protéger les nôtres.",
+   "guide": "ancetres",
+   "fleur": [
+    8,
+    9,
+    10
+   ],
+   "fruit": [
+    9,
+    10,
+    11
+   ],
+   "recolte": [],
+   "visible": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "blanc",
+    "jaune"
+   ],
+   "feuille": "plume",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Jardin des Plantes, devant le Muséum (août 2018)",
+    "Bord du chemin du Pigeonnier de la Cépière (septembre 2020)",
+    "Jardin botanique Henri-Gaussen (octobre 2012)"
+   ],
+   "sources": [
+    "Université de Californie, liste des plantes toxiques (toutes les morelles sauvages)",
+    "PNAS 2026 (glycoalcaloïdes de Solanum chacoense)"
+   ],
+   "vie": "vivace",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "solanum-chacoense-c1",
+     "par": "Oliver S.",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/319924927",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2",
+     "3"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve",
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "pe"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "cy"
+    ],
+    "f": [
+     "ba"
+    ],
+    "x": [
+     "st",
+     "rh"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "soleirolia-soleirolii",
+   "n": 559,
+   "nom": "Larmes d’ange",
+   "alias": [
+    "Helxine",
+    "Mousse de Corse"
+   ],
+   "latin": "Soleirolia soleirolii",
+   "plantnet": "Soleirolia soleirolii (Req.) Dandy",
+   "famille": "Urticacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "mur",
+   "signes": [
+    "Tapis épais de minuscules feuilles rondes.",
+    "Tiges rosées, fines comme des fils.",
+    "Fleurs blanchâtres presque invisibles."
+   ],
+   "sosies": [
+    {
+     "nom": "Lentille d’eau",
+     "texte": "Elle flotte, sans aucune tige.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible."
+   ],
+   "anecdote": "C’est une cousine de l’ortie, sans un seul poil qui pique. Elle vient des îles de Corse et de Sardaigne.",
+   "guide": "murs",
+   "fleur": [
+    5,
+    6,
+    7
+   ],
+   "fruit": [
+    7,
+    8
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "blanc",
+    "rose"
+   ],
+   "feuille": "ronde",
+   "milieux": [
+    "mur",
+    "trottoir"
+   ],
+   "lieux": [
+    "Trottoir, rue Espinasse (décembre 2016)",
+    "Bas de mur, rue Idrac (octobre 2019)",
+    "Mur de cour, avenue Jean-Chaubet (mai 2011)"
+   ],
+   "sources": [
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+   ],
+   "vie": "vivace",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "soleirolia-soleirolii-c1",
+     "par": "devilers pauline",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/178539470",
+     "cadre": [
+      506,
+      900
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "et"
+    ],
+    "h": [
+     "1"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0",
+     "4"
+    ],
+    "i": [
+     "so"
+    ],
+    "f": [
+     "ak"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "viola-suavis",
+   "n": 560,
+   "nom": "Violette suave",
+   "alias": [
+    "Violette de Russie"
+   ],
+   "latin": "Viola suavis",
+   "plantnet": "Viola suavis M.Bieb.",
+   "famille": "Violacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "ville",
+   "signes": [
+    "Violettes bleu-mauve, au cœur blanc bien net.",
+    "Parfum doux. Certaines touffes sont toutes blanches.",
+    "Feuilles en cœur allongé, vert clair."
+   ],
+   "sosies": [
+    {
+     "nom": "Violette odorante",
+     "texte": "Violet plus sombre, feuilles plus rondes, parfum plus fort.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "On ne trouve pas deux sources qui parlent d’elle. Ses graines, comme celles des autres violettes, ne se mangent pas."
+   ],
+   "anecdote": "Ses graines portent une petite goutte grasse. Les fourmis l’emportent, mangent la goutte et sèment la violette.",
+   "guide": "voyages",
+   "fleur": [
+    2,
+    3,
+    4
+   ],
+   "fruit": [
+    4,
+    5,
+    6
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "violet",
+    "blanc",
+    "bleu"
+   ],
+   "feuille": "coeur",
+   "milieux": [
+    "haie",
+    "sous-bois"
+   ],
+   "lieux": [
+    "Bord du boulevard de la Méditerranée (février 2020)"
+   ],
+   "sources": [
+    "Université de Californie, liste des plantes toxiques (graines de violettes)",
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+   ],
+   "vie": "vivace",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "viola-suavis-c1",
+     "par": "Petr Harant",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/108253483",
+     "cadre": [
+      600,
+      900
+     ]
+    },
+    {
+     "f": "viola-suavis-c2",
+     "par": "Алина Урусова",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/36319052",
+     "cadre": [
+      900,
+      506
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "ro"
+    ],
+    "h": [
+     "1"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "ba"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "cr"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "bi"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "so"
+    ],
+    "f": [
+     "cp"
+    ],
+    "o": [
+     "ar"
+    ],
+    "x": [
+     "st",
+     "ep",
+     "sp"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "vitis-vinifera",
+   "n": 561,
+   "nom": "Vigne cultivée",
+   "alias": [
+    "Vigne"
+   ],
+   "latin": "Vitis vinifera",
+   "plantnet": "Vitis vinifera L.",
+   "famille": "Vitacées",
+   "rarete": "R",
+   "type": "liane",
+   "statut": "comestible",
+   "sosie": "danger",
+   "scene": "mur",
+   "signes": [
+    "Grappes de raisins bleu-noir, à peau poudrée.",
+    "Grandes feuilles à cinq lobes, à grosses dents.",
+    "Vrilles qui s’enroulent en face des feuilles."
+   ],
+   "sosies": [
+    {
+     "nom": "Vigne vierge",
+     "texte": "Feuille à cinq folioles séparées, ou à trois pointes luisantes. Baies toxiques.",
+     "toxique": true
+    },
+    {
+     "nom": "Bryone dioïque",
+     "texte": "Tige verte et molle, petites baies rouges. Très toxique.",
+     "toxique": true
+    }
+   ],
+   "usage": [
+    "Les raisins bien mûrs, et les jeunes feuilles farcies puis cuites.",
+    "Jamais de raisin pour un chien : il abîme ses reins."
+   ],
+   "anecdote": "Vers 1870, un puceron venu d’Amérique, le phylloxéra, a failli la faire disparaître. On l’a sauvée en la greffant sur des vignes américaines.",
+   "guide": "grimpantes",
+   "fleur": [
+    5,
+    6
+   ],
+   "fruit": [
+    8,
+    9,
+    10
+   ],
+   "recolte": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "vert"
+   ],
+   "feuille": "lobee",
+   "milieux": [
+    "haie",
+    "eau"
+   ],
+   "lieux": [
+    "Berge du Canal latéral, à l’Embouchure (juin 2013)",
+    "Berge de la Garonne, aux Amidonniers (octobre 2014)"
+   ],
+   "sources": [
+    "PFAF, Vitis vinifera",
+    "Ethnobotanique de Sicile (PMC1858679)"
+   ],
+   "vie": "ligneuse",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "vitis-vinifera-c1",
+     "par": "Crap Fou",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/297898007",
+     "cadre": [
+      506,
+      900
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "gr",
+     "li"
+    ],
+    "h": [
+     "4"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl",
+     "to"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "lo",
+     "de"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pm"
+    ],
+    "y": [
+     "nu",
+     "ra"
+    ],
+    "q": [
+     "5"
+    ],
+    "i": [
+     "pa"
+    ],
+    "f": [
+     "ba"
+    ],
+    "x": [
+     "vr"
+    ]
+   },
+   "cadre": [
+    900,
+    598
+   ]
+  },
+  {
+   "id": "asphodelus-fistulosus",
+   "n": 562,
+   "nom": "Asphodèle fistuleux",
+   "alias": [
+    "Asphodèle creux"
+   ],
+   "latin": "Asphodelus fistulosus",
+   "plantnet": "Asphodelus fistulosus L.",
+   "famille": "Asphodélacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "ville",
+   "signes": [
+    "Étoiles blanches, une ligne brun rosé sur chaque pétale.",
+    "Feuilles fines et creuses, en grosse touffe.",
+    "Tiges maigres et branchues, petits fruits ronds."
+   ],
+   "sosies": [
+    {
+     "nom": "Ciboulette",
+     "texte": "Mêmes feuilles creuses, mais odeur d’ail et boules mauves.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Une seule source décrit sa racine comme un légume. On s’abstient."
+   ],
+   "anecdote": "Ses feuilles sont des tuyaux : fistulosus veut dire « creux comme une flûte ». Chez les Grecs, l’asphodèle fleurissait le pays des morts.",
+   "guide": "ails",
+   "fleur": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "fruit": [
+    4,
+    5,
+    6
+   ],
+   "recolte": [],
+   "visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "blanc",
+    "rose"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir",
+    "pelouse"
+   ],
+   "lieux": [
+    "Talus du périphérique, avenue Pommiès (février 2014)",
+    "Sous le garde-corps du périphérique, vers Montaudran (février 2016)"
+   ],
+   "sources": [
+    "PFAF, Asphodelus fistulosus",
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+   ],
+   "vie": "vivace",
+   "genre": "m",
+   "photos": [
+    {
+     "f": "asphodelus-fistulosus-c1",
+     "par": "Nico",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/271288972",
+     "cadre": [
+      900,
+      600
+     ]
+    },
+    {
+     "f": "asphodelus-fistulosus-c2",
+     "par": "Clément Maouche",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/266821054",
+     "cadre": [
+      900,
+      600
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "to",
+     "dr"
+    ],
+    "h": [
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "ba"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "se"
+    ],
+    "n": [
+     "pa"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "6"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "gr",
+     "pa"
+    ],
+    "f": [
+     "cp"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "calepina-irregularis",
+   "n": 563,
+   "nom": "Calépine",
+   "alias": [
+    "Calépine de Corvinus"
+   ],
+   "latin": "Calepina irregularis",
+   "plantnet": "Calepina irregularis (Asso) Thell.",
+   "famille": "Brassicacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "canal",
+   "signes": [
+    "Petites fleurs blanches, deux pétales plus grands.",
+    "Fruits ronds comme des grains de poivre, à petit bec.",
+    "Feuilles du haut en flèche, qui serrent la tige."
+   ],
+   "sosies": [
+    {
+     "nom": "Bourse-à-pasteur",
+     "texte": "Fruits plats, en forme de cœur.",
+     "toxique": false
+    },
+    {
+     "nom": "Tabouret des champs",
+     "texte": "Fruits ronds et plats, comme des pièces.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible."
+   ],
+   "anecdote": "Presque toutes les Brassicacées ont quatre pétales égaux. Elle triche : ceux du dehors sont plus longs. D’où irregularis.",
+   "guide": "familles",
+   "fleur": [
+    3,
+    4,
+    5
+   ],
+   "fruit": [
+    4,
+    5,
+    6
+   ],
+   "recolte": [],
+   "visible": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "couleurs": [
+    "blanc"
+   ],
+   "feuille": "fleche",
+   "milieux": [
+    "trottoir",
+    "pelouse",
+    "eau"
+   ],
+   "lieux": [
+    "Trottoir, avenue Saint-Exupéry (mars 2019)",
+    "Espace nature de la Maurine (mars 2007)",
+    "Déversoir de l’Embouchure (mars 2009)"
+   ],
+   "sources": [
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+   ],
+   "vie": "annuelle",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "calepina-irregularis-c1",
+     "par": "Louis Aureglia",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/199601046",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "dr",
+     "ro"
+    ],
+    "h": [
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al",
+     "ba"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "lo",
+     "de"
+    ],
+    "a": [
+     "em"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra",
+     "bi"
+    ],
+    "q": [
+     "4"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "gr"
+    ],
+    "f": [
+     "sl",
+     "ak"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "lepidium-virginicum",
+   "n": 564,
+   "nom": "Passerage de Virginie",
+   "alias": [
+    "Cresson de Virginie"
+   ],
+   "latin": "Lepidium virginicum",
+   "plantnet": "Lepidium virginicum L.",
+   "famille": "Brassicacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "comestible",
+   "sosie": "possible",
+   "scene": "ville",
+   "signes": [
+    "Petits disques verts, en longues brosses serrées.",
+    "Minuscules fleurs blanches au bout des épis.",
+    "Tige très ramifiée, comme un petit arbre."
+   ],
+   "sosies": [
+    {
+     "nom": "Passerage des champs",
+     "texte": "Feuilles qui serrent la tige, fruits couverts de points.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Jeunes feuilles en salade ou blanchies, au goût de cresson. Pas celles d’un trottoir passant ni d’un lieu à chiens."
+   ],
+   "anecdote": "Ses graines écrasées ont un goût piquant. Une seule plante peut en semer des milliers.",
+   "guide": "strategies",
+   "fleur": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "fruit": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "recolte": [
+    4,
+    5,
+    6
+   ],
+   "visible": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "couleurs": [
+    "blanc"
+   ],
+   "feuille": "lame",
+   "milieux": [
+    "trottoir"
+   ],
+   "lieux": [
+    "Trottoir, rue Claire-Cazelles (mai 2020)"
+   ],
+   "sources": [
+    "PFAF, Lepidium virginicum",
+    "Journal of Ethnobiology and Ethnomedicine 2023 et 2026 (feuilles)"
+   ],
+   "vie": "annuelle",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "lepidium-virginicum-c1",
+     "par": "fmunoz",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/418906130",
+     "cadre": [
+      506,
+      900
+     ]
+    },
+    {
+     "f": "lepidium-virginicum-c2",
+     "par": "Jean Meunier",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/414894784",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl",
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "de",
+     "en"
+    ],
+    "a": [
+     "pe",
+     "se"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "4"
+    ],
+    "u": [
+     "li"
+    ],
+    "i": [
+     "gr"
+    ],
+    "f": [
+     "sl"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "symphytum-bulbosum",
+   "n": 565,
+   "nom": "Consoude à tubercules",
+   "alias": [
+    "Consoude bulbeuse"
+   ],
+   "latin": "Symphytum bulbosum",
+   "plantnet": "Symphytum bulbosum K.F.Schimp.",
+   "famille": "Boraginacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "toxique",
+   "sosie": "danger",
+   "scene": "canal",
+   "signes": [
+    "Clochettes crème, étroites, pendues en crosse.",
+    "Petites pointes qui dépassent de chaque clochette.",
+    "Feuilles ovales et rêches, en tapis sous les arbres."
+   ],
+   "sosies": [
+    {
+     "nom": "Consoude tubéreuse",
+     "texte": "Très proche : ses pointes restent cachées dans la clochette. Toxique.",
+     "toxique": true
+    },
+    {
+     "nom": "Digitale",
+     "texte": "Ses feuilles en rosette se ressemblent. Elle est mortelle.",
+     "toxique": true
+    }
+   ],
+   "usage": [
+    "Les consoudes contiennent des substances qui abîment le foie petit à petit. On ne la mange pas."
+   ],
+   "anecdote": "De petites boules poussent le long de ses racines. Au Ramier, elles lui ont permis de couvrir des centaines de pieds.",
+   "guide": "rugueuses",
+   "fleur": [
+    3,
+    4,
+    5
+   ],
+   "fruit": [
+    5,
+    6
+   ],
+   "recolte": [],
+   "visible": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "couleurs": [
+    "jaune",
+    "blanc"
+   ],
+   "feuille": "ovale",
+   "milieux": [
+    "sous-bois",
+    "eau"
+   ],
+   "lieux": [
+    "Bois de l’île du Ramier (avril 2016)",
+    "Bois des Moulins, île du Ramier (avril 2019)"
+   ],
+   "sources": [
+    "EFSA, alcaloïdes pyrrolizidiniques",
+    "Cuisine sauvage, mise en garde sur la consoude"
+   ],
+   "vie": "vivace",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "symphytum-bulbosum-c1",
+     "par": "Flavien Saboureau",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/341876332",
+     "cadre": [
+      675,
+      900
+     ]
+    },
+    {
+     "f": "symphytum-bulbosum-c2",
+     "par": "Augustin Soulard",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/342741885",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "dr"
+    ],
+    "h": [
+     "1",
+     "2"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "ac",
+     "ve"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe",
+     "dk"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "so"
+    ],
+    "i": [
+     "sc"
+    ],
+    "f": [
+     "te"
+    ],
+    "x": [
+     "rh",
+     "bu"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "anredera-cordifolia",
+   "n": 566,
+   "nom": "Vigne de Madère",
+   "alias": [
+    "Boussingaultie",
+    "Liane de Madère"
+   ],
+   "latin": "Anredera cordifolia",
+   "plantnet": "Anredera cordifolia (Ten.) Steenis",
+   "famille": "Basellacées",
+   "rarete": "R",
+   "type": "grimpante",
+   "statut": "inconnu",
+   "sosie": "danger",
+   "scene": "mur",
+   "signes": [
+    "Longues queues blanches et pendantes, en automne.",
+    "Feuilles en cœur, charnues et luisantes.",
+    "Tiges rougeâtres qui s’enroulent sur les grillages."
+   ],
+   "sosies": [
+    {
+     "nom": "Lierre grimpant",
+     "texte": "Feuilles lobées, sombres, et racines crampons. Toxique.",
+     "toxique": true
+    }
+   ],
+   "usage": [
+    "Ses feuilles se mangent ailleurs comme des épinards, mais il nous manque une deuxième source sûre."
+   ],
+   "anecdote": "De petits tubercules naissent à l’aisselle de ses feuilles. Ils tombent, roulent, et chacun refait une liane.",
+   "guide": "clones",
+   "fleur": [
+    10,
+    11,
+    12
+   ],
+   "fruit": [],
+   "recolte": [],
+   "visible": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "couleurs": [
+    "blanc"
+   ],
+   "feuille": "coeur",
+   "milieux": [
+    "haie",
+    "mur"
+   ],
+   "lieux": [
+    "Bord de l’avenue de Fronton, au pont de la voie ferrée (octobre 2018)",
+    "Grillage, près de la place Pinel (décembre 2012)",
+    "Grillage de la voie ferrée, rue Vitet (octobre 2007)"
+   ],
+   "sources": [
+    "PFAF, Anredera cordifolia",
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+   ],
+   "vie": "vivace",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "anredera-cordifolia-c1",
+     "par": "Aubin NORMAND",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/421189127",
+     "cadre": [
+      675,
+      900
+     ]
+    },
+    {
+     "f": "anredera-cordifolia-c2",
+     "par": "Denis Bastianelli",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/421745979",
+     "cadre": [
+      678,
+      900
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "gr"
+    ],
+    "h": [
+     "4"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "pe"
+    ],
+    "n": [
+     "pn"
+    ],
+    "y": [
+     "ra"
+    ],
+    "q": [
+     "5"
+    ],
+    "u": [
+     "so",
+     "li"
+    ],
+    "i": [
+     "gr",
+     "ep"
+    ],
+    "f": [
+     "ba",
+     "ak"
+    ],
+    "o": [
+     "ar"
+    ],
+    "x": [
+     "ch",
+     "bu",
+     "rh"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
+  },
+  {
+   "id": "azolla-filiculoides",
+   "n": 567,
+   "nom": "Azolla",
+   "alias": [
+    "Fougère d’eau",
+    "Azolle fausse filicule"
+   ],
+   "latin": "Azolla filiculoides",
+   "plantnet": "Azolla filiculoides Lam.",
+   "famille": "Salviniacées",
+   "rarete": "R",
+   "type": "herbe",
+   "statut": "inconnu",
+   "sosie": "possible",
+   "scene": "canal",
+   "signes": [
+    "Petites étoiles plates qui flottent sur l’eau.",
+    "Écailles minuscules, serrées comme des tuiles.",
+    "Vert tendre, puis rouge brique quand il fait froid."
+   ],
+   "sosies": [
+    {
+     "nom": "Lentille d’eau",
+     "texte": "Simples pastilles vertes et lisses, sans écailles.",
+     "toxique": false
+    }
+   ],
+   "usage": [
+    "Aucune source fiable ne la dit comestible."
+   ],
+   "anecdote": "Une bactérie vit dans ses feuilles et lui fabrique de l’engrais avec l’azote de l’air. Dans les rizières d’Asie, on la cultive pour nourrir le riz.",
+   "guide": "generations",
+   "fleur": [],
+   "fruit": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "recolte": [],
+   "visible": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "couleurs": [
+    "vert",
+    "rouge"
+   ],
+   "feuille": "aucune",
+   "milieux": [
+    "eau"
+   ],
+   "lieux": [
+    "Quai de Tounis, au bord de la Garonne (août 2017)"
+   ],
+   "sources": [
+    "PFAF, Azolla filiculoides",
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+   ],
+   "vie": "annuelle",
+   "genre": "f",
+   "photos": [
+    {
+     "f": "azolla-filiculoides-c1",
+     "par": "Petr Knotek",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/152820792",
+     "cadre": [
+      900,
+      675
+     ]
+    },
+    {
+     "f": "azolla-filiculoides-c2",
+     "par": "Raphaël Jaunin",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/413659542",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
+   "car": {
+    "p": [
+     "aq"
+    ],
+    "h": [
+     "1"
+    ],
+    "t": [
+     "ro"
+    ],
+    "s": [
+     "gl"
+    ],
+    "e": [
+     "cl"
+    ],
+    "d": [
+     "al"
+    ],
+    "c": [
+     "ab",
+     "si"
+    ],
+    "b": [
+     "en"
+    ],
+    "a": [
+     "se"
+    ],
+    "y": [
+     "nu"
+    ],
+    "q": [
+     "0"
+    ],
+    "f": [
+     "sp"
+    ]
+   },
+   "cadre": [
+    900,
+    675
+   ]
   }
  ],
  "guides": [

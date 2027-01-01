@@ -9,7 +9,12 @@ from urllib.parse import quote
 from urllib.request import Request,urlopen
 from PIL import Image,ImageDraw,ImageOps
 LIC={'cc-by':'CC BY 4.0','cc0':'CC0','cc-by-sa':'CC BY-SA 4.0'};A='https://api.inaturalist.org/v1/'
-lire=lambda u:urlopen(Request(u,headers={'User-Agent':'GrimoireTrottoirs/1.0'}),timeout=60).read()
+def lire(u):
+    for n in range(7): # iNaturalist freine vite (erreur 429) : attendre et recommencer
+        try:return urlopen(Request(u,headers={'User-Agent':'GrimoireTrottoirs/1.0'}),timeout=60).read()
+        except Exception as e:
+            if n==6 or getattr(e,'code',0) in(401,403,404):raise
+            time.sleep(4*(n+1))
 def chercher(nom):
     t=json.loads(lire(A+'taxa?per_page=5&q='+quote(nom)))['results'];t=next((x for x in t if x['name'].lower()==nom.lower()),None);assert t,f'« {nom} » inconnu d\'iNaturalist'
     L=[];n={}

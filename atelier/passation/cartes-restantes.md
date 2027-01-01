@@ -4,9 +4,9 @@ Plantes de l'inventaire du Muséum sans carte, par rareté puis famille. Les arb
 
 ## À faire en premier : celles qui ont une photo du Muséum
 
-**Peu commune** (10) : Trachycarpus fortunei (Palmier chanvre) ; Albizia julibrissin (Arbre aux soies) ; Gleditsia triacanthos (Fèvier d'Amérique) ; Juglans regia (Noyer) ; Laurus nobilis (Laurier sauce) ; Delosperma cooperi (Pourpier de Cooper) ; Broussonetia papyrifera (Mûrier à papier) ; Syringa vulgaris (Lilas) ; Rhamnus alaternus (Nerprun alaterne) ; Prunus dulcis (Amandier).
+**Peu commune** (6) : Trachycarpus fortunei (Palmier chanvre) ; Albizia julibrissin (Arbre aux soies) ; Gleditsia triacanthos (Fèvier d'Amérique) ; Juglans regia (Noyer) ; Broussonetia papyrifera (Mûrier à papier) ; Prunus dulcis (Amandier).
 
-**Rare** (49) : Araujia sericifera (Araujia porte soie) ; Hyacinthus orientalis (Jacinthe d’Orient) ; Polystichum setiferum (Polystic à soies) ; Adiantum capillus-veneris (Capillaire de Montpellier) ; Anthemis arvensis (Anthémis des champs) ; Tolpis barbata (Trépane barbue) ; Azolla filiculoides (Azolla) ; Anredera cordifolia (Vigne de Madère) ; Betula pubescens (Bouleau pubescent) ; Symphytum bulbosum (Consoude à tubercules) ; Calepina irregularis (Calepine) ; Lepidium virginicum (Passerage de Virginie) ; Corylus avellana (Noisetier) ; Cyrtomium falcatum (Aspidie falciforme) ; Dryopteris filix-mas (Fougère mâle) ; Elaeagnus x ebbingei (Chalef) ; Euphorbia segetalis (Euphorbe des moissons) ; Vicia faba (Fève) ; Lathyrus nissolia (Gesse de Nissole) ; Erodium malacoides (Erodium fausse mauve) ; Phalaris canariensis (Baldingère des Canaries) ; Tragus racemosus (Bardanette en grappe) ; Cynosurus cristatus (Cynosure à crêtes) ; Aegilops ovata (Egilope ovale) ; Eragrostis pilosa (Eragrostide velue) ; Scirpoides holoschoenus (Holoschoenus commun) ; Schoenoplectus lacustris (Jonc des tonneliers) ; Bolboschoenus maritimus (Jonc maritime) ; Melica ciliata (Mélique ciliée) ; Panicum capillare (Panic capillaire) ; Poa bulbosa (Pâturin bulbeux) ; Cyperus fuscus (Souchet brun) ; Stachys annua (Epiaire annuelle) ; Galeopsis tetrahit (Galéopsis tétrahit) ; Mentha x piperita (Menthe poivrée) ; Sternbergia lutea (Vendangeuse) ; Lythrum hyssopifolia (Salicaire à feuilles d'hyssope) ; Malva veneta (Mauve arbustive) ; Malva nicaeensis (Mauve de Nice) ; Prunus laurocerasus (Laurier cerise) ; Prunus persica (Pêcher) ; Rosa rugosa (Rosier rugueux) ; Verbascum phlomoides (Molène faux phlomis) ; Veronica polita (Véronique humble) ; Solanum chacoense (Patate sauvage) ; Soleirolia soleirolii (Larmes d'ange) ; Viola suavis (Violette suave) ; Vitis vinifera (Vigne cultivée) ; Asphodelus fistulosus (Asphodèle fistuleux).
+**Rare** (15) : Hyacinthus orientalis (Jacinthe d’Orient) ; Betula pubescens (Bouleau pubescent) ; Phalaris canariensis (Baldingère des Canaries) ; Tragus racemosus (Bardanette en grappe) ; Cynosurus cristatus (Cynosure à crêtes) ; Aegilops ovata (Egilope ovale) ; Eragrostis pilosa (Eragrostide velue) ; Scirpoides holoschoenus (Holoschoenus commun) ; Schoenoplectus lacustris (Jonc des tonneliers) ; Bolboschoenus maritimus (Jonc maritime) ; Melica ciliata (Mélique ciliée) ; Panicum capillare (Panic capillaire) ; Poa bulbosa (Pâturin bulbeux) ; Cyperus fuscus (Souchet brun) ; Prunus persica (Pêcher).
 
 **Très rare** (39) : Allium triquetrum (Ail à 3 angles) ; Allium tuberosum (Ail tubéreux) ; Bowlesia incana (Bowlésie) ; Cyclospermum leptophyllum (Persil des marais) ; Aristolochia rotunda (Aristoloche à feuilles rondes) ; Asclepias syriaca (Herbe aux perruches) ; Tanacetum vulgare (Tanaisie commune) ; Asparagus densiflorus (Asperge d'ornement) ; Asparagus acutifolius (Asperge sauvage) ; Achillea filipendulina (Achillée à feuilles de Reine des près) ; Cotula australis (Annual buttonweed) ; Petasites pyrenaicus (Pétasite odorant) ; Athyrium filix-foemina (Fougère femelle) ; Diplotaxis erucoides (Diplotaxis fausse roquette) ; Butomus umbellatus (Butome en ombelle) ; Tradescantia virginiana (Ephémère de Virginie) ; Kalanchoe delagoensis (Kalanchoé de Madagascar) ; Lathyrus tuberosus (Gesse tubéreuse) ; Myriophyllum verticillatum (Myriophylle verticillé) ; Polypogon monspeliensis (Polypogon de Montpellier) ; Cyperus alternifolius (Souchet à feuilles alternes) ; Lavandula stoechas (Lavande papillon) ; Rosmarinus officinalis (Romarin) ; Salvia hispanica (Sauge Chia) ; Thymus vulgaris (Thym commun) ; Lemna gibba (Lentille d'eau ventrue) ; Hemerocallis fulva (Hémerocalle) ; Lobelia erinus (Lobélie érine) ; Papaver somniferum (Pavot somnifère) ; Pittosporum tobira (Pittosporum) ; Pteris vittata (Ptéris rubané) ; Aquilegia sp. (Ancolie) ; Prunus armeniaca (Abricotier) ; Fragaria vesca (Frasier) ; Eriobotrya japonica (Néflier du Japon) ; Bartsia trixago (Bellardie) ; Nicotiana glauca (Tabac glauque) ; Taxus baccata (If) ; Tribulus terrestris (Herse).
 
@@ -19,7 +19,7 @@ Plantes de l'inventaire du Muséum sans carte, par rareté puis famille. Les arb
 
 - Arbres, pour plus tard [16] : Ailanthus altissima (Ailanthe, Faux vernis du Japon) ; Alnus glutinosa (Aulne, vergne) ; Quercus robur (Chêne pédonculé) ; Quercus ilex (Chêne vert) ; Acer negundo (Erable négundo) ; Ficus carica (Figuier) ; Fraxinus angustifolia (Frêne) ; Fraxinus excelsior (Frêne élevé) ; Celtis australis (Micocoulier austral) ; Morus alba (Mûrier blanc) ; Populus alba (Peuplier blanc) ; Platanus hispanica (Platane du Midi) ; Prunus domestica (Prunier) ; Robinia pseudoacacia (Robinier faux-acacia) ; Salix acuminata (Saule acuminé) ; Salix alba (Saule blanc)
 
-## Peu commune : 44
+## Peu commune : 40
 
 - Anacardiaceae [1] : Cotinus coggygria (Arbre aux perruques)
 - Arbres, pour plus tard [9] : Quercus pubescens (Chêne pubescent) ; Quercus petraea (Chêne sessile) ; Acer campestre (Erable champêtre) ; Acer pseudoplatanus (Erable sycomore) ; Morus kagayamae (Mûrier platane) ; Salix cinerea (Saule cendré) ; Salix capraea (Saule des chêvres) ; Salix eleagnos (Saule drapé) ; Salix x sepulcralis (Saule pleureur)
@@ -29,70 +29,49 @@ Plantes de l'inventaire du Muséum sans carte, par rareté puis famille. Les arb
 - Fabaceae [3] : Albizia julibrissin (Arbre aux soies) ; Cercis siliquastrum (Arbre de Judée) ; Gleditsia triacanthos (Fèvier d'Amérique)
 - Herbes, laiches et joncs, a la fin [14] : Triticum aestivum (Blé) ; Triticum compactum (Blé) ; Brachypodium distachyon (Brachypode à deux épis) ; Brachypodium pinnatum (Brachypode penné) ; Deschampsia coespitosa (Canche gazonnante) ; Festuca arundinacea (Fétuque faux roseau) ; Carex divisa (Laîche à utricules bifides) ; Carex cuprina (Laîche cuivrée) ; Carex sylvatica (Laîche des bois) ; Carex muricata (Laiche muriquée) ; Poa infirma (Pâturin grêle) ; Briza minor (Petite brize) ; Eragrostis minor (Petite éragrostide) ; Alopecurus pratense (Vulpin des prés)
 - Juglandaceae [1] : Juglans regia (Noyer)
-- Lauraceae [1] : Laurus nobilis (Laurier sauce)
 - Lemnaceae [1] : Spirodela polyrrhiza (Grande lentille d'eau)
-- Mesembryanthemaceae [1] : Delosperma cooperi (Pourpier de Cooper)
 - Moraceae [1] : Broussonetia papyrifera (Mûrier à papier)
-- Oleaceae [1] : Syringa vulgaris (Lilas)
 - Orobanchaceae [2] : Orobanche caryophyllacea (Orobanche à odeur de girofle) ; Orobanche artemisiae-campestris (Orobanche de l'Armoise)
-- Rhamnaceae [1] : Rhamnus alaternus (Nerprun alaterne)
 - Rosaceae [3] : Prunus dulcis (Amandier) ; Prunus avium (Cerisier) ; Prunus cerasifera (Prunier myrobolan)
 - Sapindaceae [1] : Koelreutereria paniculata (Savonnier)
 - Tiliaceae [1] : Tilia platiphyllos (Tilleul commun)
 
-## Rare : 147
+## Rare : 111
 
 - Amaryllidaceae [1] : Nothoscordum borbonicum (Ail odorant)
 - Apiaceae [3] : Caucalis platycarpos (Caucalis à fruits larges) ; Oenanthe pimpinelloides (Oenanthe à feuille de Pimpenelle) ; Seseli montanum (Séséli des montagnes)
 - Arbres, pour plus tard [6] : Quercus pyrenaica (Chêne tauzin) ; Acer platanoides (Erable faux platane) ; Celtis occidentalis (Micoculier occidental) ; Ulmus laevis (Orme pédonculé) ; Platanus orientalis (Platane d’Orient) ; Populus tremula (Tremble)
-- Asclepiadaceae [1] : Araujia sericifera (Araujia porte soie)
 - Asparagaceae [1] : Hyacinthus orientalis (Jacinthe d’Orient)
-- Aspidiaceae [1] : Polystichum setiferum (Polystic à soies)
-- Aspleniaceae [1] : Adiantum capillus-veneris (Capillaire de Montpellier)
-- Asteraceae [14] : Anthemis arvensis (Anthémis des champs) ; Artemisia verlotiorum (Armoise de Verlot) ; Centaurea aspera (Centaurée rude) ; Laphangium luteoalbum (Cotonnière blanc-jaunâtre) ; Filago vulgaris (Cotonnière commune) ; Gnaphalium antillanum (Cotonnière en faux) ; Crepis pulchra (Crépide élégante) ; Crepis foetida (Crépide fétide) ; Inula conyza (Herbe aux mouches) ; Potentilla argentea (Potentille argentée) ; Jacobaea erucifolia (Séneçon à feuilles de roquette) ; Tolpis barbata (Trépane barbue) ; Erigeron annuus (Vergerette annuelle) ; Erigeron bonariensis (Vergerette de Buenos Aires)
-- Azollaceae [1] : Azolla filiculoides (Azolla)
+- Asteraceae [12] : Artemisia verlotiorum (Armoise de Verlot) ; Centaurea aspera (Centaurée rude) ; Laphangium luteoalbum (Cotonnière blanc-jaunâtre) ; Filago vulgaris (Cotonnière commune) ; Gnaphalium antillanum (Cotonnière en faux) ; Crepis pulchra (Crépide élégante) ; Crepis foetida (Crépide fétide) ; Inula conyza (Herbe aux mouches) ; Potentilla argentea (Potentille argentée) ; Jacobaea erucifolia (Séneçon à feuilles de roquette) ; Erigeron annuus (Vergerette annuelle) ; Erigeron bonariensis (Vergerette de Buenos Aires)
 - Balsaminaceae [1] : Impatiens parviflora (Balsamine à petites fleurs)
-- Basellaceae [1] : Anredera cordifolia (Vigne de Madère)
 - Berberidaceae [1] : Berberis vulgaris (Epine vinette)
 - Betulaceae [1] : Betula pubescens (Bouleau pubescent)
-- Boraginaceae [1] : Symphytum bulbosum (Consoude à tubercules)
-- Brassicaceae [6] : Bunias erucago (Bunias fausse roquette) ; Calepina irregularis (Calepine) ; Lepidium graminifolium (Passerage à feuilles de graminée) ; Lepidium virginicum (Passerage de Virginie) ; Sisymbrium orientale (Sisymbre d'Orient) ; Thlaspi perfoliatum (Tabouret perfolié)
+- Brassicaceae [4] : Bunias erucago (Bunias fausse roquette) ; Lepidium graminifolium (Passerage à feuilles de graminée) ; Sisymbrium orientale (Sisymbre d'Orient) ; Thlaspi perfoliatum (Tabouret perfolié)
 - Campanulaceae [1] : Campanula erinus (Campanule à petites fleurs)
 - Caryophyllaceae [7] : Cucubalus baccifer (Coulichon) ; Scleranthus annuus (Gnavelle) ; Herniaria glabra (Herniaire glabre) ; Herniaria hirsuta (Herniaire velue) ; Silene italica (Silène d'Italie) ; Stellaria graminea (Stellaire à feuilles de graminées) ; Myosoton aquaticum (Stellaire aquatique)
 - Cistaceae [1] : Helianthemum nummularium (Hélianthème nummulaire)
 - Convolvulaceae [1] : Cuscuta campestris (Cuscute)
-- Corylaceae [1] : Corylus avellana (Noisetier)
-- Dryopteridaceae [2] : Cyrtomium falcatum (Aspidie falciforme) ; Dryopteris filix-mas (Fougère mâle)
-- Elaeagnaceae [1] : Elaeagnus x ebbingei (Chalef)
 - Equisetaceae [1] : Equisetum x moorei (hybride de E.hyemale et E.ramosissimum) (Prêle de Moore)
-- Euphorbiaceae [2] : Euphorbia segetalis (Euphorbe des moissons) ; Chamaesyce peplis (Euphorbe péplide)
-- Fabaceae [13] : Coronilla cretica (Coronille de Crête) ; Coronilla scorpioides (Coronille scorpion) ; Vicia faba (Fève) ; Lathyrus annuus (Gesse annuelle) ; Lathyrus nissolia (Gesse de Nissole) ; Lathyrus hirsutus (Gesse hirsute) ; Lathyrus cicera (Péserolle) ; Ornithopus compressus (Pied d'oiseau comprimé) ; Trifolium angustifolium (Trèfle à feuilles étroites) ; Trifolium glomeratum (Trèfle aggloméré) ; Trifolium incarnatum (Trèfle rouge) ; Vicia narbonensis ssp.serratifolia (Vesce de Narbonne) ; Vicia lutea (Vesce jaune)
-- Geraniaceae [3] : Erodium ciconium (Erodium bec de cigogne) ; Erodium malacoides (Erodium fausse mauve) ; Geranium columbinum (Géranium colombin)
+- Euphorbiaceae [1] : Chamaesyce peplis (Euphorbe péplide)
+- Fabaceae [11] : Coronilla cretica (Coronille de Crête) ; Coronilla scorpioides (Coronille scorpion) ; Lathyrus annuus (Gesse annuelle) ; Lathyrus hirsutus (Gesse hirsute) ; Lathyrus cicera (Péserolle) ; Ornithopus compressus (Pied d'oiseau comprimé) ; Trifolium angustifolium (Trèfle à feuilles étroites) ; Trifolium glomeratum (Trèfle aggloméré) ; Trifolium incarnatum (Trèfle rouge) ; Vicia narbonensis ssp.serratifolia (Vesce de Narbonne) ; Vicia lutea (Vesce jaune)
+- Geraniaceae [2] : Erodium ciconium (Erodium bec de cigogne) ; Geranium columbinum (Géranium colombin)
 - Herbes, laiches et joncs, a la fin [27] : Avena sativa (Avoine cultivée) ; Phalaris canariensis (Baldingère des Canaries) ; Tragus racemosus (Bardanette en grappe) ; Bromus madritensis (Brome de Madrid) ; Aira multiculmis (Canche) ; Aira caryophyllea (Canche flexueuse) ; Cynosurus cristatus (Cynosure à crêtes) ; Cynosurus echinatus (Cynosure hérissé) ; Aegilops ovata (Egilope ovale) ; Eleusine tristachya (Eleusine a deux épis) ; Eragrostis pilosa (Eragrostide velue) ; Gaudinia fragilis (Gaudinie fragile) ; Scirpoides holoschoenus (Holoschoenus commun) ; Schoenoplectus lacustris (Jonc des tonneliers) ; Bolboschoenus maritimus (Jonc maritime) ; Carex otrubae (Laiche d'Otruba) ; Carex pseudocyperus (Laîche faux-souchet) ; Carex paniculata (Laiche paniculée) ; Melica ciliata (Mélique ciliée) ; Panicum miliaceum (Millet des oiseaux) ; Panicum capillare (Panic capillaire) ; Poa bulbosa (Pâturin bulbeux) ; Setaria pumila (Sétaire à petite glume) ; Setaria parviflora (Sétaire à petites fleurs) ; Cyperus fuscus (Souchet brun) ; Cyperus flavescens (Souchet jaunâtre) ; Alopecurus geniculatus (Vulpin genouillé)
 - Hypericaceae [1] : Hypericum androsaemum (Millepertuis des bois)
-- Lamiaceae [5] : Stachys annua (Epiaire annuelle) ; Stachys recta (Epiaire droite) ; Galeopsis tetrahit (Galéopsis tétrahit) ; Mentha x piperita (Menthe poivrée) ; Phlomis fruticosa (Sauge de Jérusalem)
-- Liliaceae [1] : Sternbergia lutea (Vendangeuse)
+- Lamiaceae [2] : Stachys recta (Epiaire droite) ; Phlomis fruticosa (Sauge de Jérusalem)
 - Linaceae [1] : Linum strictum (Lin droit)
-- Lythraceae [1] : Lythrum hyssopifolia (Salicaire à feuilles d'hyssope)
-- Malvaceae [4] : Abutilon theophrasti (Abutilon de Theophraste) ; Althaea hirsuta (Guimauve hérissée) ; Malva veneta (Mauve arbustive) ; Malva nicaeensis (Mauve de Nice)
-- Oleaceae [1] : Ligustrum vulgare (Troëne commun)
+- Malvaceae [2] : Abutilon theophrasti (Abutilon de Theophraste) ; Althaea hirsuta (Guimauve hérissée)
 - Onagraceae [1] : Oenothera x fallax (Onagre trompeuse)
 - Orchidaceae [1] : Orchis anthropophora (Orchidée homme pendu)
 - Oxalidaceae [1] : Oxalis fontana (Oxalis des fontaines)
 - Papaveraceae [2] : Fumaria bastardii (Fumeterre de Bastard) ; Fumaria vaillantii (Fumeterre de Vaillant)
-- Passifloraceae [1] : Passiflora coerulea (Fleur de la passion)
 - Polygonaceae [2] : Rumex hydrolapathum (Oseille amphibie) ; Persicaria mitis (Renouée à saveur douce)
 - Primulaceae [1] : Samolus valerandii (Samole de Valérand)
-- Rosaceae [6] : Cotoneaster spp. (Cotoneaster) ; Prunus laurocerasus (Laurier cerise) ; Prunus persica (Pêcher) ; Potentilla recta (Potentille dressée) ; Filipendula vulgaris (Reine des près commune) ; Rosa rugosa (Rosier rugueux)
+- Rosaceae [4] : Cotoneaster spp. (Cotoneaster) ; Prunus persica (Pêcher) ; Potentilla recta (Potentille dressée) ; Filipendula vulgaris (Reine des près commune)
 - Rubiaceae [2] : Galium debile (Gaillet chétif) ; Galium palustre (Galiet des marais)
 - Santalaceae [1] : Osyris alba (Rouvet blanc)
-- Scrophulariaceae [8] : Linaria arvensis (Linaire des champs) ; Verbascum phlomoides (Molène faux phlomis) ; Chaenorrhinum minus (Petite linaire) ; Scrophularia peregrina (Scrophulaire pélerine) ; Veronica serpyllifolia (Véronique à feuilles de serpolet) ; Veronica anagallis-aquatica (Véronique aquatique) ; Veronica agrestis (Véronique des champs) ; Veronica polita (Véronique humble)
-- Solanaceae [1] : Solanum chacoense (Patate sauvage)
+- Scrophulariaceae [6] : Linaria arvensis (Linaire des champs) ; Chaenorrhinum minus (Petite linaire) ; Scrophularia peregrina (Scrophulaire pélerine) ; Veronica serpyllifolia (Véronique à feuilles de serpolet) ; Veronica anagallis-aquatica (Véronique aquatique) ; Veronica agrestis (Véronique des champs)
 - Sparganiaceae [1] : Sparganium erectum (Rubanier dressé)
-- Urticaceae [2] : Soleirolia soleirolii (Larmes d'ange) ; Parietaria officinalis (Pariétaire officinale)
-- Violaceae [1] : Viola suavis (Violette suave)
-- Vitaceae [1] : Vitis vinifera (Vigne cultivée)
-- Xanthorrhoeaceae [1] : Asphodelus fistulosus (Asphodèle fistuleux)
+- Urticaceae [1] : Parietaria officinalis (Pariétaire officinale)
 
 ## Très rare : 113
 

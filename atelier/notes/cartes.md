@@ -88,7 +88,8 @@ Plante difficile : chercher **une** recette de la même famille avec `grep -n "@
 - Inventaire du Muséum, Boris Presseq, Licence Ouverte 2.0, déjà copié dans `atelier/inventaire.json` (ne pas l'afficher, il est énorme). Origine : https://data.toulouse-metropole.fr. Photos : `https://eu.ftp.opendatasoft.com/toulouse-metropole/flore/` et le nom du fichier.
 - Comestibilité et dangers : PFAF, https://pfaf.org, ou `git clone --depth 1 https://github.com/saulshanabrook/pfaf-data`, table `plants` de `data.sqlite`, colonnes `edible_uses` et `known_hazards`.
 - Deuxième source : ethnobotanique de Sicile (PMC5813353, PMC1858679), d'Italie (J. Ethnobiol. Ethnomed. 3:22), de Pologne (3:17), Cuisine sauvage (https://cuisinesauvage.org).
-- Toxicité : Université de Californie, centres antipoison de Lille et d'Angers.
+- Toxicité : Université de Californie, centres antipoison de Lille et d'Angers. L’université de Caroline du Nord (https://plants.ces.ncsu.edu) donne la toxicité, mais recopie souvent PFAF pour la cuisine.
+- Articles : Europe PMC (`https://www.ebi.ac.uk/europepmc/webservices/rest/search`), et « Plants 2023, Andalousie » (PMC10051205).
 - Wikipédia : `https://fr.wikipedia.org/w/api.php?action=query&redirects=1&titles=A|B|C` dit d'un coup quelles pages manquent.
 - Pl@ntNet : `https://identify.plantnet.org/fr/k-world-flora/species/<nom encodé>/data`.
 - Photos : iNaturalist (observations confirmées) ou Wikimedia Commons, CC0, CC BY, CC BY-SA ou domaine public. Regarder chaque image, Commons et même le Muséum contiennent des erreurs de nom (la photo de la Jacinthe d'Orient montre une jacinthe des bois). Commons bloque vite les téléchargements en série. Ne pas relancer `photos_commons.py`, ses fichiers de travail ne sont pas dans le dépôt.
