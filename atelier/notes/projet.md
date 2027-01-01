@@ -20,7 +20,7 @@
 - Elle déteste perdre sa progression. C'est la première chose à tester et à lui confirmer.
 - Terminer par un message court : ce qui change, comment s'en servir, la taille à télécharger, ce qui n'a pas pu être vérifié (en général : l'essai sur son vrai téléphone).
 - Textes de l'appli : tutoiement, phrases courtes, mots simples, sans jargon non expliqué. Guillemets « ». Pas de tiret long, pas de majuscules criardes.
-- Goûts connus : « théâtre de papier », magie, herboristerie, tarot. Les pages de comparaison (« duels »). Des mécaniques sensées mais simples. Des gains lents et coûteux pour les talents et les objets. Rien qui force à ne jouer qu'à un jeu.
+- Goûts connus : « théâtre de papier », magie, herboristerie, tarot. Les pages de comparaison (« duels »). Des mécaniques sensées mais simples. Des talents qui ne dispensent pas d'apprendre. Des gains lents et coûteux pour les talents et les objets. Rien qui force à ne jouer qu'à un jeu.
 - Refus connus : arbres ou cailloux à casser pour agrandir le jardin, identification par IA dans l'appli, publication dans une boutique, tuiles séparées en grille.
 
 ## Onglets et pages
@@ -59,13 +59,15 @@ La barre du bas a six onglets. Un petit chiffre signale ce qui attend.
 
 **Quiz d'une plante.** Cinq questions fixes, un essai par jour et par espèce. Deux points de qualité au plus par jour, six par récolte.
 
+**Récoltes géantes.** Quatre fois la même plante en carré ou sur quatre murets à la suite : une clôture, des chances selon l'entretien, le compost et le talent, et trois fois plus de pièces si la géante vient.
+
 **Statues.** Une famille entièrement récoltée débloque sa statue. Sa couleur suit la moins belle récolte de la branche : cuivre, bronze vert, argent, or.
 
 **Mini-jeux.** L'averse (trier des cartes qui tombent dans deux paniers), L'échoppe (servir des clients pressés), Le carré secret (démineur par famille), Les jumelles (la même plante sur deux planches), Le faussaire (trouver l'étiquette fausse). Trois vies, des loupes, un niveau qui monte, un meilleur score. Quatre parties au plein tarif, puis des gains qui baissent, voir `jardin.md`.
 
 **Économie.** L'entretien demande environ vingt minutes de mini-jeux par jour, quelle que soit la taille du jardin. Vérifier avec `node atelier/outils/economie.js` avant de toucher à un prix.
 
-**Personnage.** Talents : vigueur, ruse, agilité, main verte, sagesse. Ils montent avec les récoltes et les points de médaille. Les objets donnent des bonus.
+**Personnage.** Talents : Main verte, Négoce, Gigantisme, Défense, Sobriété, tous pour le jardin. Ils montent avec les récoltes et les points de médaille. Les objets donnent des bonus.
 
 **Sauvegarde.** Un .zip avec `grimoire.json` et les photos. Restaurer ajoute, n'efface jamais. À chaque mise à jour, l'appli garde aussi une copie interne (tiroir `copies`, huit au plus, sans les photos).
 

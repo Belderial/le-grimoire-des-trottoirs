@@ -50,7 +50,7 @@ const place=(x,y)=>`left:${(x-E_.x0)*E_.t}px;top:${(y-E_.y0)*E_.h}px`;
 const reveil=t=>t.gel&&t.p?{...t,p:{...t.p,eau:t.p.eau+Date.now()-t.gel}}:t;
 /* Même disponibilité que les boutons sur la fiche. Une ligne, même
    quand les pucerons et la soif accompagnent les trois soins. */
-function reperesJ(q,e){
+function reperesJ(q,e,attend){
   if(!q||q.mort||CH||JA.voile||repiquage)return [];
   const l=[];
   if(q.inf)l.push(['puc','Pucerons',I('puceron')]);
@@ -60,13 +60,13 @@ function reperesJ(q,e){
     if(peutQuizJ(q))l.push(['quiz','Quiz','<img src="img/jardin/quiz.webp" alt="">']);
   }
   if(e.soif)l.push(['soif','Eau',I('goutte')]);
-  else if(e.mure)l.push(['panier','Récolte',I('panier')]);
+  else if(e.mure&&!attend)l.push(['panier','Récolte',I('panier')]);
   return l;
 }
 function tuileH(a,G,attr,cl=''){
-  const t=reveil(a.t||a),q=t.p,e=q&&etat(t),p=q&&P[q.id],dit=t.st?`Statue des ${t.st}`:t.r?nomEquipement(t.r):!q?`${SOLS[t.s].nom}, tuile libre`:`${p.nom}, ${q.mort?'morte':e.mure?'à récolter':q.inf?'a des pucerons':e.sec?'a très soif':e.soif?'a bientôt soif':'pousse'}`;
-  const signes=reperesJ(q,e);
-  return`<button class="tuile t-${t.s} ${q?`e${e.stade}`:t.r||t.st?'':'vide'} ${q?.mort?'morte':e?.mure?'mure':''} ${e?.sec?'seche':''} ${cl}" ${attr} aria-label="${esc([dit,...signes.map(x=>x[1])].join(', '))}" style="${place(a.x,a.y)};--z:${2*(a.y-E_.y0)+2}"><i class="sol" style="${fondSol(t.s,masque(G,a),((a.x*7+a.y*5)%3+3)%3)}"></i>${q?plante(t):t.st?statueH(t.st):t.r?dessinEquipement(t.r):'<b class="plus">+</b>'}${signes.length?`<span class="il-reperes" style="--nb:${Math.max(1,signes.filter(([k])=>k!=='soif'&&k!=='puc').length)}">${signes.map(([k,nom,im])=>`<i class="badge ${k}" title="${nom}">${im}</i>`).join('')}</span>`:''}</button>`;
+  const t=reveil(a.t||a),q=t.p,e=q&&etat(t),p=q&&P[q.id],attend=q&&attendG(t),dit=t.st?`Statue des ${t.st}`:t.r?nomEquipement(t.r):!q?`${SOLS[t.s].nom}, tuile libre`:`${p.nom}, ${q.mort?'morte':e.mure?attend?'mûre, attend les trois autres':'à récolter':q.inf?'a des pucerons':e.sec?'a très soif':e.soif?'a bientôt soif':'pousse'}`;
+  const signes=reperesJ(q,e,attend);
+  return`<button class="tuile t-${t.s} ${q?`e${e.stade}`:t.r||t.st?'':'vide'} ${q?.mort?'morte':e?.mure?'mure':''} ${e?.sec?'seche':''} ${cl}" ${attr} aria-label="${esc([dit,...signes.map(x=>x[1])].join(', '))}" style="${place(a.x,a.y)};--z:${2*(a.y-E_.y0)+2}"><i class="sol" style="${fondSol(t.s,masque(G,a),((a.x*7+a.y*5)%3+3)%3)}"></i>${clotureG(a,G)}${q?plante(t):t.st?statueH(t.st):t.r?dessinEquipement(t.r):'<b class="plus">+</b>'}${clotureG(a,G,true)}${signes.length?`<span class="il-reperes" style="--nb:${Math.max(1,signes.filter(([k])=>k!=='soif'&&k!=='puc').length)}">${signes.map(([k,nom,im])=>`<i class="badge ${k}" title="${nom}">${im}</i>`).join('')}</span>`:''}</button>`;
 }
 const loin=()=>reglage('vue-ile')==='loin';
 function mesurer(T,marge){
@@ -79,7 +79,7 @@ function ile(T,tuiles,plus=''){
   return`<div class="ile" data-x="${E_.x0}" data-y="${E_.y0}" data-t="${E_.t}" style="--t:${E_.t}px;--h:${E_.h}px;width:${E_.n*E_.t}px;height:${E_.m*E_.h}px">${F}${tuiles(G)}${plus}</div>`;
 }
 function scene(){
-  if(CH)return sceneC();mesurer(JA.tuiles,0);return ile(JA.tuiles,()=>JA.tuiles.map((_,i)=>tuile(i)).join(''));
+  if(CH)return sceneC();mesurer(JA.tuiles,0);return ile(JA.tuiles,()=>JA.tuiles.map((_,i)=>tuile(i)).join(''),`<div class="gj-signes">${signesG()}</div>`);
 }
 /* Redessine tout l'îlot sans que l'endroit regardé bouge. */
 function redessiner(){
@@ -108,7 +108,7 @@ const nomT=t=>t.p?P[t.p.id].nom:t.st?`Statue des ${t.st}`:t.r?nomEquipement(t.r)
 function outilsC(){
   const F=fautes(CH.T),h=CH.pris,G=new Map();for(const t of CH.R){const k=t.p||t.r||t.st?t:t.s;G.set(k,[...(G.get(k)||[]),t])}
   const L=[...G.values()].sort((a,b)=>(a[0].st?9:Object.keys(SOLS).indexOf(a[0].s))-(b[0].st?9:Object.keys(SOLS).indexOf(b[0].s)));
-  const m=h?`${h.p||h.r&&h.s!=='tonneau'?`${SOLS[h.s].nom}, ${nomT(h)}`:nomT(h)} : touche une case verte${tenue()?', ou une autre tuile pour les échanger':''}.${REGLE[h.s]?' '+REGLE[h.s]:''}`:F.length?`${F.length>1?`${F.length} tuiles à régler. `:''}${SOLS[F[0][0].s].nom} : ${F[0][1][0].toLowerCase()+F[0][1].slice(1)}`:'Touche une tuile, puis sa nouvelle place.';
+  const m=h?`${h.p||h.r&&h.s!=='tonneau'?`${SOLS[h.s].nom}, ${nomT(h)}`:nomT(h)} : touche une case verte${tenue()?', ou une autre tuile pour les échanger':''}.${REGLE[h.s]?' '+REGLE[h.s]:''}${h.p?.geant?' La bouger annule son essai de récolte géante.':''}`:F.length?`${F.length>1?`${F.length} tuiles à régler. `:''}${SOLS[F[0][0].s].nom} : ${F[0][1][0].toLowerCase()+F[0][1].slice(1)}`:'Touche une tuile, puis sa nouvelle place.';
   return`<p class="${F.length&&!h?'alerte-c':''}">${typo(m)}</p><div class="il-reserve" aria-label="Réserve">${L.map(l=>{const t=l[0];return`<button data-reserve="${CH.R.indexOf(t)}" class="${l.includes(h)?'il-tenue':''}" aria-label="${esc(nomT(t))}, ${l.length} en réserve">${solSeul(t.s)}${t.st?statueH(t.st):t.r?dessinEquipement(t.r):t.p?`<img src="img/vignettes/${t.p.id}.webp" alt="">`:''}<small>${esc(nomT(t))}</small>${l.length>1?`<i class="nb">${l.length}</i>`:''}</button>`}).join('')}<button data-onglet="tuiles" class="il-achat"><b>+</b><small>Acheter</small></button></div>
   <button class="bouton doux" data-defaire ${CH.hist.length?'':'disabled'}>Retour arrière</button><button class="bouton doux" data-ranger ${tenue()&&CH.T.length>1?'':'disabled'}>Récupérer</button><button class="bouton" data-fini>Terminer</button>`;
 }

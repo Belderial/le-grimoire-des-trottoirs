@@ -118,7 +118,7 @@ function stopJ(){if(!PJ)return;cancelAnimationFrame(PJ.raf);PJ.minuteurs.forEach
 const dureeP=S=>Math.min(6*6e4,Math.max(0,Date.now()-S.debut-(S.arret||0)));
 const plusTard=(f,ms)=>{const S=PJ;S.minuteurs.push(setTimeout(()=>{if(PJ===S)f()},ms))};
 function jouer(id){
-  stopJ();const Z=preparer(id);delete PREP[id];PJ={id,Z,record:jx(id).rec,lest:1+.015*talent('agilite'),niv:Z.niv,vies:3,loupes:3+Math.floor(talent('ruse')/5)+(porte('verre')?1:0),brut:0,lot:0,fautes:new Map(),minuteurs:[],fait:0,pause:false,debut:Date.now()};document.body.classList.add('enjeu');$('#mot').classList.remove('vu');scrollTo(0,0);
+  stopJ();const Z=preparer(id);delete PREP[id];PJ={id,Z,record:jx(id).rec,niv:Z.niv,vies:3,loupes:3+(porte('verre')?1:0),brut:0,lot:0,fautes:new Map(),minuteurs:[],fait:0,pause:false,debut:Date.now()};document.body.classList.add('enjeu');$('#mot').classList.remove('vu');scrollTo(0,0);
   $('#vue').innerHTML=`<div class="jeu ${id}"><div class="jbar"></div><div class="table"></div></div>`;({averse,echoppe,carre,jumelles,faussaire})[id]();majBarre();placer();
 }
 /* Une boucle qui s'arrête quand l'appli passe derrière. dt en secondes, jamais plus d'un dixième. */
@@ -128,13 +128,13 @@ const faute=(nom,texte,href)=>{if(!PJ.fautes.has(nom))PJ.fautes.set(nom,{nom,tex
 /* La correction reste à l'écran jusqu'à ce qu'on ait lu. Le chrono attend. */
 function corriger(o,suite){
   const S=PJ;S.bloc=true;S.suite=suite;S.lit=Date.now();majBarre();
-  $('.table').insertAdjacentHTML('beforeend',`<div class="pz-corr" role="alertdialog" aria-label="Correction"><div>${o.ims?.length?`<div class="pz-ims">${o.ims.map(([s,t])=>`<figure><img src="${s}" alt="">${t?`<figcaption>${typo(t)}</figcaption>`:''}</figure>`).join('')}</div>`:''}<h2>${typo(o.titre)}</h2>${o.textes.filter(Boolean).map((t,i)=>`<p${i>1?' class="petit"':''}>${typo(t)}</p>`).join('')}${S.sauf?`<p class="pz-sauf">${I('coeur')}Ta vigueur t'a protégée : aucun cœur perdu.</p>`:''}<button class="bouton" data-suite>Continuer</button></div></div>`);
+  $('.table').insertAdjacentHTML('beforeend',`<div class="pz-corr" role="alertdialog" aria-label="Correction"><div>${o.ims?.length?`<div class="pz-ims">${o.ims.map(([s,t])=>`<figure><img src="${s}" alt="">${t?`<figcaption>${typo(t)}</figcaption>`:''}</figure>`).join('')}</div>`:''}<h2>${typo(o.titre)}</h2>${o.textes.filter(Boolean).map((t,i)=>`<p${i>1?' class="petit"':''}>${typo(t)}</p>`).join('')}<button class="bouton" data-suite>Continuer</button></div></div>`);
 }
 const vignette=p=>`img/vignettes/${p.id}.webp`,imagesP=p=>[...(nettes(p)[0]?[[nettes(p)[0].img,'']]:D.get(p.id)?.photo?[[url(D.get(p.id)),'']]:[]),[vignette(p),'']];
-function perdreVie(){PJ.sauf=Math.random()<.02*talent('vigueur');if(!PJ.sauf)PJ.vies--;majBarre();navigator.vibrate?.([18,50,18]);$('.jeu').classList.remove('aie');void $('.jeu').offsetWidth;$('.jeu').classList.add('aie');return PJ.vies<=0}
+function perdreVie(){PJ.vies--;majBarre();navigator.vibrate?.([18,50,18]);$('.jeu').classList.remove('aie');void $('.jeu').offsetWidth;$('.jeu').classList.add('aie');return PJ.vies<=0}
 /* parfait et gagne changent le niveau : le jeu suit la joueuse, dans les deux sens. */
 function finir(gagne,titre){
-  const S=PJ,id=S.id;if(S.fini)return;S.fini=true;cancelAnimationFrame(S.raf);const parfait=gagne&&!S.fautes.size,e=jx(id),avantR=e.rec,prime=5+(talent('sagesse')>>1);if(parfait)creditJeu(prime);const r=payer(S,dureeP(S),!titre),av=e.niv;
+  const S=PJ,id=S.id;if(S.fini)return;S.fini=true;cancelAnimationFrame(S.raf);const parfait=gagne&&!S.fautes.size,e=jx(id),avantR=e.rec,prime=5;if(parfait)creditJeu(prime);const r=payer(S,dureeP(S),!titre),av=e.niv;
   if(gagne&&S.vies>=2)e.niv=Math.min(6,e.niv+1);else if(!gagne&&S.fait<.5)e.niv=Math.max(1,e.niv-1);garderJ();document.body.classList.remove('enjeu');
   BILAN={id,avantR,gagne,titre,parfait,prime,...r,brut:S.brut,niv:e.niv,av,L:[...S.fautes.values()].slice(0,12),vus:[]};garderB();PJ=null;
   /* Le bilan a sa propre adresse : on y revient après avoir lu une fiche. */
@@ -190,7 +190,7 @@ function manche(){
 }
 function tomber(){
   const S=PJ,x=S.file.shift();if(!x)return manche();S.it=x;S.aide=false;S.total++;const T=$('.table'),mot_=typeof x[0]==='string',d=document.createElement('div');d.className='chute'+(mot_?' fiche-m':S.t.t==='c'?' sans-image':'');d.innerHTML=mot_?`<b>${typo(x[0])}</b>`:mini(x[0]);T.append(d);S.c=d;
-  S.H=$('.paniers').offsetTop-d.offsetHeight*.62;S.y=d.offsetHeight*(mot_?.7:.12);S.v=1/(Math.max(2.6,(7.4-S.niv*.55)*(1-S.total*.012))*S.lest);
+  S.H=$('.paniers').offsetTop-d.offsetHeight*.62;S.y=d.offsetHeight*(mot_?.7:.12);S.v=1/(Math.max(2.6,(7.4-S.niv*.55)*(1-S.total*.012)));
 }
 function envoyer(k){
   const S=PJ;if(!S||!S.c||S.bloc||S.pause)return;const[o,bon]=S.it,juste=k===bon,c=S.c,p=document.querySelectorAll('.panier')[k<0?bon:k],nom=typeof o==='string'?o:o.nom;S.c=null;
@@ -206,7 +206,7 @@ function envoyer(k){
 /* === L'échoppe === */
 function echoppe(){
   const S=PJ;S.B=S.Z.B;S.crit=S.Z.crit;S.clients=[];S.servis=0;S.arrives=0;S.total=12;S.actif=0;S.der=[];
-  S.max=S.niv<2?2:3;S.pat=[26,24,22,20,18,16][S.niv-1]*S.lest;S.etal=melange(S.B).slice(0,12);
+  S.max=S.niv<2?2:3;S.pat=[26,24,22,20,18,16][S.niv-1];S.etal=melange(S.B).slice(0,12);
   $('.table').innerHTML=`<img class="auvent" src="img/jardin/auvent.webp" alt=""><div class="file"></div><p class="parole" aria-live="polite"></p><div class="etal${S.etal.length===6?' j-six':''}"></div>`;etaler();S.att=.3;
   boucle(dt=>{if(S.souffle>0){S.souffle-=dt;return}S.att-=dt;if(S.att<=0&&S.arrives<S.total&&S.clients.length<S.max){arrivee();S.att=S.clients.length<2&&S.servis<2?3.5:Math.max(1.5,5-S.niv*.5)}
     if(!S.clients.length&&S.arrives<S.total)S.att=Math.min(S.att,.5);
@@ -298,7 +298,7 @@ function photosJeu(p){
   return l.length?l:photosDe(p).map(x=>x.img)
 }
 function jumelles(){
-  const S=PJ;S.total=10;S.n=0;S.tps=[18,16,14,12,10,9][S.niv-1]*S.lest;S.B=S.Z.B;S.sac=[...S.Z.sac];
+  const S=PJ;S.total=10;S.n=0;S.tps=[18,16,14,12,10,9][S.niv-1];S.B=S.Z.B;S.sac=[...S.Z.sac];
   $('.table').innerHTML=`<div class="planche-j" data-h="1"></div>${MONTRE}<div class="planche-j" data-h="0"></div>`;chrono(()=>jugerJ(null));tourJ();
 }
 /* Deux planches de même taille, une seule espèce en commun. Éviter les sosies si le choix le permet. */
@@ -345,7 +345,7 @@ function etiquettes(p){
   return l;
 }
 function faussaire(){
-  const S=PJ;S.total=10;S.n=0;S.tps=[20,18,16,14,12,11][S.niv-1]*S.lest;S.B=S.Z.B;S.sac=[...S.Z.sac];S.der=[];
+  const S=PJ;S.total=10;S.n=0;S.tps=[20,18,16,14,12,11][S.niv-1];S.B=S.Z.B;S.sac=[...S.Z.sac];S.der=[];
   $('.table').innerHTML=`<div class="filou"><img src="img/jardin/faussaire.webp" alt="" width="240" height="240"><p class="parole"><span></span></p></div>${MONTRE}<div class="fiche-f"></div>`;chrono(()=>jugerF(null));tourF();
 }
 const RUSES=['« Tout est vrai, je le jure. »','« Une erreur ? Chez moi ? »','« Signé, tamponné, authentique. »','« Mon meilleur travail. »','« Demande à n\'importe quel botaniste. »','« Tu ne trouveras rien. »'],AVEUX=['« Zut ! »','« Quel œil… »','« Je m\'en souviendrai. »','« Rends-moi ma plume. »'];
@@ -358,7 +358,7 @@ function jugerF(i){
   const S=PJ,juste=i!==null&&S.et[i].faux,B=document.querySelectorAll('[data-fait]');const g=S.aide===S.p.id?1:prime();if(!juste&&i!==null)erreurJeu(g);if(juste){creditJeu(g);navigator.vibrate?.(10);$('.filou').classList.add('pris');$('.filou span').innerHTML=typo(au(AVEUX))}S.r=undefined;S.bloc=true;const ca=$('.herbier .cachee');if(ca)ca.outerHTML=`<img src="img/vignettes/${S.p.id}.webp" alt="">`;
   S.et.forEach((e,k)=>{B[k].disabled=true;if(e.faux){B[k].classList.add('faux-e');B[k].insertAdjacentHTML('beforeend','<i class="tampon">Faux</i>')}else if(k===i)B[k].classList.add('vrai-e')});
   $('.etiqs').insertAdjacentHTML('beforeend',`<p class="verite">${typo(`${S.p.nom} ${S.m.x}`)}</p>`);if(!juste){faute(S.p.nom,S.m.x,'#/carte/'+S.p.id);perdreVie()}else majBarre();
-  if(juste)plusTard(()=>tourSuivant(tourF),1700);else{S.lit=Date.now();S.suite=()=>tourSuivant(tourF);$('.verite').insertAdjacentHTML('beforeend',`${S.sauf?`<span class="pz-sauf" style="color:inherit">${I('coeur')}Ta vigueur t'a protégée.</span>`:''}<button class="bouton" data-suite>Continuer</button>`)}
+  if(juste)plusTard(()=>tourSuivant(tourF),1700);else{S.lit=Date.now();S.suite=()=>tourSuivant(tourF);$('.verite').insertAdjacentHTML('beforeend',`<button class="bouton" data-suite>Continuer</button>`)}
 }
 /* --- les indices --- */
 function loupe(){

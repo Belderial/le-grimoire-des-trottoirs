@@ -5,6 +5,7 @@
 ## Le personnage
 
 - `perso.js`, `perso.css` (classes en `pz-`). Tout est dans JA, avec le jardin : `perso` (nom, voie, look, porte), `xp`, `pts`, `badges`, `objets`, `quiz`, `merle`. L'onglet RPG a trois volets : personnage (`#/perso`), jardin (`#/jardin`), quêtes (`#/quetes`).
+- Talents de l'essai-39, à sa demande, tous pour le jardin, pour ne plus aider à éviter d'apprendre dans les mini-jeux. Avantages faibles, par point : `main` Main verte (0,3 point de qualité), `sagesse` Négoce (1 % de pièces), `vigueur` Gigantisme (0,5 point de chances de géante), `ruse` Défense (1,5 % d'attaques évitées), `agilite` Sobriété (0,75 % d'eau). Les clés sont celles des anciens talents et ne changent pas.
 - Cinq talents, vingt au plus. Une récolte nourrit le talent de sa plante (`talentDe`), quinze crans au plus par cette voie. Une médaille donne 1, 2, 3 ou 5 points à placer. Le nom d'une quête sert de clé à sa médaille : ne jamais le changer.
 - Niveaux et titres (« Graine », « Germe ») retirés à sa demande à l'essai-37. `partsP` dit d'où vient chaque point : les médailles les plus anciennes paient d'abord, rien n'est enregistré en plus. `navigation()` rafraîchit aussi les chiffres des volets.
 - Un objet : une entrée dans `OBJETS`, avec son dessin dans le cadre commun de 200 x 290. Les effets spéciaux passent par `porte('id')`.
@@ -16,7 +17,7 @@
 - Équilibre (essai-22, « assez long et coûteux ») : un cran de talent demande 40 points d'expérience puis 30 de plus à chaque fois, placer un point de médaille coûte `prixPoint` pièces, les objets valent le double de l'essai-20. `versPalier` traduit les anciens points sans perdre un cran. Toute nouvelle échelle doit passer par `migrer` de la même façon.
 - Sauter le quiz du jour, ou ne lire aucune page nouvelle des guides, coûte des pièces (`verifierQuiz`, `JA.quiz`, `JA.lect`). Quand tout est lu, la lecture ne coûte plus rien.
 
-- Médailles (essai-38) : `revoirMedailles` reprend celles des quêtes « Trouve… » et « Réunis… » qui ne sont plus remplies, seulement après un retrait ou une correction de trouvaille, et une fois à la mise à jour (`JA.revu`). Une nouvelle quête sur le deck doit commencer par un de ces deux mots. Les points placés restent, les médailles suivantes les remboursent. Essai : `essai_medailles.py`.
+- Médailles (essai-38) : `revoirMedailles` reprend celles des quêtes « Trouve… » et « Réunis… » qui ne sont plus remplies, seulement après un retrait ou une correction de trouvaille, et une fois à la mise à jour (`JA.revu`). Une nouvelle quête sur le deck doit commencer par un de ces deux mots. Les points placés restent, les médailles suivantes les remboursent. Essai : `essai_medailles.py`, qui part toujours de l’essai-37 (`d8dc4ae`), la dernière version sans `JA.revu`.
 
 ## Trouvailles et récoltes
 

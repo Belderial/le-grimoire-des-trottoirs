@@ -155,6 +155,60 @@ def machine():
             c.line([(x-4,y),(x+3,y+(-1)**i*4)],['#ffcc6d','#cb7439','#eaa945'][i%3],4)
     return [chassis,tremie,moteur,sortie,paillis]
 
+def composteur():
+    # Bac à lattes ajourées, couvercle relevé, terre noire et épluchures.
+    def fond(c):
+        c.fill([(38,70),(150,58),(168,76),(168,170),(150,184),(40,184)],'#5b3030')
+        c.fill([(46,40),(146,26),(154,62),(44,74)],'#8d5233')
+        c.fill([(52,45),(141,33),(147,58),(50,68)],'#c27d48')
+        for x in (74,98,122): c.line([(x,42-(x-74)*.13),(x,66-(x-74)*.13)],'#8d5233',3)
+    def tas(c):
+        c.fill(arr([(38,92),(52,72),(80,64),(108,58),(138,62),(160,76),(164,96)],2),'#3a2430')
+        c.fill(arr([(50,90),(66,76),(96,69),(128,68),(150,82),(154,94)],2),'#5a3a38')
+        for x,y,a,l in [(66,76,-130,30),(84,70,-75,32),(112,66,-50,34),(138,74,-25,26)]: feu(c,x,y,a,l,11,'#4f8a42','#8cc063')
+        c.circ((98,76),8,'#d8603c'); c.circ((95,73),2.6,'#f6b08a')
+        c.line([(122,80),(136,74),(142,80)],'#f0c56b',4)
+    def lattes(c):
+        for i,y in enumerate((86,111,136,161)):
+            c.fill([(150,y-1),(170,y-9),(170,y+9),(150,y+18)],['#8f5232','#9b5b37'][i%2])
+            c.fill(rec(30,y,122,19),['#d08a4e','#c27a42','#d99a5b','#b87040'][i])
+            c.line([(38,y+6),(92,y+6)],'#eebc7f',2); c.line([(104,y+12),(144,y+12)],'#a0603a',2)
+    def poteaux(c):
+        for x in (30,138):
+            c.fill(rec(x,78,16,110),'#9b5b37'); c.fill(rec(x,78,10,110),'#e0a264')
+            for y in (95,120,145,170): c.circ((x+6,y),2.6,'#6b3a2c')
+        c.fill(rec(164,68,10,104),'#8a4c30')
+    def pied(c):
+        c.fill(arr([(18,190),(34,178),(58,186),(74,192)],1),'#4a2e34')
+        feu(c,40,186,-35,22,8,'#4f8a42','#8cc063')
+    return [fond,tas,lattes,poteaux,pied]
+
+def cloture_h():
+    # 160 de large comme un sol : huit planches, pour que deux morceaux se suivent sans couture.
+    def lisses(c):
+        for y in (20,38): c.fill(rec(0,y,160,7),'#8f5232'); c.fill(rec(0,y,160,4),'#b87040')
+    def planches(c):
+        for i in range(8):
+            x=i*20+3; y=5+(i%3)*1.5; col=['#e0a264','#d08a4e','#d99a5b'][i%3]
+            c.fill([(x,y+8),(x+7,y),(x+14,y+8),(x+14,54),(x,54)],col)
+            c.line([(x+3.5,y+11),(x+3.5,48)],'#f3c78d',1.6)
+            for v in (24,42): c.circ((x+7,v),1.7,'#6b3a2c')
+    return [lisses,planches]
+
+def cloture_v():
+    # Vue de bout : les piquets se suivent du fond vers le devant.
+    def lisse(c):
+        for x in (9,15): c.line([(x,22),(x,158)],'#9b5b37',4)
+    def piquets(c):
+        for i in range(7):
+            y=3+i*20.6
+            c.fill([(5,y+7),(12,y),(19,y+7),(19,y+44),(5,y+44)],'#8f5232')
+            c.fill([(5,y+7),(12,y),(15,y+4),(15,y+44),(5,y+44)],['#e0a264','#d08a4e','#d99a5b'][i%3])
+    return [lisse,piquets]
+
 if __name__=='__main__':
+    garde('composteur',compo(200,200,composteur(),None,.40,5,6),82)
+    garde('cloture-h',compo(160,60,cloture_h(),None,.30,2,3),84)
+    garde('cloture-v',compo(24,172,cloture_v(),None,.30,2,3),84)
     for nom,calques in [('petit',tonneau('petit')),('moyen',tonneau('moyen')),('grand',tonneau('grand')),('hotel',hotel()),('vers',vers()),('broyeur',machine())]:
         garde(nom,compo(210,281,calques,None,.40,5,6) if nom in ('petit','moyen','grand','hotel') else compo(200,200,calques,None,.40,5,6),82)

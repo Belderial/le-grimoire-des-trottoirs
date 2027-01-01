@@ -2,16 +2,17 @@
 /* Le personnage : son allure, ses cinq talents, ses objets, et la séance de quiz du jour.
    Tout est rangé dans JA, avec le jardin (perso, xp, pts, badges, objets, quiz). On ajoute des champs, on n'en retire jamais. */
 /* --- les talents. Ils montent avec les récoltes et les points des médailles. Vingt au plus, objets compris. --- */
+/* Les clés (vigueur, ruse…) datent des premiers talents, remplacés à l'essai-39. Elles ne changent pas : les points, la voie et les objets y sont attachés. */
 const PMAX=20,TALENTS={
-  vigueur:{nom:'Vigueur',icone:'coeur',teinte:'#e0607a',dit:n=>`${2*n} % de chances qu'une erreur ne coûte pas de cœur`,plantes:'les comestibles qui vivent un an ou deux'},
-  ruse:{nom:'Ruse',icone:'masque',teinte:'#a98be0',dit:n=>`${pl(3+Math.floor(n/5),'indice')} par partie, un de plus tous les cinq points`,plantes:'les toxiques'},
-  agilite:{nom:'Agilité',icone:'eclair',teinte:'#6fc3d8',dit:n=>`${virg(1.5*n)} % de temps en plus dans les mini-jeux`,plantes:'les grimpantes, les herbes et les plantes d\'eau'},
-  main:{nom:'Main verte',icone:'pousse',teinte:'#8fce74',dit:n=>`Récoltes augmentées de ${virg(1.5*n)} %, et plus belles`,plantes:'les comestibles vivaces'},
-  sagesse:{nom:'Sagesse',icone:'livre',teinte:'#f0c56b',dit:n=>`Un quiz ou une lecture manqués coûtent ${3*n} % de moins, un sans-faute rapporte ${5+(n>>1)} pièces`,plantes:'toutes les autres'}};
-const virg=x=>String(x).replace('.',',');
+  main:{nom:'Main verte',icone:'pousse',teinte:'#8fce74',dit:n=>`${ptsV(.3*n)} de qualité en plus pour chaque récolte`,plantes:'les comestibles vivaces'},
+  sagesse:{nom:'Négoce',icone:'piece',teinte:'#f0c56b',dit:n=>`Récoltes vendues ${n} % plus cher`,plantes:'toutes les autres'},
+  vigueur:{nom:'Gigantisme',icone:'etoile',teinte:'#e0607a',dit:n=>`${ptsV(.5*n)} de chances en plus pour une récolte géante`,plantes:'les comestibles qui vivent un an ou deux'},
+  ruse:{nom:'Défense',icone:'puceron',teinte:'#a98be0',dit:n=>`${virg(1.5*n)} % des attaques de pucerons évitées`,plantes:'les toxiques'},
+  agilite:{nom:'Sobriété',icone:'goutte',teinte:'#6fc3d8',dit:n=>`Le jardin boit ${virg(.75*n)} % de moins`,plantes:'les grimpantes, les herbes et les plantes d\'eau'}};
+const virg=x=>String(Math.round(x*100)/100).replace('.',','),ptsV=x=>`${virg(x)} point${x<2?'':'s'}`;
 const talentDe=p=>p.statut==='toxique'?'ruse':['liane','grimpante'].includes(p.type)||['Poacées','Cypéracées','Joncacées'].includes(p.famille)||p.milieux.includes('eau')?'agilite':p.statut==='comestible'?(repart(p)?'main':'vigueur'):'sagesse';
 /* Ce que chaque talent change dans le jeu : affiché avant le choix de la voie. */
-const VOIES={vigueur:['Voie du chaudron','Dans les mini-jeux, une erreur coûte un cœur. Chaque point donne 2 % de chances de le garder.'],ruse:['Voie des poisons','Tu as trois indices par mini-jeu. Tous les cinq points, tu en as un de plus.'],agilite:['Voie des lianes','Chaque point allonge de 1,5 % le temps donné dans les mini-jeux.'],main:['Voie du potager','Chaque point ajoute 1,5 % de pièces à tes récoltes du jardin, et aide à obtenir de belles plantes.'],sagesse:['Voie des grimoires','Chaque point réduit de 3 % les pièces perdues quand tu sautes un quiz ou une lecture. Tous les deux points, un quiz sans faute rapporte une pièce de plus.']};
+const VOIES={main:['Voie du potager','Chaque point ajoute 0,3 point de qualité à tes récoltes : elles sont un peu plus souvent belles.'],sagesse:['Voie du marché','Chaque point ajoute 1 % de pièces à tes récoltes du jardin.'],vigueur:['Voie des géantes','Chaque point ajoute 0,5 point de chances quand tu tentes une récolte géante.'],ruse:['Voie des poisons','Chaque point évite 1,5 % des attaques de pucerons.'],agilite:['Voie des rivières','Chaque point réduit de 0,75 % l\'eau que boit ton jardin.']};
 /* Un cran demande 40 points d'expérience, puis 30 de plus à chaque fois. versPalier traduit l'ancienne échelle (15, puis 10 de plus) sans rien perdre. */
 const PAS0=40,PAS1=30,palier=x=>{let n=0,c=PAS0;while(n<15&&x>=c){x-=c;n++;c+=PAS1}return{n,x,c}};
 const versPalier=x=>{let n=0,c=15,s=0;while(n<15&&x>=c){x-=c;s+=PAS0+PAS1*n;n++;c+=10}return n<15?s+Math.floor(x/c*(PAS0+PAS1*n)):s};
@@ -55,7 +56,7 @@ function revoirMedailles(){
 }
 const ditRetrait=l=>{if(l.length)setTimeout(()=>mot(l.length>1?`${l.length} médailles retirées, leurs quêtes sont à refaire`:`Médaille « ${l[0]} » retirée, sa quête est à refaire`),600)};
 /* --- la séance de quiz du jour. Elle ne rapporte rien, mais la sauter coûte des pièces --- */
-const perteJour=p=>Math.min(p,Math.round(Math.max(20,Math.min(100,p*.12))*(1-.03*talent('sagesse'))*(porte('chat')?.5:1)));
+const perteJour=p=>Math.min(p,Math.round(Math.max(20,Math.min(100,p*.12))*(porte('chat')?.5:1)));
 /* Seules les questions dont la date de révision est atteinte comptent.
    Un chapitre ou une trouvaille encore jamais étudiés ne coûtent rien. */
 const quizDu=J=>aRevoir(J)>0;

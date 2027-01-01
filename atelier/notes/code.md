@@ -14,6 +14,7 @@ Une page, `index.html`, charge des scripts classiques qui partagent la même por
 | `quiz.js` | Quiz, FSRS, chapitres lus, `jourN` (la journée change à minuit) |
 | `jardin.js` | État `JA`, temps, eau, pousse, marché, migrations |
 | `ilot.js` | Placement des tuiles, règles, construction (`il-`) |
+| `geantes.js` | Récoltes géantes, clôture, composteur (`gj-`) |
 | `statues.js`, `quizjardin.js` | Statues (`st-`), quiz d'une plante (`qj-`) |
 | `jeux.js` | Mini-jeux, gains, préparation, bilan |
 | `perso.js` | Personnage, talents, objets, médailles, quiz et lecture du jour (`pz-`) |

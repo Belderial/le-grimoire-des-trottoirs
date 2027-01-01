@@ -163,7 +163,7 @@ L'eau va d'abord aux plus assoiffées. On ne paie que ce qui manque : arroser t�
 
 Recalculer la place après la pluie, même si le marché est resté ouvert. (ligne 197)
 
-`acheterEau(n)`, `recolter(i,seul=true)`
+`acheterEau(n)`, `recolter(i,seul=true,fois=1)`
 
 Une graine arrive dans une terre à peine humide : il faut l'arroser. (ligne 213)
 
@@ -173,21 +173,21 @@ Un soin sort de la réserve, ou s'achète sur-le-champ. (ligne 218)
 
 `soin(k,i)`, `ligneGraine`, `iconeSoin`, `accessibleSoin`, `boutonSoin`, `nomEquipement`, `dessinEquipement`, `ouvrirEquipement(i)`, `ouvrirTuile(i)`, `deplacer`, `changer(i)`
 
-Une autre nature de sol doit convenir aux voisines, et ne pas priver un trottoir de son muret. (ligne 277)
+Une autre nature de sol doit convenir aux voisines, et ne pas priver un trottoir de son muret. (ligne 278)
 
-le marché (ligne 280)
+le marché (ligne 281)
 
 `marchePaillis()`, `marcheEau(n)`, `marcheSoins(n)`, `vueMarche()`, `aideJ`
 
-Les gestes du jardin ; renvoie vrai si le geste était pour lui. (ligne 335)
+Les gestes du jardin ; renvoie vrai si le geste était pour lui. (ligne 336)
 
 `gesteJardin(d)`
 
-ouverture, sauvegarde (ligne 372)
+ouverture, sauvegarde (ligne 373)
 
 `ouvrirJ()`
 
-Un jardin restauré reprend là où il en était : le temps passé dans le fichier ne compte pas. (ligne 374)
+Un jardin restauré reprend là où il en était : le temps passé dans le fichier ne compte pas. (ligne 375)
 
 `rendreJ(l,quand)`
 
@@ -220,7 +220,7 @@ Une tuile endormie en réserve se montre telle qu'elle s'est endormie. (ligne 49
 
 Même disponibilité que les boutons sur la fiche. Une ligne, même (ligne 51)
 
-`reperesJ(q,e)`, `tuileH(a,G,attr,cl='')`, `loin`, `mesurer(T,marge)`, `ile(T,tuiles,plus='')`, `scene()`
+`reperesJ(q,e,attend)`, `tuileH(a,G,attr,cl='')`, `loin`, `mesurer(T,marge)`, `ile(T,tuiles,plus='')`, `scene()`
 
 Redessine tout l'îlot sans que l'endroit regardé bouge. (ligne 84)
 
@@ -247,6 +247,63 @@ Le jardin prend le plan s'il est permis. Une plante rangée s'endort ; posée, e
 Sur une tuile posée : on échange les deux. Depuis la réserve, la tuile remplacée y retourne. (ligne 131)
 
 `gesteIlot(d)`
+
+
+## geantes.js
+
+Les récoltes géantes (classes gj-). Quatre fois la même plante, en carré ou sur quatre murets qui se suivent : on peut tenter le coup. (ligne 2)
+
+`COMPOSTEUR`, `membresG`
+
+Les quatre tuiles de l'essai auquel t appartient, ou null s'il ne tient plus. (ligne 7)
+
+`essaiG(t,T=JA.tuiles)`, `pretG`
+
+Mûre, mais ses voisines de clôture ne le sont pas encore toutes. (ligne 13)
+
+`attendG`
+
+Pendant la construction, on ne juge rien : « Retour arrière » doit pouvoir tout remettre en place. (ligne 15)
+
+`verifierG()`
+
+où c'est possible (ligne 20)
+
+`cleG`, `possiblesG()`
+
+les chances : l'entretien des quatre plantes, en moyenne, puis ce qui compte pour tout l'essai (ligne 33)
+
+`pointsG(L)`, `chanceG`, `pourG`
+
+à l'écran (ligne 40)
+
+Le panneau se pose au milieu du carré, ou entre les deux murets du centre. (ligne 41)
+
+`centreG(L)`, `signesG()`
+
+Un long mur offre beaucoup de suites : une seule est proposée ici par groupe de murets, les autres depuis la fiche d'une plante. (ligne 51)
+
+La clôture suit le tour de l'essai. Le fond passe derrière la plante, le devant passe devant. (ligne 55)
+
+`clotureG(a,G,devant)`, `ouvrirG(L)`
+
+Les quatre tuiles brillent derrière la fiche. (ligne 76)
+
+la récolte (ligne 79)
+
+`GAGNES`
+
+Un seul tirage pour les quatre. Le panier reçoit toujours quatre plantes, chacune avec sa qualité. (ligne 81)
+
+`recolterG(L,seul)`, `qualitesG`, `feteG()`
+
+le composteur (ligne 96)
+
+`ortiesP`, `nbOrties`
+
+La moins belle ortie part la première. L'arbre des récoltes ne change pas. (ligne 99)
+
+`prendreOrtie()`, `marcheComposteur()`, `gesteGeantes(d)`
 
 
 ## statues.js
@@ -390,11 +447,13 @@ Le personnage : son allure, ses cinq talents, ses objets, et la séance de quiz 
 
 les talents. Ils montent avec les récoltes et les points des médailles. Vingt au plus, objets compris. (ligne 4)
 
+Les clés (vigueur, ruse…) datent des premiers talents, remplacés à l'essai-39. Elles ne changent pas : les points, la voie et les objets y sont attachés. (ligne 5)
+
 `PMAX`, `virg`, `talentDe`
 
-Ce que chaque talent change dans le jeu : affiché avant le choix de la voie. (ligne 13)
+Ce que chaque talent change dans le jeu : affiché avant le choix de la voie. (ligne 14)
 
-`VOIES`, `RANGS`
+`VOIES`
 
 Un cran demande 40 points d'expérience, puis 30 de plus à chaque fois. versPalier traduit l'ancienne échelle (15, puis 10 de plus) sans rien perdre. (ligne 16)
 
@@ -406,65 +465,73 @@ Placer un point de médaille se paie en pièces, de plus en plus cher. (ligne 19
 
 Les points qu'on peut placer tout de suite, avec les pièces qu'on a. (ligne 24)
 
-`placables`, `niveauP`
+`placables`
 
-Une récolte nourrit le talent de sa plante, d'autant plus qu'elle a été longue à pousser. (ligne 27)
+D'où viennent les points : les médailles les plus anciennes paient d'abord, les plus récentes restent à placer. (ligne 26)
+
+`partsP()`, `ouvrirPoints()`
+
+Une récolte nourrit le talent de sa plante, d'autant plus qu'elle a été longue à pousser. (ligne 39)
 
 `xpDe`, `nourrir(p,f=1)`
 
-Les récoltes d'avant le personnage comptent aussi. (ligne 30)
+Les récoltes d'avant le personnage comptent aussi. (ligne 42)
 
 `demarrerP()`
 
-les médailles : une fois gagnée, une médaille et ses points restent (ligne 32)
+les médailles : une fois gagnée, une médaille et ses points restent, sauf si la trouvaille qui la justifiait est retirée (ligne 44)
 
 `POINTS`, `badges()`
 
-la séance de quiz du jour. Elle ne rapporte rien, mais la sauter coûte des pièces (ligne 38)
+Une trouvaille retirée ou corrigée reprend les médailles qu'elle seule justifiait. Seules les quêtes « Trouve… » et « Réunis… » (ligne 50)
+
+`revoirMedailles()`, `ditRetrait`
+
+la séance de quiz du jour. Elle ne rapporte rien, mais la sauter coûte des pièces (ligne 58)
 
 `perteJour`
 
-Seules les questions dont la date de révision est atteinte comptent. (ligne 40)
+Seules les questions dont la date de révision est atteinte comptent. (ligne 60)
 
 `quizDu`
 
-Une page des guides encore jamais lue compte pour la lecture du jour. Quand tout est lu, plus rien à payer. (ligne 43)
+Une page des guides encore jamais lue compte pour la lecture du jour. Quand tout est lu, plus rien à payer. (ligne 63)
 
 `resteALire`
 
-Les jours passés sans quiz ou sans lecture se paient à la première ouverture, trois jours au plus. (ligne 45)
+Les jours passés sans quiz ou sans lecture se paient à la première ouverture, trois jours au plus. (ligne 65)
 
 `verifierQuiz()`, `compterLecture()`, `ligneLecture()`, `compterQuiz(echeance)`, `ligneQuiz()`
 
-dessiner. Tout tient dans un cadre de 200 x 290 : les objets se posent au même endroit, portés ou non (ligne 70)
+dessiner. Tout tient dans un cadre de 200 x 290 : les objets se posent au même endroit, portés ou non (ligne 90)
 
 `teinter`, `zP`, `zF`, `PEAUX`
 
-Chaque coupe : ce qui passe derrière la tête, et devant. (ligne 75)
+Chaque coupe : ce qui passe derrière la tête, et devant. (ligne 95)
 
 `COUPES`, `TENUES`, `VISAGES`
 
-Les objets. t : place, x : prix, r : talent demandé, b : bonus, v : le cadre du dessin seul. (ligne 91)
+Les objets. t : place, x : prix, r : talent demandé, b : bonus, v : le cadre du dessin seul. (ligne 111)
 
 `PLACES`, `OBJETS`, `NEUF`
 
-couvre : une capuche ou un chapeau cache le dessus de la coiffure (ligne 118)
+couvre : une capuche ou un chapeau cache le dessus de la coiffure (ligne 138)
 
 `avatar(l,porteL={},cadre='0 -10 200 300',cl='')`, `objetSeul`, `moiAussi`
 
-les trois volets : personnage, jardin, quêtes (ligne 132)
+les trois volets : personnage, jardin, quêtes (ligne 152)
 
 `VOLETS`, `voletsP`, `decor`, `BR`, `vuePerso(a)`
 
-créer son personnage (ligne 146)
+créer son personnage (ligne 166)
 
 `creerP()`
 
-les objets (ligne 157)
+les objets (ligne 177)
 
 `effetO`, `ouvertO`, `ouvrirPlace(k)`
 
-Le merle dépose une graine par jour, d'une plante déjà trouvée. (ligne 166)
+Le merle dépose une graine par jour, d'une plante déjà trouvée. (ligne 186)
 
 `merleJ()`, `gestePerso(d)`
 

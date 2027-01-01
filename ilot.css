@@ -57,3 +57,17 @@ html:has(dialog[open]){overflow:hidden;overscroll-behavior:none}dialog{overscrol
 .il-indispo{opacity:.55}
 .joutils:has(.il-repiquer){background:#1f1433}
 .joutils .il-repiquer{grid-column:span 2;text-align:left;align-self:center}
+
+/* Récoltes géantes : la clôture fait le tour de l'essai, le panneau dit les chances */
+.gj-c{position:absolute;background-size:100% 100%;pointer-events:none;z-index:calc(var(--z) + 1)}
+.gj-fond,.gj-devant{left:0;width:calc(100% + .6px);height:48.4%;background-image:url(img/jardin/cloture-h.webp)}
+.gj-fond{bottom:95%;z-index:var(--z)}.gj-devant{bottom:-1%}
+.gj-g,.gj-d{width:15%;height:138.7%;bottom:-1%;background-image:url(img/jardin/cloture-v.webp)}.gj-g{left:-6%}.gj-d{right:-6%}
+.gj-signe{position:absolute;transform:translate(-50%,-50%);z-index:450;display:grid;place-items:center;width:min(38px,calc(var(--t)*.44));aspect-ratio:1;padding:0;border-radius:50%;border:2px solid #fff3cf;background:var(--or);color:#2c1c49;box-shadow:0 2px 6px #1a0c2c99;-webkit-tap-highlight-color:transparent}
+.gj-signe::before{content:"";position:absolute;inset:-5px}.gj-signe svg{width:66%;height:66%}
+.gj-essai{width:auto;min-width:calc(var(--t)*.5);height:calc(var(--t)*.28);aspect-ratio:auto;padding:0 calc(var(--t)*.06);border-radius:5px;border:2px solid #7a4429;background:#e8b577;font:calc(var(--t)*.19)/1 Macondo;white-space:nowrap}.gj-essai svg{width:auto;height:84%;aspect-ratio:1}
+.gj-vise .sol{outline:3px solid #ffe27a;outline-offset:-4px;border-radius:8px;filter:brightness(1.18)}
+.gj-chance .jauge i{background:var(--or)}#choix .mesure.gj-chance,#choix .mesure.gj-chance~.mesure{grid-template-columns:72px 1fr auto}
+.gj-liste{margin:0}.gj-compost{display:grid;justify-items:center}
+.gj-fete{text-align:center;display:grid;justify-items:center;gap:6px}.gj-fete p{margin:0}.gj-geante{width:min(66vw,270px);aspect-ratio:210/281;background-size:200% 100%;background-position:100% 100%;filter:drop-shadow(0 4px 6px #140823aa);animation:gj-pousse .9s cubic-bezier(.3,1.5,.5,1);transform-origin:50% 100%}
+@keyframes gj-pousse{from{transform:scale(.25)}}@media(prefers-reduced-motion:reduce){.gj-geante{animation:none}}

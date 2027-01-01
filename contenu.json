@@ -1,7 +1,7 @@
 {
- "version": "essai-38",
+ "version": "essai-39",
  "date": "2027-01-01",
- "nouveautes": "Retirer ou corriger une trouvaille reprend maintenant les médailles qu'elle seule justifiait, et tes médailles actuelles sont revérifiées une fois. Lectures, quiz, récoltes et talents ne bougent pas. En construction : Retour arrière et Récupérer.",
+ "nouveautes": "Récoltes géantes au jardin, composteur au marché, et cinq nouveaux talents. Tes points sont gardés : Sagesse devient Négoce, Vigueur devient Gigantisme, Ruse devient Défense, Agilité devient Sobriété.",
  "familles": [
   {
    "nom": "Équisétacées",
