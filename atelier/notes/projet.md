@@ -66,7 +66,7 @@ La barre du bas a six onglets. Un petit chiffre signale ce qui attend.
 
 **Mini-jeux.** L'averse (trier des cartes qui tombent dans deux paniers), L'échoppe (servir des clients pressés), Le carré secret (démineur par famille), Les jumelles (la même plante sur deux planches), Le faussaire (trouver l'étiquette fausse), La verrière (bulles à éclater par famille), La cloche (frapper quand deux cartes sont de la même famille). Trois vies, des loupes, un niveau qui monte, un meilleur score. Quatre parties au plein tarif, puis des gains qui baissent, voir `jardin.md`.
 
-**Économie.** L'entretien demande environ vingt minutes de mini-jeux par jour, quelle que soit la taille du jardin. Vérifier avec `node atelier/outils/economie.js` avant de toucher à un prix.
+**Économie.** Depuis l'essai-64, à sa demande, récoltes, tuiles et soins doivent être rentables. L'ancien but (vingt minutes de mini-jeux par jour pour l'entretien) ne tient plus qu'au début. Vérifier avec `node atelier/outils/economie.js` avant de toucher à un prix.
 
 **Personnage.** Talents : Main verte, Négoce, Gigantisme, Défense, Sobriété, tous pour le jardin. Ils montent avec les récoltes et les points de médaille. Les objets donnent des bonus.
 

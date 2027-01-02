@@ -59,7 +59,7 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     g.wait_for_selector('#bandeau .bouton:visible',timeout=120000)
     with g.expect_navigation(wait_until='load'): g.click('#bandeau .bouton')
     g.wait_for_selector('.carte')
-    assert E("JA.v===9&&D.size===2&&JA.pieces===400&&parJour()===20&&JA.tuiles[0].p.n===2")
+    assert E("JA.v===10&&D.size===2&&JA.pieces===400&&parJour()===20&&JA.tuiles[0].p.n===2")
     assert E("async()=>{const c=(await tx('copies','readonly',s=>s.getAll())).at(-1);return c.neuves===20&&c.jeu[0].jeux.averse.las===15}")
     g.context.set_offline(True)
     g.reload();g.wait_for_selector('.carte')
@@ -126,7 +126,7 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     h.evaluate("location.hash='#/sauvegarde'")
     with h.expect_file_chooser() as fc: h.click('[data-restaurer]')
     fc.value.set_files(z)
-    h.wait_for_function("parJour()===20&&D.size>=10&&RV.size===1&&JA.v===9")
+    h.wait_for_function("parJour()===20&&D.size>=10&&RV.size===1&&JA.v===10")
     assert h.evaluate("JA.jeux.averse.las===11&&JA.tuiles[0].p.vers===1")
     print('Séance de 10 à 20 en cours, erreur conservée, restauration du ZIP dans un profil vierge OK')
     assert not erreurs,erreurs

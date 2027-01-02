@@ -1,5 +1,5 @@
 """L'inventaire, les pièces des mini-jeux, le prix fixe des tuiles et la recherche du marché (essai-59). Part de la version en ligne avec une progression, met à jour. python3 essai_inventaire.py [commit]"""
-import os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T=os.environ.get("GRIMOIRE_TMP","/tmp/grimoire");os.makedirs(T,exist_ok=True)
+import json,os;R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..",".."));T=os.environ.get("GRIMOIRE_TMP","/tmp/grimoire");os.makedirs(T,exist_ok=True)
 import http.server,threading,functools,shutil,subprocess,sys
 from playwright.sync_api import sync_playwright
 REF=sys.argv[1] if len(sys.argv)>1 else 'HEAD'
@@ -16,7 +16,7 @@ with sync_playwright() as p:
     noms=lambda:[x.replace('\u00a0',' ') for x in g.locator('.iv-l button span>b').all_inner_texts()]
     g.goto(B);g.wait_for_selector('.carte')
     E("""async()=>{for(const p of [...C.plantes.slice(0,38),P['urtica-dioica'],P['bellis-perennis'],P['viola-odorata']]){const x={id:p.id,date:'2026-12-20',lieu:'',note:'',photo:null,maj:Date.now()};await tx('trouvailles','readwrite',s=>s.put(x));D.set(p.id,x)}
-      offrir();const n=Date.now(),t=(s,x,y,o={})=>({s,x,y,p:null,...o});Object.assign(JA,{pieces:5000,xpInit:1,revu:1,dechets:7,paillis:2,compost:1,composteur:true,broyeur:true,perso:{nom:'Test',voie:'ruse',look:NEUF(),porte:{tete:'foulard'},cree:1},objets:['foulard'],
+      offrir();const n=Date.now(),t=(s,x,y,o={})=>({s,x,y,p:null,...o});Object.assign(JA,{v:8,pieces:5000,xpInit:1,revu:1,dechets:7,paillis:2,compost:1,composteur:true,broyeur:true,perso:{nom:'Test',voie:'ruse',look:NEUF(),porte:{tete:'foulard'},cree:1},objets:['foulard'],
         graines:{...JA.graines,'viola-odorata':5},recoltes:{'bellis-perennis':9,'urtica-dioica':3},meill:{'bellis-perennis':2,'urtica-dioica':1},panier:{'bellis-perennis':[2,4,1,0],'urtica-dioica':[0,3,0,0]},panierG:{'bellis-perennis':1},geants:{'bellis-perennis':1},branches:{'Urticacées':1},soins:{purin:3,coccinelle:2,ruche:1},
         tuiles:Array.from({length:12},(_,i)=>t('pelouse',i%4,i/4|0)),reserve:[t('haie'),t('haie',0,0,{p:{id:'hedera-helix',seme:n,t:n,g:.5,eau:n+1e8,n:0,soif:0,puc:n+9e9},gel:n}),t('tonneau',0,0,{r:'petit'}),t('statue',0,0,{st:'Urticacées'})]});JA.jeux.averse={las:0,n:3,niv:2,rec:41};await garderJ()}""")
     G="JSON.stringify([JA.pieces,JA.graines,JA.panier,JA.panierG,JA.meill,JA.soins,JA.dechets,JA.paillis,JA.compost,JA.objets,JA.tuiles.length,JA.reserve.filter(t=>t.s!=='machine').length,JA.jeux.averse.n,JA.jeux.averse.niv,D.size])"
@@ -25,7 +25,12 @@ with sync_playwright() as p:
         q=A+'/'+x;shutil.rmtree(q) if os.path.isdir(q) else os.remove(q)
     subprocess.run(f'cd {R} && tar c --exclude=.git --exclude=atelier . | tar x -C {A}',shell=True,check=True)
     E("navigator.serviceWorker.getRegistration().then(r=>r.update())");g.wait_for_selector('#bandeau .bouton:visible',timeout=120000);g.click('#bandeau .bouton');att(3500);g.wait_for_selector('#menu a')
-    assert E(G)==av,(av,E(G));assert E("JA.v===9&&['broyeur','composteur'].every(k=>JA.reserve.filter(t=>t.s==='machine'&&t.r===k).length===1)");g.reload();g.wait_for_selector('#menu a');att(500);assert E("JA.reserve.filter(t=>t.s==='machine').length")==2;print('mise a jour : rien de perdu',E("C.version"))
+    # essai-64 : les deux machines deja payees rendent 1 900 pieces, une seule fois
+    x=json.loads(av);x[0]+=1900;assert json.loads(E(G))==x,(av,E(G));assert E("JA.v")==10 and E("JA.remise")==1900,E("[JA.v,JA.remise]")
+    assert E("['broyeur','composteur'].every(k=>JA.reserve.filter(t=>t.s==='machine'&&t.r===k).length===1)")
+    g.reload();g.wait_for_selector('#menu a');att(500);assert E("JA.reserve.filter(t=>t.s==='machine').length")==2 and E("JA.pieces")==x[0],E("[JA.pieces,JA.reserve.length]")
+    va('#/marche');S('remise');g.click('[data-remisevue]');att(300);assert E("[JA.remise,JA.pieces]")==[0,x[0]] and g.locator('[data-remisevue]').count()==0,E("[JA.remise,JA.pieces]")
+    print('mise a jour : rien de perdu',E("C.version"))
     # la barre du jardin : cinq portes, dans l'ordre, aucune ne déborde, même sur un petit écran
     for w in(320,360,412):
         g.set_viewport_size({'width':w,'height':780});va('#/jardin');assert g.locator('.jportes>*').evaluate_all("l=>l.map(x=>x.firstElementChild.nextSibling.textContent)")==['Mini-jeux','Marché','Inventaire','Construire','Arbre'];print(w,E("[...document.querySelectorAll('.jportes>*')].map(x=>[x.scrollWidth,x.clientWidth])"));S(f'jardin-{w}');assert E("[...document.querySelectorAll('.jportes>*')].every(x=>x.scrollWidth<=x.clientWidth)"),w;S(f'jardin-{w}')

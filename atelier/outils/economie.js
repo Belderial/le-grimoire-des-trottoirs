@@ -15,7 +15,7 @@ function ajouter(s,r){const i=JA.tuiles.length;JA.tuiles.push({s,r,p:null,x:i%5,
 function visite(joue,agrandir){
   offrir();avancerTout();JA.tuiles.forEach((t,i)=>{if(t.p&&t.p.mort){morts++;t.p=null}});
   JA.tuiles.forEach((t,i)=>{rec+=recolter(i,false)||0});JA.pieces+=joue;jeux+=joue;
-  JA.tuiles.forEach((t,i)=>{if(t.p&&t.p.inf&&JA.pieces>=15){JA.pieces-=15;cocc+=15;t.p.inf=0;t.p.puc=Date.now()+pucerons()}});
+  JA.tuiles.forEach((t,i)=>{if(t.p&&t.p.inf&&JA.pieces>=prixSoin('coccinelle')){JA.pieces-=prixSoin('coccinelle');cocc+=prixSoin('coccinelle');t.p.inf=0;t.p.puc=Date.now()+pucerons()}});
   JA.tuiles.forEach((t,i)=>{if(t.p||t.r)return;let c=Object.keys(JA.graines).find(id=>P[id].milieux.includes(t.s));if(!c){const q=[...D.keys()].map(id=>P[id]).filter(p=>p.milieux.includes(t.s)&&prixGraine(p)<=JA.pieces).sort(()=>Math.random()-.5)[0];if(q){JA.pieces-=prixGraine(q);gr+=prixGraine(q);JA.graines[q.id]=1;c=q.id}}if(c)semer(i,c)});
   const L=assoiffees(),b=Math.ceil(L.reduce((a,i)=>a+manque(JA.tuiles[i]),0)-JA.ton.eau);if(b>0){const x=Math.min(b,Math.floor(JA.pieces/GOUTTE));if(x>0){const av=JA.pieces;acheterEau(x);eau+=av-JA.pieces}}arroser(L);
   if(!agrandir)return;

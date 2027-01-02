@@ -22,7 +22,7 @@ with sync_playwright() as p:
         q=A+'/'+x;shutil.rmtree(q) if os.path.isdir(q) else os.remove(q)
     subprocess.run(f'cd {R} && tar c --exclude=.git --exclude=atelier . | tar x -C {A}',shell=True,check=True)
     E("navigator.serviceWorker.getRegistration().then(r=>r.update())");g.wait_for_selector('#bandeau .bouton:visible',timeout=120000);g.click('#bandeau .bouton');att(3500);g.wait_for_selector('#menu a')
-    assert E("[JA.v,JA.pieces,JA.objets.join(),JA.perso.porte.main,JA.perso.porte.ami]")==[9,1480,'chat',None,'chat']
+    assert E("[JA.v,JA.pieces,JA.objets.join(),JA.perso.porte.main,JA.perso.porte.ami]")==[10,1480,'chat',None,'chat']
     PROPRE="![...JA.tuiles,...JA.reserve].some(t=>t.p?.id==='viola-odorata')&&!JA.graines['viola-odorata']&&!JA.offerts.includes('viola-odorata')"
     assert E(PROPRE) and E("JA.tuiles[2].p.id==='bellis-perennis'&&JA.graines['hedera-helix']===1&&JA.reserve.length===1&&D.size===3")
     g.reload();g.wait_for_selector('#menu a');att(500);assert E("JA.pieces")==1480 and E(PROPRE)

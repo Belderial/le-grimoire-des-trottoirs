@@ -66,5 +66,6 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 | essai-56 | 1er janv. 2027 | Retrait d'une trouvaille répercuté au jardin, loupe de laiton supprimée, chat noir sur les statues, multiplicateur montré à la fin, liste des raretés rapide, reprise sans écran d'attente. |
 | essai-57 | 1er janv. 2027 | Identifier montre de nouveau toutes les cartes, ajoutées par paquets, et ses fenêtres s'ouvrent sans figer la page. |
 | essai-58 | 1er janv. 2027 | Plus de limite de 40 sols au jardin (`MAXT` supprimé). Affichage mesuré à 400 sols, nouvel essai `grand`. Prix et sauvegarde inchangés. |
+| essai-64 | 2 janv. 2027 | Nouveaux prix du jardin : récoltes ×2, sachets, eau, soins et machines moins chers, purin à 12 points. Migration v10 : différence rendue sur les machines. |
 
 `git log` donne le détail. Il n'y a aucun travail en cours : tout est poussé et en ligne.

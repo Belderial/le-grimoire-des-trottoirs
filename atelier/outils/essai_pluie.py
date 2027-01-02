@@ -60,7 +60,7 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     g.wait_for_selector('#bandeau .bouton:visible',timeout=90000)
     with g.expect_navigation(wait_until='load'): g.click('#bandeau .bouton')
     g.wait_for_selector('.carte')
-    assert E('JA.v===9 && JA.pieces===9825 && JA.ton.eau===900 && JA.jeux.averse.n===17 && JA.panier["bellis-perennis"][2]===1')
+    assert E('JA.v===10 && JA.pieces===9825 && JA.ton.eau===900 && JA.jeux.averse.n===17 && JA.panier["bellis-perennis"][2]===1')
     assert E("JA.tuiles[2].p.g===.6 && !JA.tuiles[2].p.comp && JA.reserve[0].p.g===.6 && JA.meill['bellis-perennis']===2")
     assert E("D.size===2 && photosMoi(D.get('hedera-helix')).length===1")
     assert E("async()=>{const j=(await tx('copies','readonly',s=>s.getAll())).at(-1).jeu[0];return j.v===4&&j.soins.compost===3&&j.ton.niv===3}")
@@ -99,7 +99,7 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     clic('[data-tuile="0"]')
     g0=E("JA.tuiles[0].p.g")
     clic('[data-soin=purin]')
-    assert E("JA.tuiles[0].p.fert===1 && JA.soins.purin===0 && pointsQ(P['hedera-helix'],JA.tuiles[0].p,0).some(([x,t])=>x===4&&t.startsWith('Purin'))")
+    assert E("JA.tuiles[0].p.fert===1 && JA.soins.purin===0 && pointsQ(P['hedera-helix'],JA.tuiles[0].p,0).some(([x,t])=>x===12&&t.startsWith('Purin'))")
     assert abs(E("JA.tuiles[0].p.g")-g0)<.0001
     clic('[data-tuile="0"]')
     assert g.locator('[data-soin=purin]').is_disabled()
