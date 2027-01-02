@@ -22,11 +22,11 @@ async function garderT(id,L,dos=photoDos(D.get(id)||{})?.b){const x=entree(id,L,
 const ouAu=(f,sep=', ')=>[jour(f.date),f.lieu].filter(Boolean).join(sep);
 const enieme=n=>n===1?'Première fois':`${n}e fois`;
 /* --- sur la carte --- */
-const boutonsT=id=>{const e=D.has(id),a=AL.size;return`<div class="actions"><button class="bouton" data-trouver="${id}">${I('photo')}${e?'Trouvée encore !':'Je l\'ai trouvée !'}</button>${a?`<button class="bouton doux" data-delalbum="${id}">${I('album')}Depuis l'album</button>`:''}${e?`<button class="bouton doux tr-oter" data-toter="${id}">${I('croix')}${nFois(id)>1?'Retirer une trouvaille':'Retirer du deck'}</button>`:''}</div>`};
+const boutonsT=id=>{const e=D.has(id),a=AL.size;return`<div class="actions${e&&a?' tr-duo':''}"><button class="bouton" data-trouver="${id}">${I('photo')}${e?'Trouvée encore !':'Je l\'ai trouvée !'}</button>${a?`<button class="bouton doux" data-delalbum="${id}">${I('album')}Depuis l'album</button>`:''}${e?`<button class="bouton doux tr-oter" data-toter="${id}">${I('croix')}${nFois(id)>1?'Retirer une trouvaille':'Retirer du deck'}</button>`:''}</div>`};
 function mesTrouvailles(id){
-  const e=D.get(id);if(!e)return'';const L=photosMoi(e),n=nFois(id),nue=finds(e).filter(f=>!f.photos.length),d=photoDos(e)?.ref;
+  const e=D.get(id);if(!e)return'';const L=photosMoi(e),n=nFois(id),d=photoDos(e)?.ref;
   return`<section class="feuille tr-moi" data-de="${id}"><h2>Mes trouvailles <small>${n>1?`${n} fois`:'une fois'}</small></h2>
-  ${L.length?tirages(L.map(x=>({img:urlF(id,x),libre:1,leg:`<b>${enieme(x.n)}</b>, le ${esc(ouAu(x.f))}${x.f.photos.length>1?`, photo ${x.j+1} sur ${x.f.photos.length}`:''}${x.ref===d&&L.length>1?'. <i>Au dos de la carte.</i>':''}${x.f.note?`<span>${esc(x.f.note)}</span>`:''}`})),P[id].nom,`${id}|${e.maj}`,Math.max(0,L.findIndex(x=>x.ref===VUE_T[id]))):nue.map(f=>`<p>Le ${esc(ouAu(f))}</p>`).join('')}
+  ${L.length?tirages(L.map(x=>({img:urlF(id,x),libre:1,leg:`<div><b>${enieme(x.n)}</b>, le ${esc(ouAu(x.f))}${x.f.photos.length>1?`, photo ${x.j+1} sur ${x.f.photos.length}`:''}${x.ref===d&&L.length>1?'. <i>Au dos de la carte.</i>':''}${x.f.note?`<span>${esc(x.f.note)}</span>`:''}</div>${boutonLieu(id,x.f)}`})),P[id].nom,`${id}|${e.maj}`,Math.max(0,L.findIndex(x=>x.ref===VUE_T[id]))):''}
   ${listeLieux(id)}<div class="tr-gestes">${L.length?`<button class="bouton doux" data-tgalerie>${I('album')}Copier dans la galerie</button>`:''}<button class="bouton doux" data-tmodif>Modifier</button>${L.length>1?'<button class="bouton doux" data-tdos>Mettre au dos</button>':''}</div>${JA?.meill?.[id]!==undefined?`<p class="petit">${typo(`Au jardin : ${pl(JA.recoltes[id]||0,'récolte')}, la plus belle de qualité ${QUAL[JA.meill[id]].nom.toLowerCase()}.`)}</p>`:''}</section>`;
 }
 const VUE_T={};

@@ -1,7 +1,7 @@
 {
- "version": "essai-61",
+ "version": "essai-62",
  "date": "2027-01-02",
- "nouveautes": "L’arbre des familles se trouve maintenant dans le Grimoire, sous « Progression ». Sur une carte trouvée, un bouton permet de la retirer du deck tout de suite.",
+ "nouveautes": "Sur une carte trouvée, « Trouvée encore ! » et « Depuis l’album » sont côte à côte. Dans « Mes trouvailles », le bouton du lieu est à côté de la description de la photo, et la liste en double a disparu.",
  "familles": [
   {
    "nom": "Équisétacées",

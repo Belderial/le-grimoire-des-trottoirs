@@ -30,7 +30,7 @@ with sync_playwright() as p:
     assert avant==g.evaluate("JSON.stringify(finds(D.get('hedera-helix')).map(f=>[f.k,f.date,f.lieu,f.note,f.photos.map(b=>b.size)]))"),'trouvailles changees';print('mise a jour : rien de perdu')
     # 2. placer une ancienne trouvaille a la main : pas de bouton de position, la rue ecrite est retrouvee
     ouvre('#/carte/hedera-helix');assert g.locator('[data-situer]').count()==2
-    g.locator('[data-situer]').last.click();g.wait_for_selector('#endroit[open] canvas');att(500);assert g.locator('#endroit [data-position]').count()==0
+    g.click('.tr-moi [data-pile-pas="1"]');g.click('.tr-moi figcaption:not(.off) [data-situer]');g.wait_for_selector('#endroit[open] canvas');att(500);assert g.locator('#endroit [data-position]').count()==0
     assert 'Taur' in g.inner_text('.pl-rue'),g.inner_text('.pl-rue');g.screenshot(path=T+'/1.png')
     g.fill('#endroit input','grand rond');g.wait_for_selector('.pl-trouve button');g.screenshot(path=T+'/2.png');g.locator('.pl-trouve button').first.click();att(500)
     q=g.locator('#endroit canvas').bounding_box();r0=g.inner_text('.pl-rue');g.mouse.move(q['x']+200,q['y']+200);g.mouse.down();g.mouse.move(q['x']+60,q['y']+320,steps=6);g.mouse.up();att(500);g.screenshot(path=T+'/9.png');assert g.inner_text('.pl-rue')!=r0,(r0,'le plan ne glisse pas')
@@ -49,7 +49,7 @@ with sync_playwright() as p:
     g.goto(B+'#/');att();g.click('[data-filtre=trouvees]');att();g.screenshot(path=T+'/5.png');g.click('a.pl-carte');g.wait_for_selector('.pl-toile');att(900);g.screenshot(path=T+'/6.png');print(g.inner_text('.pl-bilan'))
     def point(i):return g.evaluate("i=>{const c=document.querySelector('.pl-toile').getBoundingClientRect(),p=lieuxT().filter(x=>x.id===i)[0],[x,y]=versXY(p.geo),v=VUEP.v;return[c.left+(x-v.x)*v.s+c.width/2,c.top+(y-v.y)*v.s+c.height/2]}",i)
     g.touchscreen.tap(*point('hedera-helix'));att(600);assert g.url.endswith('#/carte/hedera-helix'),g.url;v=g.evaluate("JSON.stringify(VUEP.v)");g.go_back();att(700);assert v==g.evaluate("JSON.stringify(VUEP.v)");print('point vers fiche, puis retour OK')
-    g.click('[data-pzplus]');att();g.goto(B+'#/carte/hedera-helix');att();g.click('.pl-fois a');att(900);assert '#/plan/hedera' in g.url;g.screenshot(path=T+'/7.png')
+    g.click('[data-pzplus]');att();g.goto(B+'#/carte/hedera-helix');att();g.click('.tr-moi [data-pile-pas="1"]');g.click('.tr-moi figcaption:not(.off) a');att(900);assert '#/plan/hedera' in g.url;g.screenshot(path=T+'/7.png')
     vif=g.evaluate("()=>{const c=document.querySelector('.pl-toile'),d=c.getContext('2d').getImageData(c.width/2,c.height/2,1,1).data;return[...d].slice(0,3)}");assert vif==[212,42,92],vif;print('point mis en avant',vif)
     for n in range(7):g.click('[data-pzmoins]')
     att(600);g.screenshot(path=T+'/8.png')

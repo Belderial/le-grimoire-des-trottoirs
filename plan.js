@@ -141,9 +141,11 @@ function champLieu(b,geo,neuve){
     else if('surplan' in d){const g=await choisirLieu({geo,lieu:$('[name=lieu]',b).value});if(g&&z.isConnected){attente=null;geo=g;dit='';dessine()}}else return false;return true}};
 }
 /* --- dans la fiche : chaque trouvaille, avec son lieu ou de quoi l'ajouter --- */
-const listeLieux=id=>`<ul class="pl-fois">${finds(D.get(id)).map((f,i)=>`<li><span><b>${enieme(i+1)}</b><small>${esc(ouAu(f))}</small></span>${f.geo?`<a class="bouton doux" href="#/plan/${encodeURIComponent(id+'|'+f.k)}">${I('epingle')}Lieu</a>`:`<button class="bouton doux" data-situer="${esc(f.k)}">${I('epingle')}Ajouter le lieu</button>`}</li>`).reverse().join('')}</ul>`;
+/* Le bouton du lieu d'une trouvaille, à côté de la description de sa photo. La liste ne sert plus qu'aux trouvailles sans photo. */
+const boutonLieu=(id,f)=>f.geo?`<a class="bouton doux" href="#/plan/${encodeURIComponent(id+'|'+f.k)}">${I('epingle')}Lieu</a>`:`<button class="bouton doux" data-situer="${esc(f.k)}">${I('epingle')}Ajouter le lieu</button>`;
+const listeLieux=id=>{const l=finds(D.get(id)).map((f,i)=>f.photos.length?'':`<li><span><b>${enieme(i+1)}</b><small>${esc(ouAu(f))}</small></span>${boutonLieu(id,f)}</li>`).reverse().join('');return l?`<ul class="pl-fois">${l}</ul>`:''};
 function gestePlan(d){
-  if(!d.situer)return false;const id=$('.tr-moi').dataset.de,f=finds(D.get(id)).find(x=>x.k===d.situer);
+  if(!d.situer)return false;const id=$('.tr-moi').dataset.de,f=finds(D.get(id)).find(x=>x.k===d.situer),{x:vue}=vueT();if(vue)VUE_T[id]=vue.ref;
   choisirLieu({lieu:f.lieu}).then(async geo=>{if(!geo)return;try{await garderT(id,finds(D.get(id)).map(x=>x.k===f.k?{...x,geo}:x))}catch(x){return rate(x)}if(location.hash.endsWith(id))montrer(true);mot('Lieu ajouté à la carte')});
   return true;
 }

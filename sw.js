@@ -1,5 +1,5 @@
 /* Hors-ligne : seuls les fichiers nouveaux ou modifies sont telecharges. Le deck n'est jamais touche ici. */
-const V='e9c7e03e0e', C='grimoire-fichiers', M='manifeste-'+V;
+const V='cd3e2e93b2', C='grimoire-fichiers', M='manifeste-'+V;
 const lire=async()=>{const r=await (await caches.open(C)).match(M);return r?(await r.json()).fichiers:null};
 let F=null;
 self.addEventListener('install',e=>e.waitUntil((async()=>{
