@@ -1,7 +1,7 @@
 {
- "version": "essai-62",
+ "version": "essai-63",
  "date": "2027-01-02",
- "nouveautes": "Sur une carte trouvée, « Trouvée encore ! » et « Depuis l’album » sont côte à côte. Dans « Mes trouvailles », le bouton du lieu est à côté de la description de la photo, et la liste en double a disparu.",
+ "nouveautes": "Sur une carte pas encore trouvée, « Je l’ai trouvée ! » et « Depuis l’album » sont aussi côte à côte.",
  "familles": [
   {
    "nom": "Équisétacées",

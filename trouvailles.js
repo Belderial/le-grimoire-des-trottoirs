@@ -22,7 +22,7 @@ async function garderT(id,L,dos=photoDos(D.get(id)||{})?.b){const x=entree(id,L,
 const ouAu=(f,sep=', ')=>[jour(f.date),f.lieu].filter(Boolean).join(sep);
 const enieme=n=>n===1?'Première fois':`${n}e fois`;
 /* --- sur la carte --- */
-const boutonsT=id=>{const e=D.has(id),a=AL.size;return`<div class="actions${e&&a?' tr-duo':''}"><button class="bouton" data-trouver="${id}">${I('photo')}${e?'Trouvée encore !':'Je l\'ai trouvée !'}</button>${a?`<button class="bouton doux" data-delalbum="${id}">${I('album')}Depuis l'album</button>`:''}${e?`<button class="bouton doux tr-oter" data-toter="${id}">${I('croix')}${nFois(id)>1?'Retirer une trouvaille':'Retirer du deck'}</button>`:''}</div>`};
+const boutonsT=id=>{const e=D.has(id),a=AL.size;return`<div class="actions${a?' tr-duo':''}"><button class="bouton" data-trouver="${id}">${I('photo')}${e?'Trouvée encore&nbsp;!':'Je l\'ai trouvée&nbsp;!'}</button>${a?`<button class="bouton doux" data-delalbum="${id}">${I('album')}Depuis l'album</button>`:''}${e?`<button class="bouton doux tr-oter" data-toter="${id}">${I('croix')}${nFois(id)>1?'Retirer une trouvaille':'Retirer du deck'}</button>`:''}</div>`};
 function mesTrouvailles(id){
   const e=D.get(id);if(!e)return'';const L=photosMoi(e),n=nFois(id),d=photoDos(e)?.ref;
   return`<section class="feuille tr-moi" data-de="${id}"><h2>Mes trouvailles <small>${n>1?`${n} fois`:'une fois'}</small></h2>
