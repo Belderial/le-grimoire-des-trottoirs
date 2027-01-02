@@ -10,6 +10,7 @@ R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 # nom : (fichier, arguments, lignes qui doivent apparaitre). REF = version de depart. Un essai sans ligne attendue s'arrete de lui-meme en cas d'erreur.
 FINI=r"^erreurs:? \[\]"
 E={
+ 'sosies':('essai_sosies.py',[],[r'^sosies ok']),
  'pages':('toutes_pages.py',[],[r'^\d+ pages \[\] incoherentes \[\]']),
  'complet':('essai_complet.py',[],[r'^apres rechargement hors ligne, trouvees: 3$',r'^apres effacement: 0$',r'^apres restauration: 3$',r'^apres mise a jour: cartes \d+ trouvees 3 version essai-2$',FINI]),
  'photo':('essai_photo.py',[],[r'^viseur ferme True',r'^gardee apres rechargement 1',FINI]),
@@ -34,7 +35,7 @@ E={
  'familles':('essai_familles.py',[],[r"^cloche perdue \['cloche', False",FINI]),
  'gagne':('gagne_jeux.py',[],[rf"^{k} \['{k}', True, True" for k in('averse','echoppe','carre','jumelles','faussaire')]+[r'^\[\]$']),
 }
-THEMES={'carte':['plan','photo','place'],'cartes':['complet','pile','place'],'guides':['quiz','place'],'identifier':['identifier','toutes','place'],'jardin':['jardin','inventaire','objets','grand','geantes','ilot','pluie','repiquage','recoltes','retrait'],'jeux':['gagne','inventaire','familles','series','libre'],'quiz':['quiz','libre','statues'],'rpg':['retrait','perso','medailles','recoltes','statues']}
+THEMES={'carte':['plan','photo','place'],'cartes':['sosies','complet','pile','place'],'guides':['sosies','quiz','place'],'identifier':['identifier','toutes','place'],'jardin':['jardin','inventaire','objets','grand','geantes','ilot','pluie','repiquage','recoltes','retrait'],'jeux':['gagne','inventaire','familles','series','libre'],'quiz':['quiz','libre','statues'],'rpg':['retrait','perso','medailles','recoltes','statues']}
 INTERDIT=re.compile(r'^(#/\S+ \[|ERR |EXC )|debord (?!0\b)\d|^erreurs:? \[.+\]',re.M)
 def depart(): # derniere version publiee qui differe de celle qu'on essaie, sinon l'appli n'a rien a mettre a jour
     v=json.load(open('fichiers.json'))['version']

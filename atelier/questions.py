@@ -2,6 +2,31 @@
 Une cle ne change jamais et ne resert jamais : la memoire du quiz s'y rattache. Lancer ce fichier ecrit questions.json."""
 import json,os
 Q={
+'veroniques':[
+('a',"Combien d'étamines compte une fleur de véronique ?","Deux",["Quatre","Cinq","Dix"],"Elles dépassent de chaque côté, comme deux petites antennes."),
+('b',"Combien de pétales voit-on sur une fleur de véronique ?","Quatre",["Trois","Cinq","Six"],"Celui du bas est souvent plus petit que les autres."),
+('c',"Comment appelle-t-on la petite queue qui porte une seule fleur ?","Le pédicelle",["Le pétiole","Le limbe","Le stolon"],"Le pétiole, lui, porte une feuille."),
+('d',"Que pose-t-on à côté d'une fleur minuscule avant de la photographier ?","Un ongle ou une pièce",["Une feuille d'un autre arbre","Un peu de terre","Une goutte d'eau"],"Sans repère, on ne connaît pas la taille de la fleur sur la photo.")],
+'geraniums':[
+('a',"À quoi ressemble le fruit d'un géranium sauvage ?","À un long bec d'oiseau",["À une petite gousse plate","À une boule de crochets","À une étoile à cinq branches"],"C'est de là que vient le nom : « geranos » veut dire grue en grec."),
+('b',"Combien de pétales porte une fleur de géranium sauvage ?","Cinq",["Quatre","Six","Huit"],"Et cinq graines, rangées à la base du bec."),
+('c',"Quelles sont les trois photos utiles pour nommer un géranium ?","Une feuille du bas, une fleur, un bec",["Une racine, une graine, une tige","Trois fleurs de couleurs différentes","La même fleur à trois heures du jour"],"La feuille du bas est la plus parlante."),
+('d',"Qu'est-ce qu'une feuille en plume ?","Des folioles de chaque côté d'un axe",["Une feuille couverte de duvet","Des lobes ouverts comme une main","Une feuille très légère"],"On dit aussi « pennée ».")],
+'chardons':[
+('a',"Qu'est-ce qu'une tige ailée ?","Une tige bordée de lames vertes",["Une tige qui se penche au vent","Une tige qui porte des graines volantes","Une tige creuse et légère"],"Chez les chardons, ces lames sont épineuses."),
+('b',"Comment s'appellent les écailles piquantes sous la fleur d'un chardon ?","Des bractées",["Des sépales","Des stipules","Des vrilles"],"Ce sont de petites feuilles transformées."),
+('c',"De quoi est fait le pompon d'un chardon ?","De dizaines de petites fleurs en tube",["D'une seule fleur à pétales fins","De feuilles colorées","De poils sans rôle"],"C'est un capitule, comme chez la pâquerette."),
+('d',"À quoi sert le plumet des graines de chardon ?","À voyager avec le vent",["À boire la rosée","À s'accrocher aux pelages","À nourrir la jeune pousse"],"Une fois à terre, la graine se détache du plumet.")],
+'vesces':[
+('a',"Qu'est-ce qu'une vrille ?","Un fil qui s'enroule pour grimper",["Une racine qui sort de terre","Une épine recourbée","Une très longue étamine"],"Chez les pois, c'est le bout de la feuille qui s'est transformé."),
+('b',"Comment s'appelle le fruit des plantes de la famille du pois ?","Une gousse",["Une silique","Une baie","Un akène"],"Elle s'ouvre en deux moitiés, souvent d'un coup sec."),
+('c',"Comment s'appelle le grand pétale dressé d'une fleur de pois ?","L'étendard",["La carène","L'éperon","La spathe"],"Sur les côtés, deux ailes. En bas, la carène."),
+('d',"Que capturent les boules des racines chez les pois sauvages ?","L'azote de l'air",["L'eau de pluie","La lumière","Le sel du sol"],"Des bactéries y font le travail, en échange de sucre.")],
+'euphorbes':[
+('a',"Que faire si du lait d'euphorbe touche la peau ?","Laver à l'eau et au savon",["Frotter avec de la terre","Attendre que ça sèche","Le lécher pour l'enlever"],"Et surtout, ne pas se frotter les yeux."),
+('b',"Comment s'appelle le lait blanc d'une plante ?","Le latex",["Le nectar","La sève brute","La résine"],"Il coule quand la plante est blessée, et la protège."),
+('c',"Comment vérifier sans risque si une tige contient du lait ?","La casser avec un bâton",["La mordre du bout des dents","La presser sur sa peau","La sentir de très près"],"Une plante inconnue ne se met jamais à la bouche."),
+('d',"Combien de bosses compte le fruit d'une euphorbe ?","Trois",["Deux","Cinq","Sept"],"Chacune contient une graine, et éclate en séchant.")],
 'amarantes':[
 ('a',"Où se trouve l’aisselle d’une feuille ?","À la jonction de la feuille et de la tige",["À la pointe du limbe","Au centre de la racine","Tout au bout de l’épi"],"C’est un bon endroit où chercher de petits bouquets de fleurs."),
 ('b',"Que désigne le port d’une plante ?","Sa silhouette et la direction de ses tiges",["La couleur de sa fleur","La forme de ses graines","Le nombre de ses pétales"],"Pour le photographier, recule assez pour montrer la plante du sol à la pointe."),
