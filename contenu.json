@@ -1,7 +1,7 @@
 {
- "version": "essai-72",
+ "version": "essai-73",
  "date": "2027-01-02",
- "nouveautes": "Huit guides de comparaison de plus : laitues, renouées, orchidées, silènes, épilobes, coquelicots, herbes à brosse et herbes à doigts.",
+ "nouveautes": "Comestible ou toxique : 101 plantes de plus ont une réponse. 89 se mangent, 12 sont toxiques, avec la partie utilisée, les mois de récolte et les sources.",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -3604,7 +3604,7 @@
    "famille": "Plantaginacées",
    "rarete": "CC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "mur",
    "signes": [
@@ -3620,8 +3620,8 @@
     }
    ],
    "usage": [
-    "Pas assez de sources fiables pour la dire comestible.",
-    "Contente-toi de la regarder."
+    "Quelques jeunes feuilles, crues en salade ou cuites.",
+    "Le goût est discret. Lave-les bien, et jamais au bord d’une route."
    ],
    "anecdote": "Venue d'Asie, elle s'est échappée d'un jardin botanique au début du XIXe siècle et a conquis presque toute l'Europe.",
    "fleur": [
@@ -3633,7 +3633,11 @@
     6
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    1,
+    2,
+    3
+   ],
    "visible": [
     1,
     2,
@@ -3658,7 +3662,11 @@
     "Trottoir de l'avenue du Lauragais (février 2009)",
     "Partout, terre-pleins et pelouses (février 2007)"
    ],
-   "sources": [],
+   "sources": [
+    "Étude sur les usages des plantes près d’Ancône, Italie (PMC6364442)",
+    "Étude sur les plantes sauvages mangées en Dalmatie, Croatie (PMC11053949)",
+    "Étude sur les plantes sauvages mangées à Udhampur, Inde (PMC6263044)"
+   ],
    "vie": "annuelle",
    "car": {
     "p": [
@@ -6855,7 +6863,7 @@
    "famille": "Astéracées",
    "rarete": "CC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -6871,8 +6879,8 @@
     }
    ],
    "usage": [
-    "Une seule source dit ses jeunes tiges pelées comestibles : pas assez.",
-    "En attendant mieux, laisse-le aux chardonnerets."
+    "Jeunes feuilles sans leurs piquants et jeunes tiges pelées, cuites.",
+    "Gants obligatoires pour la cueillette."
    ],
    "anecdote": "Le chardonneret doit son nom aux chardons, car il raffole de leurs graines. Celui-ci sent le miel quand il est en fleur.",
    "fleur": [
@@ -6883,7 +6891,10 @@
     9
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    4,
+    5
+   ],
    "visible": [
     4,
     5,
@@ -6909,7 +6920,10 @@
     "Domaine de Candie (juin 2017)"
    ],
    "sources": [
-    "PFAF, Cirsium arvense"
+    "PFAF, Cirsium arvense",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Cirsium arvense",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)",
+    "Étude sur les plantes sauvages mangées en Basilicate, Italie (PMC5586000)"
    ],
    "sansphoto": true,
    "pique": true,
@@ -7302,7 +7316,7 @@
    "famille": "Astéracées",
    "rarete": "CC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -7318,8 +7332,8 @@
     }
    ],
    "usage": [
-    "Pas assez de sources fiables pour la dire comestible.",
-    "Contente-toi de la regarder."
+    "Jeunes feuilles de la rosette, crues en salade ou sautées à la poêle.",
+    "Lave-les bien, et jamais au bord d’une route."
    ],
    "anecdote": "À Montpellier, des chercheurs l'ont vue s'adapter au bitume en quelques générations : elle y fait davantage de graines lourdes, qui tombent à ses pieds au lieu de se perdre sur le goudron.",
    "fleur": [
@@ -7328,7 +7342,10 @@
     5
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    2,
+    3
+   ],
    "visible": [
     1,
     2,
@@ -7351,7 +7368,11 @@
     "Allée de Brienne, près de l'écluse (mars 2019)",
     "Allées des Demoiselles, bassins de radoub (mars 2010)"
    ],
-   "sources": [],
+   "sources": [
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Crepis sancta",
+    "Étude sur les plantes sauvages mangées près de Bologne (PMC4189172)",
+    "Étude sur les plantes sauvages mangées en Dalmatie, Croatie (PMC11053949)"
+   ],
    "sansphoto": true,
    "seve": true,
    "wiki": "Crepis",
@@ -7778,7 +7799,7 @@
    "famille": "Rosacées",
    "rarete": "CC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "ville",
    "signes": [
@@ -7794,8 +7815,8 @@
     }
    ],
    "usage": [
-    "Le fruit n'a aucun goût. Cuisine sauvage juge une confusion sans gravité, mais déconseille d'en manger beaucoup.",
-    "Bref, une fraise pour les yeux."
+    "Son fruit se mange cru, mais il n’a presque aucun goût.",
+    "Quelques-uns seulement : Cuisine sauvage déconseille d’en manger beaucoup."
    ],
    "anecdote": "Son ancien nom, Duchesnea, honore Antoine Duchesne. À dix-neuf ans, à Versailles, il écrivait déjà une histoire naturelle des fraisiers.",
    "lien": "https://cuisinesauvage.org/plante-du-mois-fraisier-des-bois-fraisier-des-indes/",
@@ -7816,7 +7837,13 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
    "visible": [
     2,
     3,
@@ -7844,7 +7871,10 @@
     "Rue des Azes, dans une pelouse (mai 2009)"
    ],
    "sources": [
-    "Cuisine sauvage, fraisier des bois et fraisier des Indes"
+    "Cuisine sauvage, fraisier des bois et fraisier des Indes",
+    "PFAF, Potentilla indica",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Potentilla indica",
+    "Étude sur les plantes sauvages mangées à Swat, Pakistan (PMC12874698)"
    ],
    "vie": "vivace",
    "car": {
@@ -8234,8 +8264,8 @@
    "famille": "Géraniacées",
    "rarete": "CC",
    "type": "herbe",
-   "statut": "inconnu",
-   "sosie": "possible",
+   "statut": "comestible",
+   "sosie": "danger",
    "scene": "colline",
    "signes": [
     "Légère odeur de musc quand on froisse une feuille.",
@@ -8255,8 +8285,8 @@
     }
    ],
    "usage": [
-    "Une seule source le dit comestible : pas assez.",
-    "Contente-toi de le sentir."
+    "Jeunes feuilles, crues ou cuites. Leur odeur de musc aide à le reconnaître.",
+    "Attention aux jeunes ciguës, mortelles : sans les fleurs roses et les longs becs, on ne cueille pas."
    ],
    "anecdote": "En grec, erodios veut dire héron, geranos la grue et pelargos la cigogne. Avec l'érodium, le géranium et le pélargonium, toute la famille est une volière.",
    "fleur": [
@@ -8273,7 +8303,10 @@
     5,
     6
    ],
-   "recolte": [],
+   "recolte": [
+    2,
+    3
+   ],
    "visible": [
     1,
     2,
@@ -8300,7 +8333,10 @@
     "Les Amidonniers, au pont du périphérique (mars 2008)"
    ],
    "sources": [
-    "PFAF, Erodium moschatum"
+    "PFAF, Erodium moschatum",
+    "Étude sur les plantes sauvages mangées dans le nord du Maroc (PMC12888713)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Erodium moschatum",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)"
    ],
    "vie": "annuelle",
    "car": {
@@ -9905,7 +9941,7 @@
    "famille": "Polygonacées",
    "rarete": "CC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "ville",
    "signes": [
@@ -9921,8 +9957,9 @@
     }
    ],
    "usage": [
-    "On l'a mangée en Asie, mais une source déconseille d'en manger souvent.",
-    "Dans le doute, on la laisse aux moineaux."
+    "Jeunes pousses, cuites comme un légume.",
+    "De temps en temps seulement : une source déconseille d’en manger souvent.",
+    "Vérifie l’absence de lait blanc : l’euphorbe maculée, toxique, pousse au même endroit."
    ],
    "anecdote": "Plus on la piétine, mieux elle pousse : ses concurrentes meurent sous les pas, pas elle. Les oiseaux adorent ses graines, d'où son nom.",
    "fleur": [
@@ -9938,7 +9975,11 @@
     12
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    3,
+    4,
+    5
+   ],
    "visible": [
     1,
     2,
@@ -9969,7 +10010,9 @@
    ],
    "sources": [
     "PFAF, Useful Weeds",
-    "Université Purdue, Famine Foods"
+    "Université Purdue, Famine Foods",
+    "Étude sur les plantes sauvages mangées au Cachemire (PMC11330618)",
+    "Étude sur les plantes sauvages mangées à Swat, Pakistan (PMC12874698)"
    ],
    "vie": "annuelle",
    "car": {
@@ -11531,7 +11574,7 @@
    "famille": "Astéracées",
    "rarete": "CC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -11547,8 +11590,7 @@
     }
    ],
    "usage": [
-    "Pas assez de sources fiables pour le dire comestible.",
-    "Contente-toi de le regarder."
+    "Feuilles de la rosette, cuites, puis passées à la poêle. Elles sont amères comme un pissenlit."
    ],
    "anecdote": "Il porte le nom de Jacques Daléchamps, médecin et botaniste lyonnais de la Renaissance. C'est une fleur de la Méditerranée, qui aime les talus chauds.",
    "fleur": [
@@ -11558,7 +11600,10 @@
     6
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    2,
+    3
+   ],
    "visible": [
     2,
     3,
@@ -11580,7 +11625,11 @@
     "Pech-David, coteau sud (mai 2004)",
     "Canal du Midi au pont des Demoiselles (mai 2017)"
    ],
-   "sources": [],
+   "sources": [
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Urospermum dalechampii",
+    "Étude sur la cueillette des Arbëreshë, Italie du Sud (PMC13364172)",
+    "Étude sur les plantes sauvages mangées en Sicile (2007)"
+   ],
    "seve": true,
    "repere": "Regarde les grosses fleurs jaune pâle.",
    "vie": "vivace",
@@ -11806,7 +11855,7 @@
    "famille": "Fabacées",
    "rarete": "CC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "toxique",
    "sosie": "possible",
    "scene": "ville",
    "signes": [
@@ -11827,8 +11876,8 @@
     }
    ],
    "usage": [
-    "Ses graines sont suspectes : elles contiennent des substances toxiques.",
-    "Ne les prends jamais pour des lentilles."
+    "Ses graines sont toxiques. Ne les prends jamais pour des lentilles.",
+    "On mange ses jeunes pousses dans certains pays, mais ici on la laisse aux bourdons."
    ],
    "anecdote": "En 1992, des chercheurs australiens ont donné l'alerte : ses graines décortiquées étaient vendues comme lentilles corail.",
    "fleur": [
@@ -11867,7 +11916,8 @@
     "Prairie de Pech-David (mai 2004)"
    ],
    "sources": [
-    "PFAF, Vicia sativa"
+    "PFAF, Vicia sativa",
+    "Université de Caroline du Nord, Vicia sativa"
    ],
    "repere": "Regarde la fleur rose vif.",
    "vie": "annuelle",
@@ -11945,7 +11995,7 @@
    "famille": "Poacées",
    "rarete": "CC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -11961,8 +12011,8 @@
     }
    ],
    "usage": [
-    "Pas assez de sources fiables pour la dire comestible.",
-    "Ses arêtes s'accrochent aux chaussettes et au pelage des chiens."
+    "Ses grains, cuits en soupe ou en bouillie. Ils sont petits et longs à trier.",
+    "Il faut enlever les arêtes, qui blessent la gorge et le pelage des chiens."
    ],
    "anecdote": "Ses graines marchent toutes seules. Leur arête se tord et se détord avec l'humidité, et les pousse vers une fissure du sol.",
    "guide": "herbes",
@@ -11976,7 +12026,11 @@
     6,
     7
    ],
-   "recolte": [],
+   "recolte": [
+    5,
+    6,
+    7
+   ],
    "visible": [
     3,
     4,
@@ -11996,7 +12050,10 @@
     "Bas de la digue à la Croix de Pierre, rive gauche (avril 2008)",
     "Friches de Montaudran (mai 2005)"
    ],
-   "sources": [],
+   "sources": [
+    "PFAF, Avena barbata",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Avena barbata"
+   ],
    "sansphoto": true,
    "vie": "annuelle",
    "car": {
@@ -12087,7 +12144,7 @@
    "famille": "Poacées",
    "rarete": "CC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -12103,8 +12160,8 @@
     }
    ],
    "usage": [
-    "Pas assez de sources fiables pour la dire comestible.",
-    "Ses arêtes piquantes peuvent blesser les chiens."
+    "Ses grains, cuits comme de l’avoine. On les mangeait surtout en temps de disette.",
+    "Il faut enlever les arêtes, qui blessent la gorge et le pelage des chiens."
    ],
    "anecdote": "En anglais, « semer sa folle avoine » veut dire faire des folies de jeunesse.",
    "guide": "herbes",
@@ -12118,7 +12175,11 @@
     6,
     7
    ],
-   "recolte": [],
+   "recolte": [
+    5,
+    6,
+    7
+   ],
    "visible": [
     3,
     4,
@@ -12138,7 +12199,10 @@
     "Pech-David (mai 2007)",
     "Falaises de Pech-David, en graines un 25 juin (2013)"
    ],
-   "sources": [],
+   "sources": [
+    "PFAF, Avena fatua",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Avena fatua"
+   ],
    "vie": "annuelle",
    "car": {
     "p": [
@@ -12526,7 +12590,7 @@
     }
    ],
    "usage": [
-    "Pas assez de sources fiables pour le dire comestible.",
+    "Les sources se contredisent. Ses rhizomes ont servi de tisane et de farine, mais la plante peut produire du cyanure.",
     "Essaie plutôt de compter ses doigts."
    ],
    "anecdote": "Cynodon veut dire « dent de chien », à cause de ses bourgeons pointus. Quand tout grille en août, il reste vert : ses racines descendent très profond.",
@@ -12562,7 +12626,11 @@
    "lieux": [
     "Partout sur les trottoirs (août 2020)"
    ],
-   "sources": [],
+   "sources": [
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Cynodon dactylon",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)",
+    "EFSA, recueil des plantes contenant des substances à surveiller (2012)"
+   ],
    "vie": "vivace",
    "car": {
     "p": [
@@ -12646,7 +12714,7 @@
    "famille": "Poacées",
    "rarete": "CC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -12662,8 +12730,8 @@
     }
    ],
    "usage": [
-    "Pas assez de sources fiables pour le dire comestible.",
-    "Son pollen est un grand coupable du rhume des foins."
+    "On mâchonne la base tendre et sucrée des jeunes tiges, puis on la recrache.",
+    "Jamais au bord d’un trottoir. Son pollen est un grand coupable du rhume des foins."
    ],
    "anecdote": "Dactyle veut dire « doigt ». Regarde-le de profil : une petite main en peluche, le pouce écarté.",
    "guide": "herbes",
@@ -12680,7 +12748,10 @@
     8,
     9
    ],
-   "recolte": [],
+   "recolte": [
+    4,
+    5
+   ],
    "visible": [
     1,
     2,
@@ -12710,7 +12781,11 @@
     "Friche de la Maourine (mars 2007)",
     "Talus du périphérique, en fleur un 13 janvier (2007)"
    ],
-   "sources": [],
+   "sources": [
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)",
+    "Étude sur les plantes sauvages mangées en Biélorussie (PMC3627636)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Dactylis glomerata"
+   ],
    "vie": "vivace",
    "car": {
     "p": [
@@ -15873,7 +15948,7 @@
    "famille": "Lamiacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "ville",
    "signes": [
@@ -15889,7 +15964,7 @@
     }
    ],
    "usage": [
-    "Une source fiable dit ses jeunes feuilles comestibles. Il en faut deux ici, alors on attend."
+    "Jeunes pousses, crues en salade ou cuites en soupe."
    ],
    "anecdote": "Certaines de ses fleurs ne s'ouvrent jamais. Bien fermées, elles se fécondent toutes seules quand les insectes manquent.",
    "guide": "messagers",
@@ -15900,7 +15975,11 @@
     5
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    2,
+    3,
+    4
+   ],
    "visible": [
     1,
     2,
@@ -15925,7 +16004,10 @@
     "Terre-pleins de la rue Roland-Garros (mars 2007)"
    ],
    "sources": [
-    "PFAF, Lamium amplexicaule"
+    "PFAF, Lamium amplexicaule",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Lamium amplexicaule",
+    "Étude sur les plantes sauvages mangées à Semnan, Iran (PMC11451187)",
+    "Étude sur les plantes sauvages mangées à Udhampur, Inde (PMC6263044)"
    ],
    "vie": "annuelle",
    "car": {
@@ -16633,7 +16715,7 @@
    "famille": "Amaryllidacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "danger",
    "scene": "ville",
    "signes": [
@@ -16649,8 +16731,9 @@
     }
    ],
    "usage": [
-    "Une source fiable dit ses feuilles et ses fleurs comestibles. Il en faut deux ici, alors on attend.",
-    "Sans odeur d'ail, c'est une autre plante, souvent toxique."
+    "Feuilles, fleurs et bulbe, crus ou cuits, comme un ail doux.",
+    "Sans odeur d’ail quand on froisse la feuille, on n’y touche pas : c’est une autre plante, souvent toxique.",
+    "Les ails sont dangereux pour les chiens et les chats."
    ],
    "anecdote": "Il fait tout à l'envers : il pousse en automne, reste vert l'hiver, fleurit dès mars, puis dort tout l'été sous la terre.",
    "guide": "hiver",
@@ -16659,7 +16742,11 @@
     4
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    2,
+    3,
+    4
+   ],
    "visible": [
     1,
     2,
@@ -16684,7 +16771,9 @@
     "Talus de l'avenue Camille-Pujol (mars 2009)"
    ],
    "sources": [
-    "PFAF, Allium neapolitanum"
+    "PFAF, Allium neapolitanum",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Allium neapolitanum",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)"
    ],
    "vie": "vivace",
    "car": {
@@ -19792,7 +19881,7 @@
    "famille": "Brassicacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "canal",
    "signes": [
@@ -19808,8 +19897,8 @@
     }
    ],
    "usage": [
-    "Pas assez de sources fiables pour la dire comestible.",
-    "Frotte un fruit mûr entre tes doigts : les deux peaux tombent, et la pièce d'argent apparaît."
+    "Jeunes feuilles cuites en soupe. Ses graines, piquantes, remplacent la moutarde.",
+    "Frotte un fruit mûr entre tes doigts : les deux peaux tombent, et la pièce d’argent apparaît."
    ],
    "anecdote": "Selon les pays, c'est la monnaie du pape, la pièce de Judas ou la fleur de lune.",
    "guide": "vies",
@@ -19829,7 +19918,10 @@
     11,
     12
    ],
-   "recolte": [],
+   "recolte": [
+    2,
+    3
+   ],
    "visible": [
     1,
     2,
@@ -19859,7 +19951,10 @@
     "Canal du Midi, avant le pont-canal (mars 2008)",
     "Voie ferrée de la rue Frédeau (avril 2005)"
    ],
-   "sources": [],
+   "sources": [
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Lunaria annua",
+    "Étude sur la cueillette dans la région de Biella, Italie (PMC12638624)"
+   ],
    "vie": "bisannuelle",
    "car": {
     "p": [
@@ -23480,7 +23575,7 @@
    "famille": "Crassulacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "toxique",
    "sosie": "aucun",
    "scene": "mur",
    "signes": [
@@ -23496,7 +23591,7 @@
     }
    ],
    "usage": [
-    "Elle brûle la bouche, d'où son nom, et peut donner mal au ventre.",
+    "Elle brûle la bouche, d’où son nom, et peut donner mal au ventre. Elle contient des alcaloïdes.",
     "Sa sève irrite certaines peaux. On la laisse au mur."
    ],
    "anecdote": "Quand il fait sec, elle vit à l'envers : elle ferme ses portes le jour et les ouvre la nuit, à la fraîche.",
@@ -23535,7 +23630,8 @@
     "Rue Pargaminières, au-dessus d'une enseigne (décembre 2007)"
    ],
    "sources": [
-    "PFAF, Sedum acre"
+    "PFAF, Sedum acre",
+    "EFSA, recueil des plantes contenant des substances à surveiller (2012)"
    ],
    "vie": "vivace",
    "car": {
@@ -23619,7 +23715,7 @@
    "famille": "Crassulacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "mur",
    "signes": [
@@ -23635,7 +23731,8 @@
     }
    ],
    "usage": [
-    "Une seule source la dit comestible. On attend une confirmation."
+    "Petites feuilles charnues, crues dans une salade.",
+    "Quelques-unes seulement : en quantité, elles donnent mal au ventre."
    ],
    "anecdote": "Une feuille tombée peut refaire une plante entière. C'est l'une des reines des toits végétalisés.",
    "guide": "clones",
@@ -23645,7 +23742,11 @@
     8
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    3,
+    4,
+    5
+   ],
    "visible": [
     1,
     2,
@@ -23673,7 +23774,9 @@
     "Pied d'une barrière, rue Georges-Picot (octobre 2020)"
    ],
    "sources": [
-    "PFAF, Sedum album"
+    "PFAF, Sedum album",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Sedum album",
+    "Étude sur les plantes sauvages mangées en Slovénie (PMC10934440)"
    ],
    "vie": "vivace",
    "car": {
@@ -23759,7 +23862,7 @@
    "famille": "Papavéracées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "toxique",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -23775,7 +23878,7 @@
     }
    ],
    "usage": [
-    "Ce n'est pas un légume.",
+    "Elle contient des alcaloïdes, dont la sanguinarine. Ce n’est pas un légume.",
     "En tisane, elle a des contre-indications sérieuses : on demande à un pharmacien."
    ],
    "anecdote": "De loin, on croirait une fumée qui sort du sol. C'est ce que dit son nom latin : « fumus terrae », la fumée de la terre.",
@@ -23818,7 +23921,8 @@
     "Voie ferrée, rue Louis-Vittet (avril 2010)"
    ],
    "sources": [
-    "PFAF, Fumaria officinalis"
+    "PFAF, Fumaria officinalis",
+    "EFSA, recueil des plantes contenant des substances à surveiller (2012)"
    ],
    "vie": "annuelle",
    "car": {
@@ -24183,7 +24287,7 @@
    "famille": "Caryophyllacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -24199,8 +24303,8 @@
     }
    ],
    "usage": [
-    "Aucune source fiable ne la dit comestible.",
-    "Elle contient des saponines, qui moussent comme du savon."
+    "Jeunes feuilles de la rosette, cuites, avant les fleurs.",
+    "Elle contient des saponines, qui moussent comme du savon : on la mange cuite, et un peu seulement."
    ],
    "anecdote": "Il y a des pieds mâles et des pieds femelles. Un champignon sait tricher : il force les femelles à fabriquer des étamines, et les remplit de ses spores.",
    "guide": "soi",
@@ -24215,7 +24319,10 @@
     10
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    3,
+    4
+   ],
    "visible": [
     2,
     3,
@@ -24243,7 +24350,10 @@
     "Friche de l'avenue du Lauragais (mars 2007)"
    ],
    "sources": [
-    "PFAF, Silene latifolia"
+    "PFAF, Silene latifolia",
+    "Étude sur les plantes sauvages mangées en Dalmatie, Croatie (PMC11053949)",
+    "Étude sur les légumes sauvages des îles de l’Adriatique (PMC6440087)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Silene latifolia"
    ],
    "repere": "Regarde les fleurs blanches.",
    "vie": "vivace",
@@ -24475,8 +24585,8 @@
    "famille": "Caprifoliacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
-   "sosie": "possible",
+   "statut": "comestible",
+   "sosie": "danger",
    "scene": "canal",
    "signes": [
     "Bouquets de petites fleurs rose pâle, très parfumées.",
@@ -24496,7 +24606,9 @@
     }
    ],
    "usage": [
-    "Sa racine sert en pharmacie, pour le sommeil. On ne la récolte pas soi-même."
+    "Jeunes feuilles, en salade ou cuites comme des épinards.",
+    "Sa racine est un médicament pour le sommeil. On ne la récolte pas soi-même.",
+    "Ses feuilles découpées rappellent la grande ciguë, mortelle : jamais sans les fleurs pour vérifier."
    ],
    "anecdote": "Sa racine séchée sent les vieilles chaussettes. Beaucoup de chats en sont fous et se roulent dessus.",
    "guide": "chimie",
@@ -24506,7 +24618,10 @@
     7
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    3,
+    4
+   ],
    "visible": [
     3,
     4,
@@ -24529,7 +24644,10 @@
     "Fossés du chemin des Étroits (mai 2017)"
    ],
    "sources": [
-    "PFAF, Valeriana officinalis"
+    "PFAF, Valeriana officinalis",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Valeriana officinalis",
+    "Étude sur les usages des plantes près d’Ancône, Italie (PMC6364442)",
+    "Étude sur les plantes sauvages mangées en Slovénie (PMC10934440)"
    ],
    "sansphoto": true,
    "vie": "vivace",
@@ -24615,7 +24733,7 @@
    "famille": "Lamiacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -24631,7 +24749,8 @@
     }
    ],
    "usage": [
-    "Une seule source la dit comestible. On attend une confirmation."
+    "Jeunes pousses, crues en salade ou cuites en soupe.",
+    "Très peu à la fois : elles sont amères."
    ],
    "anecdote": "Regarde la fleur de près : on dirait qu'on lui a coupé la lèvre du haut. C'est rare chez les Lamiacées, et c'est sa signature.",
    "guide": "clones",
@@ -24642,7 +24761,10 @@
     6
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    3,
+    4
+   ],
    "visible": [
     2,
     3,
@@ -24668,7 +24790,8 @@
     "Port de l'Embouchure (mars 2009)"
    ],
    "sources": [
-    "PFAF, Ajuga reptans"
+    "PFAF, Ajuga reptans",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Ajuga reptans"
    ],
    "vie": "vivace",
    "car": {
@@ -24753,7 +24876,7 @@
    "famille": "Plantaginacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "toxique",
    "sosie": "possible",
    "scene": "ville",
    "signes": [
@@ -24769,7 +24892,7 @@
     }
    ],
    "usage": [
-    "Une source la soupçonne d'être un peu toxique : on ne la mange pas."
+    "Elle contient un alcaloïde, et une autre source la dit un peu toxique. On ne la mange pas."
    ],
    "anecdote": "En 1742, un étudiant suédois en trouva une à cinq éperons. Linné, stupéfait, l'appela « peloria », le monstre. On sait depuis qu'un seul gène s'était endormi.",
    "guide": "abc",
@@ -24807,7 +24930,8 @@
     "Talus du périphérique, partout (octobre 2006)"
    ],
    "sources": [
-    "PFAF, Linaria vulgaris"
+    "PFAF, Linaria vulgaris",
+    "EFSA, recueil des plantes contenant des substances à surveiller (2012)"
    ],
    "vie": "vivace",
    "car": {
@@ -25039,7 +25163,7 @@
    "famille": "Boraginacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "toxique",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -25055,7 +25179,8 @@
     }
    ],
    "usage": [
-    "Beaucoup de plantes de sa famille abîment le foie : on ne la mange pas."
+    "Il contient des alcaloïdes qui abîment le foie.",
+    "Même en petite quantité, on ne le mange pas."
    ],
    "anecdote": "Son nom grec veut dire « oreille de souris », à cause de ses petites feuilles douces. Ses boutons sont souvent roses, et ses fleurs deviennent bleues.",
    "guide": "couleurs",
@@ -25091,7 +25216,10 @@
     "Talus du boulevard de la Méditerranée (avril 2007)",
     "Berges de l'Hers, à Montaudran (mars 2007)"
    ],
-   "sources": [],
+   "sources": [
+    "EFSA, recueil des plantes contenant des substances à surveiller (2012)",
+    "Toxins 2025, alcaloïdes du Myosotis arvensis (PMC12301031)"
+   ],
    "sansphoto": true,
    "vie": "annuelle",
    "car": {
@@ -25180,7 +25308,7 @@
    "famille": "Caprifoliacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -25196,7 +25324,7 @@
     }
    ],
    "usage": [
-    "Aucune source fiable ne la dit comestible."
+    "Jeunes feuilles cuites, en soupe, en omelette ou à la poêle."
    ],
    "anecdote": "Ses cousines s'appellent scabieuses, de « scabies », la gale en latin : on en frottait les boutons qui démangent.",
    "guide": "capitule",
@@ -25210,7 +25338,10 @@
     10
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    3,
+    4
+   ],
    "visible": [
     3,
     4,
@@ -25235,7 +25366,10 @@
     "Voie de bus, route de Narbonne (mai 2019)",
     "Pied d'un platane, quai du canal du Midi (avril 2005)"
    ],
-   "sources": [],
+   "sources": [
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Knautia arvensis",
+    "Étude sur la cueillette dans la région de Biella, Italie (PMC12638624)"
+   ],
    "vie": "vivace",
    "car": {
     "p": [
@@ -26563,7 +26697,7 @@
    "famille": "Caryophyllacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "mur",
    "signes": [
@@ -26579,7 +26713,8 @@
     }
    ],
    "usage": [
-    "Une seule source la dit comestible. On attend une confirmation."
+    "Jeunes pousses entières, cuites comme un légume.",
+    "Il en faut beaucoup pour une bouchée."
    ],
    "anecdote": "« Arenaria » vient du latin « arena », le sable. Le mot arène aussi : on couvrait de sable le sol où se battaient les gladiateurs.",
    "guide": "trottoir",
@@ -26591,7 +26726,11 @@
     6
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    2,
+    3,
+    4
+   ],
    "visible": [
     1,
     2,
@@ -26616,7 +26755,9 @@
     "Talus du pont-canal (juin 2008)"
    ],
    "sources": [
-    "PFAF, Arenaria serpyllifolia"
+    "PFAF, Arenaria serpyllifolia",
+    "Étude sur les plantes sauvages mangées au Cachemire (PMC11330618)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Arenaria serpyllifolia"
    ],
    "vie": "annuelle",
    "car": {
@@ -29237,7 +29378,7 @@
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -29253,7 +29394,7 @@
     }
    ],
    "usage": [
-    "Une seule étude, en Espagne, cite ses tiges tendres. On attend une confirmation."
+    "Feuilles de la rosette, cuites avec d’autres herbes. En Espagne, on mange aussi ses tiges tendres."
    ],
    "anecdote": "Son velours est un manteau contre la soif. Les poils retiennent une mince couche d'air humide, et renvoient une partie du soleil.",
    "guide": "boire",
@@ -29265,7 +29406,10 @@
     9
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    3,
+    4
+   ],
    "visible": [
     3,
     4,
@@ -29290,7 +29434,9 @@
     "Friche des Ponts-Jumeaux (juillet 2005)"
    ],
    "sources": [
-    "Revue des plantes sauvages mangées en Espagne (2006)"
+    "Revue des plantes sauvages mangées en Espagne (2006)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Andryala integrifolia",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)"
    ],
    "seve": true,
    "vie": "annuelle",
@@ -29375,7 +29521,7 @@
    "famille": "Astéracées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "danger",
    "scene": "ville",
    "signes": [
@@ -29396,7 +29542,9 @@
     }
    ],
    "usage": [
-    "Aucune source fiable ne la dit comestible."
+    "Toutes jeunes feuilles, crues ou cuites, avant que la tige monte.",
+    "En petite quantité. Plus âgée, elle est amère et son lait blanc devient suspect.",
+    "La laitue vireuse, toxique, lui ressemble."
    ],
    "anecdote": "Les créateurs de salades la croisent avec nos laitues. Elle résiste au mildiou, une maladie qui pourrit les feuilles.",
    "guide": "ancetres",
@@ -29411,7 +29559,10 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    5,
+    6
+   ],
    "visible": [
     5,
     6,
@@ -29432,7 +29583,11 @@
     "Trottoir de l'avenue de Lavaur (octobre 2020)",
     "Trottoir de la rue Bernard-Délicieux (juillet 2006)"
    ],
-   "sources": [],
+   "sources": [
+    "PFAF, Lactuca saligna",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Lactuca saligna"
+   ],
    "seve": true,
    "vie": "annuelle",
    "car": {
@@ -29659,7 +29814,7 @@
    "famille": "Lamiacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "toxique",
    "sosie": "aucun",
    "scene": "canal",
    "signes": [
@@ -29675,8 +29830,8 @@
     }
    ],
    "usage": [
-    "Une source ne cite que sa racine, mangée en temps de famine.",
-    "Elle agit sur la thyroïde : on n'en fait pas de tisane."
+    "Il agit sur la thyroïde : on n’en mange pas et on n’en fait pas de tisane.",
+    "Sa racine a été mangée en temps de famine, faute de mieux."
    ],
    "anecdote": "« Lycopus » veut dire « pied de loup », à cause de ses feuilles griffues. Son jus donne une teinture presque noire, qui tient bien sur la laine.",
    "guide": "familles",
@@ -29709,7 +29864,8 @@
     "Portes de l'écluse, boulevard des Minimes (juin 2005)"
    ],
    "sources": [
-    "PFAF, Lycopus europaeus"
+    "PFAF, Lycopus europaeus",
+    "EFSA, recueil des plantes contenant des substances à surveiller (2012)"
    ],
    "vie": "vivace",
    "car": {
@@ -29794,7 +29950,7 @@
    "famille": "Lamiacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -29815,7 +29971,7 @@
     }
    ],
    "usage": [
-    "Une seule source la dit comestible. On attend une confirmation."
+    "Jeunes feuilles cuites, ou pour parfumer un plat."
    ],
    "anecdote": "Mouillées, ses graines s'entourent d'une gelée. Autrefois, on en glissait une sous la paupière pour attraper les poussières. Ne le fais surtout pas.",
    "guide": "familles",
@@ -29828,7 +29984,11 @@
     10
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    2,
+    3,
+    4
+   ],
    "visible": [
     1,
     2,
@@ -29858,7 +30018,9 @@
     "Rue Léonard-de-Vinci (septembre 2020)"
    ],
    "sources": [
-    "PFAF, Salvia verbenaca"
+    "PFAF, Salvia verbenaca",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Salvia verbenaca",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)"
    ],
    "sansphoto": true,
    "vie": "vivace",
@@ -31219,7 +31381,7 @@
    "famille": "Violacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -31235,7 +31397,7 @@
     }
    ],
    "usage": [
-    "Une seule source la dit comestible. On attend une confirmation."
+    "Ses fleurs, crues ou confites au sucre, et ses jeunes feuilles."
    ],
    "anecdote": "Elle porte le nom de Ludwig Reichenbach, botaniste à Dresde. Comme les autres violettes, elle paie les fourmis en friandises pour qu'elles sèment ses graines.",
    "guide": "voyages",
@@ -31251,7 +31413,12 @@
     6,
     7
    ],
-   "recolte": [],
+   "recolte": [
+    2,
+    3,
+    4,
+    5
+   ],
    "visible": [
     2,
     3,
@@ -31278,7 +31445,8 @@
     "Bois des moulins, île du Ramier (avril 2010)"
    ],
    "sources": [
-    "PFAF, Viola reichenbachiana"
+    "PFAF, Viola reichenbachiana",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Viola reichenbachiana"
    ],
    "vie": "vivace",
    "car": {
@@ -31758,7 +31926,7 @@
    "famille": "Amaranthacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "ville",
    "signes": [
@@ -31774,7 +31942,8 @@
     }
    ],
    "usage": [
-    "Usage alimentaire non confirmé ici. Ne la cueille pas."
+    "Jeunes pousses et tiges tendres, toujours cuites.",
+    "Évite les sols très engraissés et les pieds d’arbres, où passent les chiens."
    ],
    "anecdote": "Amarante vient du grec et veut dire « qui ne se fane pas ». Coupés en été, ses épis gardent leur couleur tout l'hiver dans un vase.",
    "guide": "amarantes",
@@ -31787,7 +31956,11 @@
     10
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    4,
+    5,
+    6
+   ],
    "visible": [
     4,
     5,
@@ -31813,7 +31986,9 @@
    ],
    "sources": [
     "InfoFlora, Flora Helvetica 2018, Amaranthus deflexus",
-    "INRAE, Hypp, Amaranthus deflexus"
+    "INRAE, Hypp, Amaranthus deflexus",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Amaranthus deflexus",
+    "Revue sur les légumes sauvages des Basotho (PMC10378859)"
    ],
    "vie": "vivace",
    "car": {
@@ -31911,8 +32086,8 @@
     }
    ],
    "usage": [
-    "En Sicile, on la mange cuite. Ici, ne la cueille pas.",
-    "L'œnanthe, mortelle, pousse au même endroit. Et l'eau des fossés transmet la douve du foie."
+    "On la mange en Sicile, en Sardaigne et en Espagne, mais certaines sources la disent toxique. Ici, ne la cueille pas.",
+    "L’œnanthe, mortelle, pousse au même endroit. Et l’eau des fossés transmet la douve du foie."
    ],
    "anecdote": "On l'appelle faux cresson, car elle vit dans les mêmes ruisseaux. Le vrai cresson a des fleurs en croix, elle des ombelles.",
    "guide": "cigues",
@@ -31952,7 +32127,9 @@
    ],
    "sources": [
     "PFAF, Helosciadium nodiflorum",
-    "Étude sur les légumes sauvages de Sicile (2018)"
+    "Étude sur les légumes sauvages de Sicile (2018)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Helosciadium nodiflorum",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)"
    ],
    "vie": "vivace",
    "car": {
@@ -32338,7 +32515,7 @@
    "famille": "Boraginacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "toxique",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -32359,7 +32536,8 @@
     }
    ],
    "usage": [
-    "Beaucoup de plantes de sa famille abîment le foie : on ne la mange pas."
+    "Les buglosses peuvent contenir des alcaloïdes qui abîment le foie.",
+    "On ne la mange pas."
    ],
    "anecdote": "Buglosse vient du grec : « langue de bœuf ». Passe le doigt sur une feuille, tu comprendras tout de suite.",
    "guide": "defenses",
@@ -32395,7 +32573,9 @@
     "Sept-Deniers, terrains du TOAC (mars 2008)",
     "Chemin des Daturas, à Ginestous (avril 2005)"
    ],
-   "sources": [],
+   "sources": [
+    "EFSA, recueil des plantes contenant des substances à surveiller (2012)"
+   ],
    "vie": "annuelle",
    "car": {
     "p": [
@@ -32477,7 +32657,7 @@
    "famille": "Boraginacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "toxique",
    "sosie": "aucun",
    "scene": "ville",
    "signes": [
@@ -32498,7 +32678,8 @@
     }
    ],
    "usage": [
-    "Beaucoup de plantes de sa famille abîment le foie : on ne le mange pas."
+    "Les myosotis peuvent contenir des alcaloïdes qui abîment le foie.",
+    "On ne le mange pas."
    ],
    "anecdote": "Il fait toute sa vie entre la fin de l'hiver et le mois de mai. Quand la chaleur arrive, il n'y a déjà plus que ses graines.",
    "guide": "vies",
@@ -32530,7 +32711,9 @@
     "Quai Saint-Pierre (avril 2005)",
     "Ancien aérodrome de Montaudran (avril 2007)"
    ],
-   "sources": [],
+   "sources": [
+    "EFSA, recueil des plantes contenant des substances à surveiller (2012)"
+   ],
    "sansphoto": true,
    "vie": "annuelle",
    "car": {
@@ -32617,7 +32800,7 @@
    "famille": "Boraginacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "toxique",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -32638,7 +32821,8 @@
     }
    ],
    "usage": [
-    "Beaucoup de plantes de sa famille abîment le foie : on ne le mange pas."
+    "Les myosotis peuvent contenir des alcaloïdes qui abîment le foie.",
+    "On ne le mange pas."
    ],
    "anecdote": "Son bouton est rose et sa fleur bleue. En s'ouvrant, elle change l'acidité de ses cellules, et le pigment vire.",
    "guide": "couleurs",
@@ -32671,7 +32855,9 @@
     "Talus de la rue A.-Rambaud (mars 2008)",
     "Graviers du port de l'Embouchure (mars 2008)"
    ],
-   "sources": [],
+   "sources": [
+    "EFSA, recueil des plantes contenant des substances à surveiller (2012)"
+   ],
    "vie": "annuelle",
    "car": {
     "p": [
@@ -33278,7 +33464,7 @@
    "famille": "Crassulacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "mur",
    "signes": [
@@ -33294,8 +33480,8 @@
     }
    ],
    "usage": [
-    "Une seule source le dit comestible. On attend une confirmation.",
-    "Beaucoup d'un coup donne mal au ventre."
+    "Feuilles charnues, crues ou cuites.",
+    "Quelques-unes seulement : beaucoup d’un coup donne mal au ventre."
    ],
    "anecdote": "Arrache-le d'un mur et oublie-le sur une table : il fleurira quand même, des semaines plus tard, en buvant sa propre réserve.",
    "guide": "carbone",
@@ -33305,7 +33491,11 @@
     7
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    3,
+    4,
+    5
+   ],
    "visible": [
     1,
     2,
@@ -33334,7 +33524,9 @@
     "Falaise de Pech-David (juillet 2013)"
    ],
    "sources": [
-    "PFAF, Sedum sediforme"
+    "PFAF, Sedum sediforme",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Sedum sediforme",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)"
    ],
    "vie": "vivace",
    "car": {
@@ -34778,7 +34970,7 @@
    "famille": "Polygonacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "canal",
    "signes": [
@@ -34799,7 +34991,7 @@
     }
    ],
    "usage": [
-    "Une seule source la dit comestible. On attend une confirmation.",
+    "Jeunes feuilles cuites, en soupe ou pour envelopper une farce.",
     "Un peu seulement : son acide oxalique fatigue les reins."
    ],
    "anecdote": "Pour distinguer les patiences, les botanistes regardent le fruit à la loupe : compte les bosses et les dents. Ici, trois bosses et zéro dent.",
@@ -34814,7 +35006,11 @@
     8,
     9
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4,
+    5
+   ],
    "visible": [
     3,
     4,
@@ -34838,7 +35034,10 @@
     "Canal du Midi, à Ramonville (juillet 2013)"
    ],
    "sources": [
-    "PFAF, Rumex conglomeratus"
+    "PFAF, Rumex conglomeratus",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)",
+    "Étude sur les herbes sauvages de Crète (PMC9138012)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Rumex conglomeratus"
    ],
    "sansphoto": true,
    "vie": "vivace",
@@ -39568,7 +39767,7 @@
    "famille": "Poacées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "canal",
    "signes": [
@@ -39584,8 +39783,8 @@
     }
    ],
    "usage": [
-    "Une seule source le dit comestible. On attend une confirmation.",
-    "Et l'eau des villes ne se goûte pas."
+    "Jeunes pousses du printemps, et rhizome cuit comme une pomme de terre.",
+    "Jamais dans les eaux de la ville, souvent sales."
    ],
    "anecdote": "Sous l'eau, ses racines nettoient : des villages entiers épurent leurs eaux sales avec un simple champ de roseaux. Et la sagne couvre encore les cabanes de Camargue.",
    "guide": "racines",
@@ -39596,7 +39795,10 @@
     9
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    4,
+    5
+   ],
    "visible": [
     1,
     2,
@@ -39623,7 +39825,9 @@
     "Bord du canal du Midi, au pont-canal (juin 2010)"
    ],
    "sources": [
-    "PFAF, Phragmites australis"
+    "PFAF, Phragmites australis",
+    "Étude sur les plantes sauvages mangées en Carélie, Russie (PMC7466288)",
+    "Étude sur les plantes sauvages mangées en Estonie (PMC7278800)"
    ],
    "repere": "Regarde les plumeaux, au bord de l'eau.",
    "vie": "vivace",
@@ -40156,7 +40360,7 @@
    "famille": "Cypéracées",
    "rarete": "C",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "canal",
    "signes": [
@@ -40172,7 +40376,8 @@
     }
    ],
    "usage": [
-    "Une seule source le dit comestible. On attend une confirmation."
+    "Son rhizome parfumé, cuit ou comme épice.",
+    "Déterrer la plante la tue : laisse-la en terre."
    ],
    "anecdote": "Son rhizome sent la violette et le bois. Séché, il a longtemps servi aux parfumeurs, et à parfumer le linge.",
    "guide": "grimoires",
@@ -40186,7 +40391,10 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    9,
+    10
+   ],
    "visible": [
     5,
     6,
@@ -40208,7 +40416,8 @@
     "Jardin des plantes (octobre 2013)"
    ],
    "sources": [
-    "PFAF, Cyperus longus"
+    "PFAF, Cyperus longus",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)"
    ],
    "sansphoto": true,
    "vie": "vivace",
@@ -41101,7 +41310,7 @@
     }
    ],
    "usage": [
-    "Parfois cité comme aromate, mais une seule de nos sources le confirme.",
+    "Les sources se contredisent. On en parfume des soupes en Italie et en Slovénie, mais l’agence européenne signale des chevaux et des vaches malades.",
     "Déconseillé pendant une grossesse, avec une épilepsie ou des reins malades."
    ],
    "anecdote": "Avant le houblon, les Anglais s'en servaient pour parfumer et clarifier la bière.",
@@ -41147,7 +41356,10 @@
     "Jardin des plantes (mars 2019)"
    ],
    "sources": [
-    "PFAF, Glechoma hederacea"
+    "PFAF, Glechoma hederacea",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Glechoma hederacea",
+    "Étude sur les plantes sauvages mangées en Slovénie (PMC10934440)",
+    "EFSA, recueil des plantes contenant des substances à surveiller (2012)"
    ],
    "vie": "vivace",
    "photos": [
@@ -41387,7 +41599,7 @@
    "famille": "Lamiacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "canal",
    "signes": [
@@ -41408,7 +41620,7 @@
     }
    ],
    "usage": [
-    "Pas assez de sources pour la dire comestible."
+    "Jeunes pousses cuites, avant la fleur. Les enfants sucent aussi le sucre de ses fleurs."
    ],
    "anecdote": "Quand un bourdon entre dans la fleur, la lèvre du haut lui dépose le pollen sur le dos, là où il se nettoie mal.",
    "guide": "orties",
@@ -41424,7 +41636,11 @@
     7,
     8
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4,
+    5
+   ],
    "visible": [
     2,
     3,
@@ -41451,7 +41667,9 @@
     "Garonne, à Empalot (avril 2016)"
    ],
    "sources": [
-    "PFAF, Lamium maculatum"
+    "PFAF, Lamium maculatum",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Lamium maculatum",
+    "Étude sur les fleurs mangées autour de la Méditerranée (PMC9736219)"
    ],
    "vie": "vivace",
    "photos": [
@@ -41726,8 +41944,8 @@
     }
    ],
    "usage": [
-    "Une seule de nos sources cite ses jeunes feuilles. On attend une confirmation.",
-    "Elle peut irriter la peau des personnes allergiques aux Astéracées."
+    "Les sources se contredisent. On mange ses jeunes feuilles en Italie et en Croatie, mais l’agence européenne y signale des alcaloïdes mauvais pour le foie.",
+    "Dans le doute, on s’abstient. Elle peut aussi irriter la peau des personnes allergiques aux Astéracées."
    ],
    "anecdote": "« Un peu, beaucoup, passionnément » : chaque pétale qu'on arrache est en fait une fleur entière.",
    "guide": "marguerites",
@@ -41769,7 +41987,10 @@
     "Piste cyclable de Montaudran (mai 2011)"
    ],
    "sources": [
-    "PFAF, Leucanthemum vulgare"
+    "PFAF, Leucanthemum vulgare",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Leucanthemum vulgare",
+    "Étude sur les plantes sauvages mangées en Dalmatie, Croatie (PMC11053949)",
+    "EFSA, recueil des plantes contenant des substances à surveiller (2012)"
    ],
    "vie": "vivace",
    "car": {
@@ -41856,7 +42077,7 @@
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "colline",
    "signes": [
@@ -41877,8 +42098,8 @@
     }
    ],
    "usage": [
-    "On connaît sa tisane, mais une seule de nos sources la confirme pour la plante sauvage.",
-    "À éviter avec une allergie aux Astéracées, comme l'ambroisie."
+    "Ses fleurs en tisane, comme la camomille du commerce.",
+    "À éviter avec une allergie aux Astéracées, comme l’ambroisie."
    ],
    "anecdote": "Son huile est bleue, d'un bleu d'encre. La couleur n'existe pas dans la fleur : elle naît pendant la distillation.",
    "guide": "marguerites",
@@ -41894,7 +42115,11 @@
     7,
     8
    ],
-   "recolte": [],
+   "recolte": [
+    4,
+    5,
+    6
+   ],
    "visible": [
     2,
     3,
@@ -41919,7 +42144,9 @@
     "Parking des Jardins du Muséum (mai 2009)"
    ],
    "sources": [
-    "PFAF, Matricaria recutita"
+    "PFAF, Matricaria recutita",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Matricaria chamomilla",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)"
    ],
    "vie": "annuelle",
    "car": {
@@ -43433,7 +43660,7 @@
    "famille": "Équisétacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "toxique",
    "sosie": "danger",
    "scene": "canal",
    "signes": [
@@ -43454,8 +43681,8 @@
     }
    ],
    "usage": [
-    "On ne la mange pas : elle détruit une vitamine, la B1.",
-    "On la trouve en tisane au commerce. Sauvage, on la confond trop avec la prêle des marais."
+    "On ne la mange pas : en quantité, elle détruit une vitamine, la B1. Elle est dangereuse pour les chevaux.",
+    "On la trouve en tisane au commerce. Sauvage, on la confond trop avec la prêle des marais, plus toxique."
    ],
    "anecdote": "Ses spores ont quatre petits bras. Ils s'enroulent à l'humidité et se déplient au sec : les spores marchent et sautent.",
    "guide": "generations",
@@ -43494,7 +43721,8 @@
     "Talus du Bazacle (mai 2008)"
    ],
    "sources": [
-    "PFAF, Equisetum arvense"
+    "PFAF, Equisetum arvense",
+    "Université de Caroline du Nord, Equisetum arvense"
    ],
    "vie": "vivace",
    "car": {
@@ -45515,7 +45743,7 @@
    "famille": "Lythracées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "canal",
    "signes": [
@@ -45531,7 +45759,8 @@
     }
    ],
    "usage": [
-    "Pas assez de sources pour la dire comestible."
+    "Jeunes pousses et feuilles, cuites ou en salade.",
+    "Jamais dans les eaux de la ville, souvent sales."
    ],
    "anecdote": "Elle a trois sortes de fleurs, à pistil court, moyen ou long. Darwin en était fou : une fleur ne se marie bien qu'avec une autre longueur.",
    "guide": "soi",
@@ -45546,7 +45775,10 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    4,
+    5
+   ],
    "visible": [
     4,
     5,
@@ -45570,7 +45802,9 @@
     "Déversoir de Montaudran (août 2010)"
    ],
    "sources": [
-    "PFAF, Lythrum salicaria"
+    "PFAF, Lythrum salicaria",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Lythrum salicaria",
+    "Étude sur les légumes sauvages de Sicile (2018)"
    ],
    "vie": "vivace",
    "car": {
@@ -46237,7 +46471,7 @@
    "famille": "Lamiacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -46253,8 +46487,8 @@
     }
    ],
    "usage": [
-    "Son goût fort et amer a parfumé des bières et des vins.",
-    "Une seule source le dit : on se contente de la sentir."
+    "Jeunes feuilles cuites, en beignets, en omelette ou en soupe.",
+    "Son goût est fort et un peu amer."
    ],
    "anecdote": "Appuie doucement au fond de la fleur avec un brin d'herbe : deux étamines s'abaissent. C'est ainsi qu'elle poudre le dos des abeilles.",
    "fleur": [
@@ -46268,7 +46502,11 @@
     7,
     8
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4,
+    5
+   ],
    "visible": [
     3,
     4,
@@ -46291,7 +46529,10 @@
     "Cour d'immeubles, rue Pierre-Cazeneuve (mai 2005)"
    ],
    "sources": [
-    "PFAF, Salvia pratensis"
+    "PFAF, Salvia pratensis",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Salvia pratensis",
+    "Étude sur les plantes sauvages mangées en Slovénie (PMC10934440)",
+    "Étude sur les plantes sauvages mangées près de Bologne (PMC4189172)"
    ],
    "vie": "vivace",
    "car": {
@@ -46802,7 +47043,7 @@
    "famille": "Caprifoliacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -46818,8 +47059,8 @@
     }
    ],
    "usage": [
-    "Une seule source parle de ses feuilles, sans détail.",
-    "On la laisse aux papillons, qui l'adorent."
+    "Jeunes feuilles cuites en soupe.",
+    "Laisse les fleurs aux papillons, qui l’adorent."
    ],
    "anecdote": "Son nom vient de la gale, « scabies » en latin. On croyait autrefois que les scabieuses la guérissaient.",
    "fleur": [
@@ -46836,7 +47077,11 @@
     10,
     11
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4,
+    5
+   ],
    "visible": [
     3,
     4,
@@ -46862,7 +47107,9 @@
     "Entre le pont-canal et l'université (juillet 2006)"
    ],
    "sources": [
-    "PFAF, Scabiosa columbaria"
+    "PFAF, Scabiosa columbaria",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Scabiosa columbaria",
+    "Étude sur la cueillette dans la région de Biella, Italie (PMC12638624)"
    ],
    "vie": "vivace",
    "car": {
@@ -46944,7 +47191,7 @@
    "famille": "Rubiacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -46960,8 +47207,7 @@
     }
    ],
    "usage": [
-    "Il a servi à colorer des fromages en jaune.",
-    "Une seule source le dit mangeable : on le sent, c'est tout."
+    "Ses fleurs en tisane, et ses jeunes pousses cuites. Elles servaient aussi à cailler le lait."
    ],
    "anecdote": "On l'appelle aussi caille-lait : on disait que ses fleurs faisaient tourner le lait en fromage. Sa racine, elle, teint en rouge.",
    "fleur": [
@@ -46977,7 +47223,11 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    5,
+    6,
+    7
+   ],
    "visible": [
     4,
     5,
@@ -47000,7 +47250,9 @@
     "Friche de la rue Cervantès (août 2006)"
    ],
    "sources": [
-    "PFAF, Galium verum"
+    "PFAF, Galium verum",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Galium verum",
+    "Étude sur les plantes sauvages mangées en Slovénie (PMC10934440)"
    ],
    "vie": "vivace",
    "car": {
@@ -47085,7 +47337,7 @@
    "famille": "Lamiacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "canal",
    "signes": [
@@ -47101,8 +47353,8 @@
     }
    ],
    "usage": [
-    "Ses tubercules ont nourri des gens dans les années de faim.",
-    "Une seule source le confirme, et déterrer une sauvage la tue."
+    "Ses tubercules, crus ou cuits. Ils ont nourri des gens dans les années de faim.",
+    "Déterrer la plante la tue : laisse-la en terre."
    ],
    "anecdote": "Le crosne, ce petit légume tout en bourrelets, est son cousin : c'est aussi le tubercule d'une épiaire, venue d'Asie.",
    "fleur": [
@@ -47118,7 +47370,10 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    9,
+    10
+   ],
    "visible": [
     5,
     6,
@@ -47140,7 +47395,9 @@
     "Garonne, en aval du pont des Catalans (octobre 2007)"
    ],
    "sources": [
-    "PFAF, Stachys palustris"
+    "PFAF, Stachys palustris",
+    "Étude sur les plantes sauvages mangées en Pologne en 1948 (PMC2275233)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Stachys palustris"
    ],
    "vie": "vivace",
    "car": {
@@ -47221,7 +47478,7 @@
    "famille": "Amaranthacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "danger",
    "scene": "ville",
    "signes": [
@@ -47242,7 +47499,8 @@
     }
    ],
    "usage": [
-    "Ses feuilles peuvent accumuler des nitrates. Garde-la en photo."
+    "Jeunes feuilles cuites, comme des épinards.",
+    "Ses feuilles peuvent accumuler des nitrates : jamais près d’un champ ou d’un massif engraissé."
    ],
    "anecdote": "Quand le pied sec se détache, le vent peut rouler toute la boule de rameaux et disperser ses graines.",
    "guide": "amarantes",
@@ -47258,7 +47516,11 @@
     10,
     11
    ],
-   "recolte": [],
+   "recolte": [
+    5,
+    6,
+    7
+   ],
    "visible": [
     5,
     6,
@@ -47282,7 +47544,8 @@
    ],
    "sources": [
     "PFAF, Amaranthus albus",
-    "InfoFlora, Flora Helvetica 2018, Amaranthus albus"
+    "InfoFlora, Flora Helvetica 2018, Amaranthus albus",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Amaranthus albus"
    ],
    "vie": "annuelle",
    "photos": [
@@ -52206,7 +52469,7 @@
    "famille": "Plantaginacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "mur",
    "signes": [
@@ -52222,7 +52485,8 @@
     }
    ],
    "usage": [
-    "Les usages que j’ai trouvés ne suffisent pas à confirmer que tu peux en manger. Garde-le en photo."
+    "Ses fleurs, surtout pour décorer une assiette. Elles sont plutôt amères.",
+    "Jamais celles d’un massif ou d’un fleuriste : elles peuvent être traitées."
    ],
    "anecdote": "Un gros bourdon a assez de poids pour abaisser la lèvre inférieure et entrer dans la fleur. La bouche se referme derrière lui.",
    "guide": "messagers",
@@ -52246,7 +52510,14 @@
     10,
     11
    ],
-   "recolte": [],
+   "recolte": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
    "visible": [
     1,
     2,
@@ -52278,7 +52549,9 @@
    ],
    "sources": [
     "PFAF, Antirrhinum majus",
-    "InfoFlora, Flora Helvetica 2018, Antirrhinum majus"
+    "InfoFlora, Flora Helvetica 2018, Antirrhinum majus",
+    "Université de Caroline du Nord, Antirrhinum majus",
+    "Étude sur les plantes sauvages mangées dans le Ripollès, Catalogne (PMC5073412)"
    ],
    "vie": "vivace",
    "photos": [
@@ -52504,7 +52777,7 @@
    "famille": "Plantaginacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "canal",
    "signes": [
@@ -52520,7 +52793,8 @@
     }
    ],
    "usage": [
-    "Des usages des feuilles sont décrits. L’identification et la qualité de l’eau restent incertaines. Ne la mange pas."
+    "Jeunes pousses et feuilles, un peu amères, comme du cresson. Toujours bien cuites : crues, elles peuvent transmettre la douve, un parasite du foie.",
+    "Jamais dans les eaux de la ville, souvent sales."
    ],
    "anecdote": "Une tige couchée peut s’enraciner à plusieurs endroits. Sur la berge, suis-la des yeux pour voir où repart chaque bouquet.",
    "guide": "feuilles",
@@ -52538,7 +52812,11 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4,
+    5
+   ],
    "visible": [
     1,
     2,
@@ -52567,7 +52845,8 @@
    ],
    "sources": [
     "PFAF, Veronica beccabunga",
-    "InfoFlora, Flora Helvetica 2018, Veronica beccabunga"
+    "InfoFlora, Flora Helvetica 2018, Veronica beccabunga",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Veronica beccabunga"
    ],
    "vie": "vivace",
    "photos": [
@@ -52957,7 +53236,7 @@
    "famille": "Apiacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "danger",
    "scene": "mur",
    "signes": [
@@ -52973,7 +53252,9 @@
     }
    ],
    "usage": [
-    "Les ciguës peuvent lui ressembler et le persil lui-même est toxique en excès, notamment en huile essentielle. Ne cueille pas un pied trouvé dans la rue."
+    "C’est le persil de la cuisine : ses feuilles parfument les plats.",
+    "Ne cueille pas un pied trouvé dans la rue : la petite ciguë, toxique, lui ressemble beaucoup.",
+    "Jamais en grande quantité ni en huile essentielle, surtout pendant une grossesse."
    ],
    "anecdote": "Au quai Viguerie, les observateurs ont retrouvé du persil au pied des briques en novembre, à cinq ans d’intervalle.",
    "guide": "cigues",
@@ -52989,7 +53270,12 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4,
+    5,
+    6
+   ],
    "visible": [
     1,
     2,
@@ -53020,7 +53306,8 @@
    "sources": [
     "PFAF, Petroselinum crispum",
     "Anses, Plantes toxiques et plantes comestibles, attention aux confusions",
-    "InfoFlora, Flora Helvetica 2018, Petroselinum crispum"
+    "InfoFlora, Flora Helvetica 2018, Petroselinum crispum",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Petroselinum crispum"
    ],
    "vie": "bisannuelle",
    "photos": [
@@ -54832,7 +55119,7 @@
    "famille": "Résédacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "mur",
    "signes": [
@@ -54848,7 +55135,8 @@
     }
    ],
    "usage": [
-    "Un usage des jeunes feuilles est signalé, sans confirmation suffisante. Garde-les en photo."
+    "Jeunes feuilles et pousses, cuites.",
+    "En petite quantité : son usage reste peu courant."
    ],
    "anecdote": "À la loupe, les pétales semblent taillés aux ciseaux. Leurs divisions ne sont même pas toutes de la même longueur.",
    "guide": "fleur",
@@ -54870,7 +55158,10 @@
     10,
     11
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4
+   ],
    "visible": [
     1,
     2,
@@ -54901,7 +55192,8 @@
    ],
    "sources": [
     "PFAF, Reseda lutea",
-    "InfoFlora, Flora Helvetica 2018, Reseda lutea"
+    "InfoFlora, Flora Helvetica 2018, Reseda lutea",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Reseda lutea"
    ],
    "vie": "vivace",
    "photos": [
@@ -57076,7 +57368,7 @@
    "famille": "Rosacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "canal",
    "signes": [
@@ -57092,7 +57384,8 @@
     }
    ],
    "usage": [
-    "Des usages en infusion sont rapportés, avec des risques digestifs à forte dose. Laisse-la sur place."
+    "Feuilles et fleurs en tisane. En Italie, les feuilles vont aussi dans les soupes.",
+    "Pas trop : ses tanins peuvent déranger la digestion."
    ],
    "anecdote": "Regarde sous les fleurs ouvertes. Des petits fruits attendent déjà qu’un pelage ou un bas de pantalon les emporte.",
    "guide": "voyages",
@@ -57109,7 +57402,12 @@
     10,
     11
    ],
-   "recolte": [],
+   "recolte": [
+    5,
+    6,
+    7,
+    8
+   ],
    "visible": [
     3,
     4,
@@ -57135,7 +57433,8 @@
    ],
    "sources": [
     "PFAF, Agrimonia eupatoria",
-    "InfoFlora, Flora Helvetica 2018, Agrimonia eupatoria"
+    "InfoFlora, Flora Helvetica 2018, Agrimonia eupatoria",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Agrimonia eupatoria"
    ],
    "vie": "vivace",
    "photos": [
@@ -58538,7 +58837,7 @@
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "canal",
    "signes": [
@@ -58554,7 +58853,8 @@
     }
    ],
    "usage": [
-    "Sa comestibilité reste incertaine. Ne la récolte pas pour une salade."
+    "Jeunes feuilles de la rosette, cuites ou crues en salade.",
+    "Lave-les bien, et jamais au bord d’une route."
    ],
    "anecdote": "Pour voir les soies, cadre le dessous d’une tête devant une zone sombre. Les poils clairs se détachent sur le fond.",
    "guide": "pissenlits",
@@ -58572,7 +58872,10 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4
+   ],
    "visible": [
     3,
     4,
@@ -58597,7 +58900,9 @@
    ],
    "sources": [
     "Native Plant Trust, Go Botany, Crepis setosa",
-    "InfoFlora, Flora Helvetica 2018, Crepis setosa"
+    "InfoFlora, Flora Helvetica 2018, Crepis setosa",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Crepis setosa",
+    "Plants 2022, revue sur les Crepis"
    ],
    "vie": "annuelle",
    "photos": [
@@ -58692,7 +58997,7 @@
    "famille": "Brassicacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "ville",
    "signes": [
@@ -58708,7 +59013,8 @@
     }
    ],
    "usage": [
-    "Des usages des jeunes feuilles sont rapportés, sans confirmation indépendante suffisante. Ne les goûte pas."
+    "Feuilles de la rosette, crues ou cuites, au goût piquant de cresson.",
+    "Lave-les bien, et jamais au bord d’une route."
    ],
    "anecdote": "Sur la même grappe, tu peux suivre le passage de la fleur au fruit. Regarde tout en bas pour trouver les petits disques déjà formés.",
    "guide": "fruits",
@@ -58723,7 +59029,11 @@
     7,
     8
    ],
-   "recolte": [],
+   "recolte": [
+    2,
+    3,
+    4
+   ],
    "visible": [
     2,
     3,
@@ -58748,7 +59058,8 @@
    ],
    "sources": [
     "PFAF, Lepidium campestre",
-    "InfoFlora, Flora Helvetica 2018, Lepidium campestre"
+    "InfoFlora, Flora Helvetica 2018, Lepidium campestre",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Lepidium campestre"
    ],
    "vie": "annuelle",
    "photos": [
@@ -61712,7 +62023,7 @@
    "famille": "Onagracées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "canal",
    "signes": [
@@ -61728,7 +62039,8 @@
     }
    ],
    "usage": [
-    "Je n’ai pas assez de sources concordantes pour conseiller de le consommer."
+    "Jeunes feuilles et pousses, en salade ou en soupe.",
+    "On le vend aussi en tisane. Demande à un pharmacien avant d’en boire."
    ],
    "anecdote": "Sous une fleur minuscule se trouve déjà une longue pièce verte. C’est l’ovaire. Il deviendra une capsule pleine de graines à aigrette.",
    "guide": "voyages",
@@ -61744,7 +62056,10 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    4,
+    5
+   ],
    "visible": [
     3,
     4,
@@ -61770,7 +62085,8 @@
    ],
    "sources": [
     "PFAF, Epilobium parviflorum",
-    "InfoFlora, Flora Helvetica 2018, Epilobium parviflorum"
+    "InfoFlora, Flora Helvetica 2018, Epilobium parviflorum",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Epilobium parviflorum"
    ],
    "vie": "vivace",
    "photos": [
@@ -62009,7 +62325,7 @@
    "famille": "Violacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "colline",
    "signes": [
@@ -62025,7 +62341,7 @@
     }
    ],
    "usage": [
-    "La couleur seule ne permet pas de l’identifier. Garde cette violette pour l’observation."
+    "Ses fleurs, en confiture ou en salade, et ses jeunes feuilles."
    ],
    "anecdote": "Cherche derrière la fleur. L’un des pétales se prolonge en une petite poche, l’éperon, où s’accumule le nectar.",
    "guide": "clones",
@@ -62040,7 +62356,12 @@
     5,
     6
    ],
-   "recolte": [],
+   "recolte": [
+    1,
+    2,
+    3,
+    4
+   ],
    "visible": [
     1,
     2,
@@ -62070,7 +62391,9 @@
     "Pelouses de la rue du Férétra (février 2020)"
    ],
    "sources": [
-    "InfoFlora, Flora Helvetica 2018, Viola alba"
+    "InfoFlora, Flora Helvetica 2018, Viola alba",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Viola alba",
+    "Étude sur les fleurs mangées autour de la Méditerranée (PMC9736219)"
    ],
    "vie": "vivace",
    "photos": [
@@ -62780,7 +63103,7 @@
    "famille": "Brassicacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "ville",
    "signes": [
@@ -62796,7 +63119,8 @@
     }
    ],
    "usage": [
-    "Certaines sous-espèces sont citées comme légumes. Je n’ai pas assez d’éléments sur la plante observée ici."
+    "Jeunes feuilles cuites, seules ou avec d’autres herbes.",
+    "Lave-les bien, et jamais au bord d’une route."
    ],
    "anecdote": "La partie renflée du fruit ressemble à une petite poire sur un manche. C’est elle qui donne à la grappe son aspect bosselé.",
    "guide": "fruits",
@@ -62819,7 +63143,11 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    2,
+    3,
+    4
+   ],
    "visible": [
     1,
     2,
@@ -62847,7 +63175,9 @@
    ],
    "sources": [
     "The wild taxa utilized as vegetables in Sicily, PMC5813353, sous-espèce orientale",
-    "InfoFlora, Flora Helvetica 2018, Rapistrum rugosum"
+    "InfoFlora, Flora Helvetica 2018, Rapistrum rugosum",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Rapistrum rugosum",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)"
    ],
    "vie": "annuelle",
    "photos": [
@@ -63263,7 +63593,7 @@
    "famille": "Brassicacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "ville",
    "signes": [
@@ -63279,7 +63609,8 @@
     }
    ],
    "usage": [
-    "Une source mentionne ses feuilles. Je n’ai pas de seconde confirmation suffisante pour en conseiller la consommation."
+    "Feuilles crues, en petite quantité : elles piquent et sentent fort le cresson.",
+    "Il pousse au ras des trottoirs, là où passent les chiens. Ne cueille pas là."
    ],
    "anecdote": "Cherche les fruits à la base d’une feuille. Leur silhouette de deux petites boules accolées explique le mot « didyme », qui signifie double.",
    "guide": "trottoir",
@@ -63306,7 +63637,12 @@
     11,
     12
    ],
-   "recolte": [],
+   "recolte": [
+    2,
+    3,
+    4,
+    5
+   ],
    "visible": [
     1,
     2,
@@ -63336,7 +63672,8 @@
    ],
    "sources": [
     "PFAF, Coronopus didymus",
-    "Native Plant Trust, Go Botany, Lepidium didymum"
+    "Native Plant Trust, Go Botany, Lepidium didymum",
+    "Étude sur les plantes sauvages mangées à Misiones, Argentine (PMC4673098)"
    ],
    "vie": "annuelle",
    "photos": [
@@ -65799,7 +66136,7 @@
    "famille": "Poacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "ville",
    "signes": [
@@ -65815,6 +66152,7 @@
     }
    ],
    "usage": [
+    "On mâchonne la base tendre et sucrée des jeunes tiges, puis on la recrache.",
     "Son pollen peut déclencher des allergies. Évite de secouer un épi devant ton visage."
    ],
    "anecdote": "Le cylindre ressemble à un épi simple. De très petits rameaux se cachent contre son axe et en font une panicule très serrée.",
@@ -65832,7 +66170,10 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    5,
+    6
+   ],
    "visible": [
     2,
     3,
@@ -65860,7 +66201,9 @@
    "sources": [
     "PFAF, Phleum pratense",
     "Native Plant Trust, Go Botany, Phleum pratense",
-    "InfoFlora, Flora Helvetica 2018, Phleum pratense"
+    "InfoFlora, Flora Helvetica 2018, Phleum pratense",
+    "Étude sur les plantes sauvages mangées en Estonie (PMC7278800)",
+    "Étude sur les plantes sauvages mangées en Carélie, Russie (PMC7466288)"
    ],
    "vie": "vivace",
    "photos": [
@@ -66857,7 +67200,7 @@
    "famille": "Amaranthacées",
    "rarete": "RR",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "canal",
    "signes": [
@@ -66873,7 +67216,8 @@
     }
    ],
    "usage": [
-    "La forme des feuilles varie beaucoup le long de la tige. Garde cette observation en photo, sans cueillette."
+    "Jeunes feuilles cuites, comme des épinards.",
+    "Ses feuilles peuvent accumuler des nitrates : évite les sols engraissés."
    ],
    "anecdote": "Les deux pièces qui se referment autour du fruit s’appellent des bractéoles. Sur la plante sèche, elles sont souvent plus faciles à repérer que les fleurs.",
    "guide": "amarantes",
@@ -66887,7 +67231,11 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    5,
+    6,
+    7
+   ],
    "visible": [
     5,
     6,
@@ -66910,7 +67258,9 @@
    ],
    "sources": [
     "InfoFlora, Flora Helvetica 2018, Atriplex patula",
-    "PFAF, Atriplex patula"
+    "PFAF, Atriplex patula",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Atriplex patula",
+    "Étude sur les plantes sauvages mangées en Carélie, Russie (PMC7466288)"
    ],
    "vie": "annuelle",
    "photos": [
@@ -67003,7 +67353,7 @@
    "famille": "Amaranthacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "canal",
    "signes": [
@@ -67019,7 +67369,8 @@
     }
    ],
    "usage": [
-    "Aucun usage alimentaire retenu pour cette carte. Ne te fie pas à son air d’épinard."
+    "Jeunes feuilles cuites, en soupe, comme des épinards.",
+    "Ses feuilles peuvent accumuler des nitrates : évite les sols engraissés."
    ],
    "anecdote": "Son nom suggère une plante plaquée au sol. Pour la reconnaître, la base des grandes feuilles est bien plus utile que la hauteur des tiges.",
    "guide": "amarantes",
@@ -67035,7 +67386,11 @@
     10,
     11
    ],
-   "recolte": [],
+   "recolte": [
+    5,
+    6,
+    7
+   ],
    "visible": [
     5,
     6,
@@ -67059,7 +67414,9 @@
    ],
    "sources": [
     "InfoFlora, Flora Helvetica 2018, Atriplex prostrata",
-    "Go Botany, Native Plant Trust, Atriplex prostrata"
+    "Go Botany, Native Plant Trust, Atriplex prostrata",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Atriplex prostrata"
    ],
    "vie": "annuelle",
    "photos": [
@@ -67151,7 +67508,7 @@
    "famille": "Amaranthacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "ville",
    "signes": [
@@ -67167,7 +67524,8 @@
     }
    ],
    "usage": [
-    "Les feuilles seules ne suffisent pas à confirmer son nom. Pas de cueillette."
+    "Jeunes feuilles cuites, comme celles du chénopode blanc.",
+    "En petite quantité : son acide oxalique est déconseillé quand on a les reins fragiles."
    ],
    "anecdote": "Dans l’inventaire toulousain, il est rangé sous le chénopode blanc. Les botanistes de Kew le reconnaissent aujourd’hui comme une espèce à part entière.",
    "guide": "amarantes",
@@ -67183,7 +67541,11 @@
     10,
     11
    ],
-   "recolte": [],
+   "recolte": [
+    5,
+    6,
+    7
+   ],
    "visible": [
     5,
     6,
@@ -67212,7 +67574,9 @@
     "InfoFlora, Flora Helvetica 2018, Chenopodium opulifolium",
     "INRAE, Hypp, Chenopodium opulifolium",
     "Kew, Plants of the World Online, Chenopodium album subsp. opulifolium, 77401500-1",
-    "PFAF, Chenopodium opulifolium"
+    "PFAF, Chenopodium opulifolium",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Chenopodium opulifolium"
    ],
    "vie": "annuelle",
    "photos": [
@@ -67450,7 +67814,7 @@
    "famille": "Amaranthacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "colline",
    "signes": [
@@ -67466,7 +67830,8 @@
     }
    ],
    "usage": [
-    "La couleur rougeâtre des tiges ne dit rien sur la comestibilité. Garde-le en photo."
+    "Jeunes feuilles cuites, en soupe ou comme des épinards.",
+    "En petite quantité : son acide oxalique est déconseillé quand on a les reins fragiles."
    ],
    "anecdote": "Polysperme signifie « à nombreuses graines ». Pour comprendre ce nom, regarde combien de petits fruits s’alignent sur un seul rameau.",
    "guide": "amarantes",
@@ -67481,7 +67846,11 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    5,
+    6,
+    7
+   ],
    "visible": [
     5,
     6,
@@ -67506,7 +67875,8 @@
    ],
    "sources": [
     "InfoFlora, Flora Helvetica 2018, Chenopodium polyspermum",
-    "PFAF, Chenopodium polyspermum"
+    "PFAF, Chenopodium polyspermum",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Chenopodium polyspermum"
    ],
    "vie": "annuelle",
    "photos": [
@@ -67596,7 +67966,7 @@
    "famille": "Amaranthacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "canal",
    "signes": [
@@ -67612,7 +67982,8 @@
     }
    ],
    "usage": [
-    "L’odeur est parfois perceptible à proximité. Inutile de froisser la plante ou de la goûter."
+    "Feuilles cuites, en théorie. Mais la plante sent le poisson pourri, et peu de gens en ont envie.",
+    "En petite quantité : son acide oxalique est déconseillé quand on a les reins fragiles."
    ],
    "anecdote": "On l’appelle aussi « arroche puante ». Ce nom populaire est trompeur, car c’est bien un chénopode.",
    "guide": "amarantes",
@@ -67628,7 +67999,10 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    5,
+    6
+   ],
    "visible": [
     5,
     6,
@@ -67651,7 +68025,8 @@
    ],
    "sources": [
     "InfoFlora, Flora Helvetica 2018, Chenopodium vulvaria",
-    "PFAF, Chenopodium vulvaria"
+    "PFAF, Chenopodium vulvaria",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Chenopodium vulvaria"
    ],
    "vie": "annuelle",
    "photos": [
@@ -68932,7 +69307,7 @@
    "famille": "Apiacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "danger",
    "scene": "colline",
    "signes": [
@@ -68953,7 +69328,8 @@
     }
    ],
    "usage": [
-    "Une seule source fiable la dit comestible. On attend une confirmation : ne la mange pas."
+    "Jeunes pousses, crues ou cuites, au goût de cerfeuil.",
+    "La petite ciguë, toxique, lui ressemble. Sans ses longs fruits en aiguille, on ne cueille pas."
    ],
    "anecdote": "Ses fruits mesurent plusieurs centimètres. En séchant, leurs deux moitiés se tendent puis lâchent d’un coup, et les graines sautent plus loin.",
    "guide": "voyages",
@@ -68969,7 +69345,10 @@
     6,
     7
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4
+   ],
    "visible": [
     3,
     4,
@@ -68992,7 +69371,10 @@
    ],
    "sources": [
     "PFAF, Scandix pecten-veneris",
-    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Scandix pecten-veneris",
+    "Étude sur les plantes sauvages mangées en Dalmatie, Croatie (PMC11053949)",
+    "Étude sur les herbes sauvages de l’île d’Ikaria, Grèce (PMC10385191)"
    ],
    "vie": "annuelle",
    "genre": "m",
@@ -70414,7 +70796,7 @@
    "famille": "Campanulacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "colline",
    "signes": [
@@ -70430,7 +70812,8 @@
     }
    ],
    "usage": [
-    "Une seule source fiable la dit comestible. On attend une confirmation : ne la mange pas."
+    "Jeunes pousses et feuilles, en salade ou en soupe.",
+    "Deux feuilles, pas plus, et on laisse la plante fleurir."
    ],
    "anecdote": "Ses graines ovales brillent comme de minuscules miroirs polis. On la trouve avec les coquelicots, et comme eux, elle a disparu de beaucoup de champs.",
    "guide": "ovaire",
@@ -70444,7 +70827,10 @@
     7,
     8
    ],
-   "recolte": [],
+   "recolte": [
+    4,
+    5
+   ],
    "visible": [
     4,
     5,
@@ -70465,7 +70851,9 @@
    ],
    "sources": [
     "PFAF, Legousia speculum-veneris",
-    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Legousia speculum-veneris",
+    "Étude sur les plantes sauvages mangées en Dalmatie, Croatie (PMC11053949)"
    ],
    "vie": "annuelle",
    "genre": "m",
@@ -71142,7 +71530,7 @@
    "famille": "Fabacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "colline",
    "signes": [
@@ -71158,7 +71546,8 @@
     }
    ],
    "usage": [
-    "Une seule source fiable la dit comestible. On attend une confirmation : ne la mange pas."
+    "Jeunes pousses tendres, cuites ou en salade, avant les épines. Sa racine a un goût de réglisse.",
+    "Déterrer la plante la tue : laisse-la en terre."
    ],
    "anecdote": "Ses racines sont si longues et si solides qu’elles bloquaient la charrue et les bœufs qui la tiraient. Voilà pourquoi on l’appelle arrête-bœuf.",
    "guide": "defenses",
@@ -71173,7 +71562,9 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    5
+   ],
    "visible": [
     5,
     6,
@@ -71195,7 +71586,8 @@
    ],
    "sources": [
     "PFAF, Ononis spinosa",
-    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Ononis spinosa"
    ],
    "vie": "vivace",
    "genre": "f",
@@ -73198,7 +73590,7 @@
    "famille": "Plantaginacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "colline",
    "signes": [
@@ -73219,7 +73611,7 @@
     }
    ],
    "usage": [
-    "Une seule source fiable la dit comestible. On attend une confirmation : ne la mange pas."
+    "Toutes jeunes feuilles, crues ou cuites en soupe."
    ],
    "anecdote": "Les autres plantains confient leur pollen au vent. Celui-ci a des étamines roses et un léger parfum : il attire aussi les insectes.",
    "guide": "rosettes",
@@ -73234,7 +73626,10 @@
     8,
     9
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4
+   ],
    "visible": [
     3,
     4,
@@ -73259,7 +73654,9 @@
    ],
    "sources": [
     "PFAF, Plantago media",
-    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Plantago media",
+    "Étude sur les légumes sauvages des îles de l’Adriatique (PMC6440087)"
    ],
    "vie": "vivace",
    "genre": "m",
@@ -74692,7 +75089,7 @@
    "famille": "Caprifoliacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "colline",
    "signes": [
@@ -74713,7 +75110,7 @@
     }
    ],
    "usage": [
-    "On n’a pas trouvé deux sources fiables pour dire qu’elle se mange. Ne la goûte pas."
+    "Feuilles de la base, cuites avec d’autres herbes."
    ],
    "anecdote": "Ce qu’on prend pour une fleur est une foule. Celles du bord s’agrandissent pour attirer les insectes de loin.",
    "guide": "capitule",
@@ -74725,7 +75122,9 @@
     6,
     7
    ],
-   "recolte": [],
+   "recolte": [
+    4
+   ],
    "visible": [
     4,
     5,
@@ -74746,7 +75145,9 @@
     "Pech-David (juin 2019)"
    ],
    "sources": [
-    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Knautia integrifolia",
+    "Étude sur les légumes sauvages des îles de l’Adriatique (PMC6440087)"
    ],
    "vie": "annuelle",
    "genre": "f",
@@ -75449,7 +75850,7 @@
    "famille": "Polygonacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "canal",
    "signes": [
@@ -75470,8 +75871,8 @@
     }
    ],
    "usage": [
-    "On n’a pas trouvé deux sources fiables pour dire qu’elle se mange. Ne la goûte pas.",
-    "Son jus brûle la langue et peut irriter la peau."
+    "Quelques feuilles ou fleurs comme épice, à la place du poivre.",
+    "Très peu : son jus brûle la langue et peut irriter la peau."
    ],
    "anecdote": "Sa feuille pique comme du poivre, d’où ses deux noms. C’est le goût qui la trahit auprès des botanistes, mais ne fais pas l’essai.",
    "fleur": [
@@ -75484,7 +75885,11 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    5,
+    6,
+    7
+   ],
    "visible": [
     5,
     6,
@@ -75507,7 +75912,9 @@
    ],
    "sources": [
     "PFAF, Polygonum hydropiper",
-    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Persicaria hydropiper",
+    "Étude sur les usages des plantes près de Bologne (PMC10936038)"
    ],
    "vie": "annuelle",
    "genre": "f",
@@ -75902,7 +76309,7 @@
    "famille": "Astéracées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "colline",
    "signes": [
@@ -75918,7 +76325,7 @@
     }
    ],
    "usage": [
-    "En Sicile, on mange ses jeunes pousses. On n’a pas trouvé de deuxième source sûre : on s’abstient."
+    "Jeunes feuilles cuites. En Espagne, on croque aussi sa racine."
    ],
    "anecdote": "C’est une cousine sauvage du salsifis noir, celui qu’on épluche avec des gants parce que son lait colle aux doigts.",
    "guide": "pissenlits",
@@ -75932,7 +76339,10 @@
     6,
     7
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4
+   ],
    "visible": [
     3,
     4,
@@ -75955,7 +76365,9 @@
    ],
    "sources": [
     "Étude sur les légumes sauvages de Sicile (2018)",
-    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Scorzonera laciniata",
+    "Étude sur les légumes sauvages des îles de l’Adriatique (PMC6440087)"
    ],
    "vie": "bisannuelle",
    "genre": "f",
@@ -76515,7 +76927,7 @@
    "famille": "Oxalidacées",
    "rarete": "PC",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "ville",
    "signes": [
@@ -76536,8 +76948,8 @@
     }
    ],
    "usage": [
-    "On n’a pas trouvé deux sources fiables pour dire qu’elle se mange. Ne la goûte pas.",
-    "Comme tous les oxalis, il contient de l’acide oxalique, mauvais pour les reins."
+    "Quelques feuilles crues, pour leur goût acide de citron.",
+    "En petite quantité : son acide oxalique est mauvais pour les reins."
    ],
    "anecdote": "En Europe il ne fait presque jamais de graines. Il se multiplie par des dizaines de minuscules bulbes, qu’un coup de bêche éparpille.",
    "guide": "clones",
@@ -76551,7 +76963,11 @@
     10
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    4,
+    5,
+    6
+   ],
    "visible": [
     3,
     4,
@@ -76577,7 +76993,9 @@
    ],
    "sources": [
     "PFAF, Oxalis corymbosa",
-    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)",
+    "Étude sur les plantes sauvages mangées à Misiones, Argentine (PMC4673098)"
    ],
    "vie": "vivace",
    "genre": "m",
@@ -77089,7 +77507,7 @@
    "famille": "Amaryllidacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "danger",
    "scene": "colline",
    "signes": [
@@ -77110,8 +77528,9 @@
     }
    ],
    "usage": [
-    "Une seule source sûre le dit comestible. Ici il est rare : on le regarde et on le laisse.",
-    "Les aulx rendent les chiens et les chats malades."
+    "Feuilles et bulbe, crus ou cuits, comme un petit oignon.",
+    "Ici il est rare : on le regarde et on le laisse.",
+    "Les ails rendent les chiens et les chats malades."
    ],
    "anecdote": "Les jardiniers l’adorent : la boule s’ouvre verte en bas et pourpre en haut, comme une glace à deux parfums.",
    "guide": "ails",
@@ -77123,7 +77542,11 @@
     7,
     8
    ],
-   "recolte": [],
+   "recolte": [
+    4,
+    5,
+    6
+   ],
    "visible": [
     4,
     5,
@@ -77144,7 +77567,10 @@
    ],
    "sources": [
     "PFAF, Allium sphaerocephalon",
-    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Allium sphaerocephalon",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)",
+    "Étude sur les plantes sauvages mangées en Dalmatie, Croatie (PMC11053949)"
    ],
    "vie": "vivace",
    "genre": "m",
@@ -77540,7 +77966,7 @@
    "famille": "Astéracées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "colline",
    "signes": [
@@ -77561,7 +77987,7 @@
     }
    ],
    "usage": [
-    "Une seule source sûre parle de sa moelle comestible. On s’abstient.",
+    "Jeunes tiges épluchées et côtes des feuilles, cuites.",
     "Épines très pointues : gants obligatoires."
    ],
    "anecdote": "Une fois les fleurs fanées, les chardonnerets viennent s’y pendre pour manger les graines. C’est d’eux que vient leur nom.",
@@ -77579,7 +78005,11 @@
     8,
     9
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4,
+    5
+   ],
    "visible": [
     3,
     4,
@@ -77603,7 +78033,9 @@
    ],
    "sources": [
     "PFAF, Carduus nutans",
-    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Carduus nutans",
+    "Étude sur les plantes sauvages mangées dans le nord du Maroc (PMC12888713)"
    ],
    "vie": "bisannuelle",
    "genre": "m",
@@ -78769,7 +79201,7 @@
    "famille": "Lamiacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "colline",
    "signes": [
@@ -78790,7 +79222,7 @@
     }
    ],
    "usage": [
-    "On n’a pas trouvé deux sources fiables pour dire qu’elle se mange. Ne la goûte pas."
+    "Ses feuilles, fraîches ou sèches, parfument les plats et les tisanes."
    ],
    "anecdote": "Son nom grec veut dire « pied de lit ». Les pompons empilés rappellent les boules tournées des lits anciens.",
    "guide": "menthes",
@@ -78805,7 +79237,11 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    5,
+    6,
+    7
+   ],
    "visible": [
     4,
     5,
@@ -78830,7 +79266,9 @@
    ],
    "sources": [
     "PFAF, Clinopodium vulgare",
-    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Clinopodium vulgare",
+    "Étude sur les plantes sauvages mangées en Slovénie (PMC10934440)"
    ],
    "vie": "vivace",
    "genre": "m",
@@ -79671,7 +80109,7 @@
    "famille": "Crassulacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "mur",
    "signes": [
@@ -79692,8 +80130,8 @@
     }
    ],
    "usage": [
-    "On n’a pas trouvé deux sources fiables pour dire qu’elle se mange. Ne la goûte pas.",
-    "En quantité, il donne mal au ventre."
+    "Petites feuilles crues, un peu acides, dans une salade.",
+    "Quelques-unes seulement : en quantité, il donne mal au ventre."
    ],
    "anecdote": "Le jour, il ferme ses pores pour ne pas sécher. La nuit, il les ouvre et fait provision de gaz carbonique.",
    "guide": "carbone",
@@ -79706,7 +80144,11 @@
     7,
     8
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4,
+    5
+   ],
    "visible": [
     1,
     2,
@@ -79733,7 +80175,8 @@
    ],
    "sources": [
     "PFAF, Sedum rupestre",
-    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Sedum rupestre"
    ],
    "vie": "vivace",
    "genre": "m",
@@ -79826,7 +80269,7 @@
    "famille": "Oléacées",
    "rarete": "PC",
    "type": "arbuste",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "danger",
    "scene": "colline",
    "signes": [
@@ -79842,7 +80285,8 @@
     }
    ],
    "usage": [
-    "On lit que ses fleurs se mangent en beignets, mais toutes nos sources recopient la même. On se contente de les sentir."
+    "Seulement ses fleurs, en beignets ou en confiture.",
+    "Vérifie bien que c’est un lilas : le troène est toxique."
    ],
    "anecdote": "Il vient des collines rocheuses des Balkans. Il est arrivé dans les jardins d’Europe à la fin du XVIe siècle, depuis les jardins ottomans.",
    "guide": "ailleurs",
@@ -79855,7 +80299,10 @@
     8,
     9
    ],
-   "recolte": [],
+   "recolte": [
+    4,
+    5
+   ],
    "visible": [
     4,
     5,
@@ -79880,7 +80327,8 @@
    ],
    "sources": [
     "PFAF, Syringa vulgaris",
-    "Wikipédia, Syringa vulgaris (histoire)"
+    "Wikipédia, Syringa vulgaris (histoire)",
+    "Étude sur les plantes sauvages mangées en Carélie, Russie (PMC7466288)"
    ],
    "vie": "ligneuse",
    "genre": "m",
@@ -82508,7 +82956,7 @@
    "famille": "Géraniacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "ville",
    "signes": [
@@ -82529,7 +82977,8 @@
     }
    ],
    "usage": [
-    "Une source cite ses feuilles, une autre ses fruits. Elles ne sont pas d’accord : on s’abstient."
+    "Jeunes feuilles, crues en salade ou cuites.",
+    "En Espagne, on croquait ses fruits verts."
    ],
    "anecdote": "Malacoides veut dire « qui ressemble à une mauve ». Son bec, en séchant, se tord en tire-bouchon et visse la graine en terre.",
    "guide": "voyages",
@@ -82546,7 +82995,10 @@
     6,
     7
    ],
-   "recolte": [],
+   "recolte": [
+    2,
+    3
+   ],
    "visible": [
     1,
     2,
@@ -82572,7 +83024,8 @@
    ],
    "sources": [
     "PFAF, Erodium malacoides",
-    "Plantes sauvages comestibles d’Andalousie, Plants 2023"
+    "Plantes sauvages comestibles d’Andalousie, Plants 2023",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Erodium malacoides"
    ],
    "vie": "annuelle",
    "genre": "m",
@@ -84187,7 +84640,7 @@
    "famille": "Plantaginacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "mur",
    "signes": [
@@ -84208,7 +84661,8 @@
     }
    ],
    "usage": [
-    "Une seule source dit ses jeunes feuilles comestibles. Il en faut deux."
+    "Jeunes pousses, crues ou cuites.",
+    "Elles sont minuscules : ce n’est pas un repas."
    ],
    "anecdote": "Sa fleur n’a que deux étamines. L’abeille les attrape pour se poser, et se couvre de pollen.",
    "fleur": [
@@ -84225,7 +84679,10 @@
     5,
     6
    ],
-   "recolte": [],
+   "recolte": [
+    2,
+    3
+   ],
    "visible": [
     1,
     2,
@@ -84253,7 +84710,8 @@
    ],
    "sources": [
     "PFAF, Veronica polita",
-    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)",
+    "Étude sur les légumes sauvages de la vallée de Gadoon, Pakistan (PMC8232688)"
    ],
    "vie": "annuelle",
    "genre": "f",
@@ -85089,7 +85547,7 @@
    "famille": "Brassicacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "canal",
    "signes": [
@@ -85110,7 +85568,8 @@
     }
    ],
    "usage": [
-    "Aucune source fiable ne la dit comestible."
+    "Feuilles de la rosette, cuites, en omelette ou avec d’autres herbes.",
+    "Lave-les bien, et jamais au bord d’une route."
    ],
    "anecdote": "Presque toutes les Brassicacées ont quatre pétales égaux. Elle triche : ceux du dehors sont plus longs. D’où irregularis.",
    "guide": "familles",
@@ -85124,7 +85583,10 @@
     5,
     6
    ],
-   "recolte": [],
+   "recolte": [
+    2,
+    3
+   ],
    "visible": [
     11,
     12,
@@ -85150,7 +85612,9 @@
     "Déversoir de l’Embouchure (mars 2009)"
    ],
    "sources": [
-    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Calepina irregularis",
+    "Étude sur les légumes sauvages des îles de l’Adriatique (PMC6440087)"
    ],
    "vie": "annuelle",
    "genre": "f",
@@ -85542,7 +86006,7 @@
    "famille": "Basellacées",
    "rarete": "R",
    "type": "grimpante",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "danger",
    "scene": "mur",
    "signes": [
@@ -85558,7 +86022,8 @@
     }
    ],
    "usage": [
-    "Ses feuilles se mangent ailleurs comme des épinards, mais il nous manque une deuxième source sûre."
+    "Ses feuilles charnues, bien cuites, comme des épinards.",
+    "Ne la confonds pas avec le lierre, toxique."
    ],
    "anecdote": "De petits tubercules naissent à l’aisselle de ses feuilles. Ils tombent, roulent, et chacun refait une liane.",
    "guide": "clones",
@@ -85568,7 +86033,12 @@
     12
    ],
    "fruit": [],
-   "recolte": [],
+   "recolte": [
+    6,
+    7,
+    8,
+    9
+   ],
    "visible": [
     5,
     6,
@@ -85594,7 +86064,9 @@
    ],
    "sources": [
     "PFAF, Anredera cordifolia",
-    "Muséum de Toulouse, inventaire de la flore (répartition seulement)"
+    "Muséum de Toulouse, inventaire de la flore (répartition seulement)",
+    "Étude sur les plantes sauvages mangées à Jianghua, Chine (PMC11360554)",
+    "Étude sur les plantes alimentaires de la côte sud de la Chine (PMC7163236)"
    ],
    "vie": "vivace",
    "genre": "f",
@@ -88981,7 +89453,7 @@
    "famille": "Apiacées",
    "rarete": "RR",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "danger",
    "scene": "canal",
    "signes": [
@@ -89002,8 +89474,9 @@
     }
    ],
    "usage": [
-    "C’est l’ancêtre du céleri cultivé, et on en mange les feuilles en Sicile.",
-    "Une autre source dit ses feuilles immangeables, et un sosie est mortel. On ne le cueille pas."
+    "C’est l’ancêtre du céleri. Ses feuilles, au goût très fort, parfument les soupes.",
+    "Ne le cueille pas dans la nature : l’œnanthe safranée et la grande ciguë lui ressemblent, et elles sont mortelles.",
+    "Son jus peut brûler la peau au soleil."
    ],
    "anecdote": "Le céleri-rave et le céleri en branches viennent tous deux de cette herbe des fossés.",
    "guide": "cigues",
@@ -89018,7 +89491,11 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4,
+    5
+   ],
    "visible": [
     3,
     4,
@@ -89044,7 +89521,10 @@
    "sources": [
     "PFAF, Apium graveolens",
     "Étude sur les légumes sauvages de Sicile (2018)",
-    "Université de Caroline du Nord, Apium graveolens (feuilles non comestibles)"
+    "Université de Caroline du Nord, Apium graveolens (feuilles non comestibles)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Apium graveolens",
+    "Étude sur les légumes sauvages des îles de l’Adriatique (PMC6440087)",
+    "Étude sur les plantes sauvages mangées dans la lagune de Venise (PMC13185300)"
    ],
    "vie": "bisannuelle",
    "genre": "m",
@@ -89135,7 +89615,7 @@
    "famille": "Zygophyllacées",
    "rarete": "RR",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "toxique",
    "sosie": "possible",
    "scene": "ville",
    "signes": [
@@ -89151,7 +89631,8 @@
     }
    ],
    "usage": [
-    "On la mange en Asie en temps de famine. Une seule source le détaille.",
+    "Elle empoisonne les moutons, et des essais sur des rats ont montré des dégâts au foie.",
+    "On en a mangé en Asie en temps de famine. Ce n’est pas une raison pour essayer.",
     "Ses épines blessent les pattes des chiens et les pieds nus."
    ],
    "anecdote": "Son fruit retombe toujours une épine en l’air. Il peut crever un pneu de vélo, et il voyage ainsi planté dans les pattes et les semelles.",
@@ -89191,7 +89672,8 @@
    "sources": [
     "PFAF, Tribulus terrestris",
     "Université de Caroline du Nord, Tribulus terrestris",
-    "Wikipédia, Tribulus terrestris (fruit)"
+    "Wikipédia, Tribulus terrestris (fruit)",
+    "EFSA, recueil des plantes contenant des substances à surveiller (2012)"
    ],
    "vie": "annuelle",
    "genre": "f",
@@ -89281,7 +89763,7 @@
    "famille": "Butomacées",
    "rarete": "RR",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "canal",
    "signes": [
@@ -89302,7 +89784,8 @@
     }
    ],
    "usage": [
-    "Une source dit sa racine mangée autrefois, cuite. Il en faut deux ici."
+    "Son rhizome, pelé et cuit, ou séché en farine.",
+    "Jamais dans les eaux de la ville, souvent sales. Déterrer la plante la tue : laisse-la en terre."
    ],
    "anecdote": "Ce n’est pas un jonc. Il est tout seul dans sa famille : elle n’a qu’une espèce. Son nom grec dit que ses feuilles coupent la bouche des bœufs.",
    "guide": "familles",
@@ -89315,7 +89798,10 @@
     8,
     9
    ],
-   "recolte": [],
+   "recolte": [
+    9,
+    10
+   ],
    "visible": [
     5,
     6,
@@ -89336,7 +89822,9 @@
    ],
    "sources": [
     "PFAF, Butomus umbellatus",
-    "Wikipédia, Butomus umbellatus (nom)"
+    "Wikipédia, Butomus umbellatus (nom)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Butomus umbellatus",
+    "Étude sur les plantes sauvages mangées en Carélie, Russie (PMC7466288)"
    ],
    "vie": "vivace",
    "genre": "m",
@@ -89583,7 +90071,7 @@
    "famille": "Asphodélacées",
    "rarete": "RR",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "canal",
    "signes": [
@@ -89599,7 +90087,8 @@
     }
    ],
    "usage": [
-    "Ses boutons se cuisinent en Asie, mais ses feuilles sont suspectes et elle ressemble aux lis. On s’abstient.",
+    "Ses boutons et ses fleurs, cuits, comme on le fait en Asie.",
+    "On laisse les feuilles, qui sont suspectes. Et les lis, qui lui ressemblent, ne se mangent pas.",
     "Mortelle pour les chats, comme les lis."
    ],
    "anecdote": "Chaque fleur ne vit qu’une journée. Celle des jardins ne fait presque jamais de graines : elle avance par ses racines.",
@@ -89613,7 +90102,10 @@
     8,
     9
    ],
-   "recolte": [],
+   "recolte": [
+    6,
+    7
+   ],
    "visible": [
     3,
     4,
@@ -89638,7 +90130,9 @@
    "sources": [
     "PFAF, Hemerocallis fulva (usages et dangers)",
     "FDA, agence américaine du médicament (lis et chats)",
-    "Wikipédia, Hemerocallis fulva"
+    "Wikipédia, Hemerocallis fulva",
+    "Université de Caroline du Nord, Hemerocallis fulva",
+    "Étude sur les plantes sauvages mangées à Laifeng, Chine (PMC11590285)"
    ],
    "vie": "vivace",
    "genre": "f",
@@ -90179,7 +90673,7 @@
    "famille": "Crassulacées",
    "rarete": "RR",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "mur",
    "signes": [
@@ -90195,7 +90689,8 @@
     }
    ],
    "usage": [
-    "Une source dit ses jeunes feuilles mangeables. Il en faut deux ici."
+    "Jeunes feuilles charnues, crues dans une salade.",
+    "Une ou deux par rosette, pour ne pas l’abîmer."
    ],
    "anecdote": "On la plantait sur les toits pour les protéger de la foudre. Charlemagne a même recommandé d’en mettre sur les maisons de ses domaines.",
    "guide": "grimoires",
@@ -90208,7 +90703,11 @@
     8,
     9
    ],
-   "recolte": [],
+   "recolte": [
+    4,
+    5,
+    6
+   ],
    "visible": [
     1,
     2,
@@ -90237,7 +90736,9 @@
    ],
    "sources": [
     "PFAF, Sempervivum tectorum",
-    "Wikipédia, Sempervivum tectorum (histoire)"
+    "Wikipédia, Sempervivum tectorum (histoire)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Sempervivum tectorum",
+    "Étude sur les plantes sauvages mangées en Slovénie (PMC10934440)"
    ],
    "vie": "vivace",
    "genre": "f",
@@ -90625,7 +91126,7 @@
    "famille": "Malvacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "canal",
    "signes": [
@@ -90641,7 +91142,7 @@
     }
    ],
    "usage": [
-    "Une source dit ses graines mangeables. Il en faut deux ici."
+    "Ses graines, encore tendres ou séchées et moulues."
    ],
    "anecdote": "On l’a cultivée pour ses fibres, comme le jute. Aujourd’hui, c’est une mauvaise herbe redoutée des agriculteurs.",
    "guide": "ailleurs",
@@ -90656,7 +91157,10 @@
     10,
     11
    ],
-   "recolte": [],
+   "recolte": [
+    9,
+    10
+   ],
    "visible": [
     6,
     7,
@@ -90679,7 +91183,8 @@
    ],
    "sources": [
     "PFAF, Abutilon theophrasti",
-    "Wikipédia, Abutilon theophrasti (culture)"
+    "Wikipédia, Abutilon theophrasti (culture)",
+    "Étude sur les plantes sauvages mangées à Fangshan, Pékin (PMC13894607)"
    ],
    "vie": "annuelle",
    "genre": "m",
@@ -91217,7 +91722,7 @@
    "famille": "Fabacées",
    "rarete": "RR",
    "type": "grimpante",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "danger",
    "scene": "colline",
    "signes": [
@@ -91233,8 +91738,9 @@
     }
    ],
    "usage": [
-    "Ses tubercules étaient cultivés autrefois et se mangeaient cuits.",
-    "Une seule source sûre ici, et les graines d’autres gesses sont toxiques. On attend."
+    "Ses tubercules, cuits : leur goût rappelle la patate douce. On la cultivait pour eux.",
+    "Ses graines, non : celles d’autres gesses sont toxiques.",
+    "Déterrer la plante la tue : laisse-la en terre."
    ],
    "anecdote": "On l’appelait macusson, châtaigne de terre, souris de terre ou truffe de Lorraine.",
    "guide": "racines",
@@ -91249,7 +91755,9 @@
     8,
     9
    ],
-   "recolte": [],
+   "recolte": [
+    9
+   ],
    "visible": [
     4,
     5,
@@ -91271,7 +91779,8 @@
    ],
    "sources": [
     "PFAF, Lathyrus tuberosus (usages et dangers)",
-    "Wikipédia, Lathyrus tuberosus (noms et culture)"
+    "Wikipédia, Lathyrus tuberosus (noms et culture)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Lathyrus tuberosus"
    ],
    "vie": "vivace",
    "genre": "f",
@@ -91525,7 +92034,7 @@
    "famille": "Lamiacées",
    "rarete": "R",
    "type": "arbuste",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "mur",
    "signes": [
@@ -91541,7 +92050,8 @@
     }
    ],
    "usage": [
-    "On la cite en Sicile, mais une seule étude en parle. On attend."
+    "Ses feuilles parfument les viandes et les pâtes, comme la sauge.",
+    "C’est une herbe d’assaisonnement, pas un légume."
    ],
    "anecdote": "Ce n’est pas une sauge, et elle ne vient pas de Jérusalem mais surtout de Grèce et de Turquie. Avenue d’Atlanta, elle se ressème toute seule.",
    "guide": "noms",
@@ -91556,7 +92066,11 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    5,
+    6,
+    7
+   ],
    "visible": [
     1,
     2,
@@ -91584,7 +92098,8 @@
    ],
    "sources": [
     "Wikipédia, Phlomis fruticosa",
-    "Étude sur les plantes sauvages mangées en Sicile (2007)"
+    "Étude sur les plantes sauvages mangées en Sicile (2007)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Phlomis fruticosa"
    ],
    "vie": "ligneuse",
    "genre": "f",
@@ -91677,7 +92192,7 @@
    "famille": "Rosacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "colline",
    "signes": [
@@ -91698,7 +92213,8 @@
     }
    ],
    "usage": [
-    "Ses racines ont été mangées en temps de famine. Les sources fiables manquent pour la conseiller."
+    "Jeunes feuilles en salade ou en soupe. Ses racines renflées se mangeaient aussi.",
+    "Déterrer la plante la tue : laisse-la en terre."
    ],
    "anecdote": "Son nom veut dire « qui pend à un fil » : ses racines portent de petits tubercules, attachés comme des perles.",
    "guide": "racines",
@@ -91712,7 +92228,10 @@
     8,
     9
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4
+   ],
    "visible": [
     3,
     4,
@@ -91737,7 +92256,9 @@
    "sources": [
     "PFAF, Filipendula vulgaris",
     "Étude sur les plantes sauvages mangées en Andalousie (2023)",
-    "Wikipédia, Filipendula vulgaris"
+    "Wikipédia, Filipendula vulgaris",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Filipendula vulgaris",
+    "Étude sur les plantes sauvages mangées en Dalmatie, Croatie (PMC11053949)"
    ],
    "vie": "vivace",
    "genre": "f",
@@ -95934,7 +96455,7 @@
    "famille": "Astéracées",
    "rarete": "RR",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "colline",
    "signes": [
@@ -95950,7 +96471,8 @@
     }
    ],
    "usage": [
-    "Une source cite l’huile de ses graines. Rien de plus sûr pour la cuisine."
+    "Jeunes tiges épluchées, croquées crues.",
+    "Ses épines sont dures : gants obligatoires."
    ],
    "anecdote": "C’est un proche cousin du carthame des teinturiers. Il a l’air pris dans une toile d’araignée : ce sont ses propres poils, très fins.",
    "guide": "defenses",
@@ -95964,7 +96486,10 @@
     8,
     9
    ],
-   "recolte": [],
+   "recolte": [
+    4,
+    5
+   ],
    "visible": [
     4,
     5,
@@ -95985,7 +96510,9 @@
    ],
    "sources": [
     "PFAF, Carthamus lanatus",
-    "Wikipédia, Carthamus lanatus"
+    "Wikipédia, Carthamus lanatus",
+    "Étude sur les légumes sauvages de Sicile (2018)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Carthamus lanatus"
    ],
    "vie": "annuelle",
    "genre": "m",
@@ -98329,7 +98856,7 @@
    "famille": "Astéracées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "colline",
    "signes": [
@@ -98350,7 +98877,8 @@
     }
    ],
    "usage": [
-    "Une source dit ses jeunes pousses mangeables. Il en faut deux ici."
+    "Jeunes feuilles cuites, mélangées à d’autres herbes.",
+    "À éviter avec une allergie aux Astéracées, comme l’ambroisie."
    ],
    "anecdote": "Elle vient d’Amérique du Nord. Elle sait faire des graines sans pollen : chaque graine donne alors une copie de sa mère.",
    "guide": "marguerites",
@@ -98368,7 +98896,10 @@
     10,
     11
    ],
-   "recolte": [],
+   "recolte": [
+    4,
+    5
+   ],
    "visible": [
     4,
     5,
@@ -98392,7 +98923,8 @@
    ],
    "sources": [
     "PFAF, Erigeron annuus",
-    "Wikipédia, Erigeron annuus"
+    "Wikipédia, Erigeron annuus",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Erigeron annuus"
    ],
    "vie": "annuelle",
    "genre": "f",
@@ -100536,7 +101068,7 @@
    "famille": "Primulacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "canal",
    "signes": [
@@ -100552,7 +101084,8 @@
     }
    ],
    "usage": [
-    "Une source dit ses jeunes feuilles mangeables. Il en faut deux ici, et une plante d’eau demande de la prudence."
+    "Jeunes feuilles, un peu amères.",
+    "Plante d’eau : bien la cuire, et jamais dans les eaux de la ville."
    ],
    "anecdote": "Regarde la queue d’une fleur : au milieu du coude, il y a une toute petite feuille. On trouve ce samole sur presque tous les continents.",
    "guide": "soi",
@@ -100568,7 +101101,10 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    4,
+    5
+   ],
    "visible": [
     4,
     5,
@@ -100590,7 +101126,9 @@
    ],
    "sources": [
     "PFAF, Samolus valerandi",
-    "Wikipédia, Samolus valerandi"
+    "Wikipédia, Samolus valerandi",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Samolus valerandi"
    ],
    "vie": "vivace",
    "genre": "m",
@@ -100839,7 +101377,7 @@
    "famille": "Plantaginacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "canal",
    "signes": [
@@ -100855,7 +101393,8 @@
     }
    ],
    "usage": [
-    "Des livres citent ses feuilles, bien cuites. Crues, elles peuvent transmettre la douve, un parasite du foie. Ici, on s’abstient."
+    "Jeunes pousses et feuilles. Toujours bien cuites : crues, elles peuvent transmettre la douve, un parasite du foie.",
+    "Jamais dans les eaux de la ville, souvent sales."
    ],
    "anecdote": "Elle vit les pieds dans l’eau, souvent avec le cresson. Ses longues tiges creuses s’enracinent là où elles touchent la vase.",
    "guide": "boire",
@@ -100874,7 +101413,10 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4
+   ],
    "visible": [
     3,
     4,
@@ -100900,7 +101442,9 @@
    ],
    "sources": [
     "PFAF, Veronica anagallis-aquatica",
-    "Wikipédia, Veronica anagallis-aquatica"
+    "Wikipédia, Veronica anagallis-aquatica",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Veronica anagallis-aquatica",
+    "Étude sur les plantes sauvages mangées à Swat, Pakistan (PMC12874698)"
    ],
    "vie": "vivace",
    "genre": "f",
@@ -102336,7 +102880,7 @@
    "famille": "Astéracées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "colline",
    "signes": [
@@ -102357,7 +102901,8 @@
     }
    ],
    "usage": [
-    "Une source cite ses feuilles comme nourriture en Turquie. Une seule ne suffit pas."
+    "Feuilles de la rosette, cuites avec des herbes plus douces : elles sont amères.",
+    "Son odeur d’amande amère aide à la reconnaître."
    ],
    "anecdote": "Froisse une feuille : elle a une odeur d’amande amère. Ses graines forment une boule blanche, plus petite que celle du pissenlit.",
    "guide": "pissenlits",
@@ -102375,7 +102920,10 @@
     9,
     10
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4
+   ],
    "visible": [
     3,
     4,
@@ -102399,7 +102947,8 @@
    ],
    "sources": [
     "Plants 2022, revue sur les Crepis",
-    "Wikipédia, Crepis foetida"
+    "Wikipédia, Crepis foetida",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Crepis foetida"
    ],
    "vie": "annuelle",
    "genre": "f",
@@ -104636,7 +105185,7 @@
    "famille": "Fabacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "toxique",
    "sosie": "danger",
    "scene": "colline",
    "signes": [
@@ -104652,7 +105201,7 @@
     }
    ],
    "usage": [
-    "Rien de sûr sur elle, mais ses proches cousines contiennent des poisons du cœur. N’en mange rien."
+    "Comme ses cousines, elle contient un poison du cœur. N’en mange rien."
    ],
    "anecdote": "Elle est chez elle à l’est de la Méditerranée. Au Jardin botanique, le Muséum l’a notée en juin 2008.",
    "guide": "chimie",
@@ -104687,7 +105236,8 @@
    ],
    "sources": [
     "Kew, Plants of the World Online, Coronilla cretica",
-    "Jardin du Royal College of Physicians, Coronilla varia (pour les cousines)"
+    "Jardin du Royal College of Physicians, Coronilla varia (pour les cousines)",
+    "Étude sur l’hyrcanoside des coronilles (PMC7827417)"
    ],
    "vie": "annuelle",
    "genre": "f",
@@ -106235,7 +106785,7 @@
    "famille": "Polygonacées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "canal",
    "signes": [
@@ -106251,8 +106801,8 @@
     }
    ],
    "usage": [
-    "Une seule source dit ses jeunes feuilles mangeables. On attend une confirmation.",
-    "Et la patience est riche en acide oxalique, qui fatigue les reins."
+    "Jeunes feuilles cuites, en soupe.",
+    "Un peu seulement : son acide oxalique fatigue les reins. Jamais dans les eaux de la ville, souvent sales."
    ],
    "anecdote": "C’est la plus grande patience d’ici. Un papillon orange rare, le cuivré des marais, pond sur ses feuilles.",
    "guide": "racines",
@@ -106266,7 +106816,11 @@
     8,
     9
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4,
+    5
+   ],
    "visible": [
     3,
     4,
@@ -106291,7 +106845,8 @@
    ],
    "sources": [
     "PFAF, Rumex hydrolapathum",
-    "Wikipédia, Patience d’eau"
+    "Wikipédia, Patience d’eau",
+    "AlimurgITA, base des plantes sauvages mangées en Italie, Rumex hydrolapathum"
    ],
    "vie": "vivace",
    "genre": "f",
@@ -112092,7 +112647,7 @@
    "famille": "Cypéracées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "canal",
    "signes": [
@@ -112113,7 +112668,8 @@
     }
    ],
    "usage": [
-    "Une seule source le dit mangeable. Ne prélève rien à manger dans les eaux de la ville."
+    "Le bas blanc et tendre de la tige, cru. Son rhizome se mangeait aussi, en farine.",
+    "Jamais dans les eaux de la ville, souvent sales."
    ],
    "anecdote": "On en tresse des chaises et des nattes depuis très longtemps. Les tonneliers en glissaient entre les planches pour boucher les fuites.",
    "guide": "boire",
@@ -112126,7 +112682,10 @@
     8,
     9
    ],
-   "recolte": [],
+   "recolte": [
+    4,
+    5
+   ],
    "visible": [
     4,
     5,
@@ -112151,7 +112710,9 @@
    "sources": [
     "PFAF, Scirpus lacustris",
     "Université de Caroline du Nord, Schoenoplectus lacustris (usages)",
-    "InfoFlora, Flora Helvetica 2018, Schoenoplectus lacustris"
+    "InfoFlora, Flora Helvetica 2018, Schoenoplectus lacustris",
+    "Étude sur les plantes sauvages mangées en Estonie (PMC7278800)",
+    "Étude sur les plantes sauvages mangées en Andalousie (PMC10051205)"
    ],
    "vie": "vivace",
    "genre": "m",
@@ -112236,7 +112797,7 @@
    "famille": "Cypéracées",
    "rarete": "R",
    "type": "herbe",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "canal",
    "signes": [
@@ -112257,7 +112818,8 @@
     }
    ],
    "usage": [
-    "On mangeait autrefois ses tubercules. Mais il pousse ici dans les bassins de la rocade, à l’eau sale : on n’y touche pas."
+    "Ses tubercules, cuits ou réduits en farine, se mangeaient autrefois.",
+    "Il pousse ici dans les bassins de la rocade, à l’eau sale : on n’y touche pas."
    ],
    "anecdote": "Maritime, et pourtant à Toulouse : il supporte le sel, mais n’en a pas besoin. Il vit ici au bord d’un bassin du périphérique.",
    "guide": "herbes",
@@ -112271,7 +112833,10 @@
     8,
     9
    ],
-   "recolte": [],
+   "recolte": [
+    9,
+    10
+   ],
    "visible": [
     4,
     5,
@@ -115723,7 +116288,7 @@
    "famille": "Arécacées",
    "rarete": "PC",
    "type": "arbuste",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "aucun",
    "scene": "ville",
    "signes": [
@@ -115733,7 +116298,8 @@
    ],
    "sosies": [],
    "usage": [
-    "Une seule source dit ses boutons de fleurs comestibles. Il en faut deux : on s’abstient."
+    "Ses jeunes fleurs se cuisinent en Chine, toujours cuites.",
+    "Ici, c’est un arbre de jardin : on ne coupe pas ses fleurs."
    ],
    "anecdote": "Ses fibres brunes lui donnent son nom. Son nom latin honore Robert Fortune, le botaniste anglais qui en a rapporté des graines de Chine vers 1850.",
    "guide": "deux",
@@ -115748,7 +116314,10 @@
     10,
     11
    ],
-   "recolte": [],
+   "recolte": [
+    3,
+    4
+   ],
    "visible": [
     1,
     2,
@@ -115779,7 +116348,8 @@
    "sources": [
     "PFAF, Trachycarpus fortunei",
     "InfoFlora, Flora Helvetica 2018, Trachycarpus fortunei",
-    "Wikipédia, Trachycarpus fortunei"
+    "Wikipédia, Trachycarpus fortunei",
+    "Étude sur les plantes sauvages mangées à Laifeng, Chine (PMC11590285)"
    ],
    "vie": "ligneuse",
    "genre": "m",
@@ -117921,7 +118491,7 @@
    "famille": "Moracées",
    "rarete": "PC",
    "type": "arbuste",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "ville",
    "signes": [
@@ -117942,7 +118512,7 @@
     }
    ],
    "usage": [
-    "Une seule source dit son fruit comestible. Il en faut deux : on s’abstient.",
+    "Son fruit orange, bien mûr, se mange cru. Il est doux et fragile.",
     "Le pollen des pieds mâles peut provoquer des allergies."
    ],
    "anecdote": "Depuis près de deux mille ans, la Chine fait du papier avec son écorce. Dans le Pacifique, on la bat pour en faire une étoffe, le tapa.",
@@ -117956,7 +118526,10 @@
     8,
     9
    ],
-   "recolte": [],
+   "recolte": [
+    8,
+    9
+   ],
    "visible": [
     4,
     5,
@@ -117981,7 +118554,8 @@
    "sources": [
     "PFAF, Broussonetia papyrifera",
     "InfoFlora, Broussonetia papyrifera",
-    "Wikipédia, Broussonetia papyrifera"
+    "Wikipédia, Broussonetia papyrifera",
+    "Étude sur les plantes sauvages mangées au Yunnan, Chine (PMC12570837)"
    ],
    "vie": "ligneuse",
    "genre": "m",
@@ -118841,7 +119415,7 @@
    "famille": "Bétulacées",
    "rarete": "R",
    "type": "arbuste",
-   "statut": "inconnu",
+   "statut": "comestible",
    "sosie": "possible",
    "scene": "mur",
    "signes": [
@@ -118857,7 +119431,8 @@
     }
    ],
    "usage": [
-    "Sa sève se boit au printemps, dit une source. Il en faut deux, et percer un arbre le blesse : on s’abstient."
+    "Sa sève se boit à la toute fin de l’hiver.",
+    "Percer un arbre le blesse : n’en perce pas, surtout en ville."
    ],
    "anecdote": "Ses graines minuscules volent si bien qu’il germe dans les murs et les gouttières de la ville.",
    "guide": "trottoir",
@@ -118870,7 +119445,9 @@
     8,
     9
    ],
-   "recolte": [],
+   "recolte": [
+    3
+   ],
    "visible": [
     4,
     5,
@@ -118897,7 +119474,8 @@
    "sources": [
     "PFAF, Betula pubescens",
     "InfoFlora, Flora Helvetica 2018, Betula pubescens",
-    "Wikipédia, Betula pubescens"
+    "Wikipédia, Betula pubescens",
+    "Étude sur la cueillette en Suède, en Ukraine et en Russie (PMC4474580)"
    ],
    "vie": "ligneuse",
    "genre": "m",

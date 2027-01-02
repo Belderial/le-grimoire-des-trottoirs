@@ -75,5 +75,6 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 | essai-68 | 2 janv. 2027 | 157 photos comparées dans dix guides, dont cinq nouveaux. « Ses sosies » calculé depuis les guides `duels`, 328 plantes liées. |
 | essai-69 | 2 janv. 2027 | Deuxième lot : 155 photos, cinq guides illustrés et cinq nouveaux. 366 plantes liées. |
 | essai-70 | 2 janv. 2027 | Troisième lot : tous les duels illustrés, cinq nouveaux. 397 plantes liées, 457 photos. Photo fausse de la croisette remplacée. |
+| essai-73 | 2 janv. 2027 | Statut de 101 plantes inconnues établi : 89 comestibles, 12 toxiques. Restent 351 inconnues, la plupart sans aucune source (herbes, laîches, orchidées). PFAF, AlimurgITA, EFSA et une centaine d'études déjà dépouillés. |
 
 `git log` donne le détail. Il n'y a aucun travail en cours : tout est poussé et en ligne.
