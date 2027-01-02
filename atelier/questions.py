@@ -2,6 +2,31 @@
 Une cle ne change jamais et ne resert jamais : la memoire du quiz s'y rattache. Lancer ce fichier ecrit questions.json."""
 import json,os
 Q={
+'croixblanches':[
+('a',"Où chercher les fruits d'une petite croix blanche encore fleurie ?","Juste sous les fleurs",["Dans les pétales","Au ras de la racine","Sur une autre plante"],"La tige fleurit de bas en haut : le bas est déjà en fruits."),
+('b',"Comment s'appelle le fruit court et plat de la famille du chou ?","Une silicule",["Une samare","Une drupe","Une capsule"],"La version longue s'appelle une silique."),
+('c',"Quelle taille de fleur faut-il attendre sur un trottoir en février ?","Quelques millimètres",["Trois centimètres","Cinq centimètres","Dix centimètres"],"Une loupe, ou le zoom du téléphone, change tout."),
+('d',"Pourquoi le cresson sauvage ne se mange-t-il pas cru ?","Il peut porter un parasite, la douve",["Il pique la langue","Il perd sa couleur","Il sent trop fort"],"Le laver ne suffit pas.")],
+'morelles':[
+('a',"Quelle forme a la fleur des morelles ?","Une étoile à cinq branches",["Une croix à quatre pétales","Une cloche à six dents","Une boule de petits tubes"],"Au centre, les étamines forment un petit cône jaune."),
+('b',"Quelle plante du potager appartient à la même famille ?","La tomate",["La carotte","Le haricot","La laitue"],"L'aubergine, le piment et la pomme de terre aussi."),
+('c',"Que faire si quelqu'un a avalé une baie inconnue ?","Appeler tout de suite le centre antipoison",["Attendre les premiers signes","Le faire vomir","Lui donner du lait"],"Garde un rameau ou une photo pour aider à nommer la plante."),
+('d',"Que regarder sous une baie noire avant toute chose ?","L'étoile verte qui la porte",["La couleur de la terre","La longueur de la racine","La forme du nuage de pollen"],"Sa taille, et le nombre de baies par bouquet, changent tout.")],
+'molenes':[
+('a',"Que fait une molène la première année ?","Une rosette de feuilles",["Un grand épi de fleurs","Des graines","Un tronc en bois"],"Le cierge jaune monte l'année suivante."),
+('b',"À quoi sert la laine des feuilles de molène ?","À garder l'eau et à gêner les insectes",["À attirer les oiseaux","À faire voler les graines","À colorer les fleurs"],"Chaque poil est branché comme un petit arbre."),
+('c',"Quel détail photographier au centre d'une fleur de molène ?","Les poils des étamines",["Le bord des pétales","Le dos de la fleur","L'ombre de la tige"],"Leur couleur aide beaucoup à nommer l'espèce."),
+('d',"Que veut dire « décurrente » pour une feuille ?","Elle se prolonge le long de la tige",["Elle tombe en automne","Elle pousse au bord de l'eau","Elle est coupée en deux"],"On dirait que la tige a des ailes.")],
+'preles':[
+('a',"Comment une prêle se reproduit-elle ?","Par des spores",["Par des graines","Par des bulbes aériens","Par des fruits à crochets"],"Elles sont rangées dans le petit cône."),
+('b',"Que trouve-t-on à chaque étage d'une prêle ?","Une collerette de petites dents",["Une fleur verte","Une paire de grandes feuilles","Une épine"],"Ce sont ses feuilles, soudées entre elles."),
+('c',"Pourquoi une prêle est-elle râpeuse ?","Elle contient de la silice",["Elle est couverte de sel","Elle porte des épines","Elle est pleine de terre"],"On s'en servait autrefois pour récurer les casseroles."),
+('d',"De quelles plantes les prêles sont-elles proches ?","Des fougères",["Des graminées","Des conifères","Des joncs"],"Ni fleurs ni graines, comme elles.")],
+'gaillets':[
+('a',"Comment appelle-t-on des feuilles en couronne autour de la tige ?","Verticillées",["Alternes","Opposées","Engainantes"],"Comme les rayons d'une roue, à chaque étage."),
+('b',"Combien de pétales porte en général une fleur de gaillet ?","Quatre",["Trois","Six","Dix"],"De minuscules croix, soudées à la base."),
+('c',"Comment le gratteron fait-il voyager ses graines ?","Il s'accroche aux poils et aux habits",["Il les lance au loin","Il les confie au vent","Il les laisse flotter"],"Chaque petite boule est couverte de crochets."),
+('d',"Quelle forme a la tige d'un gaillet, quand on la roule entre les doigts ?","Carrée",["Triangulaire","Plate","Parfaitement ronde"],"Quatre angles, comme chez la menthe.")],
 'violettes':[
 ('a',"Comment s'appelle le petit sac à l'arrière d'une fleur de violette ?","L'éperon",["Le calice","La carène","Le stigmate"],"Il contient le nectar : l'insecte doit plonger sa langue jusqu'au fond."),
 ('b',"Combien de pétales porte une violette ?","Cinq",["Quatre","Trois","Six"],"Deux en haut et trois en bas chez la violette."),

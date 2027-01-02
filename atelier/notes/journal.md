@@ -72,5 +72,6 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 | essai-65 | 2 janv. 2027 | Moulin à vent, pépinière, cuisine, et achats débloqués à 10 ou 20 plantes trouvées. Champ `bout` sur 224 cartes, nouvel essai `objets`. |
 | essai-68 | 2 janv. 2027 | 157 photos comparées dans dix guides, dont cinq nouveaux. « Ses sosies » calculé depuis les guides `duels`, 328 plantes liées. |
 | essai-69 | 2 janv. 2027 | Deuxième lot : 155 photos, cinq guides illustrés et cinq nouveaux. 366 plantes liées. |
+| essai-70 | 2 janv. 2027 | Troisième lot : tous les duels illustrés, cinq nouveaux. 397 plantes liées, 457 photos. Photo fausse de la croisette remplacée. |
 
 `git log` donne le détail. Il n'y a aucun travail en cours : tout est poussé et en ligne.
