@@ -205,6 +205,112 @@ def composteur():
         feu(c,146,190,-62,15,5,'#5a9a48','#9ad070'); feu(c,146,190,-122,15,5,'#4c8742','#8fc465')
     return [fond,fourche,tas,restes,lattes,trappe,poteaux,terreau]
 
+def moulin():
+    # Moulin-tour de brique à toit conique, ailes à claire-voie garnies de toile.
+    def tour(c):
+        ovale(c,105,252,62,13,'#4a2f4c')
+        c.fill([(66,118),(144,118),(160,246),(132,258),(78,258),(50,246)],'#a9543f')
+        c.fill([(66,118),(122,118),(128,258),(78,258),(50,246)],'#cf7452')
+        c.fill([(66,118),(86,118),(78,258),(50,246)],'#e39468')
+        for y,d in ((138,0),(160,1),(184,0),(208,1),(230,0)):
+            for i in range(4):
+                x=72+i*20+d*9
+                c.line([(x,y),(x+10,y)],'#f2b084' if i<2 else '#8c4236',3)
+        c.fill([(64,116),(146,116),(147,127),(63,127)],'#fbe0b8'); c.fill([(104,116),(146,116),(147,127),(104,127)],'#e2b98c')
+    def ouvertures(c):
+        c.fill(arr([(90,258),(90,222),(105,206),(120,222),(120,258)],1),'#5b2b3a')
+        c.fill([(94,256),(94,224),(105,212),(116,224),(116,256)],'#2f6b6b')
+        c.line([(105,214),(105,256)],'#1f4d52',2.4); c.circ((112,238),2.4,'#f0c56b')
+        c.fill(arr(rec(96,166,18,22),2),'#fbe0b8'); c.fill(rec(99,169,12,16),'#33234f')
+    def toit(c):
+        c.fill([(105,44),(156,112),(146,121),(64,121),(54,112)],'#254a5c')
+        c.fill([(105,44),(122,121),(64,121),(54,112)],'#3a7480')
+        c.fill([(105,44),(84,121),(64,121),(54,112)],'#5a9c9c')
+        c.circ((105,44),5,'#f0c56b')
+    def aile(a):
+        def t(u,v): return (105+u*cos(a)-v*sin(a),98+u*sin(a)+v*cos(a))
+        def dessiner(c):
+            c.line([t(0,0),t(92,0)],'#8a4f31',6); c.line([t(2,-1),t(91,-1)],'#d99a5b',2.6)
+            c.fill([t(24,3),t(90,3),t(90,25),t(24,21)],'#fff0d8')
+            c.fill([t(24,14),t(90,16),t(90,25),t(24,21)],'#eed3b4')
+            for u in (24,40,57,74,90): c.line([t(u,2),t(u,21+(u-24)*.06)],'#b87040',2.6)
+            c.line([t(24,21),t(90,25)],'#b87040',2.6)
+        return dessiner
+    def moyeu(c):
+        c.circ((105,98),10,'#7a4730'); c.circ((104,97),7,'#f0c56b'); c.circ((103,96),2.6,'#fff0d8')
+    def herbes(c):
+        for x,a,l in ((58,-118,20),(64,-84,24),(70,-56,16),(142,-124,18),(149,-92,25),(155,-62,18)): feu(c,x,257,a,l,5,'#4c8742','#8fc465')
+    return [tour,ouvertures,toit]+[aile(.42+i*pi/2) for i in range(4)]+[moyeu,herbes]
+
+def pepiniere():
+    # Petite serre de jardin ; devant, une caissette de jeunes plants.
+    def fond(c):
+        ovale(c,100,186,88,10,'#4a2f4c')
+        c.fill([(30,82),(100,26),(170,82),(170,180),(30,180)],'#8fc9c4')
+        c.fill([(30,82),(100,26),(100,180),(30,180)],'#b8e4d8')
+    def dedans(c):
+        c.fill(rec(34,118,132,7),'#a9653f')
+        for x,k in ((50,1),(76,1.15),(124,1.1),(150,.95)):
+            for a in (-130,-90,-50): feu(c,x,104,a,26*k,7,'#3f7f4e','#7dbb6a')
+            c.fill([(x-10,102),(x+10,102),(x+7,118),(x-7,118)],'#c9603f'); c.fill([(x-10,102),(x,102),(x-1,118),(x-7,118)],'#e78a5c')
+    def reflets(c):
+        c.line([(44,92),(70,70)],'#eefbf2',4); c.line([(50,100),(64,88)],'#eefbf2',3); c.line([(134,70),(152,86)],'#dff5ee',3.5)
+    def cadre(c):
+        for P in ([(30,180),(30,82),(100,26),(170,82),(170,180)],):
+            c.line(P,'#9b5b37',9); c.line([(x-1,y-1) for x,y in P],'#f0b478',5)
+        for x in (65,135): c.line([(x,55),(x,140)],'#d08a4e',4)
+        c.line([(100,28),(100,140)],'#d08a4e',4); c.line([(30,84),(170,84)],'#d08a4e',4)
+        c.circ((100,25),6,'#f0c56b')
+    def terre(c):
+        c.fill(arr([(20,154),(34,142),(66,137),(100,139),(138,136),(166,142),(180,154)],2),'#4f3038')
+        for x,y in ((40,147),(74,145),(112,146),(150,146)): c.circ((x,y),2.6,'#85604a')
+    def plants(c):
+        for x,k in ((44,.9),(82,1.1),(120,1.05),(157,.9)):
+            c.line([(x,148),(x,148-26*k)],'#5a9a48',4)
+            feu(c,x,148-24*k,-152,24*k,9,'#4c8742','#8fc465'); feu(c,x,148-24*k,-28,24*k,9,'#5a9a48','#a6d878')
+            feu(c,x,148-24*k,-90,17*k,6,'#6aab50','#c4e88c')
+    def caisse(c):
+        for y,a,b in ((152,'#c27a42','#e8ae70'),(171,'#b87040','#dd9f62')):
+            c.fill(rec(17,y,166,17),a); c.fill(rec(22,y+2,156,3.5),b)
+        for x in (17,172): c.fill(rec(x,150,12,42),'#9b5b37'); c.fill(rec(x,150,7,40),'#e0a264')
+        for x in (23,178):
+            for y in (160,180): c.circ((x,y),2.2,'#6b3a2c')
+    return [fond,dedans,reflets,cadre,terre,plants,caisse]
+
+def cuisine():
+    # Fourneau de brique en plein air, marmite fumante et planche à herbes.
+    def cheminee(c):
+        c.fill(rec(134,26,30,80),'#a9543f'); c.fill(rec(134,26,15,80),'#cf7452')
+        for y in (44,60,76,92): c.line([(137,y),(146,y)],'#f2b084',3); c.line([(152,y+7),(160,y+7)],'#8c4236',3)
+        c.fill(arr(rec(129,18,40,11),2),'#fbe0b8')
+    def four(c):
+        ovale(c,100,187,88,9,'#4a2f4c')
+        c.fill(rec(20,106,160,78),'#a9543f'); c.fill(rec(20,106,112,78),'#cf7452'); c.fill(rec(20,106,26,78),'#e39468')
+        for y,d in ((120,0),(138,1),(156,0),(174,1)):
+            for x in (28,148): c.line([(x+d*8,y),(x+d*8+13,y)],'#f2b084' if x<100 else '#8c4236',3)
+    def plan_(c):
+        c.fill(rec(12,92,176,16),'#e2b98c'); c.fill(rec(12,92,176,9),'#fff0d8')
+    def feu_(c):
+        c.fill(arr([(64,186),(64,142),(78,124),(100,118),(122,124),(136,142),(136,186)],2),'#fbe0b8')
+        c.fill(arr([(72,186),(72,144),(83,131),(100,126),(117,131),(128,144),(128,186)],2),'#33203a')
+        for x,l,w,a,b in ((84,26,9,'#d8492f','#ef7a3c'),(116,28,9,'#d8492f','#ef7a3c'),(100,42,13,'#ef7a3c','#f9a848'),(100,27,8,'#f9c650','#ffe89a')): feu(c,x,181,-90,l,w,a,b)
+        c.line([(78,180),(122,184)],'#8a4f31',8); c.line([(80,185),(122,178)],'#c38746',6)
+    def marmite(c):
+        c.line([(42,64),(32,70),(42,79)],'#274650',5); c.line([(110,64),(120,70),(110,79)],'#274650',5)
+        c.fill(arr([(40,54),(112,54),(110,82),(98,95),(54,95),(42,82)],3),'#1f4d52')
+        c.fill(arr([(41,54),(84,54),(80,94),(56,94),(44,82)],3),'#3a7f7c')
+        c.line([(50,64),(53,80)],'#8fc9b8',4)
+        ovale(c,76,54,38,9,'#16393f'); ovale(c,76,53,32,6,'#9cc455')
+        for x,y in ((60,52),(76,55),(92,52)): c.circ((x,y),3,'#d8f08c')
+        feu(c,88,53,-60,20,6,'#4c8742','#8fc465'); feu(c,66,53,-118,16,5,'#5a9a48','#a6d878')
+    def vapeur(c):
+        for x,y,r in ((62,34,7),(70,24,9),(84,30,7),(90,18,6),(76,10,5)): c.circ((x,y),r,'#fff6e6')
+    def herbes(c):
+        c.fill(arr(rec(130,84,46,8),2),'#9b5b37'); c.fill(arr(rec(130,83,46,5),2),'#e0a264')
+        for a in (-165,-140,-115): feu(c,158,84,a,22,6,'#4c8742','#8fc465')
+        c.circ((168,76),7.5,'#c9404a'); c.circ((166,74),2.4,'#f29a92')
+    return [cheminee,four,plan_,feu_,marmite,vapeur,herbes]
+
 def cloture_h():
     # 160 de large comme un sol : huit planches, pour que deux morceaux se suivent sans couture.
     def lisses(c):
@@ -230,6 +336,9 @@ def cloture_v():
 
 if __name__=='__main__':
     garde('composteur',compo(200,200,composteur(),None,.40,5,6),82)
+    garde('pepiniere',compo(200,200,pepiniere(),None,.40,5,6),82)
+    garde('cuisine',compo(200,200,cuisine(),None,.40,5,6),82)
+    garde('moulin',compo(210,281,moulin(),None,.40,5,6),82)
     garde('cloture-h',compo(160,60,cloture_h(),None,.30,2,3),84)
     garde('cloture-v',compo(24,172,cloture_v(),None,.30,2,3),84)
     for nom,calques in [('petit',tonneau('petit')),('moyen',tonneau('moyen')),('grand',tonneau('grand')),('hotel',hotel()),('vers',vers()),('broyeur',machine())]:

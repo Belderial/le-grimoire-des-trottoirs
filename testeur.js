@@ -6,7 +6,7 @@ const BASE_=TEST?'grimoire-trottoirs-essai':'grimoire-trottoirs',PREF_=TEST?'gri
 /* La partie d'essai : tout trouvé, tout lu, des pièces, des graines, et une grande réserve de tuiles. */
 function partieTest(moi){
   const n=Date.now(),J=jourN(),date=aujourdhui(),T=[['mur',0,0],['mur',1,0],['mur',2,0],['mur',0,1],['trottoir',1,1,'viola-odorata',.7],['trottoir',2,1],['pelouse',3,0,'bellis-perennis',1],['pelouse',3,1],['pelouse',1,2,'taraxacum-officinale',.4],['haie',2,2],['sous-bois',3,2],['eau',4,1]];
-  const j={...neufJ(),pieces:99999,gagnees:99999,ton:{niv:0,eau:320,t:n},dechets:12,compost:6,broyeur:true,composteur:true,reserve:[tuileMachine('broyeur'),tuileMachine('composteur')],soins:{purin:20,vers:20,coccinelle:20,ruche:4,hotel:2},graines:{},offerts:C.plantes.map(p=>p.id),xpInit:1,vu:n,
+  const j={...neufJ(),pieces:99999,gagnees:99999,ton:{niv:0,eau:320,t:n},dechets:12,compost:6,broyeur:true,composteur:true,pepiniere:true,cuisine:true,reserve:Object.keys(MACHINES).map(tuileMachine),soins:{purin:20,vers:20,coccinelle:20,ruche:4,moulin:4,hotel:2},graines:{},offerts:C.plantes.map(p=>p.id),xpInit:1,vu:n,
     tuiles:T.map(([s,x,y,id,g])=>({s,x,y,p:id?{id,seme:n-3*JOUR,t:n,g,eau:n+30*HEURE,n:0,soif:0,puc:n+9*JOUR}:null})),objets:Object.keys(OBJETS),quiz:{vu:J,fait:J,n:0,j:J},lect:{vu:J,fait:J}};
   for(const s in SOLS)for(let k=0;k<20;k++)j.reserve.push({s,p:null,gel:n});
   for(const p of C.plantes){j.graines[p.id]=20;j.recoltes[p.id]=8;if(p.n%9===1)j.geants[p.id]=j.panierG[p.id]=1;j.panier[p.id]=[2,3,2,1];const f=C.familles.findIndex(x=>x.nom===p.famille);if(f%6===5&&plantesB(p.famille)[0]===p)continue;j.meill[p.id]=f%4}

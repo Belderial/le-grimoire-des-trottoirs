@@ -1,7 +1,7 @@
 {
- "version": "essai-64",
+ "version": "essai-65",
  "date": "2027-01-02",
- "nouveautes": "Jardin : les récoltes rapportent deux fois plus. Graines, eau, coccinelles, vers, purin et machines coûtent moins cher, et le purin ajoute 12 points de qualité.",
+ "nouveautes": "Trois objets au marché : le moulin à vent, la pépinière et la cuisine. Les grands aménagements s'achètent à partir de 10 ou 20 plantes trouvées.",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -2031,6 +2031,7 @@
    ],
    "guide": "calendrier",
    "genre": "f",
+   "bout": "s",
    "cadre": [
     800,
     527
@@ -2366,6 +2367,7 @@
    ],
    "guide": "mourons",
    "genre": "m",
+   "bout": "s",
    "cadre": [
     800,
     527
@@ -2538,7 +2540,8 @@
      ]
     }
    ],
-   "genre": "m"
+   "genre": "m",
+   "bout": "r"
   },
   {
    "id": "senecio-vulgaris",
@@ -2839,6 +2842,7 @@
    ],
    "guide": "grimpantes",
    "genre": "m",
+   "bout": "s",
    "cadre": [
     800,
     596
@@ -2996,6 +3000,7 @@
    ],
    "guide": "ails",
    "genre": "m",
+   "bout": "r",
    "cadre": [
     800,
     596
@@ -3152,6 +3157,7 @@
    ],
    "guide": "fleches",
    "genre": "m",
+   "bout": "t",
    "cadre": [
     800,
     596
@@ -3443,6 +3449,7 @@
    ],
    "guide": "baies",
    "genre": "m",
+   "bout": "b",
    "cadre": [
     800,
     596
@@ -3863,6 +3870,7 @@
    ],
    "guide": "mauves",
    "genre": "f",
+   "bout": "t",
    "cadre": [
     900,
     598
@@ -4812,6 +4820,7 @@
    ],
    "guide": "promenades",
    "genre": "f",
+   "bout": "s",
    "cadre": [
     900,
     602
@@ -6027,6 +6036,7 @@
    ],
    "guide": "ails",
    "genre": "m",
+   "bout": "t",
    "cadre": [
     900,
     675
@@ -6929,7 +6939,8 @@
     }
    ],
    "guide": "toucher",
-   "genre": "m"
+   "genre": "m",
+   "bout": "r"
   },
   {
    "id": "cirsium-vulgare",
@@ -7222,6 +7233,7 @@
    ],
    "guide": "fleches",
    "genre": "m",
+   "bout": "r",
    "cadre": [
     598,
     900
@@ -7838,6 +7850,7 @@
     }
    ],
    "genre": "m",
+   "bout": "s",
    "cadre": [
     900,
     505
@@ -9372,6 +9385,7 @@
     }
    ],
    "genre": "m",
+   "bout": "s",
    "cadre": [
     900,
     675
@@ -9512,6 +9526,7 @@
    ],
    "guide": "grimpantes",
    "genre": "f",
+   "bout": "b",
    "cadre": [
     900,
     598
@@ -10104,7 +10119,8 @@
      ]
     }
    ],
-   "genre": "m"
+   "genre": "m",
+   "bout": "f"
   },
   {
    "id": "potamogeton-nodosus",
@@ -10228,7 +10244,8 @@
     }
    ],
    "guide": "promenades",
-   "genre": "m"
+   "genre": "m",
+   "bout": "r"
   },
   {
    "id": "potentilla-reptans",
@@ -10362,6 +10379,7 @@
    ],
    "guide": "boutons",
    "genre": "f",
+   "bout": "s",
    "cadre": [
     900,
     586
@@ -11406,6 +11424,7 @@
     }
    ],
    "genre": "m",
+   "bout": "s",
    "cadre": [
     900,
     675
@@ -12490,6 +12509,7 @@
     }
    ],
    "genre": "m",
+   "bout": "s",
    "cadre": [
     900,
     598
@@ -13207,6 +13227,7 @@
     ]
    },
    "genre": "m",
+   "bout": "r",
    "cadre": [
     900,
     598
@@ -13514,6 +13535,7 @@
    ],
    "guide": "orties",
    "genre": "f",
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -13684,6 +13706,7 @@
     }
    ],
    "genre": "f",
+   "bout": "s",
    "cadre": [
     900,
     598
@@ -14599,6 +14622,7 @@
     }
    ],
    "genre": "f",
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -15378,7 +15402,8 @@
     }
    ],
    "guide": "menthes",
-   "genre": "f"
+   "genre": "f",
+   "bout": "s"
   },
   {
    "id": "origanum-vulgare",
@@ -15522,6 +15547,7 @@
    ],
    "guide": "menthes",
    "genre": "m",
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -15949,6 +15975,7 @@
    ],
    "guide": "baies",
    "genre": "m",
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -16109,6 +16136,7 @@
     }
    ],
    "genre": "m",
+   "bout": "r",
    "cadre": [
     900,
     598
@@ -16258,6 +16286,7 @@
    ],
    "guide": "grimpantes",
    "genre": "m",
+   "bout": "r",
    "cadre": [
     900,
     598
@@ -16558,6 +16587,7 @@
     }
    ],
    "genre": "m",
+   "bout": "t",
    "cadre": [
     599,
     900
@@ -16711,6 +16741,7 @@
    ],
    "guide": "baies",
    "genre": "m",
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -17161,7 +17192,8 @@
     }
    ],
    "guide": "grimpantes",
-   "genre": "f"
+   "genre": "f",
+   "bout": "b"
   },
   {
    "id": "mercurialis-annua",
@@ -17901,7 +17933,8 @@
     }
    ],
    "guide": "boutons",
-   "genre": "f"
+   "genre": "f",
+   "bout": "s"
   },
   {
    "id": "lactuca-virosa",
@@ -18179,7 +18212,8 @@
     }
    ],
    "guide": "grimpantes",
-   "genre": "m"
+   "genre": "m",
+   "bout": "r"
   },
   {
    "id": "solanum-pseudocapsicum",
@@ -18460,6 +18494,7 @@
     }
    ],
    "genre": "f",
+   "bout": "t",
    "cadre": [
     900,
     598
@@ -18864,7 +18899,8 @@
      ]
     }
    ],
-   "genre": "m"
+   "genre": "m",
+   "bout": "r"
   },
   {
    "id": "orobanche-hederae",
@@ -21366,6 +21402,7 @@
     }
    ],
    "genre": "f",
+   "bout": "s",
    "cadre": [
     900,
     675
@@ -21824,7 +21861,8 @@
      ]
     }
    ],
-   "genre": "f"
+   "genre": "f",
+   "bout": "r"
   },
   {
    "id": "fallopia-japonica",
@@ -21956,6 +21994,7 @@
     }
    ],
    "genre": "f",
+   "bout": "r",
    "cadre": [
     675,
     900
@@ -22266,6 +22305,7 @@
     }
    ],
    "genre": "f",
+   "bout": "s",
    "cadre": [
     900,
     598
@@ -22419,7 +22459,8 @@
      ]
     }
    ],
-   "genre": "f"
+   "genre": "f",
+   "bout": "b"
   },
   {
    "id": "lycium-barbarum",
@@ -22567,6 +22608,7 @@
     }
    ],
    "genre": "m",
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -22998,6 +23040,7 @@
     }
    ],
    "genre": "f",
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -23151,6 +23194,7 @@
     }
    ],
    "genre": "m",
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -23290,6 +23334,7 @@
     }
    ],
    "genre": "m",
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -23428,6 +23473,7 @@
     }
    ],
    "genre": "m",
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -23707,6 +23753,7 @@
     }
    ],
    "genre": "m",
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -23838,6 +23885,7 @@
     ]
    },
    "genre": "m",
+   "bout": "r",
    "cadre": [
     900,
     598
@@ -24407,6 +24455,7 @@
     }
    ],
    "genre": "f",
+   "bout": "s",
    "cadre": [
     900,
     675
@@ -24547,6 +24596,7 @@
     }
    ],
    "genre": "f",
+   "bout": "r",
    "cadre": [
     900,
     598
@@ -25338,6 +25388,7 @@
     }
    ],
    "genre": "f",
+   "bout": "r",
    "cadre": [
     900,
     598
@@ -27580,7 +27631,8 @@
      ]
     }
    ],
-   "genre": "f"
+   "genre": "f",
+   "bout": "r"
   },
   {
    "id": "psoralea-bituminosa",
@@ -27868,7 +27920,8 @@
      ]
     }
    ],
-   "genre": "f"
+   "genre": "f",
+   "bout": "r"
   },
   {
    "id": "carduus-pycnocephalus",
@@ -28620,6 +28673,7 @@
     }
    ],
    "genre": "f",
+   "bout": "s",
    "cadre": [
     900,
     675
@@ -29305,6 +29359,7 @@
     }
    ],
    "genre": "m",
+   "bout": "r",
    "cadre": [
     598,
     900
@@ -29590,6 +29645,7 @@
     }
    ],
    "genre": "f",
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -29862,6 +29918,7 @@
     ]
    },
    "genre": "m",
+   "bout": "t",
    "cadre": [
     900,
     675
@@ -31470,6 +31527,7 @@
     ]
    },
    "genre": "f",
+   "bout": "s",
    "cadre": [
     900,
     675
@@ -32279,6 +32337,7 @@
     }
    ],
    "genre": "m",
+   "bout": "f",
    "cadre": [
     900,
     675
@@ -32397,7 +32456,8 @@
      ]
     }
    ],
-   "genre": "m"
+   "genre": "m",
+   "bout": "f"
   },
   {
    "id": "sedum-brevifolium",
@@ -32530,6 +32590,7 @@
     }
    ],
    "genre": "m",
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -32656,6 +32717,7 @@
     ]
    },
    "genre": "m",
+   "bout": "b",
    "cadre": [
     900,
     598
@@ -32787,6 +32849,7 @@
     ]
    },
    "genre": "m",
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -33448,7 +33511,8 @@
      ]
     }
    ],
-   "genre": "m"
+   "genre": "m",
+   "bout": "f"
   },
   {
    "id": "egeria-densa",
@@ -33555,6 +33619,7 @@
     ]
    },
    "genre": "f",
+   "bout": "f",
    "cadre": [
     900,
     675
@@ -33682,7 +33747,8 @@
      ]
     }
    ],
-   "genre": "f"
+   "genre": "f",
+   "bout": "f"
   },
   {
    "id": "vallisneria-spiralis",
@@ -33807,6 +33873,7 @@
     }
    ],
    "genre": "f",
+   "bout": "s",
    "cadre": [
     900,
     598
@@ -33937,7 +34004,8 @@
      ]
     }
    ],
-   "genre": "f"
+   "genre": "f",
+   "bout": "f"
   },
   {
    "id": "ludwigia-peploides",
@@ -34053,6 +34121,7 @@
     ]
    },
    "genre": "f",
+   "bout": "f",
    "cadre": [
     900,
     675
@@ -34482,7 +34551,8 @@
      ]
     }
    ],
-   "genre": "m"
+   "genre": "m",
+   "bout": "t"
   },
   {
    "id": "ranunculus-parviflorus",
@@ -36698,7 +36768,8 @@
      ]
     }
    ],
-   "genre": "m"
+   "genre": "m",
+   "bout": "r"
   },
   {
    "id": "elytrigia-pungens",
@@ -36837,7 +36908,8 @@
      ]
     }
    ],
-   "genre": "m"
+   "genre": "m",
+   "bout": "r"
   },
   {
    "id": "echinochloa-crus-galli",
@@ -38200,7 +38272,8 @@
      ]
     }
    ],
-   "genre": "f"
+   "genre": "f",
+   "bout": "r"
   },
   {
    "id": "luzula-campestris",
@@ -38618,7 +38691,8 @@
      ]
     }
    ],
-   "genre": "m"
+   "genre": "m",
+   "bout": "s"
   },
   {
    "id": "phragmites-australis",
@@ -38759,6 +38833,7 @@
     }
    ],
    "genre": "m",
+   "bout": "r",
    "cadre": [
     900,
     598
@@ -39315,7 +39390,8 @@
      ]
     }
    ],
-   "genre": "m"
+   "genre": "m",
+   "bout": "r"
   },
   {
    "id": "anagallis-arvensis",
@@ -40189,6 +40265,7 @@
     ]
    },
    "genre": "m",
+   "bout": "s",
    "cadre": [
     598,
     900
@@ -40481,6 +40558,7 @@
     ]
    },
    "genre": "m",
+   "bout": "s",
    "cadre": [
     900,
     675
@@ -41683,6 +41761,7 @@
     ]
    },
    "genre": "f",
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -41964,6 +42043,7 @@
     ]
    },
    "genre": "f",
+   "bout": "s",
    "cadre": [
     900,
     675
@@ -42360,6 +42440,7 @@
     ]
    },
    "genre": "f",
+   "bout": "r",
    "cadre": [
     675,
     900
@@ -42744,6 +42825,7 @@
     ]
    },
    "genre": "m",
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -43040,7 +43122,8 @@
      "sp"
     ]
    },
-   "genre": "m"
+   "genre": "m",
+   "bout": "r"
   },
   {
    "id": "euonymus-europaeus",
@@ -43179,7 +43262,8 @@
      "cp"
     ]
    },
-   "genre": "m"
+   "genre": "m",
+   "bout": "b"
   },
   {
    "id": "lonicera-periclymenum",
@@ -43324,7 +43408,8 @@
      "ar"
     ]
    },
-   "genre": "m"
+   "genre": "m",
+   "bout": "b"
   },
   {
    "id": "rumex-acetosa",
@@ -43883,6 +43968,7 @@
     ]
    },
    "genre": "f",
+   "bout": "t",
    "cadre": [
     675,
     900
@@ -44010,6 +44096,7 @@
     ]
    },
    "genre": "f",
+   "bout": "t",
    "cadre": [
     900,
     675
@@ -44151,6 +44238,7 @@
     ]
    },
    "genre": "m",
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -44817,6 +44905,7 @@
     ]
    },
    "genre": "m",
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -45199,6 +45288,7 @@
     ]
    },
    "genre": "f",
+   "bout": "r",
    "cadre": [
     675,
     900
@@ -45591,6 +45681,7 @@
     ]
    },
    "genre": "m",
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -45714,6 +45805,7 @@
     ]
    },
    "genre": "f",
+   "bout": "t",
    "cadre": [
     900,
     675
@@ -46130,6 +46222,7 @@
     ]
    },
    "genre": "m",
+   "bout": "t",
    "cadre": [
     598,
     900
@@ -47001,6 +47094,7 @@
     ]
    },
    "genre": "f",
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -48452,6 +48546,7 @@
     ]
    },
    "genre": "f",
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -49008,6 +49103,7 @@
     ]
    },
    "genre": "f",
+   "bout": "f",
    "cadre": [
     900,
     675
@@ -49152,6 +49248,7 @@
     ]
    },
    "genre": "m",
+   "bout": "t",
    "cadre": [
     900,
     675
@@ -50437,6 +50534,7 @@
     ]
    },
    "genre": "f",
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -51142,6 +51240,7 @@
     ]
    },
    "genre": "f",
+   "bout": "s",
    "cadre": [
     900,
     675
@@ -52181,6 +52280,7 @@
     ]
    },
    "genre": "f",
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -52315,6 +52415,7 @@
     ]
    },
    "genre": "m",
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -52606,6 +52707,7 @@
     ]
    },
    "genre": "m",
+   "bout": "s",
    "cadre": [
     900,
     598
@@ -53045,6 +53147,7 @@
     ]
    },
    "genre": "f",
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -53908,7 +54011,8 @@
      "st"
     ]
    },
-   "genre": "f"
+   "genre": "f",
+   "bout": "s"
   },
   {
    "id": "centaurea-nigra",
@@ -54485,7 +54589,8 @@
      "si"
     ]
    },
-   "genre": "f"
+   "genre": "f",
+   "bout": "p"
   },
   {
    "id": "dianthus-armeria",
@@ -55854,6 +55959,7 @@
     ]
    },
    "genre": "f",
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -56139,6 +56245,7 @@
     ]
    },
    "genre": "f",
+   "bout": "s",
    "cadre": [
     900,
     675
@@ -56280,7 +56387,8 @@
      "rh"
     ]
    },
-   "genre": "f"
+   "genre": "f",
+   "bout": "r"
   },
   {
    "id": "leersia-oryzoides",
@@ -56422,6 +56530,7 @@
     ]
    },
    "genre": "f",
+   "bout": "r",
    "cadre": [
     599,
     900
@@ -56566,6 +56675,7 @@
     ]
    },
    "genre": "m",
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -58231,7 +58341,8 @@
      "cp"
     ]
    },
-   "genre": "f"
+   "genre": "f",
+   "bout": "s"
   },
   {
    "id": "viola-arvensis",
@@ -58948,7 +59059,8 @@
      "bu"
     ]
    },
-   "genre": "m"
+   "genre": "m",
+   "bout": "t"
   },
   {
    "id": "campanula-muralis",
@@ -59244,7 +59356,8 @@
      "rh"
     ]
    },
-   "genre": "f"
+   "genre": "f",
+   "bout": "r"
   },
   {
    "id": "cerastium-fontanum",
@@ -60266,7 +60379,8 @@
      "st"
     ]
    },
-   "genre": "f"
+   "genre": "f",
+   "bout": "s"
   },
   {
    "id": "verbascum-pulverulentum",
@@ -62157,7 +62271,8 @@
      "ch"
     ]
    },
-   "genre": "m"
+   "genre": "m",
+   "bout": "b"
   },
   {
    "id": "elodea-nuttallii",
@@ -62276,7 +62391,8 @@
      "so"
     ]
    },
-   "genre": "f"
+   "genre": "f",
+   "bout": "f"
   },
   {
    "id": "potamogeton-crispus",
@@ -62406,7 +62522,8 @@
      "ak"
     ]
    },
-   "genre": "m"
+   "genre": "m",
+   "bout": "f"
   },
   {
    "id": "persicaria-lapathifolia",
@@ -62965,7 +63082,8 @@
      "rh"
     ]
    },
-   "genre": "f"
+   "genre": "f",
+   "bout": "r"
   },
   {
    "id": "carex-elata",
@@ -63238,7 +63356,8 @@
      "rh"
     ]
    },
-   "genre": "f"
+   "genre": "f",
+   "bout": "r"
   },
   {
    "id": "agrostis-stolonifera",
@@ -63387,7 +63506,8 @@
      "m"
     ]
    },
-   "genre": "f"
+   "genre": "f",
+   "bout": "s"
   },
   {
    "id": "phalaris-arundinacea",
@@ -63531,7 +63651,8 @@
      "m"
     ]
    },
-   "genre": "f"
+   "genre": "f",
+   "bout": "r"
   },
   {
    "id": "brachypodium-sylvaticum",
@@ -65852,6 +65973,7 @@
      "oc"
     ]
    },
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -66931,6 +67053,7 @@
      "fo"
     ]
    },
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -67348,6 +67471,7 @@
      "rh"
     ]
    },
+   "bout": "t",
    "cadre": [
     900,
     598
@@ -68286,6 +68410,7 @@
      "ar"
     ]
    },
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -68557,6 +68682,7 @@
      "cp"
     ]
    },
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -68692,6 +68818,7 @@
      "rh"
     ]
    },
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -69619,6 +69746,7 @@
      "rh"
     ]
    },
+   "bout": "r",
    "cadre": [
     900,
     598
@@ -69756,6 +69884,7 @@
      "rh"
     ]
    },
+   "bout": "r",
    "cadre": [
     675,
     900
@@ -69898,6 +70027,7 @@
      "st"
     ]
    },
+   "bout": "s",
    "cadre": [
     900,
     675
@@ -70164,6 +70294,7 @@
      "rh"
     ]
    },
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -70436,6 +70567,7 @@
      "ta"
     ]
    },
+   "bout": "t",
    "cadre": [
     900,
     675
@@ -71270,6 +71402,7 @@
      "rh"
     ]
    },
+   "bout": "r",
    "cadre": [
     599,
     900
@@ -71432,7 +71565,8 @@
     "x": [
      "rh"
     ]
-   }
+   },
+   "bout": "r"
   },
   {
    "id": "impatiens-balfourii",
@@ -71873,6 +72007,7 @@
      "ba"
     ]
    },
+   "bout": "r",
    "cadre": [
     900,
     505
@@ -73846,7 +73981,8 @@
     "x": [
      "st"
     ]
-   }
+   },
+   "bout": "s"
   },
   {
    "id": "oxalis-debilis",
@@ -74003,7 +74139,8 @@
     "x": [
      "bu"
     ]
-   }
+   },
+   "bout": "t"
   },
   {
    "id": "orobanche-picridis",
@@ -74570,7 +74707,8 @@
     "x": [
      "bu"
     ]
-   }
+   },
+   "bout": "t"
   },
   {
    "id": "arum-maculatum",
@@ -74722,7 +74860,8 @@
      "bu",
      "ta"
     ]
-   }
+   },
+   "bout": "t"
   },
   {
    "id": "cota-tinctoria",
@@ -75345,7 +75484,8 @@
     "o": [
      "ar"
     ]
-   }
+   },
+   "bout": "s"
   },
   {
    "id": "malva-moschata",
@@ -75787,7 +75927,8 @@
     "x": [
      "rh"
     ]
-   }
+   },
+   "bout": "r"
   },
   {
    "id": "escholtzia-californica",
@@ -76404,7 +76545,8 @@
     "o": [
      "ar"
     ]
-   }
+   },
+   "bout": "r"
   },
   {
    "id": "physalis-peruviana",
@@ -76847,6 +76989,7 @@
      "st"
     ]
    },
+   "bout": "s",
    "cadre": [
     900,
     675
@@ -76992,6 +77135,7 @@
      "rh"
     ]
    },
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -77149,7 +77293,8 @@
     "x": [
      "ch"
     ]
-   }
+   },
+   "bout": "b"
   },
   {
    "id": "syringa-vulgaris",
@@ -77284,6 +77429,7 @@
      "ar"
     ]
    },
+   "bout": "r",
    "cadre": [
     900,
     598
@@ -77463,6 +77609,7 @@
      "ar"
     ]
    },
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -77615,6 +77762,7 @@
      "dr"
     ]
    },
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -77778,6 +77926,7 @@
      "sp"
     ]
    },
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -77935,6 +78084,7 @@
      "ch"
     ]
    },
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -78248,7 +78398,8 @@
     "o": [
      "ar"
     ]
-   }
+   },
+   "bout": "b"
   },
   {
    "id": "polystichum-setiferum",
@@ -78511,6 +78662,7 @@
      "rh"
     ]
    },
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -79389,6 +79541,7 @@
      "ar"
     ]
    },
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -80427,7 +80580,8 @@
      "rh",
      "st"
     ]
-   }
+   },
+   "bout": "s"
   },
   {
    "id": "sternbergia-lutea",
@@ -80576,6 +80730,7 @@
      "bu"
     ]
    },
+   "bout": "t",
    "cadre": [
     598,
     900
@@ -81191,7 +81346,8 @@
      "vr",
      "sp"
     ]
-   }
+   },
+   "bout": "b"
   },
   {
    "id": "rosa-rugosa",
@@ -81334,6 +81490,7 @@
      "sp"
     ]
    },
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -81801,6 +81958,7 @@
      "rh"
     ]
    },
+   "bout": "t",
    "cadre": [
     900,
     675
@@ -81939,6 +82097,7 @@
      "ak"
     ]
    },
+   "bout": "s",
    "cadre": [
     900,
     675
@@ -82243,6 +82402,7 @@
      "vr"
     ]
    },
+   "bout": "b",
    "cadre": [
     900,
     598
@@ -82847,6 +83007,7 @@
      "bu"
     ]
    },
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -83001,6 +83162,7 @@
      "rh"
     ]
    },
+   "bout": "t",
    "cadre": [
     900,
     675
@@ -83133,6 +83295,7 @@
      "sp"
     ]
    },
+   "bout": "f",
    "cadre": [
     900,
     675
@@ -84177,7 +84340,8 @@
      "dr",
      "ba"
     ]
-   }
+   },
+   "bout": "b"
   },
   {
    "id": "tanacetum-vulgare",
@@ -84332,6 +84496,7 @@
      "rh"
     ]
    },
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -84478,6 +84643,7 @@
      "rh"
     ]
    },
+   "bout": "r",
    "cadre": [
     598,
     900
@@ -84638,6 +84804,7 @@
      "bu"
     ]
    },
+   "bout": "t",
    "cadre": [
     900,
     675
@@ -85146,6 +85313,7 @@
      "ar"
     ]
    },
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -85318,6 +85486,7 @@
      "ar"
     ]
    },
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -85486,7 +85655,8 @@
     "x": [
      "st"
     ]
-   }
+   },
+   "bout": "b"
   },
   {
    "id": "lavandula-stoechas",
@@ -85637,6 +85807,7 @@
      "ar"
     ]
    },
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -85964,6 +86135,7 @@
      "sp"
     ]
    },
+   "bout": "s",
    "cadre": [
     900,
     675
@@ -86725,6 +86897,7 @@
      "rh"
     ]
    },
+   "bout": "r",
    "cadre": [
     900,
     598
@@ -86879,7 +87052,8 @@
     "x": [
      "bu"
     ]
-   }
+   },
+   "bout": "t"
   },
   {
    "id": "hemerocallis-fulva",
@@ -87027,6 +87201,7 @@
      "rh"
     ]
    },
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -87175,7 +87350,8 @@
     "f": [
      "cp"
     ]
-   }
+   },
+   "bout": "r"
   },
   {
    "id": "tradescantia-fluminensis",
@@ -87322,7 +87498,8 @@
     "x": [
      "st"
     ]
-   }
+   },
+   "bout": "b"
   },
   {
    "id": "tradescantia-virginiana",
@@ -87624,7 +87801,8 @@
      "ch",
      "st"
     ]
-   }
+   },
+   "bout": "s"
   },
   {
    "id": "geranium-sanguineum",
@@ -88654,6 +88832,7 @@
      "ch"
     ]
    },
+   "bout": "t",
    "cadre": [
     900,
     675
@@ -88815,7 +88994,8 @@
     "x": [
      "sp"
     ]
-   }
+   },
+   "bout": "b"
   },
   {
    "id": "phlomis-fruticosa",
@@ -88965,7 +89145,8 @@
     "o": [
      "ar"
     ]
-   }
+   },
+   "bout": "b"
   },
   {
    "id": "filipendula-vulgaris",
@@ -90172,7 +90353,8 @@
     "x": [
      "bu"
     ]
-   }
+   },
+   "bout": "t"
   },
   {
    "id": "berberis-vulgaris",
@@ -90329,7 +90511,8 @@
     "f": [
      "ba"
     ]
-   }
+   },
+   "bout": "b"
   },
   {
    "id": "sparganium-erectum",
@@ -90477,7 +90660,8 @@
     "x": [
      "rh"
     ]
-   }
+   },
+   "bout": "r"
   },
   {
    "id": "potentilla-recta",
@@ -91069,7 +91253,8 @@
      "vr",
      "sp"
     ]
-   }
+   },
+   "bout": "b"
   },
   {
    "id": "eriobotrya-japonica",
@@ -91391,7 +91576,8 @@
     "f": [
      "dr"
     ]
-   }
+   },
+   "bout": "b"
   },
   {
    "id": "forsythia-viridissima",
@@ -91534,7 +91720,8 @@
     "f": [
      "cp"
     ]
-   }
+   },
+   "bout": "b"
   },
   {
    "id": "pittosporum-tobira",
@@ -91689,6 +91876,7 @@
      "ar"
     ]
    },
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -91994,7 +92182,8 @@
      "rh"
     ]
    },
-   "wiki": "Pontederia cordata"
+   "wiki": "Pontederia cordata",
+   "bout": "r"
   },
   {
    "id": "tristagma-uniflorum",
@@ -92141,7 +92330,8 @@
     "x": [
      "bu"
     ]
-   }
+   },
+   "bout": "t"
   },
   {
    "id": "kalanchoe-delagoensis",
@@ -92292,6 +92482,7 @@
      "ta"
     ]
    },
+   "bout": "p",
    "cadre": [
     900,
     675
@@ -92897,7 +93088,8 @@
      "ai"
     ]
    },
-   "wiki": "Jacobaea maritima"
+   "wiki": "Jacobaea maritima",
+   "bout": "b"
   },
   {
    "id": "petasites-pyrenaicus",
@@ -93060,6 +93252,7 @@
     ]
    },
    "wiki": "Petasites fragrans",
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -93808,7 +94001,8 @@
     "x": [
      "st"
     ]
-   }
+   },
+   "bout": "s"
   },
   {
    "id": "pteris-cretica",
@@ -94535,7 +94729,8 @@
      "oc",
      "ta"
     ]
-   }
+   },
+   "bout": "s"
   },
   {
    "id": "bartsia-trixago",
@@ -94833,7 +95028,8 @@
     "f": [
      "te"
     ]
-   }
+   },
+   "bout": "r"
   },
   {
    "id": "diplotaxis-erucoides",
@@ -95161,7 +95357,8 @@
     "x": [
      "bu"
     ]
-   }
+   },
+   "bout": "t"
   },
   {
    "id": "oenanthe-pimpinelloides",
@@ -99018,7 +99215,8 @@
     "x": [
      "rh"
     ]
-   }
+   },
+   "bout": "r"
   },
   {
    "id": "laphangium-luteoalbum",
@@ -100233,7 +100431,8 @@
     "x": [
      "rh"
     ]
-   }
+   },
+   "bout": "r"
   },
   {
    "id": "cotula-australis",
@@ -101762,7 +101961,8 @@
     "f": [
      "cp"
     ]
-   }
+   },
+   "bout": "s"
   },
   {
    "id": "chamaesyce-peplis",
@@ -104704,7 +104904,8 @@
     "x": [
      "rh"
     ]
-   }
+   },
+   "bout": "s"
   },
   {
    "id": "veronica-agrestis",
@@ -105399,7 +105600,8 @@
     "i": [
      "sp"
     ]
-   }
+   },
+   "bout": "f"
   },
   {
    "id": "asparagus-densiflorus",
@@ -105696,7 +105898,8 @@
     "x": [
      "rh"
     ]
-   }
+   },
+   "bout": "f"
   },
   {
    "id": "bupleurum-fruticosum",
@@ -106297,7 +106500,8 @@
     "o": [
      "ar"
     ]
-   }
+   },
+   "bout": "b"
   },
   {
    "id": "elaeagnus-angustifolia",
@@ -107156,6 +107360,7 @@
      "sp"
     ]
    },
+   "bout": "f",
    "cadre": [
     900,
     675
@@ -107298,7 +107503,8 @@
     "x": [
      "bu"
     ]
-   }
+   },
+   "bout": "t"
   },
   {
    "id": "malva-parviflora",
@@ -108212,7 +108418,8 @@
     "x": [
      "sp"
     ]
-   }
+   },
+   "bout": "s"
   },
   {
    "id": "petunia-grandiflora",
@@ -109497,6 +109704,7 @@
      "rh"
     ]
    },
+   "bout": "r",
    "cadre": [
     599,
     900
@@ -109638,6 +109846,7 @@
      "bu"
     ]
    },
+   "bout": "t",
    "cadre": [
     900,
     675
@@ -110059,6 +110268,7 @@
      "m"
     ]
    },
+   "bout": "t",
    "cadre": [
     900,
     598
@@ -110474,6 +110684,7 @@
      "rh"
     ]
    },
+   "bout": "b",
    "cadre": [
     900,
     675
@@ -114158,7 +114369,8 @@
     "l": [
      "m"
     ]
-   }
+   },
+   "bout": "r"
   },
   {
    "id": "festuca-arundinacea",
@@ -114444,7 +114656,8 @@
     "x": [
      "rh"
     ]
-   }
+   },
+   "bout": "r"
   },
   {
    "id": "carex-cuprina",
@@ -115319,6 +115532,7 @@
      "dr"
     ]
    },
+   "bout": "r",
    "cadre": [
     900,
     675
@@ -116371,7 +116585,8 @@
     "x": [
      "rh"
     ]
-   }
+   },
+   "bout": "r"
   },
   {
    "id": "aira-multiculmis",
@@ -117083,7 +117298,8 @@
     "l": [
      "m"
     ]
-   }
+   },
+   "bout": "s"
   },
   {
    "id": "cotoneaster-spp",
@@ -117238,7 +117454,8 @@
      "dr",
      "ba"
     ]
-   }
+   },
+   "bout": "b"
   },
   {
    "id": "prunus-persica",
@@ -117539,7 +117756,8 @@
     "x": [
      "ch"
     ]
-   }
+   },
+   "bout": "f"
   },
   {
    "id": "opuntia-sp",
@@ -117690,7 +117908,8 @@
     "x": [
      "ch"
     ]
-   }
+   },
+   "bout": "b"
   },
   {
    "id": "sophora-japonica",
@@ -117982,7 +118201,8 @@
     "l": [
      "m"
     ]
-   }
+   },
+   "bout": "r"
   },
   {
    "id": "catabrosa-aquatica",
@@ -118130,7 +118350,8 @@
     "l": [
      "m"
     ]
-   }
+   },
+   "bout": "s"
   },
   {
    "id": "festuca-ovina",
@@ -118426,7 +118647,8 @@
     "l": [
      "m"
     ]
-   }
+   },
+   "bout": "s"
   },
   {
    "id": "setaria-viridis-ssp-pycnocoma",
@@ -119172,7 +119394,8 @@
     "o": [
      "ar"
     ]
-   }
+   },
+   "bout": "b"
   },
   {
    "id": "eucalyptus-sp",
@@ -120093,6 +120316,7 @@
      "ak"
     ]
    },
+   "bout": "b",
    "cadre": [
     900,
     675

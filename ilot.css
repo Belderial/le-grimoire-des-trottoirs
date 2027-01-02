@@ -17,6 +17,8 @@
 .il-reperes .badge:is(.soif,.puc) svg{width:90%;height:90%}
 .il-reperes .badge:is(.soif,.puc)::after{content:"!";display:grid;place-items:center;position:absolute;top:-34%;right:-17%;background:#aa1435;color:white;font:900 min(14px,calc(var(--t)*.17))/1 sans-serif;width:62%;aspect-ratio:1;border:1px solid #ffdc93;border-radius:50%}
 .il-reperes .badge.puc::after{right:auto;left:-17%}
+/* .panier sert aussi aux paniers de L’averse, sans fond : le repère de récolte doit garder le sien. */
+.tuile .il-reperes .badge.panier{background:var(--or);display:grid;place-items:center}
 .tuile .il-reperes .badge:is(.soif,.puc,.panier){animation:saute 1.6s ease-in-out infinite}
 .il-reperes .badge:is(.purin,.vers,.quiz){background:#fff0d6;box-shadow:0 1px 3px #24132f99}
 .il-reperes .badge .item,.il-reperes .badge img{width:93%;height:93%;object-fit:contain}

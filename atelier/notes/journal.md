@@ -67,5 +67,6 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 | essai-57 | 1er janv. 2027 | Identifier montre de nouveau toutes les cartes, ajoutées par paquets, et ses fenêtres s'ouvrent sans figer la page. |
 | essai-58 | 1er janv. 2027 | Plus de limite de 40 sols au jardin (`MAXT` supprimé). Affichage mesuré à 400 sols, nouvel essai `grand`. Prix et sauvegarde inchangés. |
 | essai-64 | 2 janv. 2027 | Nouveaux prix du jardin : récoltes ×2, sachets, eau, soins et machines moins chers, purin à 12 points. Migration v10 : différence rendue sur les machines. |
+| essai-65 | 2 janv. 2027 | Moulin à vent, pépinière, cuisine, et achats débloqués à 10 ou 20 plantes trouvées. Champ `bout` sur 224 cartes, nouvel essai `objets`. |
 
 `git log` donne le détail. Il n'y a aucun travail en cours : tout est poussé et en ligne.

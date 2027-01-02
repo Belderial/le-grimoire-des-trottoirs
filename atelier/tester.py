@@ -24,6 +24,7 @@ E={
  'ilot':('essai_ilot.py',[],[r"'isolee': 'non', 'diagonale': 'non', 'bloc': 'non', 'ligne': 'oui', 'anneau': 'oui', 'trottoirSeul': 'non', 'trottoirMur': 'oui', 'trottoirCoin': 'oui', 'trottoirTrottoir': 'non', 'boisMur': 'non', 'boisTrottoir': 'non', 'boisPre': 'oui', 'boisMare': 'oui', 'murBois': 'non'",r"'perdues': 0, 'interdites': 0",r"^au hasard {'pertes': 0, 'interdits': 0, 'plan': 0}",r'^sortie .* identique True',FINI]),
  'grand':('essai_grand.py',['REF'],[r'^mise a jour : rien de perdu',r'^41e sol garde',r'^restaure identique True',FINI]),
  'inventaire':('essai_inventaire.py',['REF'],[r'^mise a jour : rien de perdu',r'^inventaire ok',r'^marche ok',r'^verriere \[',FINI]),
+ 'objets':('essai_objets.py',['REF'],[r'^mise a jour : rien de perdu',r'^seuils ok',r'^moulin ok',r'^pepiniere ok',r'^cuisine ok',r'^restaure identique True',FINI]),
  'geantes':('essai_geantes.py',['REF'],[r'^restaure identique True',FINI]),
  'perso':('essai_perso.py',['REF'],[r'^restaure True True',FINI]),
  'medailles':('essai_medailles.py',['d8dc4ae'],[FINI]),
@@ -33,7 +34,7 @@ E={
  'familles':('essai_familles.py',[],[r"^cloche perdue \['cloche', False",FINI]),
  'gagne':('gagne_jeux.py',[],[rf"^{k} \['{k}', True, True" for k in('averse','echoppe','carre','jumelles','faussaire')]+[r'^\[\]$']),
 }
-THEMES={'carte':['plan','photo','place'],'cartes':['complet','pile','place'],'guides':['quiz','place'],'identifier':['identifier','toutes','place'],'jardin':['jardin','inventaire','grand','geantes','ilot','pluie','repiquage','recoltes','retrait'],'jeux':['gagne','inventaire','familles','series','libre'],'quiz':['quiz','libre','statues'],'rpg':['retrait','perso','medailles','recoltes','statues']}
+THEMES={'carte':['plan','photo','place'],'cartes':['complet','pile','place'],'guides':['quiz','place'],'identifier':['identifier','toutes','place'],'jardin':['jardin','inventaire','objets','grand','geantes','ilot','pluie','repiquage','recoltes','retrait'],'jeux':['gagne','inventaire','familles','series','libre'],'quiz':['quiz','libre','statues'],'rpg':['retrait','perso','medailles','recoltes','statues']}
 INTERDIT=re.compile(r'^(#/\S+ \[|ERR |EXC )|debord (?!0\b)\d|^erreurs:? \[.+\]',re.M)
 def depart(): # derniere version publiee qui differe de celle qu'on essaie, sinon l'appli n'a rien a mettre a jour
     v=json.load(open('fichiers.json'))['version']

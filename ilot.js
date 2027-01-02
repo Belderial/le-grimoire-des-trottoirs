@@ -65,7 +65,7 @@ function reperesJ(q,e,attend){
 }
 function tuileH(a,G,attr,cl=''){
   const t=reveil(a.t||a),q=t.p,e=q&&etat(t),p=q&&P[q.id],attend=q&&attendG(t),dit=t.st?`Statue des ${t.st}`:t.r?nomEquipement(t.r):!q?`${SOLS[t.s].nom}, tuile libre`:`${p.nom}, ${q.mort?'morte':e.mure?attend?'mûre, attend les trois autres':'à récolter':q.inf?'a des pucerons':e.sec?'a très soif':e.soif?'a bientôt soif':'pousse'}`;
-  const signes=reperesJ(q,e,attend);
+  const signes=!CH&&pepPrete(t)?[['panier','Jeunes plants prêts',I('pousse')]]:reperesJ(q,e,attend);
   return`<button class="tuile t-${t.s} ${q?`e${e.stade}`:t.r||t.st?'':'vide'} ${q?.mort?'morte':e?.mure?'mure':''} ${e?.sec?'seche':''} ${cl}" ${attr} aria-label="${esc([dit,...signes.map(x=>x[1])].join(', '))}" style="${place(a.x,a.y)};--z:${2*(a.y-E_.y0)+2}"><i class="sol" style="${fondSol(t.s,masque(G,a),((a.x*7+a.y*5)%3+3)%3)}"></i>${clotureG(a,G)}${q?plante(t):t.st?statueH(t.st):t.r?dessinEquipement(t.r):'<b class="plus">+</b>'}${clotureG(a,G,true)}${signes.length?`<span class="il-reperes" style="--nb:${Math.max(1,signes.filter(([k])=>k!=='soif'&&k!=='puc').length)}">${signes.map(([k,nom,im])=>`<i class="badge ${k}" title="${nom}">${im}</i>`).join('')}</span>`:''}</button>`;
 }
 const loin=()=>reglage('vue-ile')==='loin';

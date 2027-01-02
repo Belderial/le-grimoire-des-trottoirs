@@ -94,6 +94,7 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     E("""async()=>{const a={id:'urtica-dioica',date:'2026-12-29',lieu:'',note:'',photo:null,maj:1};await tx('trouvailles','readwrite',s=>s.put(a));D.set(a.id,a);offrir()}""")
     aller('marche')
     clic('[data-rayon=soins]')
+    assert g.locator('[data-achat=ruche]').is_disabled();E("for(const k in SEUIL)SEUIL[k]=0;montrer(true)")
     for k in ('purin','vers','hotel','ruche','coccinelle'): clic('[data-achat='+k+']')
     aller('jardin')
     clic('[data-tuile="0"]')

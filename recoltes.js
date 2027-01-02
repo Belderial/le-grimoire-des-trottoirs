@@ -9,7 +9,7 @@ const foisX=p=>['R','RR','RRR'].includes(p.rarete)?2:3;
 /* Tout ce qui joue, avec ses points. Le hasard ajoute de 0 à 100, le plus souvent autour de 50. */
 function pointsQ(p,q,i){
   const o=portes().reduce((s,k)=>s+(OBJETS[k]?.qual||0),0),n=nFois(p.id);
-  return[[q.soif?0:6,'Jamais eu soif'],[q.inf?-15:0,'Pucerons'],[saison(p)?4:0,'De saison'],[q.fert?PURIN:0,'Purin d\'ortie'],[pollinisee(p,i)?4:0,'Ruche'],[q.quiz||0,'Quiz du jour'],[.3*talent('main'),'Main verte'],[Math.min(8,o),'Objets portés'],[Math.min(6,2*Math.max(0,n-1)),'Retrouvée dehors'],[-EXIGE[p.rarete],`${RARE[p.rarete]}`]].filter(x=>x[0]);
+  return[[q.soif?0:6,'Jamais eu soif'],[q.inf?-15:0,'Pucerons'],[saison(p)?4:0,'De saison'],[q.fert?PURIN:0,'Purin d\'ortie'],[pollinisee(p,i)?4:0,'Ruche'],[ventee(p,i)?4:0,'Moulin à vent'],[q.quiz||0,'Quiz du jour'],[.3*talent('main'),'Main verte'],[Math.min(8,o),'Objets portés'],[Math.min(6,2*Math.max(0,n-1)),'Retrouvée dehors'],[-EXIGE[p.rarete],`${RARE[p.rarete]}`]].filter(x=>x[0]);
 }
 const baseQ=(p,q,i)=>pointsQ(p,q,i).reduce((s,x)=>s+x[0],0);
 /* La part des tirages sous x, pour la moyenne de trois hasards de 0 à 1. */
