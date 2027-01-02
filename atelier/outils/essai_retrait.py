@@ -34,7 +34,7 @@ with sync_playwright() as p:
     E("JA.tuiles[2].p.g=1;JA.recoltes={};JA.pieces=0");v=E("valeur(P['bellis-perennis'],JA.tuiles[2].p,2)");r=E("recolter(2)");att(200);assert 0<r<=round(v*3) and 'première' not in g.inner_text('#mot'),(v,r)
     # chat noir : statues seulement
     assert E("(()=>{const n='Violacées',a=prixStatue(n),q=perteJour(1000);JA.perso.porte.ami=null;const b=prixStatue(n),r=perteJour(1000);JA.perso.porte.ami='chat';return a===Math.round(b*.75)&&q===r})()")
-    va('#/perso');t=g.inner_text('.pz-talents');assert 'par tes récoltes' in t;g.locator('.pz-talents').scroll_into_view_if_needed();g.screenshot(path=T+'/talents.png')
+    va('#/perso');t=g.inner_text('.pz-talents');assert 'Prochain point' not in t;g.locator('.pz-talents').scroll_into_view_if_needed();g.screenshot(path=T+'/talents.png')
     for k in('main','ami'):E(f"ouvrirPlace('{k}')");att(300);t=g.inner_text('#choix');g.screenshot(path=f'{T}/objets-{k}.png');assert 'Loupe' not in t and (k=='main' or 'statues coûtent 25' in t),t;E("$('#choix').close()")
     # la barre touche le menu, en haut comme en bas de page, sur trois ecrans
     for w,h in((360,640),(390,844),(412,1000)):

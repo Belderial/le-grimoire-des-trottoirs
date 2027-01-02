@@ -4,6 +4,7 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 
 ## Versions
 
+- Essai-66 du 2 janvier 2027. Plus de questions sur les noms latins, photos de l’album à glisser du doigt, sept images neuves pour la liste des mini-jeux (`affiches.py`), textes raccourcis. Le merle tire dans `grainesPermises`, la liste du marché. Sauvegarde inchangée.
 - Essai-63 du 2 janvier 2027. `tr-duo` aussi sur les cartes pas encore trouvées. Sauvegarde inchangée.
 - Essai-62 du 2 janvier 2027. Fiche : deux boutons côte à côte (`tr-duo`), lieu à côté de la description de la photo (`boutonLieu`), `listeLieux` seulement pour les trouvailles sans photo. Sauvegarde inchangée.
 - Essai-61 du 2 janvier 2027. Familles quitte le menu du bas pour un bouton dans Progression. Bouton « Retirer du deck » sous « Trouvée encore ! » (`oterT`, `effacerT`). Sauvegarde inchangée.

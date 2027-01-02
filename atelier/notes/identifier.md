@@ -14,3 +14,4 @@
 - Essai : `atelier/outils/essai_identifier.py [commit]`.
 - Chaque feuille de style a ses propres noms de classe : un nom partagé entre `style.css` et `jeu.css` avait cassé le quiz et les familles. Tout nouveau fichier js ou css s'ajoute à la liste de `construire.py`.
 - Essai-57, à sa demande : les deux recherches montrent toutes les cartes, sans bouton. `grilleI` en écrit 30, `suiteI` (lancé par `regarder`) ajoute le reste par paquets, pour que chaque indice réponde vite. Les fenêtres passent par `ouvrirVite`, jamais `showModal` sur cette page. Essai : `essai_toutes.py`.
+- Essai-66 : `glisserPhotos` change de photo au doigt, sur la fiche de l’album et en grand écran (`agrandir`), sauf quand la photo est grossie. `voirA` change la photo sans redessiner la page.

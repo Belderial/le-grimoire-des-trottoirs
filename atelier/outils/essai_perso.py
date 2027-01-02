@@ -28,6 +28,12 @@ with sync_playwright() as p:
     g.click('[data-naitre]');att(300);g.click('[data-voie=ruse]');g.click('[data-naitre]');att(700);print('ne',E("[location.hash,JA.perso.nom,JA.perso.look.coupe,libresP(),JA.badges.map(b=>b.t).join()]"));S('perso');bord()
     n=E("libresP()");g.click('[data-talent=main]');att(200);assert E("libresP()")==n-1 and E("talent('main')")>=1
     E("scrollTo(0,760)");att(300);S('perso2');g.click('[data-place=tete]');att(300);S('objets');av_=E('JA.pieces');g.click('[data-objet=foulard]');att(300);assert E("porte('foulard')&&JA.pieces")==av_-120
+    # le merle : soixante jours, une graine par jour, toujours dans la liste du marche
+    m=E("""()=>{const o=structuredClone(JA),s={};JA.objets.push('merle');JA.perso.porte={...JA.perso.porte,ami:'merle'};if(!porte('merle'))return 'pas porte';JA.graines={};
+      for(let i=0;i<60;i++){JA.merle='';merleJ();merleJ()}const n=Object.values(JA.graines).reduce((a,b)=>a+b,0),k=Object.keys(JA.graines);
+      const marche=[...new DOMParser().parseFromString(listeGraines(),'text/html').querySelectorAll('[data-graine]')].map(b=>b.dataset.graine);
+      JA.graines=o.graines;JA.objets=o.objets;JA.perso=o.perso;JA.merle=o.merle;garderJ();return [n,k.length>1||D.size<2,k.every(i=>D.has(i)&&marche.includes(i))]}""");assert m==[60,True,True],m;print('merle ok')
+    assert E("questionsDe('noms').map(q=>q.id).join()")=='b:noms:b' and not E("C.plantes.some(p=>questionsJ(p).some(q=>/latin/i.test(q.q)||q.r===p.latin))")
     # tous les objets portes, une tenue apres l'autre
     E("""()=>{const d=document.createElement('div');d.id='galerie';d.style.cssText='position:fixed;inset:0;z-index:99;background:#b9c3e6;display:grid;grid-template-columns:repeat(8,1fr);gap:4px;align-content:start';const K=Object.keys(OBJETS),par=t=>K.filter(k=>OBJETS[k].t===t);d.innerHTML=Array.from({length:24},(_,i)=>{const L={peau:i%6,iris:i%5,coupe:Object.keys(COUPES)[i%8],crin:i%10,visage:Object.keys(VISAGES)[i%5],tenue:Object.keys(TENUES)[i%4],etoffe:(i*3)%8},pick=(t,n)=>i<8?null:par(t)[(i+n)%(par(t).length)];return avatar(L,{tete:pick('tete',0),dos:pick('dos',0),main:pick('main',0),cou:pick('cou',0),ami:pick('ami',0)})}).join('')+K.map(objetSeul).join('');document.body.append(d)}""");g.set_viewport_size({'width':1100,'height':1000});att(300);S('galerie');E("document.querySelector('#galerie').remove()");g.set_viewport_size({'width':393,'height':800})
     va('#/jardin');S('jardin');va('#/quetes');S('quetes');print('volet garde',g.get_attribute('#menu a:last-child','href'))

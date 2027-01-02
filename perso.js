@@ -90,7 +90,7 @@ function compterQuiz(echeance){
 }
 function ligneQuiz(){
   const n=aRevoir(),x=perteJour(JA.pieces);
-  const t=n?`Il te reste ${pl(n,'question')} à revoir sur les deux paquets. Termine avant minuit${x?` pour garder tes ${pl(x,'pièce')}`:''}. Les nouvelles questions sont facultatives.`:'Tout est à jour. Aucune pièce à perdre pour le quiz.';
+  const t=n?`Il te reste ${pl(n,'question')} à revoir sur les deux paquets. Termine avant minuit${x?` ou perds ${pl(x,'pièce')}`:''}. Les nouvelles questions sont facultatives.`:'Tout est à jour. Aucune pièce à perdre pour le quiz.';
   return`<p class="pz-quiz ${n?'':'ok'}">${I(n?'piece':'coche')}<span>${typo(t)}</span></p>`
 }
 /* --- dessiner. Tout tient dans un cadre de 200 x 290 : les objets se posent au même endroit, portés ou non --- */
@@ -164,7 +164,7 @@ function vuePerso(a){
   const h=JA.perso,r=libresP();
   return voletsP('perso')+decor(avatar(h.look,h.porte))+`<section class="feuille pz-carte"><div><h2>${esc(h.nom)}</h2><p>${VOIES[h.voie][0]}</p></div><a class="bouton doux" href="#/perso/creer">Changer d'allure</a></section>
   <div class="rc-lignes">${ligneQuiz()}${ligneLecture()}</div>
-  <h2 class="groupe">Talents ${r?`<small class="pz-pts">${pl(r,'point')} à placer</small>`:''}</h2><button class="bouton doux pz-dou" data-dou>D'où viennent mes points ?</button><section class="feuille pz-talents">${Object.entries(TALENTS).map(([k,t])=>{const v=talent(k),q=palier(JA.xp[k]||0),max=q.n>=15;return`<div style="--c:${t.teinte}"><span class="pz-ic">${I(t.icone)}</span><div><p><b>${t.nom}</b><em>${v}</em></p><div class="jauge"><i style="width:${max?100:100*q.x/q.c}%"></i></div><p class="petit">${typo(t.dit(v))}.</p>${max?'':`<p class="petit pz-suite">${typo(`Prochain point par tes récoltes : ${q.x} sur ${q.c}.`)}</p>`}</div>${r&&gagneP(k)<PMAX?`<button class="rc-pt" data-talent="${k}" ${JA.pieces<prixPoint(k)?'disabled':''} aria-label="Ajouter un point en ${t.nom} pour ${prixPoint(k)} pièces">+<small>${I('piece')}${prixPoint(k)}</small></button>`:''}</div>`}).join('')}</section>
+  <h2 class="groupe">Talents ${r?`<small class="pz-pts">${pl(r,'point')} à placer</small>`:''}</h2><button class="bouton doux pz-dou" data-dou>D'où viennent mes points ?</button><section class="feuille pz-talents">${Object.entries(TALENTS).map(([k,t])=>{const v=talent(k),q=palier(JA.xp[k]||0),max=q.n>=15;return`<div style="--c:${t.teinte}"><span class="pz-ic">${I(t.icone)}</span><div><p><b>${t.nom}</b><em>${v}</em></p><div class="jauge"><i style="width:${max?100:100*q.x/q.c}%"></i></div><p class="petit">${typo(t.dit(v))}.</p></div>${r&&gagneP(k)<PMAX?`<button class="rc-pt" data-talent="${k}" ${JA.pieces<prixPoint(k)?'disabled':''} aria-label="Ajouter un point en ${t.nom} pour ${prixPoint(k)} pièces">+<small>${I('piece')}${prixPoint(k)}</small></button>`:''}</div>`}).join('')}</section>
   <h2 class="groupe">Équipement</h2><div class="pz-places">${Object.entries(PLACES).map(([k,t])=>{const o=h.porte[k];return`<button data-place="${k}">${o?objetSeul(o):'<b class="pz-vide">+</b>'}<b>${o?typo(OBJETS[o].nom):t}</b></button>`}).join('')}</div>
   <section class="feuille"><h2>Comment grandir ?</h2><ul><li>${typo('Chaque récolte du jardin fait monter un talent. Plus la plante est lente ou rare, et plus la récolte est belle, plus elle apprend.')}</li>${Object.values(TALENTS).map(t=>`<li><b>${t.nom} :</b> ${typo(t.plantes)}.</li>`).join('')}<li>${typo('Chaque médaille des quêtes donne des points à placer où tu veux : 1, 2, 3 ou 5 selon sa difficulté. Placer un point coûte des pièces, un peu plus à chaque cran.')}</li><li>${typo('Les objets s\'achètent avec les pièces. Les plus beaux demandent un talent assez haut.')}</li></ul></section>`;
 }
@@ -188,8 +188,8 @@ function ouvrirPlace(k){
     const id=d.objet,o=OBJETS[id];if(!o)return;if(!JA.objets.includes(id)){if(!ouvertO(o)||JA.pieces<o.x)return;JA.pieces-=o.x;JA.objets.push(id);h.porte[k]=id;mot(`${o.nom} : à toi`)}else h.porte[k]=h.porte[k]===id?null:id;
     garderJ();navigator.vibrate?.(12);b.close();montrer(true)});
 }
-/* Le merle dépose une graine par jour, d'une plante déjà trouvée. */
-function merleJ(){const d=aujourdhui();if(!porte('merle')||JA.merle===d||JA.voile||!D.size)return;JA.merle=d;const p=P[au([...D.keys()].filter(i=>P[i]))];if(!p)return;JA.graines[p.id]=(JA.graines[p.id]||0)+1;garderJ();setTimeout(()=>mot(`Ton merle a rapporté une graine : ${p.nom}`),900)}
+/* Le merle dépose une graine par jour, tirée dans la liste même du marché : rien que des plantes trouvées. */
+function merleJ(){const d=aujourdhui();if(!porte('merle')||JA.merle===d||JA.voile||!D.size)return;const l=grainesPermises();if(!l.length)return;JA.merle=d;const p=au(l);JA.graines[p.id]=(JA.graines[p.id]||0)+1;garderJ();setTimeout(()=>mot(`Ton merle a rapporté une graine : ${p.nom}`),900)}
 function gestePerso(d){
   if(d.allure){BR.look[d.allure]=/^\d+$/.test(d.v)?+d.v:d.v;montrer(true)}
   else if('hasard' in d){const h=l=>Math.random()*l|0;BR.look={peau:h(PEAUX.length),iris:h(IRIS.length),coupe:au(Object.keys(COUPES)),crin:h(CRINS.length),visage:au(Object.keys(VISAGES)),tenue:au(Object.keys(TENUES)),etoffe:h(ETOFFES.length)};montrer(true)}

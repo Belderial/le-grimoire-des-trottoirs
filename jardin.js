@@ -421,8 +421,10 @@ function marcheSoins(n){
       <button class="bouton" data-achat="${k}" ${JA.pieces<x||non||bloque||max||k==='voile'&&(JA.voile||!n)?'disabled':''}>${max?`Assez de ${k}s`:k==='voile'?(JA.voile?'Déjà posé':'Endormir'):'Acheter'} ${max?'':sous(x)}</button></div></section>`
   }).join('')}`;
 }
+/* Les graines que l'on peut acheter, et celles que le merle rapporte. */
+const grainesPermises=()=>C.plantes.filter(p=>D.has(p.id));
 function listeGraines(){
-  const T=possede().map(t=>t.s),q=GR.trim(),l=q?chercher(q)[0].filter(p=>D.has(p.id)):C.plantes.filter(p=>D.has(p.id)).sort((a,b)=>a.nom.localeCompare(b.nom,'fr'));
+  const T=possede().map(t=>t.s),q=GR.trim(),l=q?chercher(q)[0].filter(p=>D.has(p.id)):grainesPermises().sort((a,b)=>a.nom.localeCompare(b.nom,'fr'));
   if(!l.length)return`<section class="feuille"><p>${typo(q?`Aucune de tes plantes trouvées ne correspond à « ${q} ».`:'Trouve une première plante : ses graines arriveront ici.')}</p></section>`;
   return`<div class="sachets feuille">${l.map(p=>{const ok=p.milieux.some(m=>T.includes(m));return`<button data-graine="${p.id}" ${JA.pieces<prixGraine(p)?'disabled':''}>${ligneGraine(p,sous(prixGraine(p)))}<em class="${ok?'':'non'}">${p.milieux.map(m=>SOLS[m].nom).join(', ')}${GARDIENNE.test(p.id)?', éloigne les pucerons':''}${JA.graines[p.id]?` <i class="nb">${JA.graines[p.id]}</i>`:''}</em></button>`}).join('')}</div>`;
 }

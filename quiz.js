@@ -30,7 +30,9 @@ const comparaisons={
   mauves:'cd',boutons:'abd',murs:'abc',grimpantes:'ab',rosettes:'abd',
   rugueuses:'ab',ails:'abe',baies:'b'
 };
-const horsQuiz=(ch,k)=>!!comparaisons[ch]?.includes(k);
+/* Pas de question sur les noms latins, à sa demande. Les réponses passées restent dans RV. */
+const latines={noms:'acde'};
+const horsQuiz=(ch,k)=>!!(comparaisons[ch]?.includes(k)||latines[ch]?.includes(k));
 function questionsDe(ch){
   const g=GUIDES().find(x=>x.id===ch),lien=['#/guide/'+ch,g?.partie==='livre'?'Relire le chapitre':'Relire la page'],l=(QS[ch]||[]).filter(([k])=>!horsQuiz(ch,k)).map(([k,q,r,f,x,o])=>({id:`b:${ch}:${k}`,p:ch,titre:g?.titre,pose:()=>({q,r,f,x,lien,libre:o!=='c'})})),pb=PLQ.includes(ch)&&g?.blocs?.find(b=>b.p);
   if(pb){const L=pb.p[2].map(([t,x])=>[t.replace(/\.$/,''),x]);L.forEach(([t,x],i)=>l.push({id:`b:${ch}:n${i+1}`,p:ch,titre:g.titre,pose:()=>({q:`Que montre le numéro ${i+1} ?`,img:`img/planches/${pb.p[0]}.webp`,cadre:[1000,700],r:t,f:melange(L.filter((_,j)=>j!==i).map(y=>y[0])).slice(0,3),x,lien,libre:true})}))}
@@ -134,7 +136,6 @@ function vueQuiz(d){
       ${n||cours?`<div class="ligne"><a class="bouton" href="#/quiz/${k}">${cours?'Reprendre':'Commencer'}</a><p class="petit">${cours?`Encore ${pl(SE.file.length+1,'question')}`:[e.dus.length&&`${e.dus.length} à revoir`,e.auj.length&&pl(e.auj.length,'nouvelle')].filter(Boolean).join(', ')}</p></div>`:`<p>${typo(`Tout est à jour. ${isFinite(e.suite)?`Prochaine révision ${e.suite===1?'demain':`dans ${duree(e.suite)}`}.`:''}`)}</p>${e.neufs.length?`<div><button class="bouton doux" data-plus="${k}">${pl(Math.min(parJour(),e.neufs.length),'nouvelle')} de plus</button></div>`:''}`}`}
       ${e.I.length||k==='plantes'?`<div>${boutonLibre(k)}</div>${!e.I.length?'<p class="petit">Les six plantes des mini-jeux te sont prêtées pour cet entraînement.</p>':''}`:''}</section>`}).join('')}
     <button class="champ" data-neuves aria-haspopup="dialog"><span>Nouvelles questions par jour</span> <b>${parJour()}</b>${I('bas')}</button>
-    <p class="petit">Le changement s’applique aussi à la séance en cours. Les questions déjà découvertes aujourd’hui comptent dans le total.</p>
     <section class="feuille" style="margin-top:16px"><h2>Comment ça marche ?</h2><p>${typo('Après chaque réponse, dis si c\'était difficile, bien ou facile. Le grimoire calcule quand tu risques d\'oublier et te repose la question juste avant.')}</p><ul><li>${typo('Une erreur : la question revient dans la séance, puis le lendemain.')}</li><li>${typo('Une bonne réponse : elle attend quelques jours, puis des semaines, puis des mois.')}</li><li>${typo('Une question bien ancrée perd ses choix : tu réponds dans ta tête, puis tu te notes.')}</li></ul></section>`}
   const retour=`<div class="barre quizb"><a class="rond" href="#/quiz" data-retour aria-label="Retour">${I('retour')}</a>`;
   if(essai){if(!exercice||exercice.d!==d)entrainer(d)}

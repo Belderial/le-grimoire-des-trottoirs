@@ -17,7 +17,7 @@ E={
  'plan':('essai_plan.py',['REF'],[r'^mise a jour : rien de perdu',r'^hors ligne OK',r'^restaure identique True',FINI]),
  'place':('essai_place.py',[],[r'retours .* OK$',r'^verso garde 1',r'^onglet actif remonte 0',FINI]),
  'quiz':('essai_quiz.py',['REF'],[r'^efface : \[0, 0, 0, 0\]',r'^restaure : .* identique True True',FINI]),
- 'identifier':('essai_identifier.py',['REF'],[r'^efface \[0, 0\]',r"^restaure \[2, 1, True, 'Quai'\]",r"^vide \[0, '#/album'\]",FINI]),
+ 'identifier':('essai_identifier.py',['REF'],[r'^glisser ok',r'^efface \[0, 0\]',r"^restaure \[2, 1, True, 'Quai'\]",r"^vide \[0, '#/album'\]",FINI]),
  'toutes':('essai_toutes.py',[],[FINI]),
  'recoltes':('essai_recoltes.py',['REF'],[r'^restaure identique True',r'^retiree False 0',FINI]),
  'jardin':('essai_jardin.py',['360'],[r'^voile 12 j +True',r'^restaure +True',FINI]),

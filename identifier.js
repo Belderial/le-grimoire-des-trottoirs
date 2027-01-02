@@ -201,7 +201,7 @@ function suiteI(){
 function simple(){
   const op=(k,l)=>l.map(([v,t])=>`<button class="puce" data-indice="${k}" data-v="${v}" aria-pressed="${Q[k]===v}">${t}</button>`).join(''),dispo=(k,o)=>Object.entries(o).filter(([v])=>C.plantes.some(p=>[].concat(p[k]).includes(v)));
   const r=C.plantes.filter(p=>COMMUNS.every(k=>Q[k]==null||accord(p,k,Q[k])));
-  return `<p class="intro haut">Choisis ce que tu vois. Laisse vide ce dont tu n'es pas sûre.</p>
+  return `<p class="intro haut">Laisse vide ce dont tu n'es pas sûre.</p>
     <h2>Couleur de la fleur ou du fruit</h2><div class="choix">${op('couleurs',dispo('couleurs',COUL).map(([v,c])=>[v,`<span class="pastille" style="--k:${c}"></span>${maj(v)}`]))}</div>
     <h2>Forme des feuilles</h2><div class="choix">${op('feuille',dispo('feuille',FORME).map(([v,[t,d]])=>[v,`<svg class="forme" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>${t}`]))}</div>
     <h2>Endroit</h2><div class="choix">${op('milieux',dispo('milieux',LIEU))}</div>
@@ -211,7 +211,7 @@ function simple(){
 }
 function avance(){
   const herbe=!['couleurs','k','u'].some(k=>choixK(k)!=null)&&(QA.a==='ga'||QA.n==='pa'||QA.p==='to'||QA.r!=null||QA.l!=null||['Poacées'].includes(QA.famille)||QA.t==='tr');
-  return `<p class="intro haut">Choisis les détails que tu reconnais, dans l’ordre que tu veux.</p>
+  return `<p class="intro haut">Laisse vide ce dont tu n'es pas sûre.</p>
     ${GROUPES.filter(g=>g!=='Si c\'est une herbe'||herbe).map(g=>`<h2 class="strate">${g}</h2><div class="cles">${Object.entries(CAR).filter(([,c])=>c.g===g).map(([k,c])=>{const v=choixK(k);return`<button class="cle-b ${v!=null?'mis':''}" data-cle="${k}" aria-haspopup="dialog"><span>${c.t}</span><b>${v!=null?typo(nomme(k,v)):''}</b>${I('suite')}</button>`}).join('')}</div>`).join('')}
     <h2 class="strate">Un mot de sa carte</h2><label class="cherche">${I('indice')}<input type="search" id="qm" value="${esc(QM)}" placeholder="Bec, collant, fourche" aria-label="Chercher un mot dans les signes" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label>
     <div class="compte"><button class="bouton" data-resultats></button></div><div id="trouves">${trouves()}</div>`;
@@ -286,8 +286,8 @@ function vueAlbum(id){
   const h=(r)=>`<div class="barre"><a class="rond" href="#/${r}" data-retour aria-label="Retour">${I('retour')}</a></div>`,e=AL.get(id);
   if(!e){const l=parDate();return h('identifier')+`<h1 class="titre serre">À identifier plus tard</h1><p class="intro">${l.length?'Touche une photo pour mener l\'enquête.':'Une plante inconnue ? Photographie-la, et cherche son nom plus tard, au calme.'}</p><div class="chambre-b"><button class="bouton" data-prise>${I('photo')}Photographier</button><button class="bouton doux" data-importe>${I('album')}Depuis la galerie</button></div>
     ${l.length?`<div class="album">${l.map(x=>`<a class="tirage-a" href="#/album/${x.id}"><img src="${photoA(x)}" alt="">${x.photos.length>1?`<i>${x.photos.length}</i>`:''}<span>${esc(x.nom||x.lieu||jour(x.date))}</span></a>`).join('')}</div>`:''}`}
-  vuA=Math.min(vuA,e.photos.length-1);const n=e.photos.length;
-  return h('album')+`<figure class="negatif"><button data-grossir="${id}" aria-label="Agrandir la photo"><img src="${photoA(e,vuA)}" alt="Plante à identifier"></button></figure>
+  vuA=Math.min(vuA,e.photos.length-1);const n=e.photos.length;setTimeout(gesteAlbum);
+  return h('album')+`<figure class="negatif" data-album="${id}"><button data-grossir="${id}" aria-label="Agrandir la photo"><img src="${photoA(e,vuA)}" alt="Plante à identifier" draggable="false"></button></figure>
     <div class="vignettes">${n>1?e.photos.map((_,i)=>`<button data-vue="${i}" aria-pressed="${i===vuA}" aria-label="Photo ${i+1} sur ${n}"><img src="${photoA(e,i)}" alt=""></button>`).join(''):''}${n<6?`<button class="encore" data-prise="${id}">${I('photo')}<span>${n>1?'Encore une':'Ajouter une vue'}</span></button>`:''}</div>${n===1?'<p class="intro haut">Fleur, feuille, plante entière : deux ou trois vues aident beaucoup.</p>':''}
     <div class="pistes"><button class="bouton" data-reconnue="${id}">${I('coche')}Je sais ce que c'est</button><button class="bouton doux" data-enquete="${id}">${I('indice')}Chercher avec les indices</button><button class="bouton doux" data-partage="${id}">${I('feuille')}Envoyer à Pl@ntNet</button><button class="bouton doux" data-copie="${id}">${I('album')}Copier dans la galerie</button><button class="bouton doux" data-epingle="${id}"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="m14 3 7 7-2 2-1-1-5 5-1 4-8-8 4-1 5-5-1-1zM8 16l-6 6"/></svg>Épingler la photo</button></div>
     <section class="feuille"><h2>Un nom à garder en tête ?</h2><p>Écris le nom français ou latin, celui de Pl@ntNet par exemple. Il reste noté sous la photo.</p><input id="nomA" value="${esc(e.nom)}" data-a="${id}" placeholder="Nom de la plante" aria-label="Nom de la plante" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><div id="nomsA">${nomsA(e)}</div></section>
@@ -308,7 +308,34 @@ async function partager(e){
   try{await navigator.share({files:[f]})}catch(x){if(x.name!=='AbortError')mot('Le partage n\'a pas marché. Copie la photo dans la galerie, puis ouvre Pl@ntNet.')}
 }
 const copier=e=>enregistrer(e.photos[vuA],`grimoire-${e.date}-${e.id.slice(-4)}-${vuA+1}.jpg`);
-function agrandir(e,i){const d=$('#loupe');d.innerHTML=`<div><img src="${photoA(e,i)}" alt="Plante à identifier"></div><button class="rond" aria-label="Fermer">${I('croix')}</button><p>Touche la photo pour la grossir</p>`;d.onclick=x=>{if(x.target.closest('button'))return d.close();const z=$('div',d),r=z.getBoundingClientRect(),g=!d.classList.contains('zoome'),fx=(x.clientX-r.left)/r.width,fy=(x.clientY-r.top)/r.height;d.classList.toggle('zoome',g);if(g){z.scrollLeft=fx*z.scrollWidth-r.width/2;z.scrollTop=fy*z.scrollHeight-r.height/2}};d.classList.remove('zoome');d.showModal()}
+/* Passer d'une photo à l'autre d'un glissement du doigt. La photo suit le doigt, puis la suivante entre du même côté.
+   `pret` dit si le geste est permis ; `aller(sens)` change la photo. Le clic qui suit un glissement est ignoré. */
+function glisserPhotos(z,pret,aller){
+  let g=null,glisse=false;const im=()=>$('img',z),poser=x=>{im().style.transform=x?`translateX(${x}px)`:''};
+  z.addEventListener('pointerdown',e=>{glisse=false;if(!e.isPrimary){if(g)poser(0);g=null;return}if(pret())g={x:e.clientX,y:e.clientY,id:e.pointerId,h:false}});
+  z.addEventListener('pointermove',e=>{if(!g||e.pointerId!==g.id)return;const x=e.clientX-g.x,y=e.clientY-g.y;if(!g.h&&Math.abs(x)>8&&Math.abs(x)>Math.abs(y))g.h=glisse=true;if(g.h)poser(x)});
+  /* Sans cela, Chrome garde l'élan du glissement et ignore le toucher suivant. */
+  z.addEventListener('touchmove',e=>{if(g?.h&&e.cancelable)e.preventDefault()},{passive:false});
+  const fin=e=>{if(!g||e.pointerId!==g.id)return;const x=e.clientX-g.x,h=g.h;g=null;poser(0);if(!h||e.type!=='pointerup'||Math.abs(x)<40)return;const s=x<0?1:-1;aller(s);
+    if(!matchMedia('(prefers-reduced-motion:reduce)').matches)im().animate([{transform:`translateX(${s*60}%)`,opacity:.2},{transform:'none',opacity:1}],{duration:200,easing:'ease-out'})};
+  for(const k of['pointerup','pointercancel','pointerleave'])z.addEventListener(k,fin);
+  z.addEventListener('click',e=>{if(glisse){glisse=false;e.preventDefault();e.stopPropagation()}},true);
+}
+/* Change la photo de la fiche de l'album sans redessiner la page. */
+function voirA(i){
+  const f=$('.negatif'),e=AL.get(f?.dataset.album);if(!e)return;vuA=i;$('img',f).src=photoA(e,i);
+  document.querySelectorAll('.vignettes [data-vue]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.vue===i));
+}
+const tourneA=(e,i,s)=>(i+s+e.photos.length)%e.photos.length;
+/* La fiche est redessinée à chaque visite : le geste se pose à chaque fois, une seule fois par cadre. */
+function gesteAlbum(){const f=$('.negatif');if(!f||f.dataset.pret)return;f.dataset.pret=1;const e=()=>AL.get(f.dataset.album);glisserPhotos(f,()=>e()?.photos.length>1,s=>voirA(tourneA(e(),vuA,s)))}
+function agrandir(e,i){
+  const d=$('#loupe'),n=e.photos.length,album=location.hash==='#/album/'+e.id,dit=()=>n>1?`Photo ${i+1} sur ${n}. Glisse pour changer, touche pour grossir.`:'Touche la photo pour la grossir';
+  d.innerHTML=`<div><img src="${photoA(e,i)}" alt="Plante à identifier" draggable="false"></div><button class="rond" aria-label="Fermer">${I('croix')}</button><p aria-live="polite">${dit()}</p>`;
+  const z=$('div',d);glisserPhotos(z,()=>n>1&&!d.classList.contains('zoome'),s=>{i=tourneA(e,i,s);$('img',z).src=photoA(e,i);$('p',d).textContent=dit();if(album)voirA(i)});
+  d.onclick=x=>{if(x.target.closest('button'))return d.close();const r=z.getBoundingClientRect(),g=!d.classList.contains('zoome'),fx=(x.clientX-r.left)/r.width,fy=(x.clientY-r.top)/r.height;d.classList.toggle('zoome',g);if(g){z.scrollLeft=fx*z.scrollWidth-r.width/2;z.scrollTop=fy*z.scrollHeight-r.height/2}else z.scrollTo(0,0)};
+  d.classList.remove('zoome');d.showModal()
+}
 /* --- gestes --- */
 function gesteIdentifier(d){
   if(d.volet){MODE=d.volet;garderE();montrer(true)}
@@ -320,7 +347,7 @@ function gesteIdentifier(d){
   else if('prise' in d)viser().then(b=>b&&ajouterA([b],d.prise));
   else if('importe' in d){const i=document.createElement('input');i.type='file';i.accept='image/*';i.multiple=true;i.onchange=async()=>{const l=[];for(const f of[...i.files].slice(0,6))try{l.push(await reduire(f))}catch{mot('Une image ne s\'ouvre pas. Essaie une autre photo.')}ajouterA(l)};i.click()}
   else if(d.epingle)epingler(AL.get(d.epingle).photos[vuA]);
-  else if(d.vue){vuA=+d.vue;montrer(true)}else if(d.grossir)agrandir(AL.get(d.grossir),location.hash==='#/album/'+d.grossir?vuA:0);
+  else if(d.vue)voirA(+d.vue);else if(d.grossir)agrandir(AL.get(d.grossir),location.hash==='#/album/'+d.grossir?vuA:0);
   else if(d.enquete){ET=d.enquete;COMMUNS.forEach(k=>Q[k]=null);Object.keys(QA).forEach(k=>delete QA[k]);QM='';garderE();hauts.identifier=0;location.hash='#/identifier'}
   else if('finetude' in d){ET=null;garderE();montrer(true)}
   else if(d.partage)partager(AL.get(d.partage));else if(d.copie)copier(AL.get(d.copie));else if(d.celle)cestElle(d.celle,d.de);

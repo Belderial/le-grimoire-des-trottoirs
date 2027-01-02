@@ -8,13 +8,14 @@ const essaiQ=id=>{const e=JA.quizP[id],J=jourN();return e?.j===J?e:{j:J,i:0,ok:0
 function questionsJ(p){
   const st=k=>STAT[k][1],F=C.familles.find(x=>x.nom===p.famille),au3=l=>melange(l).slice(0,3),l=[];
   const proche=x=>(x.famille===p.famille?3:0)+(x.couleurs.some(c=>p.couleurs.includes(c))?2:0)+(x.type===p.type?1:0)+Math.random(),autres=C.plantes.filter(x=>x!==p&&genre_(x)!==genre_(p));
-  const latin={q:'Quel est son nom latin ?',r:p.latin,f:autres.map(x=>[proche(x),x.latin]).sort((a,b)=>b[0]-a[0]).slice(0,3).map(x=>x[1]),x:`${p.nom} se dit ${p.latin}.`};
   if(nettes(p).length)l.push({q:'Laquelle de ces photos la montre ?',photos:1,r:nettes(p)[0].img,f:au3(autres.filter(x=>nettes(x).length).map(x=>[proche(x),x]).sort((a,b)=>b[0]-a[0]).slice(0,12)).map(x=>nettes(x[1])[0].img),x:p.signes[0]});
-  l.push({q:'Lequel de ces signes est le sien ?',r:cacher(p,p.signes[0]),f:au3(autres.filter(x=>x.famille!==p.famille&&x.feuille!==p.feuille&&!x.couleurs.some(c=>p.couleurs.includes(c)))).map(x=>cacher(x,x.signes[0])),x:p.signes.slice(1).join(' ')});
+  const signe=(q,k,x)=>l.push({q,r:cacher(p,p.signes[k]),f:au3(autres.filter(x=>x.famille!==p.famille&&x.feuille!==p.feuille&&!x.couleurs.some(c=>p.couleurs.includes(c)))).map(x=>cacher(x,x.signes[k])),x});
+  /* Sans photo nette, un second signe prend la place de la photo. */
+  if(!l.length)signe('Lequel de ces détails est le sien ?',1,p.signes[2]);
+  signe('Lequel de ces signes est le sien ?',0,p.signes.slice(1).join(' '));
   l.push({q:'Que dit sa carte ?',ordre:Object.keys(STAT).map(st),r:st(p.statut),f:[],x:p.usage[0]||''});
-  l.push(latin);
   l.push({q:'Dans quelle famille est-elle ?',r:F.nom,f:au3(C.familles.filter(x=>x!==F&&(x.groupe===F.groupe||F.groupe!=='eudi'))).map(x=>x.nom),x:F.signe});
-  if(l.length<5)l.push({q:'Quel est son cycle de vie ?',r:VIE[p.vie].nom,f:Object.keys(VIE).filter(k=>k!==p.vie).map(k=>VIE[k].nom),x:VIE[p.vie].texte});
+  l.push({q:'Quel est son cycle de vie ?',r:VIE[p.vie].nom,f:Object.keys(VIE).filter(k=>k!==p.vie).map(k=>VIE[k].nom),x:VIE[p.vie].texte});
   return l;
 }
 /* Toutes les plantes de l'espèce, au jardin, profitent des réponses du jour. */

@@ -27,6 +27,19 @@ with sync_playwright() as p:
     # une photo prise dans l'appli
     g.click('[data-prise]');g.wait_for_selector('.declic');att(900);g.click('.declic');g.wait_for_selector('.negatif');att(400);S('fiche-album');bord();print('album',g.evaluate("[AL.size,location.hash,[...AL.values()][0].photos[0].size]"))
     g.click('.encore');g.wait_for_selector('.declic');att(700);g.click('.declic');g.wait_for_function("[...AL.values()][0].photos.length===2");att(300)
+    # changer de photo en glissant le doigt, sur la fiche puis en grand écran
+    cdp=c.new_cdp_session(g)
+    def glisse(x0,x1,y):
+        P=lambda x:[{'x':x,'y':y}];cdp.send('Input.dispatchTouchEvent',{'type':'touchStart','touchPoints':P(x0)})
+        for k in range(1,9):cdp.send('Input.dispatchTouchEvent',{'type':'touchMove','touchPoints':P(x0+(x1-x0)*k/8)})
+        cdp.send('Input.dispatchTouchEvent',{'type':'touchEnd','touchPoints':[]});att(350)
+    et=lambda:g.evaluate("[vuA,$('.negatif img').src===photoA([...AL.values()][0],vuA),[...document.querySelectorAll('[data-vue]')].findIndex(b=>b.getAttribute('aria-pressed')==='true'),$('#loupe').open]")
+    g.evaluate("scrollTo(0,0)");att(200);assert et()==[1,True,1,False],et()
+    glisse(300,90,260);assert et()==[0,True,0,False],et();glisse(90,300,260);assert et()==[1,True,1,False],et();glisse(200,215,260);assert et()[0]==1,et()
+    if g.evaluate("$('#loupe').open"):g.click('#loupe .rond')
+    g.click('.negatif button');att(300);S('grand');assert et()[3];glisse(300,90,400);assert et()==[0,True,0,True],et();assert g.evaluate("$('#loupe img').src===photoA([...AL.values()][0],0)&&!$('#loupe').classList.contains('zoome')");S('grand2')
+    g.touchscreen.tap(200,400);att(200);assert g.evaluate("$('#loupe').classList.contains('zoome')");glisse(300,90,400);assert et()[0]==0,et();g.click('#loupe .rond');att(200);assert et()==[0,True,0,False],et()
+    g.click('[data-vue="1"]');att(150);assert et()==[1,True,1,False],et();print('glisser ok')
     g.fill('[data-champa=lieu]','Rue du Faubourg');g.fill('[data-champa=note]','Sent la menthe');g.fill('#nomA','mentha sua');att(700);g.evaluate("document.querySelector('#nomA').scrollIntoView({block:'center'})");att(400);S('nom');bord()
     # partage
     g.evaluate("()=>{window.ENVOI=null;navigator.canShare=d=>!!d.files;navigator.share=async d=>{window.ENVOI=[d.files[0].name,d.files[0].type,d.files[0].size]}}");g.click('[data-partage]');att(200);print('partage',g.evaluate('ENVOI'))

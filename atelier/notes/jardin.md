@@ -19,7 +19,7 @@
 ## Petit Jardin et les mini-jeux
 
 - `jardin.js` : le jardin. Tout l'état est dans un objet, JA, rangé dans le tiroir `jeu` de la base (id `jardin`). On ajoute des champs dans `neufJ()`, on n'en retire jamais. Le temps se calcule à partir des heures notées, rien ne tourne en arrière-plan.
-- `jeux.js` : les mini-jeux. Ajouter un jeu : une entrée dans `JEUX`, une fonction du même nom, une affiche `img/jardin/affiche-<id>.webp`. `finir()` paie et règle le niveau. La rotation (`payer`) s'adapte toute seule au nombre de jeux.
+- `jeux.js` : les mini-jeux. Ajouter un jeu : une entrée dans `JEUX`, une fonction du même nom, une affiche `img/jardin/affiche-<id>.webp` (page du jeu, 900 × 400) et une image de liste `img/jardin/jeu-<id>.webp` (480 × 720, `atelier/affiches.py`). `finir()` paie et règle le niveau. La rotation (`payer`) s'adapte toute seule au nombre de jeux.
 - `jeux2.js`, `jeux2.css` : La verrière et La cloche. `famillesJ` tire les familles dans `bassin()`, seul endroit qui prête des cartes : les mêmes pour tous les jeux, jamais de prêt à part.
 - La verrière (canvas) : `vrTrajet` calcule tout le vol, ricochets compris. Ni pointillé ni point d'arrivée à l'écran, elle n'en veut pas. La pression est celle du temps, pas des essais : le toit descend d'un rang toutes les 18 à 11 s selon le niveau. Un tir raté ne retire rien. Une bulle sous la ligne coûte un cœur.
 - La cloche : 24 paires, dont 11 de la même famille, toutes les 4,5 à 2,2 s selon le niveau. Sans frappe, les deux familles s'affichent toujours avant la paire suivante. Essai des deux jeux : `essai_familles.py`. Affiches et cloche : `python3 atelier/jardin.py affiche3`.
