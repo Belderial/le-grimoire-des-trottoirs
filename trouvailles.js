@@ -22,7 +22,7 @@ async function garderT(id,L,dos=photoDos(D.get(id)||{})?.b){const x=entree(id,L,
 const ouAu=(f,sep=', ')=>[jour(f.date),f.lieu].filter(Boolean).join(sep);
 const enieme=n=>n===1?'Première fois':`${n}e fois`;
 /* --- sur la carte --- */
-const boutonsT=id=>{const e=D.has(id),a=AL.size;return`<div class="actions"><button class="bouton" data-trouver="${id}">${I('photo')}${e?'Trouvée encore !':'Je l\'ai trouvée !'}</button>${a?`<button class="bouton doux" data-delalbum="${id}">${I('album')}Depuis l'album</button>`:''}</div>`};
+const boutonsT=id=>{const e=D.has(id),a=AL.size;return`<div class="actions"><button class="bouton" data-trouver="${id}">${I('photo')}${e?'Trouvée encore !':'Je l\'ai trouvée !'}</button>${a?`<button class="bouton doux" data-delalbum="${id}">${I('album')}Depuis l'album</button>`:''}${e?`<button class="bouton doux tr-oter" data-toter="${id}">${I('croix')}${nFois(id)>1?'Retirer une trouvaille':'Retirer du deck'}</button>`:''}</div>`};
 function mesTrouvailles(id){
   const e=D.get(id);if(!e)return'';const L=photosMoi(e),n=nFois(id),nue=finds(e).filter(f=>!f.photos.length),d=photoDos(e)?.ref;
   return`<section class="feuille tr-moi" data-de="${id}"><h2>Mes trouvailles <small>${n>1?`${n} fois`:'une fois'}</small></h2>
@@ -51,8 +51,7 @@ function trouver(id,o={}){
     if('galerie' in t.dataset){const d=new FormData($('form',b));reglage('encours',JSON.stringify({id,k:o.k,quand:Date.now(),date:d.get('date'),lieu:d.get('lieu'),note:d.get('note'),geo:ch.lire()}));f.value='';f.click()}
     if('fermer' in t.dataset)b.close();
     if('date' in t.dataset){const i=$('[name=date]',b);calendrier(i.value,v=>{i.value=v;$('b',t).textContent=jour(v)})}
-    if('retirer' in t.dataset){const seul=L0.length<2;demander(seul?`Retirer « ${p.nom} » du deck ?`:'Effacer cette trouvaille ?',`${vieux.photos.length>1?'Ses photos seront effacées':'Sa photo sera effacée'} de l'appli.${seul&&(JA.graines[id]||possede().some(t=>t.p?.id===id))?' Ses graines et ses pieds quitteront aussi ton jardin.':''}`,seul?'Retirer':'Effacer','La garder',async()=>{
-      try{if(seul){await tx('trouvailles','readwrite',s=>s.delete(id));D.delete(id);oublier(id);retirerIntrus()}else await garderT(id,L0.filter(x=>x!==vieux))}catch(x){return rate(x)}const l=revoirMedailles();b.close();montrer(true);ditRetrait(l)})}};
+    if('retirer' in t.dataset)effacerT(id,vieux.k,()=>b.close())};
   b.onclose=()=>{lib();reglage('encours','')};
   f.onchange=async()=>{const l=[];for(const x of[...f.files].slice(0,FMAX))try{l.push(await reduire(x))}catch{mot('Une image ne s\'ouvre pas. Essaie une autre photo.')}if(l.length)ajoute(l)};
   $('form',b).onsubmit=async ev=>{ev.preventDefault();if(!ph.length||ok.disabled)return;ok.disabled=true;if(ch.attendre()){await ch.attendre();if(!b.open)return}const d=new FormData(ev.target),x={k:vieux?.k||'t'+Date.now().toString(36),date:d.get('date'),lieu:d.get('lieu').trim(),note:d.get('note').trim(),photos:ph,...(ch.lire()?{geo:ch.lire()}:{})},neuf=!D.has(id);
@@ -61,6 +60,17 @@ function trouver(id,o={}){
     if(!neuf){const l=vieux?revoirMedailles():[];montrer(true);badges();ditRetrait(l);return mot(vieux?'Trouvaille modifiée':`Trouvée ${pl(L0.length+1,'fois','fois')}. C'est noté sur sa carte.`)}
     const c=$('.scene .carte');scrollTo({top:0,behavior:'smooth'});c?.classList.replace('avant','trouvee');mot(offrir()?'Carte ajoutée à ton deck. Ses graines t\'attendent au jardin.':'Carte ajoutée à ton deck');setTimeout(()=>{if(location.hash.endsWith(id))montrer(true);rappel();badges()},2300)};
   b.showModal();
+}
+/* --- retirer : une trouvaille par sa clé, ou la carte entière sans clé. Demande toujours avant. --- */
+function effacerT(id,k,apres){
+  const L=finds(D.get(id)),vise=k===undefined?L:L.filter(f=>f.k===k),reste=L.filter(f=>!vise.includes(f)),seul=!reste.length,n=vise.reduce((s,f)=>s+f.photos.length,0);
+  demander(seul?`Retirer « ${P[id].nom} » du deck ?`:'Effacer cette trouvaille ?',`${n>1?'Ses photos seront effacées':'Sa photo sera effacée'} de l'appli.${seul&&(JA.graines[id]||possede().some(t=>t.p?.id===id))?' Ses graines et ses pieds quitteront aussi ton jardin.':''}`,seul?'Retirer':'Effacer','La garder',async()=>{
+    try{if(seul){await tx('trouvailles','readwrite',s=>s.delete(id));D.delete(id);oublier(id);retirerIntrus()}else await garderT(id,reste)}catch(x){return rate(x)}const l=revoirMedailles();apres?.();montrer(true);ditRetrait(l)});
+}
+/* Le bouton sous « Trouvée encore ! ». Trouvée plusieurs fois, elle choisit laquelle. */
+function oterT(id){
+  const L=finds(D.get(id));if(L.length<2)return effacerT(id);
+  choisir('Que veux-tu retirer ?',[...L.map((f,i)=>['k'+f.k,`La ${i?`${i+1}e`:'première'} trouvaille`,`Celle du ${ouAu(f)}`]).reverse(),['tout','La carte entière','Toutes ses trouvailles, et elle quitte le deck']],null,v=>effacerT(id,v==='tout'?undefined:v.slice(1)));
 }
 /* --- de l'album à la carte --- */
 /* Toutes les photos passent d'un coup. Elles ne quittent l'album qu'une fois la trouvaille enregistrée. */
@@ -89,7 +99,7 @@ function choisirPhoto(id){
   b.onclick=x=>{const t=x.target.closest('button');if(x.target===b||t&&'non' in t.dataset)return b.close();if(t?.dataset.photoDe){b.close();cestElle(id,t.dataset.photoDe)}};b.showModal();b.scrollTop=0;
 }
 function gesteTrouvailles(d){
-  if(d.trouver)trouver(d.trouver);else if(d.delalbum)choisirPhoto(d.delalbum);else if(d.reconnue)choisirCarte(d.reconnue);
+  if(d.trouver)trouver(d.trouver);else if(d.delalbum)choisirPhoto(d.delalbum);else if(d.toter)oterT(d.toter);else if(d.reconnue)choisirCarte(d.reconnue);
   else if('tgalerie' in d){const{id,x}=vueT();if(x)enregistrer(x.b,nomPhoto(id,x))}
   else if('dgalerie' in d){const e=D.get(d.dgalerie),x=photoDos(e);if(x)enregistrer(x.b,nomPhoto(e.id,x))}
   else if('tmodif' in d){const{id,x}=vueT();trouver(id,{k:x?x.k:finds(D.get(id))[0].k})}

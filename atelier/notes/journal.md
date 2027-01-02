@@ -4,6 +4,7 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 
 ## Versions
 
+- Essai-61 du 2 janvier 2027. Familles quitte le menu du bas pour un bouton dans Progression. Bouton « Retirer du deck » sous « Trouvée encore ! » (`oterT`, `effacerT`). Sauvegarde inchangée.
 - Essai-60 du 2 janvier 2027. Machines posées au jardin (JA version 9), nouveau dessin du composteur, scores retirés, bonus en pièces, inventaire toujours de A à Z.
 - Essai-59 du 2 janvier 2027. Inventaire (`inventaire.js`), arbre des récoltes dans la barre du jardin, une pièce par bonne réponse et une demie en moins par erreur, prix fixe des tuiles, recherche des graines au marché. Sauvegarde inchangée.
 - Essai-50 du 1er janvier 2027. Cartes 568 à 617 dans `plantes23.py` et `plantes24.py` : 50 plantes rares et très rares, 8 familles nouvelles avec leurs statues. Photo du Muséum de la jacinthe d’Orient écartée (jacinthe des bois), remplacée par deux photos iNaturalist. Sauvegarde inchangée.

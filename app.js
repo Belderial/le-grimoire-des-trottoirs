@@ -222,7 +222,7 @@ const V={
   },
   identifier:()=>vueIdentifier(),indices:()=>vueIdentifier(),album:id=>vueAlbum(id),
   familles(){
-    return `<h1 class="titre">L'arbre des familles</h1><p class="intro">Touche une famille, ou l'une des étiquettes claires, pour ouvrir sa fiche. Chaque feuille est une plante, dorée quand tu l'as trouvée.</p>${dessinArbre({ok:p=>D.has(p.id),lien:p=>`href="#/carte/${p.id}"`,dit:p=>D.has(p.id)?', trouvée':'',teinte:p=>D.has(p.id)?['#f0c56b','#ffdf9a','#a87a2c']:null})}`;
+    return `<div class="barre"><a class="rond" href="#/progression" data-retour aria-label="Retour">${I('retour')}</a></div><h1 class="titre">L'arbre des familles</h1><p class="intro">Touche une famille, ou l'une des étiquettes claires, pour ouvrir sa fiche. Chaque feuille est une plante, dorée quand tu l'as trouvée.</p>${dessinArbre({ok:p=>D.has(p.id),lien:p=>`href="#/carte/${p.id}"`,dit:p=>D.has(p.id)?', trouvée':'',teinte:p=>D.has(p.id)?['#f0c56b','#ffdf9a','#a87a2c']:null})}`;
   },
   famille(n){
     const f=C.familles.find(x=>x.nom===n);if(!f)return V.familles();const gu=C.guides.find(g=>g.id===f.guide),l=C.plantes.filter(p=>p.famille===n).sort((a,b)=>a.nom.localeCompare(b.nom,'fr'));
@@ -277,7 +277,7 @@ const V={
     <section class="feuille"><h2>Crédits</h2><p class="petit">Illustrations, textes et code par Claude et Codex. Photos et relevés : Boris Presseq, Muséum de Toulouse, inventaire de la flore sauvage de Toulouse Métropole, Licence Ouverte 2.0. Les autres photos viennent de Wikimedia Commons et d’iNaturalist : le nom de l\'auteur ou de l\'autrice et la licence sont écrits sous chacune, avec un lien vers l\'original ; elles ont été réduites. Carte : données ouvertes de Toulouse Métropole et de la Mairie de Toulouse (rues, adresses, espaces verts, lacs, communes), Licence Ouverte 2.0, simplifiées ; le tracé de la Garonne et des canaux est approché. Polices Macondo et Spectral, licence OFL.</p></section>`;
   }
 };
-const MENU=[['','livre','Grimoire'],['identifier','indice','Identifier'],['familles','arbre','Familles'],['guides','lanterne','Guides'],['quiz','boule','Quiz'],['perso','chapeau','RPG']];
+const MENU=[['','livre','Grimoire'],['identifier','indice','Identifier'],['guides','lanterne','Guides'],['quiz','boule','Quiz'],['perso','chapeau','RPG']];
 /* Chaque page de l'historique garde sa place : la flèche retour ramène exactement où l'on était.
    Un onglet du menu garde aussi la sienne. */
 const hauts={},ONGLETS=['grimoire','identifier','familles','guides','quiz','perso','jardin','quetes'];let avant='',ici=null,places={};
@@ -295,7 +295,7 @@ function montrer(garde){
   ici=history.state;
   if(n!=='jardin'||a)repiquage=null;
   const rep=REPRIS?.a===location.hash;REPRIS=null;$('#vue').innerHTML=V[n](decodeURIComponent(a));regarder();if(n==='plan')ouvrirPlan(decodeURIComponent(a));
-  const actif={grimoire:'',progression:'',plan:'',carte:'',sauvegarde:'',guide:'guides',glossaire:'guides',famille:'familles',groupe:'familles',jardin:'perso',quetes:'perso',bilan:'perso',marche:'perso',jeux:'perso',jeu:'perso',recoltes:'perso',inventaire:'perso',indices:'identifier',album:'identifier'}[n]??n;
+  const actif={grimoire:'',progression:'',plan:'',carte:'',sauvegarde:'',guide:'guides',glossaire:'guides',familles:'',famille:'',groupe:'',jardin:'perso',quetes:'perso',bilan:'perso',marche:'perso',jeux:'perso',jeu:'perso',recoltes:'perso',inventaire:'perso',indices:'identifier',album:'identifier'}[n]??n;
   if(!garde&&['perso','jardin','quetes'].includes(n)&&!a)reglage('volet',n);if(n!=='perso')BR=null;navigation(actif);
   if(la?.v)$('.tourne')?.classList.add('verso');
   scrollTo(0,garde||rep?y:la?la.y:ONGLETS.includes(n)&&!(n==='quiz'&&a)?hauts[n]||0:0);avant=n;if(rep)for(const c of document.querySelectorAll('a.carte')){const r=c.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)for(const i of c.querySelectorAll('img:not([src])'))i.src=i.dataset.src}placer();guetter(n==='guide'?decodeURIComponent(a):null);

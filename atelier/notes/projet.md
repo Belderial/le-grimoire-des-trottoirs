@@ -35,7 +35,7 @@ La barre du bas a six onglets. Un petit chiffre signale ce qui attend.
 | ↳ sauvegarde | `#/sauvegarde` | Fichier .zip à garder ou à restaurer, mode testeur, mise à jour, crédits. Bouton coffre en haut du Grimoire. |
 | **Identifier** | `#/identifier` | Recherche simple (couleur, feuille, lieu) et avancée (termes de botanique illustrés). |
 | ↳ Album | `#/album` | Photos à identifier plus tard, partage vers Pl@ntNet, transfert vers une carte. |
-| **Familles** | `#/familles` | Arbre des familles, une feuille par plante. `#/famille/<nom>` et `#/groupe/<id>` pour les fiches. |
+| ↳ Familles | `#/familles` | Bouton dans Progression. Arbre des familles, une feuille par plante. `#/famille/<nom>` et `#/groupe/<id>` pour les fiches. |
 | **Guides** | `#/guides` | Botanique (52 chapitres, quatre niveaux) et Terrain (25 pages). `#/guide/<id>`, `#/glossaire`. |
 | **Quiz** | `#/quiz` | Deux paquets : chapitres lus, plantes trouvées. Répétition espacée FSRS. |
 | **RPG** | `#/perso` | Avatar, cinq talents, objets, voie. |

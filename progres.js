@@ -28,6 +28,7 @@ function vueProgression(){
   const uniq=[...new Map(s.l.slice().reverse().map(x=>[x.p.id,x])).values()].sort((a,b)=>b.neuf-a.neuf);
   return`${teteG()}${voletsG('progression')}<div class="bascule" role="group" aria-label="Regrouper par">${[['s','Par semaine'],['m','Par mois']].map(([k,t])=>`<button data-pgpar="${k}" aria-pressed="${par===k}">${t}</button>`).join('')}</div>
   <section class="feuille pg-une"><p class="pg-gros"><b>${c.n}</b><span>${c.n>1?'nouvelles plantes':'nouvelle plante'} ${par==='m'?'ce mois-ci':'cette semaine'}</span></p><p>${typo(L.length?bilanP(R,par,auj):'Trouve ta première plante : elle ouvrira ton premier graphique.')}</p></section>
+  <a class="bouton doux pg-arbre" href="#/familles">${I('arbre')}L'arbre des familles</a>
   <section class="feuille"><h2>${par==='m'?'Mois après mois':'Semaine après semaine'}</h2><p class="pg-cle"><span><i class="pg-n"></i>Nouvelles</span><span><i class="pg-r"></i>Retrouvées</span></p>
   <div class="pg-barres">${R.map(x=>{const t=x.n+x.r,on=x===s;return`<button data-pgk="${x.k}" aria-pressed="${on}" aria-label="${maj(nomP(x.k,par))} : ${pl(x.n,'nouvelle')}, ${pl(x.r,'retrouvée')}"><span class="pg-col">${on||t===M&&t?`<b>${t}</b>`:''}${x.r?`<i class="pg-r" style="height:${100*x.r/M}%"></i>`:''}${x.n?`<i class="pg-n ${x.r?'':'pg-haut'}" style="height:${100*x.n/M}%"></i>`:''}</span><small>${x===c?(par==='m'?'ce mois':'en cours'):nomP(x.k,par,true)}</small></button>`}).join('')}</div>
   <p class="petit">Touche une barre pour voir ses plantes.</p></section>

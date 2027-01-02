@@ -1,7 +1,7 @@
 {
- "version": "essai-60",
+ "version": "essai-61",
  "date": "2027-01-02",
- "nouveautes": "Le composteur et la machine à paillis se posent au jardin et s’utilisent en les touchant. Si tu les avais, ils t’attendent dans « Construire ». Mini-jeux : plus de score, des bonus en pièces.",
+ "nouveautes": "L’arbre des familles se trouve maintenant dans le Grimoire, sous « Progression ». Sur une carte trouvée, un bouton permet de la retirer du deck tout de suite.",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -123935,7 +123935,7 @@
     },
     "Deux plantes sont proches si leur dernier nœud commun est haut. L'ordre des branches, de gauche à droite, ne veut rien dire : on peut faire tourner chaque nœud comme un mobile.",
     {
-     "e": "Dans l'onglet Familles, cherche où sont les véroniques. Puis demande-toi qui est la plus proche cousine de la menthe : la véronique ou la pâquerette ?"
+     "e": "Dans l'arbre des familles (Grimoire, puis Progression), cherche où sont les véroniques. Puis demande-toi qui est la plus proche cousine de la menthe : la véronique ou la pâquerette ?"
     },
     {
      "r": [
