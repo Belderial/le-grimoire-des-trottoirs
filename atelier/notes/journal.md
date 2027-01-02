@@ -4,6 +4,7 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 
 ## Versions
 
+- Essai-59 du 2 janvier 2027. Inventaire (`inventaire.js`), arbre des récoltes dans la barre du jardin, une pièce par bonne réponse et une demie en moins par erreur, prix fixe des tuiles, recherche des graines au marché. Sauvegarde inchangée.
 - Essai-50 du 1er janvier 2027. Cartes 568 à 617 dans `plantes23.py` et `plantes24.py` : 50 plantes rares et très rares, 8 familles nouvelles avec leurs statues. Photo du Muséum de la jacinthe d’Orient écartée (jacinthe des bois), remplacée par deux photos iNaturalist. Sauvegarde inchangée.
 - Essai-49 du 1er janvier 2027. Verrière sans pointillé et contre la montre, carré en 6 × 6, jeux fermés quand le deck est trop petit, mêmes cartes prêtées partout. Format du jardin inchangé.
 - Essai-48 du 1er janvier 2027. Deux mini-jeux sur les familles, La verrière et La cloche (`jeux2.js`). Format du jardin inchangé. Nouvel essai `familles`.

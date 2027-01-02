@@ -92,7 +92,7 @@ function recolterG(L,seul){
 const qualitesG=q=>[3,2,1,0].map(k=>[q.filter(x=>x===k).length,k]).filter(x=>x[0]).map(([x,k])=>`${x} ${(x>1?QUAL[k].s:QUAL[k].nom).toLowerCase()}`).join(', ');
 function feteG(){
   const l=GAGNES.splice(0);if(!l.length)return;navigator.vibrate?.([20,60,20,60,40]);
-  boiteJ(l.map(({p,s},i)=>`<div class="gj-fete"><span class="gj-geante" style="background-image:url(img/pousses/${p.id}.webp)"></span><h2 ${i?'':'id="choixt"'}>Récolte géante !</h2><p><b>${esc(nomG(p))}</b></p><p>${typo(`${s} pièces, ${FOISG} fois plus que d'habitude. Ta plante géante est dans ton panier.`)}</p></div>`).join('')+'<button class="bouton" data-fermer>Magnifique</button>',()=>{});
+  boiteJ(l.map(({p,s},i)=>`<div class="gj-fete"><span class="gj-geante" style="background-image:url(img/pousses/${p.id}.webp)"></span><h2 ${i?'':'id="choixt"'}>Récolte géante !</h2><p><b>${esc(nomG(p))}</b></p><p>${typo(`${s} pièces, ${FOISG} fois plus que d'habitude. Ta plante géante est dans ton inventaire.`)}</p></div>`).join('')+'<button class="bouton" data-fermer>Magnifique</button>',()=>{});
 }
 /* --- le composteur --- */
 const ortiesP=()=>Object.entries(JA.panier).filter(([id])=>id.startsWith('urtica-'));
@@ -101,9 +101,9 @@ const nbOrties=()=>ortiesP().reduce((s,[,x])=>s+x.reduce((a,b)=>a+b,0),0);
 function prendreOrtie(){for(let k=0;k<4;k++)for(const[,x]of ortiesP())if(x[k]){x[k]--;return true}return false}
 function marcheComposteur(){
   const n=nbOrties();
-  return`<section class="feuille j-machine"><div class="j-machine-titre">${iconeSoin('composteur')}<div><h2>Composteur</h2><p class="petit">${typo(`${pl(JA.dechets,'déchet')} · ${pl(n,'ortie')} au panier · ${JA.compost} compost en réserve`)}</p></div></div>
+  return`<section class="feuille j-machine"><div class="j-machine-titre">${iconeSoin('composteur')}<div><h2>Composteur</h2><p class="petit">${typo(`${pl(JA.dechets,'déchet')} · ${pl(n,'ortie récoltée','orties récoltées')} · ${JA.compost} compost en réserve`)}</p></div></div>
   <p>${typo(`Il transforme un déchet et une ortie récoltée en un compost. Le compost sert seulement aux essais de récolte géante : chacun ajoute 6 points de chances, ${COMPMAX} au plus par essai. La moins belle ortie part la première.`)}</p>
-  ${JA.composteur?`<button class="bouton" data-composter ${JA.dechets&&n?'':'disabled'}>${!n?'Il faut une ortie au panier':!JA.dechets?'Il faut un déchet':'Faire un compost'}</button>`:`<button class="bouton" data-composteur ${JA.pieces<COMPOSTEUR?'disabled':''}>Acheter ${sous(COMPOSTEUR)}</button>`}</section>`;
+  ${JA.composteur?`<button class="bouton" data-composter ${JA.dechets&&n?'':'disabled'}>${!n?'Il faut une ortie récoltée':!JA.dechets?'Il faut un déchet':'Faire un compost'}</button>`:`<button class="bouton" data-composteur ${JA.pieces<COMPOSTEUR?'disabled':''}>Acheter ${sous(COMPOSTEUR)}</button>`}</section>`;
 }
 function gesteGeantes(d){
   if(d.essaig){const L=essaiG(membresG(+d.essaig)[0]);if(!L)majJardin();else if(pretG(L))recolter(JA.tuiles.indexOf(L[0]));else ouvrirG(L)}

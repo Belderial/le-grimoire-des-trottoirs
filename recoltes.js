@@ -1,5 +1,5 @@
 'use strict';
-/* Les récoltes : leur qualité, le panier où elles s'accumulent, et l'arbre qui garde la plus belle de chaque plante.
+/* Les récoltes : leur qualité, leur stock (montré par inventaire.js), et l'arbre qui garde la plus belle de chaque plante.
    JA.panier = {id:[faibles,normales,hautes,extrêmes]}, le stock. JA.meill = {id:0 à 3}, la plus belle jamais récoltée.
    JA.panierG = {id:n}, les plantes géantes en stock. JA.geants = {id:n}, toutes celles jamais récoltées. */
 const QUAL=[{nom:'Faible',s:'faibles',x:.75,xp:.8,c:['#d9752f','#f09a55','#8a4519']},{nom:'Normale',s:'normales',x:1,xp:1,c:['#4f9d58','#7cc47f','#2c6238']},{nom:'Haute',s:'hautes',x:1.3,xp:1.25,c:['#aab6cc','#eef3fb','#66728c']},{nom:'Extrême',s:'extrêmes',x:1.8,xp:1.6,c:['#eeb63c','#ffe28f','#9a6a1c']}];
@@ -31,20 +31,15 @@ const pastilleQ=k=>`<i class="rc-p" style="--a:${QUAL[k].c[0]};--b:${QUAL[k].c[1
 let filtreQ=-1;
 const stockP=p=>(JA.panier[p.id]||[]).reduce((a,b)=>a+b,0);
 function vueRecoltes(a){
-  const arbre=a!=='panier',L=C.plantes.filter(p=>JA.meill[p.id]!==undefined),n=[0,1,2,3].map(k=>L.filter(p=>JA.meill[p.id]===k).length);
-  return`<div class="barre"><a class="rond" href="#/jardin" data-retour aria-label="Retour">${I('retour')}</a></div><h1 class="titre serre">Récoltes</h1><div class="bascule" role="group" aria-label="À montrer">${[['','Arbre'],['panier','Panier']].map(([k,t])=>`<button data-recoltes="${k}" aria-pressed="${arbre===!k}">${t}</button>`).join('')}</div>${arbre?arbreR(L,n):panierR()}`;
+  /* L'ancienne adresse du panier mène à l'inventaire, rayon des récoltes. */
+  if(a==='panier'){IV.cat='recoltes';history.replaceState(history.state,'','#/inventaire');return vueInventaire()}
+  const L=C.plantes.filter(p=>JA.meill[p.id]!==undefined),n=[0,1,2,3].map(k=>L.filter(p=>JA.meill[p.id]===k).length);
+  return`<div class="barre"><a class="rond" href="#/jardin" data-retour aria-label="Retour">${I('retour')}</a></div><h1 class="titre serre">Arbre des récoltes</h1>${arbreR(L,n)}`;
 }
 function arbreR(L,n){
   const ng=C.plantes.filter(p=>JA.geants[p.id]).length;
   return`<svg width="0" height="0" style="position:absolute" aria-hidden="true">${[['a','#f58fb0','#f7c46b','#8fd694'],['b','#ffe08a','#8fdcc8','#b9a0f0']].map(([k,...c])=>`<linearGradient id="rc-arc-${k}" x1="0" y1="0" x2=".3" y2="1">${c.map((x,i)=>`<stop offset="${i/2}" stop-color="${x}"/>`).join('')}</linearGradient>`).join('')}</svg><p class="intro haut">${typo('Chaque feuille est une plante. Elle prend la couleur de ta plus belle récolte, ou devient multicolore après une géante. Une branche se colore quand toutes ses feuilles sont récoltées, et suit la moins belle.')}</p><ul class="rc-cle">${QUAL.map((q,k)=>`<li>${pastilleQ(k)}<b>${n[k]}</b>${q.nom}</li>`).join('')}<li>${pastilleG}<b>${ng}</b>Géante</li></ul><p class="rc-total">${pl(L.length,'plante récoltée','plantes récoltées')} sur ${C.plantes.length}${(n=>n?`, ${pl(n,'récolte géante','récoltes géantes')}`:'')(Object.values(JA.geants).reduce((a,b)=>a+b,0))}</p>
   ${dessinArbre({ok:p=>JA.meill[p.id]!==undefined,lien:p=>`href="#/recoltes" data-feuille="${p.id}" role="button"`,dit:p=>JA.meill[p.id]===undefined?', jamais récoltée':`, qualité ${QUAL[JA.meill[p.id]].nom.toLowerCase()}${JA.geants[p.id]?', récoltée en géante':''}`,teinte:p=>JA.geants[p.id]?['url(#rc-arc-a)','url(#rc-arc-b)','#7a5a9c']:QUAL[JA.meill[p.id]]?.c,bois:f=>f.l.every(p=>JA.meill[p.id]!==undefined)?QUAL[Math.min(...f.l.map(p=>JA.meill[p.id]))].c[0]:null})}`;
-}
-function panierR(){
-  const T=[0,1,2,3].map(k=>Object.values(JA.panier).reduce((s,x)=>s+(x[k]||0),0)),nG=Object.values(JA.panierG).reduce((a,b)=>a+b,0),tot=T.reduce((a,b)=>a+b,0)+nG,l=C.plantes.filter(p=>filtreQ<0?stockP(p)||JA.panierG[p.id]:filtreQ>3?JA.panierG[p.id]:JA.panier[p.id]?.[filtreQ]).sort((a,b)=>a.nom.localeCompare(b.nom,'fr'));
-  const dechets=`<section class="feuille"><h2>Déchets du jardin</h2><p>${typo(`${pl(JA.dechets,'déchet')} · ${JA.paillis} paillis en réserve. Chaque récolte donne un déchet en plus de la plante.`)}</p><button class="bouton doux" data-onglet="eau">Machine à paillis</button> <button class="bouton doux" data-onglet="soins">Composteur</button></section>`;
-  if(!tot)return`${dechets}<section class="feuille"><h2>Ton panier est vide</h2><p>${typo('Chaque plante récoltée au jardin se range ici, avec sa qualité.')}</p><div><a class="bouton" href="#/jardin">Aller au jardin</a></div></section>`;
-  return`${dechets}<p class="intro haut">${typo(`${pl(tot,'plante rangée','plantes rangées')}. Rien ne se perd : elles attendent ici, pour de futures recettes peut-être.`)}</p><div class="rc-filtres" role="group" aria-label="Qualité à montrer">${[[-1,'Tout',tot],...QUAL.map((q,k)=>[k,q.nom,T[k]]),[4,'Géant',nG]].map(([k,t,x])=>`<button data-filtreq="${k}" aria-pressed="${filtreQ===k}">${k<0?'':k>3?pastilleG:pastilleQ(k)}<span>${t}</span><b>${x}</b></button>`).join('')}</div>
-  <section class="feuille rc-panier">${l.map(p=>(filtreQ>3||!(filtreQ<0?stockP(p):JA.panier[p.id]?.[filtreQ])?'':`<button data-feuille="${p.id}"><img src="img/vignettes/${p.id}.webp" alt="" loading="lazy" width="44" height="52"><span><b>${esc(p.nom)}</b><small>${JA.panier[p.id].map((x,k)=>x?`<em>${pastilleQ(k)}${x}</em>`:'').join('')}</small></span><strong>${filtreQ<0?stockP(p):JA.panier[p.id][filtreQ]}</strong></button>`)+((filtreQ<0||filtreQ>3)&&JA.panierG[p.id]?`<button class="rc-geant" data-feuille="${p.id}"><img src="img/vignettes/${p.id}.webp" alt="" loading="lazy" width="44" height="52"><span><b>${esc(nomG(p))}</b></span><strong>${JA.panierG[p.id]}</strong></button>`:'')).join('')||`<p>${filtreQ>3?'Pas encore de plante géante.':'Rien de cette qualité pour l\'instant.'}</p>`}</section>`;
 }
 function ficheR(id){
   const p=P[id],k=JA.meill[id],x=JA.panier[id]||[0,0,0,0],n=nFois(id),m=foisX(p);
@@ -53,7 +48,6 @@ function ficheR(id){
 }
 document.addEventListener('click',e=>{const a=e.target.closest?.('[data-feuille]');if(a){e.preventDefault();ficheR(a.dataset.feuille)}});
 function gesteRecoltes(d){
-  if(d.recoltes!==undefined){location.replace(d.recoltes?'#/recoltes/panier':'#/recoltes')}
-  else if(d.filtreq!==undefined){filtreQ=+d.filtreq;montrer(true)}
+  if(d.filtreq!==undefined){filtreQ=+d.filtreq;montrer(true)}
   else return false;return true;
 }

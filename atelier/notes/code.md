@@ -23,7 +23,8 @@ Une page, `index.html`, charge des scripts classiques qui partagent la même por
 | `identifier.js` | Identifier et album |
 | `trouvailles.js` | Trouvailles multiples, photos, dos de carte (`tr-`) |
 | `plan.js` | Carte hors ligne des trouvailles, choix d'un lieu (`pl-`) |
-| `recoltes.js` | Qualités, panier, arbre des récoltes (`rc-`) |
+| `recoltes.js` | Qualités, arbre des récoltes (`rc-`) |
+| `inventaire.js` | Inventaire du jardin (`iv-`) |
 | `progres.js` | Progression (`pg-`) |
 | `sw.js` | Service worker : hors ligne, ne retélécharge que les fichiers dont l'empreinte change |
 | `contenu.json` | Plantes, familles, groupes, guides, glossaire, version |

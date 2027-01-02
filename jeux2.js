@@ -223,7 +223,7 @@ function jugerCl(frappe){
   if(!meme&&!frappe){$('.cl-dit').textContent='Deux familles différentes';return plusTard(()=>tourSuivant(tourCl),1500)}
   if(meme&&frappe){creditJeu(g);navigator.vibrate?.([14,50,10]);const d=$('.cl-dit');d.textContent=a.famille;d.classList.add('cl-bon');majBarre();return plusTard(()=>tourSuivant(tourCl),1300)}
   if(frappe){
-    erreurJeu(g);faute(a.nom,`est de la famille des ${a.famille}.`,'#/carte/'+a.id);faute(b.nom,`est de la famille des ${b.famille}.`,'#/carte/'+b.id);perdreVie();
+    erreurJeu();faute(a.nom,`est de la famille des ${a.famille}.`,'#/carte/'+a.id);faute(b.nom,`est de la famille des ${b.famille}.`,'#/carte/'+b.id);perdreVie();
     return plusTard(()=>corriger({titre:'Deux familles différentes',textes:[`${a.famille} : ${signe(a)}`,`${b.famille} : ${signe(b)}`],ims},()=>tourSuivant(tourCl)),500);
   }
   faute(a.nom,`et ${b.nom} sont de la même famille : ${a.famille}.`,'#/carte/'+a.id);perdreVie();

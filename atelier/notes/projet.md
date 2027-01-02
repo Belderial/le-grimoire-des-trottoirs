@@ -43,7 +43,8 @@ La barre du bas a six onglets. Un petit chiffre signale ce qui attend.
 | ↳ Quêtes | `#/quetes` | 42 médailles, quatre difficultés, chacune donne des points de talent. |
 | ↳ Mini-jeux | `#/jeux` | `#/jeu/<id>` : préparation puis partie. `#/bilan` : résultat. |
 | ↳ Marché | `#/marche` | Graines, tuiles, eau, soins, statues. |
-| ↳ Récoltes | `#/recoltes` | Arbre des récoltes et panier. |
+| ↳ Inventaire | `#/inventaire` | Tout ce qu'elle possède, par type, avec recherche et filtres. |
+| ↳ Arbre | `#/recoltes` | Arbre des récoltes. |
 
 ## Fonctionnalités
 
