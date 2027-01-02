@@ -1,9 +1,12 @@
 /* Hors-ligne : seuls les fichiers nouveaux ou modifies sont telecharges. Le deck n'est jamais touche ici. */
-const V='cce1705c9a', C='grimoire-fichiers', M='manifeste-'+V;
+const V='b4d36e87ec', C='grimoire-fichiers', M='manifeste-'+V;
 const lire=async()=>{const r=await (await caches.open(C)).match(M);return r?(await r.json()).fichiers:null};
 let F=null;
 self.addEventListener('install',e=>e.waitUntil((async()=>{
-  const m=await (await fetch('fichiers.json?v='+V,{cache:'no-store'})).json(), c=await caches.open(C), L=Object.entries(m.fichiers); let i=0;
+  const m=await (await fetch('fichiers.json?v='+V,{cache:'no-store'})).json();
+  /* Pendant une mise en ligne, la liste peut encore etre celle d'avant : on abandonne, le navigateur reessaiera. */
+  if(m.version!==V)throw Error('version');
+  const c=await caches.open(C), L=Object.entries(m.fichiers); let i=0;
   const un=async()=>{while(i<L.length){const [p,h]=L[i++],k=p+'?h='+h;if(!(await c.match(k))){const r=await fetch(k,{cache:'no-store'});if(!r.ok)throw Error(p);await c.put(k,r)}}};
   await Promise.all([un(),un(),un(),un()]); await c.put(M,new Response(JSON.stringify(m)));
 })()));

@@ -1,7 +1,7 @@
 {
- "version": "essai-74",
+ "version": "essai-75",
  "date": "2027-01-02",
- "nouveautes": "Huit guides de comparaison de plus : bromes et avoines, roseaux, joncs, linaires, myosotis, sauges, orobanches, pompons sans épines.",
+ "nouveautes": "Une révision du code : les messages se voient par-dessus les fenêtres, « Récolter » est bien plus rapide, et une dizaine de petits défauts sont corrigés.",
  "familles": [
   {
    "nom": "Équisétacées",

@@ -113,7 +113,7 @@ const dureeJ=(p,repousse)=>VIE[p.vie].j*(LENT[p.rarete]||2)*(repousse?.5:1);
 const pousseMs=p=>dureeJ(p)*(saison(p)?.8:1)*JOUR;
 const repart=p=>p.vie==='vivace'||p.vie==='ligneuse';
 const autour=(i,r=1)=>{const m=JA.tuiles[i];return m?JA.tuiles.filter(t=>t!==m&&Math.abs(t.x-m.x)<=r&&Math.abs(t.y-m.y)<=r):[]};
-const parVent=p=>VENTF.includes(p.famille)||VENT_.test(p.id)||C.familles.find(f=>f.nom===p.famille).groupe.match(/fougeres|gymno/);
+const parVent=p=>VENTF.includes(p.famille)||VENT_.test(p.id)||famN(p.famille).groupe.match(/fougeres|gymno/);
 const pollinisee=(p,i)=>!parVent(p)&&autour(i,2).some(t=>t.r==='ruche');
 const ventee=(p,i)=>!!parVent(p)&&autour(i,2).some(t=>t.r==='moulin');
 const sousHotel=i=>autour(i,2).some(t=>t.r==='hotel');
@@ -137,7 +137,9 @@ function avancer(t,now=Date.now(),i=JA.tuiles.indexOf(t)){
   const q=t.p;if(!q||q.mort)return;const p=P[q.id];if(!p){t.p=null;return}
   q.eau=Math.min(q.eau,now+SOLS[t.s].seche*HEURE);if(q.puc===undefined)q.puc=now+pucerons();if(now<=q.t){q.t=now;return}
   const fin=Math.min(now,q.eau);let ms=Math.max(0,fin-q.t);
-  if(!q.inf&&now>=q.puc){if(q.g>=1||protegee(i)||porte('herisson')&&Math.random()<.5||Math.random()<.015*talent('ruse'))q.puc=now+pucerons();else q.inf=Math.max(q.puc,q.t)}
+  /* Mûre avant l'heure de l'attaque, elle y échappe, même si personne n'a ouvert le jardin entre-temps. */
+  const mure=q.t+(1-q.g)*pousseMs(p),avant=mure<=fin&&mure<=q.puc;
+  if(!q.inf&&now>=q.puc){if(q.g>=1||avant||protegee(i)||porte('herisson')&&Math.random()<.5||Math.random()<.015*talent('ruse'))q.puc=now+pucerons();else q.inf=Math.max(q.puc,q.t)}
   if(q.inf){const sain=Math.max(0,Math.min(fin,q.inf)-q.t);ms=sain+(ms-sain)*.5}
   q.g=Math.min(1,q.g+ms/pousseMs(p));
   if(q.g<1&&now-q.eau>8*HEURE)q.soif=1;
@@ -168,7 +170,6 @@ const aFaire=()=>{if(!JA||JA.voile)return 0;const n=Date.now();const T=JA.tuiles
 const temps=ms=>{const h=Math.ceil(ms/HEURE);if(ms<HEURE)return`${Math.max(1,Math.round(ms/6e4))} min`;if(h<24)return`${h} h`;const j=Math.floor(h/24),r=h%24;return`${pl(j,'jour')}${r&&j<4?` et ${r} h`:''}`};
 const enJours=j=>j<1.5?`${Math.round(j*24)} h`:`${String(Math.round(j*2)/2).replace('.',',')} jours`;
 const sous=n=>`<span class="sous">${I('piece')}${n}</span>`;
-const SOLEIL=['','mi-ombre','','soleil'];
 const jauges=s=>`<span class="besoins"><span title="Soleil">${[1,2,3].map(i=>`<i class="${i<=SOLS[s].sol?'plein':''}">${I('soleil')}</i>`).join('')}</span><span title="Eau">${[1,2,3].map(i=>`<i class="g ${i<=SOLS[s].eau?'plein':''}">${I('goutte')}</i>`).join('')}</span></span>`;
 /* La moitié droite de chaque dessin contient la plante adulte. Seule son échelle varie. */
 function plante(t){
@@ -216,7 +217,7 @@ function vueJardin(a){
   IV.q=GR='';
   if(a==='construire'&&!JA.voile){if(!CH)ouvrirC()}else{if(CH&&fautes(CH.T).length)setTimeout(()=>mot('Ton jardin est revenu au dernier plan permis'),400);CH=null}
   merleJ();setTimeout(centrer);if(JA.ilot){const g=JA.ilot-1;delete JA.ilot;garderJ();setTimeout(()=>boiteJ(`<h2 id="choixt">Ton jardin est un îlot</h2><p>${typo(`Tes tuiles se touchent maintenant. Je les ai rangées selon les nouvelles règles, avec leurs plantes.${g?` ${g>1?`${g} murets te sont offerts`:'Un muret t\'est offert'}, car un trottoir doit être à côté d\'un muret.`:''}`)}</p><p>${typo('« Construire » te laisse tout déplacer. Aucune plante n\'en souffre.')}</p><button class="bouton" data-fermer>Voir mon îlot</button>`,()=>{}),500)}
-  const n=offrir();avancerTout();if(n)setTimeout(()=>mot(n>1?`${n} sachets de graines offerts par tes trouvailles`:'Un sachet de graines offert par ta trouvaille'),500);
+  const n=offrir();avancerTout();if(n)motApres(n>1?`${n} sachets de graines offerts par tes trouvailles`:'Un sachet de graines offert par ta trouvaille',500);
   clearInterval(horloge);horloge=setInterval(()=>{if(!$('.jardin'))return clearInterval(horloge);if(!document.hidden)majJardin()},2e4);
   const vide=!D.size&&!Object.keys(JA.graines).length;
   return`<div class="jardin" data-ciel="${ciel()}">${CH?`<header class="jtete"><h1>Construire</h1><div class="jbourse">${pilulePiece()}</div></header>`:`${voletsP('jardin')}<header class="jtete"><h1>Petit Jardin</h1><div class="jbourse">${bourse()}</div><nav class="jportes il-portes"><a class="bouton doux" href="#/jeux">${I('des')}Mini-jeux</a><a class="bouton doux" href="#/marche">${I('sachet')}Marché</a><a class="bouton doux" href="#/inventaire">${I('coffre')}Inventaire</a><button class="bouton doux" data-construire ${JA.voile?'disabled':''}>${I('briques')}Construire${JA.reserve.length?`<i class="nb">${JA.reserve.length}</i>`:''}</button><a class="bouton doux" href="#/recoltes">${I('arbre')}Arbre</a></nav></header>`}
@@ -248,15 +249,18 @@ function acheterEau(n){
   if(!Number.isInteger(n)||n<1){mot(placeEau()?'Il te manque des pièces. Un mini-jeu ?':'Ta réserve est pleine.');return false}
   JA.pieces-=n*GOUTTE;JA.ton.eau+=n;garderJ();return true;
 }
+/* Une récolte prépare son envol ; finirR enregistre et redessine une seule fois, puis les fait tous partir. */
+const ENVOLS=[];
+function finirR(){garderJ();majJardin();for(const[t,h]of ENVOLS.splice(0))envol(JA.tuiles.indexOf(t),h);navigator.vibrate?.(14);badges()}
 function recolter(i,seul=true,fois=1){
   const t=JA.tuiles[i];avancer(t);const q=t.p;if(!q||q.mort||q.g<1||JA.voile)return 0;const E=essaiG(t);if(E)return pretG(E)?recolterG(E,seul):0;delete q.geant;remplir();const p=P[q.id],prem=!JA.recoltes[p.id],ortie=p.id.startsWith('urtica-');let v=valeur(p,q,i);
   const Q_=tirerQ(p,q,i),qu=QUAL[Q_.k],mieux=(fois>1?noterR:rangerR)(p,Q_.k);v=Math.max(1,Math.round(v*qu.x))*fois;JA.pieces+=v;JA.gagnees+=v;JA.recoltes[p.id]=(JA.recoltes[p.id]||0)+1;if(ortie)JA.soins.purin=(JA.soins.purin||0)+1;const T=nourrir(p,qu.xp),tn=TALENTS[T.k].nom;
   let g=repart(p)?(Math.random()<.25?1:0):1+(Math.random()<.35?1:0);if(g)JA.graines[p.id]=(JA.graines[p.id]||0)+g;
   JA.dechets++;
   if(repart(p)){Object.assign(q,{g:.5,n:q.n+1,soif:0,vers:0,inf:0,fert:0,purin:0,quiz:0,t:Date.now(),puc:Date.now()+pucerons()})}else t.p=null;/* une vivace repart à mi-chemin */
-  const br=majBranche(p.famille);if(br)setTimeout(()=>mot(br),3500);
-  garderJ();majJardin();envol(i,`${pastilleQ(Q_.k)}+${v}${g?` ${I('graine')}${g>1?g:''}`:''}`);navigator.vibrate?.(14);
-  TIRES.push(Q_.k);if(seul)mot(Q_.trop?`${p.nom} : elle aurait pu être extrême. Il faut l'avoir trouvée ${foisX(p)} fois dehors, et tu en es à ${nFois(p.id)}. Qualité haute, ${v} pièces et 1 déchet.`:`${p.nom}, qualité ${qu.nom.toLowerCase()}${mieux&&!prem?', ta plus belle':''} : ${v} pièces${g?`, ${pl(g,'graine')}`:''}${ortie?', un flacon de purin':''}, 1 déchet. ${T.monte?`${tn} monte d'un cran !`:`+${T.x} en ${tn}`}`);if(T.monte)NEUFS.push(tn);badges();return v;
+  const br=majBranche(p.famille);if(br)motApres(br,50);
+  ENVOLS.push([t,`${pastilleQ(Q_.k)}+${v}${g?` ${I('graine')}${g>1?g:''}`:''}`]);if(seul)finirR();
+  TIRES.push(Q_.k);if(seul)mot(Q_.trop?`${p.nom} : elle aurait pu être extrême. Il faut l'avoir trouvée ${foisX(p)} fois dehors, et tu en es à ${nFois(p.id)}. Qualité haute, ${v} pièces et 1 déchet.`:`${p.nom}, qualité ${qu.nom.toLowerCase()}${mieux&&!prem?', ta plus belle':''} : ${v} pièces${g?`, ${pl(g,'graine')}`:''}${ortie?', un flacon de purin':''}, 1 déchet. ${T.monte?`${tn} monte d'un cran !`:`+${T.x} en ${tn}`}`);if(T.monte)NEUFS.push(tn);return v;
 }
 /* Une graine arrive dans une terre à peine humide : il faut l'arroser. */
 function semer(i,id,jeune){
@@ -278,7 +282,7 @@ function soin(k,i){
   garderJ();majJardin();navigator.vibrate?.(12);
   envol(i,k==='purin'?`+${PURIN} qualité`:k==='vers'?'+25 %':I('coccinelle'));
 }
-const ligneGraine=(p,fin,cl='')=>`<img src="img/vignettes/${p.id}.webp" alt=""><span><b>${esc(p.nom)}</b><small>${VIE[p.vie].nom}, ${enJours(dureeJ(p)*(saison(p)?.8:1))}${saison(p)?', de saison':''}</small></span>${fin}`;
+const ligneGraine=(p,fin)=>`<img src="img/vignettes/${p.id}.webp" alt="" loading="lazy"><span><b>${esc(p.nom)}</b><small>${VIE[p.vie].nom}, ${enJours(dureeJ(p)*(saison(p)?.8:1))}${saison(p)?', de saison':''}</small></span>${fin}`;
 const iconeSoin=k=>SOINS[k]?.i!==undefined?`<i class="item" style="background-position:${SOINS[k].i*25}% 0"></i>`:`<i class="item j-accessoire" style="background-image:url(img/jardin/${k}.webp)"></i>`;
 const accessibleSoin=k=>!!JA.soins[k]||JA.pieces>=prixSoin(k)&&(k!=='purin'||ortieTrouvee());
 const boutonSoin=(k,non)=>`<button data-soin="${k}" ${non||!accessibleSoin(k)?'disabled':''}>${iconeSoin(k)}<b>${SOINS[k].nom}</b><span>${non||(JA.soins[k]?`en réserve : ${JA.soins[k]}`:sous(prixSoin(k)))}</span></button>`;
@@ -334,10 +338,10 @@ function ouvrirCuisine(t){
 function ouvrirMachine(t){
   if(t.r==='pepiniere')return ouvrirPepiniere(t);
   if(t.r==='cuisine')return ouvrirCuisine(t);
-  const k=t.r,m=MACHINES[k],paille=k==='broyeur',n=paille?0:nbOrties(),actif=pailleJ();
+  const k=t.r,paille=k==='broyeur',n=paille?0:nbOrties(),actif=pailleJ();
   const stock=paille?[['Déchets',JA.dechets],['Paillis',JA.paillis]]:[['Déchets',JA.dechets],['Orties',n],['Compost',JA.compost]];
   const gestes=paille?`<button class="bouton doux" data-mbroyer ${JA.dechets<DECHETS?'disabled':''}>${JA.dechets<DECHETS?`Il faut ${DECHETS} déchets`:`Broyer ${DECHETS} déchets`}</button><button class="bouton" data-mpailler ${actif||!JA.paillis||!vivantes()?'disabled':''}>${actif?`Paillis actif · ${tempsPaillis()}`:!JA.paillis?'Pas de paillis':!vivantes()?'Sème une plante':'Pailler le jardin'}</button>`:`<button class="bouton doux" data-fermer>Fermer</button><button class="bouton" data-mcomposter ${JA.dechets&&n?'':'disabled'}>${!n?'Il faut une ortie':!JA.dechets?'Il faut un déchet':'Faire un compost'}</button>`;
-  boiteJ(`<div class="fiche-p"><span class="pot">${solSeul('machine')}${dessinEquipement(k)}</span><div><h2 id="choixt">${m.nom}</h2><ul class="j-stock">${stock.map(([a,b])=>`<li>${a}<b>${b}</b></li>`).join('')}</ul></div></div><p>${typo(m.texte)}</p><div class="deux">${gestes}</div><button class="bouton doux" data-bouge>Déplacer</button>`,(d,b)=>{
+  boiteJ(`${teteMachine(k,`<ul class="j-stock">${stock.map(([a,b])=>`<li>${a}<b>${b}</b></li>`).join('')}</ul>`)}<div class="deux">${gestes}</div><button class="bouton doux" data-bouge>Déplacer</button>`,(d,b)=>{
     if('bouge' in d){b.close();return deplacer(JA.tuiles.indexOf(t))}
     avancerTout();
     if('mbroyer' in d){if(JA.dechets<DECHETS)return;JA.dechets-=DECHETS;JA.paillis++;mot('Un paillis de plus en réserve.')}
@@ -446,7 +450,7 @@ function gesteJardin(d){
   else if(d.achat==='voile')demander('Endormir le jardin ?','Le voile se pose tout de suite, et s\'use au réveil. Aucune plante ne poussera jusque-là.','Endormir','Pas maintenant',()=>{if(JA.voile||JA.pieces<SOINS.voile.prix)return;avancerTout();JA.pieces-=SOINS.voile.prix;JA.voile=Date.now();garderJ();location.hash='#/jardin'})
   else if(d.achat){if(!SOINS[d.achat]||d.achat==='purin'&&!ortieTrouvee()||plafond(d.achat)||manqueT(d.achat))return true;const x=prixSoin(d.achat);if(JA.pieces<x)return true;JA.pieces-=x;JA.soins[d.achat]=(JA.soins[d.achat]||0)+1;garderJ();montrer(true);mot(ABRIS[d.achat]?'Touche une tuile libre du jardin pour l’installer.':`${SOINS[d.achat].nom} : en réserve`)}
   else if('arroser' in d)arroser(assoiffees());
-  else if('recolter' in d){let s=0,n=0;TIRES.length=RATES.length=0;JA.tuiles.forEach((t,i)=>{s+=recolter(i,false)||0});n=TIRES.length;if(n)mot(`${pl(n,'récolte')}, ${s} pièces et ${pl(n,'déchet')}. Qualité : ${qualitesG(TIRES)}${RATES.length?`. Pas de géante cette fois : ${RATES.join(', ')}`:''}${NEUFS.length?`. En hausse : ${[...new Set(NEUFS)].join(', ')}`:''}`);NEUFS.length=0}
+  else if('recolter' in d){let s=0,n=0;TIRES.length=RATES.length=0;JA.tuiles.forEach((t,i)=>{s+=recolter(i,false)||0});if(ENVOLS.length)finirR();n=TIRES.length;if(n)mot(`${pl(n,'récolte')}, ${s} pièces et ${pl(n,'déchet')}. Qualité : ${qualitesG(TIRES)}${RATES.length?`. Pas de géante cette fois : ${RATES.join(', ')}`:''}${NEUFS.length?`. En hausse : ${[...new Set(NEUFS)].join(', ')}`:''}`);NEUFS.length=0}
   else if(d.onglet){onglet=d.onglet;location.hash='#/marche'}
   else if(d.rayon){onglet=d.rayon;montrer(true);scrollTo(0,0)}
   else if(d.graine){const p=P[d.graine],x=prixGraine(p);if(JA.pieces<x)return true;JA.pieces-=x;JA.graines[p.id]=(JA.graines[p.id]||0)+1;garderJ();montrer(true);mot(`Un sachet de graines : ${p.nom}`)}
@@ -470,7 +474,11 @@ function gesteJardin(d){
 async function ouvrirJ(){JA=(await tx('jeu','readonly',s=>s.get('jardin')))||null;if(!JA)JA=neufJ();const v=JA.v;JA=migrer(JA);if(v!==JA.v||!JA.vu)await garderJ();retirerIntrus();offrir();demarrerP();majBranches();verifierQuiz();/* une seule fois, pour les médailles d'avant l'essai-38 */if(!JA.revu)ditRetrait(revoirMedailles());if(JA.perso)badges()}
 /* Un jardin restauré reprend là où il en était : le temps passé dans le fichier ne compte pas. */
 async function rendreJ(l,quand){
-  const j=(l||[]).find(x=>x.id==='jardin');if(!j)return 0;const pts=x=>x.gagnees+(x.tuiles.length+(x.reserve?.length||0))*20+(x.perso?8:0)+(x.objets||[]).filter(o=>OBJETS[o]).length*9+(x.badges?.length||0)*3+Object.values(x.recoltes).reduce((a,b)=>a+b,0);if(JA&&pts(JA)>=pts(j))return 0;
+  const j=(l||[]).find(x=>x.id==='jardin');if(!j)return 0;
+  /* Le jardin le plus avancé gagne. Sur un téléphone neuf, le jardin du départ laisse toujours sa place. */
+  const pts=x=>x.gagnees+(x.tuiles.length+(x.reserve?.length||0))*20+(x.perso?8:0)+(x.objets||[]).filter(o=>OBJETS[o]).length*9+(x.badges?.length||0)*3+Object.values(x.recoltes).reduce((a,b)=>a+b,0),neuf=!JA.gagnees&&!JA.perso&&!JA.tuiles.some(t=>t.p)&&JA.cree!==j.cree;
+  if(pts(JA)>=pts(j)&&!neuf)return 0;
   const k=Math.max(0,Date.now()-Date.parse(quand));glisserJ(j,k);if(j.voile)j.voile+=k;for(const x of Object.values(j.jeux))if(x.t)x.t+=k;
-  JA={...migrer(j),offerts:[...new Set([...j.offerts,...(JA?.offerts||[])])],quiz:null,lect:null};retirerIntrus();majBranches();demarrerP();verifierQuiz();await garderJ();return 1;
+  CH=repiquage=null;/* ils parlent des tuiles d'avant */
+  JA={...migrer(j),offerts:[...new Set([...j.offerts,...JA.offerts])],quiz:null,lect:null};retirerIntrus();majBranches();demarrerP();verifierQuiz();await garderJ();return 1;
 }

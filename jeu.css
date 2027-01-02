@@ -52,7 +52,7 @@ a.pilule{text-decoration:none}.item{display:block;width:74px;height:74px;backgro
 .averse .table{background:linear-gradient(#5a6aa8,#b9c3e6 55%,#e6e2f0);touch-action:none}.nuage{position:absolute;top:-6px;left:50%;width:max(100%,560px);transform:translateX(-50%);z-index:5;pointer-events:none}
 .chute{position:absolute;left:50%;top:0;width:min(33vw,150px);z-index:4;will-change:transform}.chute .mini b{font-size:16px;min-height:34px}.chute.fiche-m{width:min(56vw,250px)}.chute.fiche-m b{display:grid;place-items:center;min-height:86px;padding:12px 14px;background:var(--creme);color:var(--encre);border-radius:9px;font:25px/1.1 Macondo;text-align:center;box-shadow:var(--ombre)}.chute.part{transition:transform .28s ease-in,opacity .28s;opacity:.2}
 .paniers{position:absolute;left:0;right:0;bottom:calc(10px + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:0 6px;z-index:6}.panier{position:relative;border:0;background:none;padding:0;display:grid;justify-items:center;gap:4px}.panier img{width:min(76%,210px);height:auto;pointer-events:none}.panier b{display:grid;place-items:center;width:100%;min-height:54px;padding:6px 8px;border-radius:10px;background:var(--nuit);color:var(--creme);font:20px/1.08 Macondo;text-align:center;box-shadow:var(--ombre)}.panier.oui img{animation:rebond .3s}.panier.montre b{background:var(--or);color:#2c1c49}.panier.montre img{filter:drop-shadow(0 0 9px #ffe27a)}@keyframes rebond{40%{transform:scale(1.09,.92)}}
-.combo{position:absolute;left:0;right:0;top:24%;text-align:center;font:27px/1 Macondo;color:#2c1c49;opacity:0;z-index:3}.combo.vu{animation:envole 1.100s ease-out}.verdict{position:absolute;left:16px;right:16px;top:38%;z-index:12;background:var(--papier);color:var(--encre);padding:15px;border-radius:6px;text-align:center;font:22px/1.2 Macondo;box-shadow:var(--ombre)}
+.combo{position:absolute;left:0;right:0;top:24%;text-align:center;font:27px/1 Macondo;color:#2c1c49;opacity:0;z-index:3}.combo.vu{animation:envole 1.100s ease-out}
 .rideau-m small{font-size:19px;color:#dccbe6}.rideau-m span{display:grid;gap:8px;justify-items:center;font-size:33px}.rideau-m span b{font-weight:400}.rideau-m i{font-style:normal;font-size:19px;color:#dccbe6}.rideau-m em{font-style:normal;margin-top:14px;padding:12px 26px;border-radius:14px;background:var(--or);color:#2c1c49;font-size:22px}
 /* l'échoppe */
 .echoppe .table{display:grid;grid-template-rows:auto auto auto 1fr;background:linear-gradient(#4a3670,#6b508f)}.auvent{width:100%;height:auto;display:block;margin-bottom:-14px;z-index:3;position:relative;pointer-events:none}
@@ -76,8 +76,8 @@ a.pilule{text-decoration:none}.item{display:block;width:74px;height:74px;backgro
 /* Le rayon Eau et les nouveaux soins */
 .j-accessoire{background-position:center;background-size:contain;background-repeat:no-repeat}
 .j-fut .pot{height:150px}.j-fut{align-items:center}
-.j-machine-titre{display:grid;grid-template-columns:74px 1fr;gap:12px;align-items:center}
-.j-machine-titre p{margin:5px 0 0}.j-eau .actions{margin:0;justify-content:start}
+
+.j-eau .actions{margin:0;justify-content:start}
 .j-bilan{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .j-bilan div{border-radius:8px;padding:8px 4px;color:#43325d;background:#ecd6bb;text-align:center;font-size:15px}
 .j-bilan b{display:flex;align-items:center;justify-content:center;gap:4px;font:23px/1.2 Macondo}

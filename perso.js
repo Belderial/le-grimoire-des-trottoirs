@@ -27,8 +27,8 @@ const placables=()=>JA?.perso&&Object.keys(TALENTS).some(k=>gagneP(k)<PMAX&&JA.p
    Rien de plus à enregistrer, et les points d'avant sont expliqués aussi. */
 function partsP(){let n=Object.values(JA.pts).reduce((a,b)=>a+b,0);return[...JA.badges].sort((a,b)=>a.q-b.q).map(b=>{const u=Math.min(n,b.p);n-=u;return{b,u,r:b.p-u}})}
 function ouvrirPoints(){
-  const S=partsP(),du=Object.values(JA.pts).reduce((a,b)=>a+b,0)-JA.badges.reduce((s,b)=>s+b.p,0),Q=new Map(listeQuetes().map(x=>[x[1],x[2]])),jour=q=>new Date(q).toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});
-  const liste=(L,c)=>`<ul class="pz-src">${L.map(x=>`<li><span><b>${typo(x.b.t)}</b><small>${typo(`${Q.has(x.b.t)?Q.get(x.b.t)+' ':''}Médaille du ${jour(x.b.q)}.`)}</small></span><em>${x[c]<x.b.p?`${x[c]} sur ${x.b.p}`:`+${x.b.p}`}</em></li>`).join('')}</ul>`;
+  const S=partsP(),du=Object.values(JA.pts).reduce((a,b)=>a+b,0)-JA.badges.reduce((s,b)=>s+b.p,0),Q=new Map(listeQuetes().map(x=>[x[1],x[2]]));
+  const liste=(L,c)=>`<ul class="pz-src">${L.map(x=>`<li><span><b>${typo(x.b.t)}</b><small>${typo(`${Q.has(x.b.t)?Q.get(x.b.t)+' ':''}Médaille du ${jourDe(x.b.q)}.`)}</small></span><em>${x[c]<x.b.p?`${x[c]} sur ${x.b.p}`:`+${x.b.p}`}</em></li>`).join('')}</ul>`;
   const neufs=S.filter(x=>x.r).reverse(),vieux=S.filter(x=>x.u).reverse(),r=libresP(),pose=Object.entries(TALENTS).filter(([k])=>JA.pts[k]).map(([k,t])=>`${t.nom} ${JA.pts[k]}`).join(', ');
   const talents=Object.entries(TALENTS).map(([k,t])=>{const o=portes().reduce((s,i)=>s+(OBJETS[i]?.b?.[k]||0),0),l=[[palier(JA.xp[k]||0).n,'par tes récoltes'],[JA.pts[k]||0,'de médailles'],[JA.perso.voie===k?2:0,'de ta voie'],[o,'de tes objets']].filter(x=>x[0]).map(x=>x.join(' '));return`<li><b>${t.nom} ${talent(k)} :</b> ${l.join(', ')||'rien encore'}.</li>`}).join('');
   boiteJ(`<h2 id="choixt">D'où viennent mes points ?</h2><p>${typo('Chaque médaille gagnée dans les quêtes donne des points à placer. Les plus anciens sont utilisés les premiers.')}</p>
@@ -45,7 +45,7 @@ function demarrerP(){if(!JA.xpInit){for(const[id,n]of Object.entries(JA.recoltes
 const POINTS=[0,1,2,3,5];
 function badges(){
   let p=0,m='';const l=listeQuetes().filter(([,t,,a,b])=>a>=b&&!JA.badges.some(x=>x.t===t));for(const[k,t]of l){JA.badges.push({t,p:POINTS[k],q:Date.now()});p+=POINTS[k];m=t}
-  if(p){garderJ();const r=Math.min(p,libresP()),dit=r?`${pl(r,'point')} de talent à placer`:'ses points étaient déjà placés';setTimeout(()=>mot(l.length>1?`${l.length} médailles : ${dit}`:`Médaille « ${m} » : ${dit}`),l.length>1?300:2600)}return p;
+  if(p){garderJ();const r=Math.min(p,libresP()),dit=r?`${pl(r,'point')} de talent à placer`:'ses points étaient déjà placés';motApres(l.length>1?`${l.length} médailles : ${dit}`:`Médaille « ${m} » : ${dit}`,300)}return p;
 }
 /* Une trouvaille retirée ou corrigée reprend les médailles qu'elle seule justifiait. Seules les quêtes « Trouve… » et « Réunis… »
    dépendent du deck : lectures, quiz et récoltes restent acquis. Les points déjà placés restent, les prochaines médailles les remboursent.
@@ -54,7 +54,7 @@ function revoirMedailles(){
   const faux=new Set(listeQuetes().filter(([,,d,a,b])=>/^(Trouve|Réunis) /.test(d)&&a<b).map(x=>x[1])),l=JA.badges.filter(b=>faux.has(b.t));
   JA.revu=1;if(l.length)JA.badges=JA.badges.filter(b=>!faux.has(b.t));garderJ();return l.map(b=>b.t);
 }
-const ditRetrait=l=>{if(l.length)setTimeout(()=>mot(l.length>1?`${l.length} médailles retirées, leurs quêtes sont à refaire`:`Médaille « ${l[0]} » retirée, sa quête est à refaire`),600)};
+const ditRetrait=l=>{if(l.length)motApres(l.length>1?`${l.length} médailles retirées, leurs quêtes sont à refaire`:`Médaille « ${l[0]} » retirée, sa quête est à refaire`,300)};
 /* --- la séance de quiz du jour. Elle ne rapporte rien, mais la sauter coûte des pièces --- */
 const perteJour=p=>Math.min(p,Math.round(Math.max(20,Math.min(100,p*.12))));
 /* Seules les questions dont la date de révision est atteinte comptent.
@@ -189,7 +189,7 @@ function ouvrirPlace(k){
     garderJ();navigator.vibrate?.(12);b.close();montrer(true)});
 }
 /* Le merle dépose une graine par jour, tirée dans la liste même du marché : rien que des plantes trouvées. */
-function merleJ(){const d=aujourdhui();if(!porte('merle')||JA.merle===d||JA.voile||!D.size)return;const l=grainesPermises();if(!l.length)return;JA.merle=d;const p=au(l);JA.graines[p.id]=(JA.graines[p.id]||0)+1;garderJ();setTimeout(()=>mot(`Ton merle a rapporté une graine : ${p.nom}`),900)}
+function merleJ(){const d=aujourdhui();if(!porte('merle')||JA.merle===d||JA.voile||!D.size)return;const l=grainesPermises();if(!l.length)return;JA.merle=d;const p=au(l);JA.graines[p.id]=(JA.graines[p.id]||0)+1;garderJ();motApres(`Ton merle a rapporté une graine : ${p.nom}`,900)}
 function gestePerso(d){
   if(d.allure){BR.look[d.allure]=/^\d+$/.test(d.v)?+d.v:d.v;montrer(true)}
   else if('hasard' in d){const h=l=>Math.random()*l|0;BR.look={peau:h(PEAUX.length),iris:h(IRIS.length),coupe:au(Object.keys(COUPES)),crin:h(CRINS.length),visage:au(Object.keys(VISAGES)),tenue:au(Object.keys(TENUES)),etoffe:h(ETOFFES.length)};montrer(true)}

@@ -3,7 +3,7 @@
    et l'album des photos à identifier plus tard. Les caractères des plantes viennent d'atelier/caracteres.py. */
 const Q={couleurs:null,feuille:null,milieux:null,mois:null},QA={};let MODE='simple',ET=null,QM='',SUITE=null;const AL=new Map(),AU=new Map();
 /* --- petits dessins, sur 48 x 48 --- */
-const V1='#6fa877',V2='#8fc08d',FL='#e79ab8',ORD='#f0c56b',ENC='#33234f',PAPI='#fffaf0';
+const V1='#6fa877',V2='#8fc08d',FL='#e79ab8',ORD='#f0c56b',ENC='#33234f';
 const dF=(x,y,a,l=14,w=5,c=V1)=>`<path transform="translate(${x} ${y}) rotate(${a})" d="M0 0C${-w} ${-l*.3} ${-w*.8} ${-l*.75} 0 ${-l}C${w*.8} ${-l*.75} ${w} ${-l*.3} 0 0z" fill="${c}"/>`;
 const dT=(d='M24 46V6',w=2.4,c='#4f8a5b')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
 const dR=(x,y,r,c=FL)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
@@ -13,7 +13,6 @@ const dL=(pts,c=V1)=>`<path d="M${pts}z" fill="${c}"/>`;
 const dG=(l,r=3,c=FL)=>l.map(([x,y])=>dR(x,y,r,c)).join('');
 /* une grande feuille : bord calculé par une fonction de l'angle */
 const dB=f=>{const p=[];for(let i=0;i<=60;i++){const t=i/60,y=44-38*t,w=13*Math.sin(Math.PI*Math.pow(t,.8))*f(t,i);p.push([w,y])}return dL([...p.map(([w,y])=>`${(24+w).toFixed(1)} ${y.toFixed(1)}`),...p.reverse().map(([w,y])=>`${(24-w).toFixed(1)} ${y.toFixed(1)}`)].join('L'))+dT('M24 47V11',1.3)};
-const dE=(x,y)=>dF(x,y,0,8,3.4,V2);
 /* --- les caractères. Pour chaque valeur : le mot, ce qu'il veut dire, un dessin --- */
 const CAR={
 p:{g:'La plante entière',t:'Port',q:'Quelle allure a-t-elle, vue de loin ?',d:'Le port, c\'est la silhouette de la plante.',l:'parties',o:{
@@ -352,7 +351,7 @@ function gesteIdentifier(d){
   else if('finetude' in d){ET=null;garderE();montrer(true)}
   else if(d.partage)partager(AL.get(d.partage));else if(d.copie)copier(AL.get(d.copie));else if(d.celle)cestElle(d.celle,d.de);
   else if(d.datea){const e=AL.get(d.datea);calendrier(e.date,v=>rangerA({...e,date:v}).then(()=>montrer(true),rate))}
-  else if(d.jeter){const e=AL.get(d.jeter),n=e.photos.length;demander(n>1?'Effacer cette photo ?':'Effacer cette plante de l\'album ?','Elle sera perdue si elle n\'est pas aussi dans ta galerie.','Effacer','Garder',async()=>{if(epingle?.photo===e.photos[vuA])epingle.fermer();oublierA(e.id);if(n>1){await rangerA({...e,photos:e.photos.filter((_,i)=>i!==vuA)});vuA=0;montrer(true)}else{await tx('album','readwrite',s=>s.delete(e.id));AL.delete(e.id);if(ET===e.id)ET=null;location.replace('#/album')}})}
+  else if(d.jeter){const e=AL.get(d.jeter),n=e.photos.length;demander(n>1?'Effacer cette photo ?':'Effacer cette plante de l\'album ?','Elle sera perdue si elle n\'est pas aussi dans ta galerie.','Effacer','Garder',async()=>{if(epingle?.photo===e.photos[vuA])epingle.fermer();oublierA(e.id);try{if(n>1){await rangerA({...e,photos:e.photos.filter((_,i)=>i!==vuA)});vuA=0;montrer(true)}else{await tx('album','readwrite',s=>s.delete(e.id));AL.delete(e.id);if(ET===e.id){ET=null;garderE()}location.replace('#/album')}}catch(x){rate(x)}})}
   else return false;return true;
 }
 document.addEventListener('input',e=>{const t=e.target;if(t.id==='qm'){QM=t.value;$('#trouves').innerHTML=trouves();regarder();placer()}else if(t.id==='nomA'){const a=AL.get(t.dataset.a);if(a){a.nom=t.value;$('#nomsA').innerHTML=nomsA(a);clearTimeout(NOMS);NOMS=setTimeout(()=>rangerA(a).catch(rate),500)}}});

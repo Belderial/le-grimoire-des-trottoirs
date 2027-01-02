@@ -76,7 +76,7 @@ function planche_(cv,{v,points=()=>[],touche,bouge}){
       if(o){pris.push([q.x+o[0],q.y+o[1],w,h]);l.push({...q,dx:o[0],dy:o[1],font,t})}}
     eti={s:v.s,L,cle,l};return l;
   }
-  const voir=()=>{rq||=requestAnimationFrame(image)},remuer=()=>{const D=3e4;v.x=Math.max(-D,Math.min(D,v.x));v.y=Math.max(-D,Math.min(D,v.y));voir();clearTimeout(att);att=setTimeout(()=>{if(cv.isConnected){peindre();voir()}bouge?.()},140)};
+  const voir=()=>{rq||=requestAnimationFrame(image)},remuer=()=>{const D=3e4;v.x=Math.max(-D,Math.min(D,v.x));v.y=Math.max(-D,Math.min(D,v.y));voir();clearTimeout(att);att=setTimeout(()=>{if(!cv.isConnected)return;peindre();voir();bouge?.()},140)};
   const zoom=(k,x=W/2,y=H/2)=>{const s=Math.max(MIN,Math.min(MAX,v.s*k)),q=1/v.s-1/s;v.x+=(x-W/2)*q;v.y+=(y-H/2)*q;v.s=s;remuer()};
   const taille=()=>{const r=cv.getBoundingClientRect();if(!r.width||!r.height)return;W=r.width;H=r.height;R=Math.min(2,devicePixelRatio||1);cv.width=W*R;cv.height=H*R;fond.width=W*(1+2*B)*R;fond.height=H*(1+2*B)*R;pf=null;voir()};
   new ResizeObserver(taille).observe(cv);taille();

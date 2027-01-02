@@ -42,8 +42,8 @@ with sync_playwright() as p:
     with g.expect_file_chooser() as fc: g.click('[data-restaurer]')
     fc.value.set_files(f); g.wait_for_timeout(900); g.goto(B+'#/'); g.wait_for_timeout(300); print('apres restauration:',g.locator('.carte.trouvee').count())
     # mise a jour : un 13e fichier et un contenu change
-    j=json.load(open(A+'/contenu.json')); j['version']='essai-2'; j['nouveautes']='Une carte de plus.'; q=dict(j['plantes'][0]); q.update(id='test-nouvelle',n=13,nom='Carte ajoutée',latin='Nova planta'); j['plantes'].append(q); json.dump(j,open(A+'/contenu.json','w'),ensure_ascii=False)
-    for d_ in ('cartes','vignettes','photos','pousses'): shutil.copy(A+f'/img/{d_}/viola-odorata.webp',A+f'/img/{d_}/test-nouvelle.webp'); open(A+f'/img/{d_}/test-nouvelle.webp','ab').write(b'0')
+    j=json.load(open(A+'/contenu.json')); j['version']='essai-2'; j['nouveautes']='Une carte de plus.'; q=dict(j['plantes'][0]); q.update(id='test-nouvelle',n=99999,nom='Carte ajoutée',latin='Nova planta'); j['plantes'].append(q); json.dump(j,open(A+'/contenu.json','w'),ensure_ascii=False)
+    for d_ in ('cartes','feux','vignettes','photos','pousses'): shutil.copy(A+f'/img/{d_}/viola-odorata.webp',A+f'/img/{d_}/test-nouvelle.webp'); open(A+f'/img/{d_}/test-nouvelle.webp','ab').write(b'0')
     subprocess.run(['python3',A+'/atelier/construire.py'],check=True); LOG.clear(); g.reload(); g.wait_for_selector('#bandeau .bouton',timeout=20000); S('13'); print('fichiers telecharges pour la mise a jour:',len([l for l in LOG if '?h=' in l]),[l.split('/')[-1][:40] for l in LOG if '?h=' in l])
     g.click('#bandeau .bouton'); g.wait_for_timeout(1500); g.wait_for_selector('.carte'); print('apres mise a jour: cartes',g.locator('.carte').count(),'trouvees',g.locator('.carte.trouvee').count(), 'version',g.evaluate("localStorage['grimoire-version']"))
     print('erreurs:',[e for e in err if 'ERR_INTERNET' not in e][:6]); b.close()

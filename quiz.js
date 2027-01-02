@@ -47,11 +47,11 @@ const nu=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function cacher(p,t){const m=(nu(p.nom).match(/[a-z]{5,}/g)||[]).filter(x=>!['feuilles','petite','grand','quatre','trois','commun','commune','sauvage'].includes(x));return t.replace(/[a-zà-ÿœ]{5,}/gi,w=>m.some(x=>nu(w).startsWith(x))?'…':w)}
 function questionsPlante(p){
   const e=D.get(p.id),lien=['#/carte/'+p.id,'Voir la carte'],st=k=>STAT[k][1],l=[];
-  const ph=[...photosDe(p),...photosMoi(e).map(x=>({img:urlF(p.id,x),note:'Ta photo'}))];
-  if(ph.length)l.push(['photo',()=>({q:'Quelle est cette plante ?',...ph[(RV.get(`p:${p.id}:photo`)?.n||0)%ph.length],r:p.nom,f:voisines(p),x:p.signes.join(' '),lien,libre:true})]);
+  /* Une autre photo à chaque révision. L'adresse d'une photo personnelle n'est créée qu'au moment de la poser. */
+  if(photosDe(p).length||photosMoi(e).length)l.push(['photo',()=>{const ph=[...photosDe(p),...photosMoi(e)],x=ph[(RV.get(`p:${p.id}:photo`)?.n||0)%ph.length];return{q:'Quelle est cette plante ?',...(x.b?{img:urlF(p.id,x),note:'Ta photo'}:x),r:p.nom,f:voisines(p),x:p.signes.join(' '),lien,libre:true}}]);
   l.push(['manger',()=>({q:`« ${p.nom} » : que dit sa carte ?`,r:st(p.statut),f:Object.keys(STAT).filter(k=>k!==p.statut).map(st),x:p.usage.join(' '),lien,libre:true})]);
   l.push(['signes',()=>({q:'Qui se cache derrière ces trois signes ?',liste:p.signes.map(x=>cacher(p,x)),r:p.nom,f:voisines(p),x:`Son nom latin : ${p.latin}.`,lien,libre:true})]);
-  l.push(['famille',()=>{const f=C.familles.find(x=>x.nom===p.famille);return{q:`« ${p.nom} » : dans quelle famille ?`,r:f.nom,f:melange(C.familles.filter(x=>x!==f&&(x.groupe===f.groupe||f.groupe!=='eudi'))).slice(0,3).map(x=>x.nom),x:f.signe,lien,libre:true}}]);
+  l.push(['famille',()=>{const f=famN(p.famille);return{q:`« ${p.nom} » : dans quelle famille ?`,r:f.nom,f:melange(C.familles.filter(x=>x!==f&&(x.groupe===f.groupe||f.groupe!=='eudi'))).slice(0,3).map(x=>x.nom),x:f.signe,lien,libre:true}}]);
   return l.map(([k,pose])=>({id:`p:${p.id}:${k}`,p:p.id,k,titre:'Mes plantes',pose}));
 }
 const RANG=['photo','manger','signes','famille'];
@@ -188,7 +188,7 @@ async function choisirGuide(id,cle){
 }
 /* --- chapitres lus --- */
 let guet=null,delaiLu=0;const refus=new Set();
-const pied_=id=>{const l=LU.get(id);return `<p class="fin-lu" id="fin">${l?`<span>${I('coche')}Lu le ${jour(l.quand.slice(0,10))}</span>`:''}<button class="puce" data-lu="${id}">${l?'Marquer comme non lu':'Marquer comme lu'}</button></p>`};
+const pied_=id=>{const l=LU.get(id);return `<p class="fin-lu" id="fin">${l?`<span>${I('coche')}Lu le ${jourDe(l.quand)}</span>`:''}<button class="puce" data-lu="${id}">${l?'Marquer comme non lu':'Marquer comme lu'}</button></p>`};
 async function marquer(id,oui){
   verifierQuiz();
   const x={id,quand:new Date().toISOString()},a=LU.get(id),avant=lectureFaite();

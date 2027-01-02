@@ -10,7 +10,7 @@ function famillesJ(B,n,x,deux){
 }
 const preparerF=(id,niv,B)=>id==='verriere'?famillesJ(B,[4,4,5,5,6,6][niv-1],[2,2,3,3,4,4][niv-1]):famillesJ(B,[3,4,5,5,6,7][niv-1],[3,3,4,4,5,6][niv-1],1);
 function ficheF(S){
-  return`<section class="feuille pz-prep"><h3>Les familles de la partie</h3>${S.F.map(f=>`<div class="vr-fam"><a href="#/famille/${encodeURIComponent(f.nom)}"><b>${typo(f.nom)}</b></a><p>${typo(C.familles.find(x=>x.nom===f.nom).signe)}</p>${cartesP(f.l,'quatre')}</div>`).join('')}</section>`;
+  return`<section class="feuille pz-prep"><h3>Les familles de la partie</h3>${S.F.map(f=>`<div class="vr-fam"><a href="#/famille/${encodeURIComponent(f.nom)}"><b>${typo(f.nom)}</b></a><p>${typo(famN(f.nom).signe)}</p>${cartesP(f.l,'quatre')}</div>`).join('')}</section>`;
 }
 
 /* === La verrière ===
@@ -215,7 +215,7 @@ function tourCl(){
 }
 const clFamilles=()=>document.querySelectorAll('.cl-pile small').forEach((s,i)=>s.textContent=PJ.c[i].famille);
 function jugerCl(frappe){
-  const S=PJ,[a,b]=S.c,meme=a.famille===b.famille,ims=[[vignette(a),`${a.nom} · ${a.famille}`],[vignette(b),`${b.nom} · ${b.famille}`]],signe=p=>C.familles.find(f=>f.nom===p.famille).signe;
+  const S=PJ,[a,b]=S.c,meme=a.famille===b.famille,ims=[[vignette(a),`${a.nom} · ${a.famille}`],[vignette(b),`${b.nom} · ${b.famille}`]],signe=p=>famN(p.famille).signe;
   if(frappe){if(S.bloc||S.pause||S.r===undefined)return;const c=$('.cl-cloche');c.classList.remove('cl-sonne');void c.offsetWidth;c.classList.add('cl-sonne')}
   const rapide=viteJ(),aidee=S.aide;S.r=undefined;S.bloc=true;
   clFamilles();

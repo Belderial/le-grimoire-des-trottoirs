@@ -8,7 +8,12 @@ Une page, `index.html`, charge des scripts classiques qui partagent la même por
 
 | Fichier | Rôle |
 |---|---|
-| `app.js` | Démarrage, base, cartes, pages (`V`), navigation, photos, sauvegarde, quêtes (`listeQuetes`), arbre |
+| `base.js` | Le socle, chargé avant les autres : `$`, `typo`, mots et couleurs communs, base (`ouvrirB`, `tx`), réglages, dates, messages, photos empilées, `famN`, `plantesB` |
+| `app.js` | Cartes, pages (`V`), navigation, fenêtres de choix, appareil photo, écouteurs de clic et de saisie, démarrage |
+| `guides.js` | Les deux recueils, les blocs d'un guide (`bloc`), la recherche, le glossaire |
+| `familles.js` | L'arbre (`dessinArbre`), fiches de famille et de groupe |
+| `quetes.js` | `listeQuetes` et la page des quêtes |
+| `sauvegarde.js` | Le .zip, `sauver`, `rendre`, `restaurer`, la page Sauvegarde |
 | `reprise.js` | Chargé juste après le menu. Quand Android tue l'appli en arrière-plan, remontre aussitôt le dernier écran (sessionStorage), que `montrer` remplace |
 | `testeur.js` | Mode testeur. Chargé en premier : il choisit la base et le préfixe des réglages |
 | `dessins.js` | Petits dessins SVG (`DESSINS`) |
@@ -34,7 +39,7 @@ Une page, `index.html`, charge des scripts classiques qui partagent la même por
 
 **Le rendu.** `V[page](argument)` renvoie du HTML, `montrer()` le place dans `#vue` à chaque changement de `#/…`. `montrer(true)` redessine sans bouger le défilement. Un seul écouteur de clic dans `app.js` lit les attributs `data-…` et les passe aux fonctions `geste…` de chaque fichier, qui renvoient vrai si le geste était pour elles. Pour une nouvelle page : une entrée dans `V`, une dans la table `actif` de `montrer`, et le script dans `index.html` et dans la liste `L` de `construire.py`.
 
-**Outils communs.** `$` (querySelector), `I('nom')` (icône du sprite d'`index.html`), `typo` (espaces insécables et échappement), `esc`, `pl(n,'mot')` (pluriel), `maj`, `mot('…')` (message bref), `bandeau`, `boiteJ(html, geste)` (feuille qui monte), `demander` (confirmation), `choisir` (liste), `reglage(clé, valeur)` (localStorage), `tx(tiroir, mode, f)` (IndexedDB).
+**Outils communs.** `$` (querySelector), `I('nom')` (icône du sprite d'`index.html`), `typo` (espaces insécables et échappement), `esc`, `pl(n,'mot')` (pluriel), `maj`, `mot('…')` (message bref, visible aussi par-dessus une fenêtre), `motApres` (le même, à la suite de celui qu'on lit : médaille, statue, merle), `bandeau`, `boiteJ(html, geste)` (feuille qui monte), `demander` (confirmation), `choisir` (liste), `famN(nom)` (une famille), `plantesB(nom)` (ses plantes), `groupe(id)`, `quandF(mois)` (« d'avril à juin »), `jourDe(heure)` (jamais `toISOString` pour une date affichée : il donne l'heure universelle), `reglage(clé, valeur)` (localStorage), `tx(tiroir, mode, f)` (IndexedDB).
 
 **Variables globales.** `C` le contenu, `P` les plantes par `id`, `D` les trouvailles, `LU` les pages lues, `RV` la mémoire du quiz, `AL` l'album, `JA` le jardin et le personnage, `PJ` la partie en cours, `CH` le plan de construction.
 
@@ -80,5 +85,8 @@ Une page, `index.html`, charge des scripts classiques qui partagent la même por
 - **Mémoire du téléphone** : la grille ne charge que les images proches de l'écran. Ne pas charger toutes les cartes à la fois.
 - **Photos déformées** : toujours garder les proportions, `cadre` réserve la place.
 - **Question sur la couleur des fleurs** : cacher l'image, sinon la réponse se voit.
+- **Nouveau tiroir** : l'ajouter aussi dans `sauver`, `rendre` (`sauvegarde.js`) et dans la copie interne du démarrage (`app.js`), sinon une restauration le perd.
+- **Deux fenêtres de suite** : l'événement `close` de la première arrive quand la seconde est déjà ouverte. Commencer l'écouteur par `if(b.open)return`.
+- **Beaucoup de gestes d'un coup** (tout récolter) : une seule écriture et un seul redessin à la fin (`finirR`).
 - **Donnée nouvelle** hors de `tx` et `reglage` : le mode testeur toucherait à la vraie partie.
 - **Échéance au passage de minuit** : la journée du jeu change à minuit, heure locale, par `jourN`.

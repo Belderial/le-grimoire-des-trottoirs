@@ -115,5 +115,5 @@ async function rendreT(e,lire){
   const d=D.get(e.id),A=finds(d),ka=new Set(A.map(f=>f.k)),B=finds(e),rec=e.maj>(d?.maj||0),manque_=B.filter(f=>!ka.has(f.k));if(d&&!rec&&!manque_.length)return false;
   const im=async f=>{const l=[];for(const c of f.photos){const x=await lire(c);if(x)l.push(x)}return{...f,photos:l}},L=[...A];
   for(const f of rec?B:manque_){const x=await im(f),i=L.findIndex(y=>y.k===f.k);if(i<0)L.push(x);else if(x.photos.length||!L[i].photos.length)L[i]=x}
-  const n=entree(e.id,L);n.maj=Math.max(e.maj||0,d?.maj||0);const dos=(rec?e:d).dos;if(dos)n.dos=dos;await tx('trouvailles','readwrite',s=>s.put(n));oublier(e.id);D.set(e.id,n);return true;
+  const n=entree(e.id,L);n.maj=Math.max(e.maj||0,d?.maj||0);const dos=(rec||!d?e:d).dos;if(dos)n.dos=dos;await tx('trouvailles','readwrite',s=>s.put(n));oublier(e.id);D.set(e.id,n);return true;
 }

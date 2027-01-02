@@ -27,7 +27,7 @@
 - `plan.js` : un lieu par trouvaille (`geo`). Nouvelle trouvaille : « Ma position » ou choix sur la carte. Trouvaille déjà gardée : à la main seulement, c'est sa demande. La page est `#/plan`, et `#/plan/id|clé` met un point en avant. Le tracé de la Garonne et des canaux est déduit des limites de quartiers : approché.
 - `recoltes.js` : quatre qualités (`QUAL`), le stock dans `JA.panier`, la plus belle de chaque plante dans `JA.meill`. `pointsQ` liste tout ce qui joue. Une récolte extrême demande `foisX` trouvailles dehors : trois, ou deux pour les rares.
 - Le panier attend un usage : elle pense à des recettes, à lui proposer avant de coder.
-- `dessinArbre` (dans `app.js`) sert à l'arbre des familles et à celui des récoltes.
+- `dessinArbre` (dans `familles.js`) sert à l'arbre des familles et à celui des récoltes.
 - Essai : `atelier/outils/essai_recoltes.py [commit]`.
 
 ## Quiz des plantes, statues, progression

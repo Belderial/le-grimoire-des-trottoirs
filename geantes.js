@@ -83,10 +83,11 @@ const GAGNES=[],RATES=[];
 function recolterG(L,seul){
   const p=P[L[0].p.id],ok=Math.random()<chanceG(L),n=TIRES.length;let s=0;for(const t of L)delete t.p.geant;
   for(const t of L)s+=recolter(JA.tuiles.indexOf(t),false,ok?FOISG:1)||0;
-  const q=seul||ok?TIRES.splice(n):TIRES.slice(n);if(seul)NEUFS.length=0;
-  if(ok){JA.geants[p.id]=(JA.geants[p.id]||0)+1;JA.panierG[p.id]=(JA.panierG[p.id]||0)+1;garderJ();GAGNES.push({p,s});if(GAGNES.length===1)setTimeout(feteG,700)}
+  const q=seul||ok?TIRES.splice(n):TIRES.slice(n);
+  if(ok){JA.geants[p.id]=(JA.geants[p.id]||0)+1;JA.panierG[p.id]=(JA.panierG[p.id]||0)+1;GAGNES.push({p,s});if(GAGNES.length===1)setTimeout(feteG,700)}
   else if(seul)mot(`${p.nom} : pas de géante cette fois. Quatre récoltes, ${s} pièces et 4 déchets. Qualité : ${qualitesG(q)}.`);
   else RATES.push(p.nom);
+  if(seul){NEUFS.length=0;finirR()}
   return ok&&!seul?0:s;/* la fête dit déjà ce que rapporte une géante */
 }
 const qualitesG=q=>[3,2,1,0].map(k=>[q.filter(x=>x===k).length,k]).filter(x=>x[0]).map(([x,k])=>`${x} ${(x>1?QUAL[k].s:QUAL[k].nom).toLowerCase()}`).join(', ');

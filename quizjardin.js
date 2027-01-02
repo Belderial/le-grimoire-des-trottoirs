@@ -6,7 +6,7 @@ const JOURQ=2,MAXQ=6,signeQ=x=>String(Math.round(Math.abs(x)*10)/10).replace('.'
 const essaiQ=id=>{const e=JA.quizP[id],J=jourN();return e?.j===J?e:{j:J,i:0,ok:0}};
 /* On connaît déjà son nom : les questions vont donc du nom vers la plante. */
 function questionsJ(p){
-  const st=k=>STAT[k][1],F=C.familles.find(x=>x.nom===p.famille),au3=l=>melange(l).slice(0,3),l=[];
+  const st=k=>STAT[k][1],F=famN(p.famille),au3=l=>melange(l).slice(0,3),l=[];
   const proche=x=>(x.famille===p.famille?3:0)+(x.couleurs.some(c=>p.couleurs.includes(c))?2:0)+(x.type===p.type?1:0)+Math.random(),autres=C.plantes.filter(x=>x!==p&&genre_(x)!==genre_(p));
   if(nettes(p).length)l.push({q:'Laquelle de ces photos la montre ?',photos:1,r:nettes(p)[0].img,f:au3(autres.filter(x=>nettes(x).length).map(x=>[proche(x),x]).sort((a,b)=>b[0]-a[0]).slice(0,12)).map(x=>nettes(x[1])[0].img),x:p.signes[0]});
   const signe=(q,k,x)=>l.push({q,r:cacher(p,p.signes[k]),f:au3(autres.filter(x=>x.famille!==p.famille&&x.feuille!==p.feuille&&!x.couleurs.some(c=>p.couleurs.includes(c)))).map(x=>cacher(x,x.signes[k])),x});
