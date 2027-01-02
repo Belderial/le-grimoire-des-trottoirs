@@ -4,6 +4,7 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 
 ## Versions
 
+- Essai-71 du 2 janvier 2027. 234 photos ajoutées : au moins deux images par plante. Deux planches d’herbier (`aira-multiculmis`, `triticum-compactum`), champ `chez` pour leur crédit. Sauvegarde inchangée.
 - Essai-67 du 2 janvier 2027. Section « Où la chercher » retirée des fiches. Le champ `lieux` reste dans les données, sans affichage. Sauvegarde inchangée.
 - Essai-66 du 2 janvier 2027. Plus de questions sur les noms latins, photos de l’album à glisser du doigt, sept images neuves pour la liste des mini-jeux (`affiches.py`), textes raccourcis. Le merle tire dans `grainesPermises`, la liste du marché. Sauvegarde inchangée.
 - Essai-63 du 2 janvier 2027. `tr-duo` aussi sur les cartes pas encore trouvées. Sauvegarde inchangée.

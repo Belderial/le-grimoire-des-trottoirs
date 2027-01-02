@@ -1,7 +1,7 @@
 {
- "version": "essai-70",
+ "version": "essai-71",
  "date": "2027-01-02",
- "nouveautes": "Tous les guides de comparaison ont leurs images. Cinq nouveaux : quatre pétales blancs, morelles, molènes, prêles, gaillets.",
+ "nouveautes": "234 nouvelles photos : chaque plante a maintenant au moins deux vraies images pour la reconnaître.",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -4181,6 +4181,16 @@
       360,
       482
      ]
+    },
+    {
+     "f": "capsella-bursa-pastoris-c2",
+     "par": "Louis Aureglia",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/341520582",
+     "cadre": [
+      900,
+      675
+     ]
     }
    ],
    "guide": "rosettes",
@@ -5389,6 +5399,16 @@
       596,
       446
      ]
+    },
+    {
+     "f": "valerianella-locusta-c2",
+     "par": "Xavier JAPIOT",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/160367337",
+     "cadre": [
+      675,
+      900
+     ]
     }
    ],
    "guide": "rosettes",
@@ -5702,6 +5722,16 @@
      "cadre": [
       586,
       439
+     ]
+    },
+    {
+     "f": "chelidonium-majus-c2",
+     "par": "bogsuckers",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/107311109",
+     "cadre": [
+      900,
+      900
      ]
     }
    ],
@@ -6309,6 +6339,18 @@
    },
    "guide": "marguerites",
    "genre": "m",
+   "photos": [
+    {
+     "f": "aster-squamatus-c1",
+     "par": "Roland Godon",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/96777838",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -6783,6 +6825,16 @@
      "cadre": [
       368,
       491
+     ]
+    },
+    {
+     "f": "cichorium-intybus-c2",
+     "par": "Thomas Dreux",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/98703183",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -7364,6 +7416,16 @@
      "cadre": [
       348,
       466
+     ]
+    },
+    {
+     "f": "crepis-sancta-c2",
+     "par": "Thomas Koffel",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/4158500",
+     "cadre": [
+      900,
+      676
      ]
     }
    ],
@@ -10114,6 +10176,16 @@
       461,
       466
      ]
+    },
+    {
+     "f": "portulaca-oleracea-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/176447877",
+     "cadre": [
+      800,
+      533
+     ]
     }
    ],
    "genre": "m",
@@ -10237,6 +10309,16 @@
      "cadre": [
       348,
       466
+     ]
+    },
+    {
+     "f": "potamogeton-nodosus-c2",
+     "par": "petitcrabe",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/389763046",
+     "cadre": [
+      900,
+      675
      ]
     }
    ],
@@ -10520,6 +10602,16 @@
      "cadre": [
       586,
       439
+     ]
+    },
+    {
+     "f": "ranunculus-bulbosus-c2",
+     "par": "Louis Aureglia",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/357979948",
+     "cadre": [
+      900,
+      675
      ]
     }
    ],
@@ -11968,6 +12060,16 @@
       586,
       438
      ]
+    },
+    {
+     "f": "avena-barbata-c2",
+     "par": "Augustin Soulard",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/356162381",
+     "cadre": [
+      900,
+      675
+     ]
     }
    ],
    "genre": "f"
@@ -12229,6 +12331,16 @@
       348,
       466
      ]
+    },
+    {
+     "f": "bromus-erectus-c2",
+     "par": "Louis Aureglia",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/287262968",
+     "cadre": [
+      900,
+      675
+     ]
     }
    ],
    "genre": "m"
@@ -12370,6 +12482,16 @@
      "cadre": [
       350,
       467
+     ]
+    },
+    {
+     "f": "bromus-sterilis-c2",
+     "par": "Quentin His",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/216490112",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -13225,6 +13347,18 @@
    },
    "genre": "m",
    "bout": "r",
+   "photos": [
+    {
+     "f": "sorghum-halepense-c1",
+     "par": "Augustin Soulard",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/313353154",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -13363,6 +13497,18 @@
     ]
    },
    "genre": "m",
+   "photos": [
+    {
+     "f": "sporobolus-indicus-c1",
+     "par": "Jean Meunier",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/301550658",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -14151,6 +14297,18 @@
     ]
    },
    "genre": "m",
+   "photos": [
+    {
+     "f": "plantago-coronopus-c1",
+     "par": "Yves Bas",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/78264811",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -15395,6 +15553,16 @@
      "cadre": [
       349,
       466
+     ]
+    },
+    {
+     "f": "mentha-suaveolens-c2",
+     "par": "Denis Bastianelli",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/135661335",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -17483,6 +17651,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "euphorbia-lathyris-c1",
+     "par": "Alexis_lsu",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/123877944",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -18064,6 +18244,16 @@
      "cadre": [
       586,
       439
+     ]
+    },
+    {
+     "f": "lactuca-virosa-c2",
+     "par": "Franck Cabot",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/208432461",
+     "cadre": [
+      900,
+      675
      ]
     }
    ],
@@ -20181,6 +20371,16 @@
       492,
       468
      ]
+    },
+    {
+     "f": "chondrilla-juncea-c2",
+     "par": "Antoine MARNAT",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/304924653",
+     "cadre": [
+      675,
+      900
+     ]
     }
    ],
    "genre": "f"
@@ -20339,6 +20539,16 @@
       586,
       417
      ]
+    },
+    {
+     "f": "crepis-vesicaria-c2",
+     "par": "bogsuckers",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/165203022",
+     "cadre": [
+      900,
+      900
+     ]
     }
    ],
    "genre": "f"
@@ -20487,6 +20697,16 @@
      "cadre": [
       348,
       466
+     ]
+    },
+    {
+     "f": "galactites-tomentosa-c2",
+     "par": "Thomas Dreux",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/126950802",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -20639,6 +20859,16 @@
      "cadre": [
       586,
       440
+     ]
+    },
+    {
+     "f": "picris-echioides-c2",
+     "par": "Darren Obbard",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/169608436",
+     "cadre": [
+      900,
+      675
      ]
     }
    ],
@@ -21706,6 +21936,16 @@
       310,
       467
      ]
+    },
+    {
+     "f": "rumex-crispus-c2",
+     "par": "Robert H. Wardell",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/161786071",
+     "cadre": [
+      900,
+      675
+     ]
     }
    ],
    "genre": "f"
@@ -21855,6 +22095,16 @@
      "cadre": [
       315,
       467
+     ]
+    },
+    {
+     "f": "rumex-acetosella-c2",
+     "par": "veroalsace",
+     "lic": "CC BY-SA 4.0",
+     "src": "https://www.inaturalist.org/observations/217763515",
+     "cadre": [
+      405,
+      900
      ]
     }
    ],
@@ -22454,6 +22704,16 @@
       332,
       466
      ]
+    },
+    {
+     "f": "lycopersicum-esculentum-c2",
+     "par": "Clément Maouche",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/139686647",
+     "cadre": [
+      675,
+      900
+     ]
     }
    ],
    "genre": "f",
@@ -22747,6 +23007,16 @@
      "cadre": [
       255,
       466
+     ]
+    },
+    {
+     "f": "ranunculus-acris-c2",
+     "par": "Antoine MARNAT",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/363912564",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -23883,6 +24153,18 @@
    },
    "genre": "m",
    "bout": "r",
+   "photos": [
+    {
+     "f": "cornus-sanguinea-c1",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/279270995",
+     "cadre": [
+      900,
+      507
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -24730,6 +25012,16 @@
       315,
       466
      ]
+    },
+    {
+     "f": "verbascum-sinuatum-c2",
+     "par": "Fabien Piednoir",
+     "lic": "CC BY-SA 4.0",
+     "src": "https://www.inaturalist.org/observations/21449669",
+     "cadre": [
+      900,
+      600
+     ]
     }
    ],
    "genre": "f"
@@ -24861,6 +25153,16 @@
      "cadre": [
       348,
       466
+     ]
+    },
+    {
+     "f": "myosotis-arvensis-c2",
+     "par": "Alex Abair",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/214267149",
+     "cadre": [
+      900,
+      675
      ]
     }
    ],
@@ -25137,6 +25439,16 @@
      "cadre": [
       533,
       467
+     ]
+    },
+    {
+     "f": "oenothera-glazioviana-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/231443728",
+     "cadre": [
+      599,
+      900
      ]
     }
    ],
@@ -25670,6 +25982,16 @@
      "cadre": [
       586,
       439
+     ]
+    },
+    {
+     "f": "centaurea-jacea-c2",
+     "par": "purperlibel",
+     "lic": "CC BY-SA 4.0",
+     "src": "https://www.inaturalist.org/observations/6720940",
+     "cadre": [
+      600,
+      900
      ]
     }
    ],
@@ -26215,6 +26537,16 @@
       310,
       466
      ]
+    },
+    {
+     "f": "petrorhagia-prolifera-c2",
+     "par": "Louis Aureglia",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/244734899",
+     "cadre": [
+      900,
+      675
+     ]
     }
    ],
    "genre": "m"
@@ -26624,6 +26956,18 @@
     ]
    },
    "genre": "m",
+   "photos": [
+    {
+     "f": "geranium-rotundifolium-c1",
+     "par": "Julien Lepage",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/349973078",
+     "cadre": [
+      900,
+      416
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -27494,6 +27838,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "medicago-sativa-c1",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/285358038",
+     "cadre": [
+      900,
+      507
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -27625,6 +27981,16 @@
      "cadre": [
       309,
       466
+     ]
+    },
+    {
+     "f": "lathyrus-pratensis-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/163145881",
+     "cadre": [
+      534,
+      800
      ]
     }
    ],
@@ -27915,6 +28281,16 @@
       428,
       466
      ]
+    },
+    {
+     "f": "cardaria-draba-c2",
+     "par": "Jason Grant",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/272956100",
+     "cadre": [
+      900,
+      675
+     ]
     }
    ],
    "genre": "f",
@@ -28073,6 +28449,16 @@
       339,
       466
      ]
+    },
+    {
+     "f": "carduus-pycnocephalus-c2",
+     "par": "Louis Aureglia",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/218437133",
+     "cadre": [
+      900,
+      675
+     ]
     }
    ],
    "genre": "m"
@@ -28212,6 +28598,16 @@
      "cadre": [
       348,
       466
+     ]
+    },
+    {
+     "f": "galinsoga-quadriradiata-c2",
+     "par": "Robert H. Wardell",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/172805871",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -28516,6 +28912,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "picris-hieracioides-c1",
+     "par": "Tim Johnson",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/104730517",
+     "cadre": [
+      600,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -29078,6 +29486,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "lactuca-saligna-c1",
+     "par": "Denis Bastianelli",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/239130230",
+     "cadre": [
+      678,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -29916,6 +30336,18 @@
    },
    "genre": "m",
    "bout": "t",
+   "photos": [
+    {
+     "f": "oxalis-articulata-c1",
+     "par": "Louis Aureglia",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/166270647",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -30340,6 +30772,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "persicaria-maculosa-c1",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/174298807",
+     "cadre": [
+      532,
+      800
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -30887,6 +31331,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "viola-reichenbachiana-c1",
+     "par": "Daniel Cahen",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/21751813",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -30996,6 +31452,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "asplenium-adiantum-nigrum-c1",
+     "par": "Guillaume Delaitre",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/61222911",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -31392,6 +31860,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "amaranthus-deflexus-c1",
+     "par": "Michael Berardozzi",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/176732562",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -31525,6 +32005,18 @@
    },
    "genre": "f",
    "bout": "s",
+   "photos": [
+    {
+     "f": "helosciadium-nodiflorum-c1",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/392675010",
+     "cadre": [
+      900,
+      507
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -31671,6 +32163,18 @@
     ]
    },
    "genre": "m",
+   "photos": [
+    {
+     "f": "pastinaca-sativa-c1",
+     "par": "Karim Haddad",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/142535853",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -31806,6 +32310,16 @@
      "cadre": [
       496,
       466
+     ]
+    },
+    {
+     "f": "torilis-nodosa-c2",
+     "par": "fmunoz",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/351424348",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -32076,6 +32590,16 @@
      "cadre": [
       286,
       466
+     ]
+    },
+    {
+     "f": "myosotis-stricta-c2",
+     "par": "Иван Ковтун Ivan Kovtun",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/115536040",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -32451,6 +32975,16 @@
       519,
       466
      ]
+    },
+    {
+     "f": "ceratophyllum-demersum-c2",
+     "par": "purperlibel",
+     "lic": "CC BY-SA 4.0",
+     "src": "https://www.inaturalist.org/observations/383903199",
+     "cadre": [
+      507,
+      900
+     ]
     }
    ],
    "genre": "m",
@@ -32715,6 +33249,18 @@
    },
    "genre": "m",
    "bout": "b",
+   "photos": [
+    {
+     "f": "sedum-palmeri-c1",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/287944038",
+     "cadre": [
+      507,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -32847,6 +33393,18 @@
    },
    "genre": "m",
    "bout": "b",
+   "photos": [
+    {
+     "f": "sedum-sediforme-c1",
+     "par": "Louis Aureglia",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/315549917",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -32985,6 +33543,16 @@
       586,
       439
      ]
+    },
+    {
+     "f": "euphorbia-chamaesyce-c2",
+     "par": "Jean Meunier",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/401985333",
+     "cadre": [
+      900,
+      600
+     ]
     }
    ],
    "genre": "f"
@@ -33122,6 +33690,16 @@
       586,
       439
      ]
+    },
+    {
+     "f": "euphorbia-prostrata-c2",
+     "par": "Louis Aureglia",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/406376901",
+     "cadre": [
+      900,
+      675
+     ]
     }
    ],
    "genre": "f"
@@ -33256,6 +33834,16 @@
      "cadre": [
       306,
       466
+     ]
+    },
+    {
+     "f": "euphorbia-flavicoma-c2",
+     "par": "Vincent Vignon",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/272791166",
+     "cadre": [
+      587,
+      900
      ]
     }
    ],
@@ -33506,6 +34094,16 @@
       586,
       439
      ]
+    },
+    {
+     "f": "myriophyllum-spicatum-c2",
+     "par": "Thierry Arbault",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/195575176",
+     "cadre": [
+      900,
+      600
+     ]
     }
    ],
    "genre": "m",
@@ -33617,6 +34215,18 @@
    },
    "genre": "f",
    "bout": "f",
+   "photos": [
+    {
+     "f": "egeria-densa-c1",
+     "par": "Robert H. Wardell",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/173442896",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -33741,6 +34351,16 @@
      "cadre": [
       406,
       466
+     ]
+    },
+    {
+     "f": "egeria-canadensis-c2",
+     "par": "Clément Maouche",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/243661950",
+     "cadre": [
+      900,
+      675
      ]
     }
    ],
@@ -33999,6 +34619,16 @@
       587,
       388
      ]
+    },
+    {
+     "f": "ludwigia-grandiflora-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/185547899",
+     "cadre": [
+      800,
+      533
+     ]
     }
    ],
    "genre": "f",
@@ -34119,6 +34749,18 @@
    },
    "genre": "f",
    "bout": "f",
+   "photos": [
+    {
+     "f": "ludwigia-peploides-c1",
+     "par": "Jean Meunier",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/368775230",
+     "cadre": [
+      900,
+      600
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -34259,6 +34901,16 @@
      "cadre": [
       586,
       402
+     ]
+    },
+    {
+     "f": "rumex-conglomeratus-c2",
+     "par": "Noé Fleury Frouart",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/287917107",
+     "cadre": [
+      900,
+      600
      ]
     }
    ],
@@ -34546,6 +35198,16 @@
       588,
       390
      ]
+    },
+    {
+     "f": "potamogeton-pectinatus-c2",
+     "par": "Jean Meunier",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/313924315",
+     "cadre": [
+      600,
+      900
+     ]
     }
    ],
    "genre": "m",
@@ -34682,6 +35344,16 @@
       588,
       440
      ]
+    },
+    {
+     "f": "ranunculus-parviflorus-c2",
+     "par": "Benoit NABHOLZ",
+     "lic": "CC BY-SA 4.0",
+     "src": "https://www.inaturalist.org/observations/346942604",
+     "cadre": [
+      634,
+      900
+     ]
     }
    ],
    "genre": "f"
@@ -34807,6 +35479,16 @@
       586,
       438
      ]
+    },
+    {
+     "f": "ranunculus-aquatilis-c2",
+     "par": "Julien Renoult",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/6027530",
+     "cadre": [
+      900,
+      675
+     ]
     }
    ],
    "genre": "f"
@@ -34929,6 +35611,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "aphanes-arvensis-c1",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/163332238",
+     "cadre": [
+      534,
+      800
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -35053,6 +35747,18 @@
     ]
    },
    "genre": "m",
+   "photos": [
+    {
+     "f": "galium-parisiense-c1",
+     "par": "David Delon",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/157319565",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     900,
     602
@@ -35642,6 +36348,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "solanum-chenopodioides-c1",
+     "par": "Robert H. Wardell",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/172855652",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -35775,6 +36493,18 @@
     ]
    },
    "genre": "m",
+   "photos": [
+    {
+     "f": "arrhenaterum-elatius-c1",
+     "par": "Вера",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/279498077",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -35898,6 +36628,18 @@
     ]
    },
    "genre": "m",
+   "photos": [
+    {
+     "f": "botriochloa-barbinodis-c1",
+     "par": "Josep Gesti",
+     "lic": "CC BY-SA 4.0",
+     "src": "https://www.inaturalist.org/observations/384945465",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -36035,6 +36777,16 @@
      "cadre": [
       587,
       361
+     ]
+    },
+    {
+     "f": "bromus-racemosus-c2",
+     "par": "Aljaž",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/278481219",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -36466,6 +37218,16 @@
       309,
       466
      ]
+    },
+    {
+     "f": "catapodium-rigidum-c2",
+     "par": "Sylvain Gérard",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/166118986",
+     "cadre": [
+      676,
+      900
+     ]
     }
    ],
    "genre": "m"
@@ -36763,6 +37525,16 @@
       352,
       466
      ]
+    },
+    {
+     "f": "elytrigia-repens-c2",
+     "par": "purperlibel",
+     "lic": "CC BY-SA 4.0",
+     "src": "https://www.inaturalist.org/observations/6720945",
+     "cadre": [
+      600,
+      900
+     ]
     }
    ],
    "genre": "m",
@@ -36902,6 +37674,16 @@
      "cadre": [
       588,
       441
+     ]
+    },
+    {
+     "f": "elytrigia-pungens-c2",
+     "par": "Robert H. Wardell",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/173038639",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -37048,6 +37830,16 @@
       586,
       442
      ]
+    },
+    {
+     "f": "echinochloa-crus-galli-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/305528475",
+     "cadre": [
+      507,
+      900
+     ]
     }
    ],
    "genre": "m"
@@ -37183,6 +37975,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "eleusine-indica-c1",
+     "par": "Yves Bas",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/228812378",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -37592,6 +38396,16 @@
       302,
       466
      ]
+    },
+    {
+     "f": "juncus-effusus-c2",
+     "par": "zebedeugalinha",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/257079068",
+     "cadre": [
+      597,
+      900
+     ]
     }
    ],
    "genre": "m"
@@ -37715,6 +38529,16 @@
      "cadre": [
       349,
       466
+     ]
+    },
+    {
+     "f": "juncus-glaucus-c2",
+     "par": "Antoine Thivolle",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/361939504",
+     "cadre": [
+      600,
+      900
      ]
     }
    ],
@@ -38130,6 +38954,16 @@
       309,
       466
      ]
+    },
+    {
+     "f": "carex-vulpina-c2",
+     "par": "Aljaž",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/214955820",
+     "cadre": [
+      675,
+      900
+     ]
     }
    ],
    "genre": "f"
@@ -38266,6 +39100,16 @@
      "cadre": [
       332,
       466
+     ]
+    },
+    {
+     "f": "carex-flacca-c2",
+     "par": "Justine Faure",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/154073280",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -38547,6 +39391,16 @@
       207,
       466
      ]
+    },
+    {
+     "f": "paspalum-dilatatum-c2",
+     "par": "fmunoz",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/314404175",
+     "cadre": [
+      600,
+      900
+     ]
     }
    ],
    "genre": "m"
@@ -38685,6 +39539,16 @@
      "cadre": [
       348,
       466
+     ]
+    },
+    {
+     "f": "poa-trivialis-c2",
+     "par": "Karim Haddad",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/111787067",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -38975,6 +39839,16 @@
       329,
       466
      ]
+    },
+    {
+     "f": "setaria-verticillata-c2",
+     "par": "Clément Maouche",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/142712142",
+     "cadre": [
+      675,
+      900
+     ]
     }
    ],
    "genre": "f"
@@ -39110,6 +39984,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "setaria-viridis-c1",
+     "par": "Louis Aureglia",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/406376903",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -39385,6 +40271,16 @@
       309,
       466
      ]
+    },
+    {
+     "f": "cyperus-longus-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/143258734",
+     "cadre": [
+      533,
+      800
+     ]
     }
    ],
    "genre": "m",
@@ -39520,6 +40416,18 @@
     ]
    },
    "genre": "m",
+   "photos": [
+    {
+     "f": "anagallis-arvensis-c1",
+     "par": "Louis Aureglia",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/167975957",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -39664,6 +40572,18 @@
     ]
    },
    "genre": "m",
+   "photos": [
+    {
+     "f": "smyrnium-olusatrum-c1",
+     "par": "Stuart Fraser",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/175038661",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -39755,6 +40675,16 @@
      "par": "AnRo0002",
      "lic": "CC0",
      "src": "20130607Chaerophyllum temulum1.jpg",
+     "cadre": [
+      900,
+      675
+     ]
+    },
+    {
+     "f": "chaerophyllum-temulum-c2",
+     "par": "Tommy Andriollo",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/116832772",
      "cadre": [
       900,
       675
@@ -39916,6 +40846,16 @@
      "cadre": [
       900,
       599
+     ]
+    },
+    {
+     "f": "borrago-officinalis-c2",
+     "par": "Benoit NABHOLZ",
+     "lic": "CC BY-SA 4.0",
+     "src": "https://www.inaturalist.org/observations/21111891",
+     "cadre": [
+      853,
+      900
      ]
     }
    ],
@@ -40110,6 +41050,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "echium-vulgare-c1",
+     "par": "Thomas Dreux",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/84418701",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -40405,6 +41357,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "melissa-officinalis-c1",
+     "par": "Jean-Silouane Rebours",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/122933854",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -40711,6 +41675,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "urtica-urens-c1",
+     "par": "Vladimir",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/34544863",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -40850,6 +41826,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "leucanthemum-vulgare-c1",
+     "par": "CorentinD",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/42483302",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -40983,6 +41971,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "matricaria-recutita-c1",
+     "par": "EN57",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/46950647",
+     "cadre": [
+      438,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -41087,6 +42087,16 @@
      "cadre": [
       900,
       675
+     ]
+    },
+    {
+     "f": "jacobaea-vulgaris-c2",
+     "par": "bogsuckers",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/166601792",
+     "cadre": [
+      896,
+      900
      ]
     }
    ],
@@ -41300,6 +42310,18 @@
     ]
    },
    "genre": "m",
+   "photos": [
+    {
+     "f": "calendula-arvensis-c1",
+     "par": "Sylvain Gérard",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/198271969",
+     "cadre": [
+      900,
+      676
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -41460,6 +42482,18 @@
     ]
    },
    "genre": "m",
+   "photos": [
+    {
+     "f": "sonchus-asper-c1",
+     "par": "bogsuckers",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/351734786",
+     "cadre": [
+      900,
+      900
+     ]
+    }
+   ],
    "cadre": [
     599,
     900
@@ -41564,6 +42598,16 @@
      "cadre": [
       900,
       675
+     ]
+    },
+    {
+     "f": "sinapis-arvensis-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/156001210",
+     "cadre": [
+      534,
+      800
      ]
     }
    ],
@@ -41758,6 +42802,18 @@
    },
    "genre": "f",
    "bout": "r",
+   "photos": [
+    {
+     "f": "saponaria-officinalis-c1",
+     "par": "Christian Oudot",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/88093826",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -41855,6 +42911,16 @@
      "par": "D. Gordon E. Robertson",
      "lic": "CC BY-SA 3.0",
      "src": "Bladder Campion.jpg",
+     "cadre": [
+      900,
+      675
+     ]
+    },
+    {
+     "f": "silene-vulgaris-c2",
+     "par": "Ben Costamagna",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/85585303",
      "cadre": [
       900,
       675
@@ -42040,6 +43106,18 @@
    },
    "genre": "f",
    "bout": "s",
+   "photos": [
+    {
+     "f": "vinca-major-c1",
+     "par": "David Delon",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/112739922",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -42179,6 +43257,18 @@
     ]
    },
    "genre": "m",
+   "photos": [
+    {
+     "f": "muscari-comosum-c1",
+     "par": "Thomas Dreux",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/116823162",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -42313,6 +43403,18 @@
     ]
    },
    "genre": "m",
+   "photos": [
+    {
+     "f": "melilotus-officinalis-c1",
+     "par": "willingarden",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/219167925",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -42437,6 +43539,18 @@
    },
    "genre": "f",
    "bout": "r",
+   "photos": [
+    {
+     "f": "equisetum-arvense-c1",
+     "par": "MichellePrice_CJBG",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/138107235",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     675,
     900
@@ -42555,6 +43669,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "asplenium-scolopendrium-c1",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/144412014",
+     "cadre": [
+      800,
+      534
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -42677,6 +43803,18 @@
     ]
    },
    "genre": "m",
+   "photos": [
+    {
+     "f": "asplenium-ceterach-c1",
+     "par": "Louis Aureglia",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/280870594",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -42822,6 +43960,18 @@
    },
    "genre": "m",
    "bout": "r",
+   "photos": [
+    {
+     "f": "ruscus-aculeatus-c1",
+     "par": "Franck Cabot",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/206594901",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -42968,6 +44118,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "crataegus-monogyna-c1",
+     "par": "Robert H. Wardell",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/161243005",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -43065,6 +44227,16 @@
      "cadre": [
       496,
       663
+     ]
+    },
+    {
+     "f": "rosa-canina-c2",
+     "par": "Codrin Bucur",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/402961536",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -43207,6 +44379,16 @@
      "cadre": [
       900,
       622
+     ]
+    },
+    {
+     "f": "euonymus-europaeus-c2",
+     "par": "Sylvain Montagner",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/182092852",
+     "cadre": [
+      900,
+      675
      ]
     }
    ],
@@ -43351,6 +44533,16 @@
      "cadre": [
       798,
       746
+     ]
+    },
+    {
+     "f": "lonicera-periclymenum-c2",
+     "par": "Murielle Desrois",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/14539100",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -43548,6 +44740,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "rumex-acetosa-c1",
+     "par": "Thomas Koffel",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/176651417",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -43699,6 +44903,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "geum-urbanum-c1",
+     "par": "Mario Garofano",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/164813890",
+     "cadre": [
+      900,
+      830
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -43793,6 +45009,16 @@
      "cadre": [
       900,
       900
+     ]
+    },
+    {
+     "f": "viscum-album-c2",
+     "par": "Jesse Rorabaugh",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/18363290",
+     "cadre": [
+      900,
+      600
      ]
     }
    ],
@@ -43965,6 +45191,18 @@
    },
    "genre": "f",
    "bout": "t",
+   "photos": [
+    {
+     "f": "narcissus-pseudonarcissus-c1",
+     "par": "Aleksandra Barczak",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/154086047",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     675,
     900
@@ -44093,6 +45331,18 @@
    },
    "genre": "f",
    "bout": "t",
+   "photos": [
+    {
+     "f": "galanthus-nivalis-c1",
+     "par": "Yves Bas",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/341731527",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -44235,6 +45485,18 @@
    },
    "genre": "m",
    "bout": "r",
+   "photos": [
+    {
+     "f": "iris-pseudacorus-c1",
+     "par": "Christian Oudot",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/57430612",
+     "cadre": [
+      900,
+      599
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -44362,6 +45624,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "lythrum-salicaria-c1",
+     "par": "Benoit NABHOLZ",
+     "lic": "CC BY-SA 4.0",
+     "src": "https://www.inaturalist.org/observations/266066692",
+     "cadre": [
+      662,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -44462,6 +45736,16 @@
      "cadre": [
       900,
       675
+     ]
+    },
+    {
+     "f": "campanula-rapunculus-c2",
+     "par": "Luc Wyn",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/165489887",
+     "cadre": [
+      506,
+      900
      ]
     }
    ],
@@ -44654,6 +45938,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "echium-plantagineum-c1",
+     "par": "Bastien Le Mort",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/287151677",
+     "cadre": [
+      673,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -44775,6 +46071,18 @@
     ]
    },
    "genre": "m",
+   "photos": [
+    {
+     "f": "papaver-dubium-c1",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/174881895",
+     "cadre": [
+      800,
+      534
+     ]
+    }
+   ],
    "cadre": [
     602,
     900
@@ -44902,6 +46210,18 @@
    },
    "genre": "m",
    "bout": "r",
+   "photos": [
+    {
+     "f": "epilobium-hirsutum-c1",
+     "par": "Denis Bastianelli",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/69621552",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -45026,6 +46346,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "salvia-pratensis-c1",
+     "par": "Michael Berardozzi",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/155944502",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -45157,6 +46489,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "lathyrus-latifolius-c1",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/165161070",
+     "cadre": [
+      534,
+      800
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -45285,6 +46629,18 @@
    },
    "genre": "f",
    "bout": "r",
+   "photos": [
+    {
+     "f": "vicia-cracca-c1",
+     "par": "Sylvain Montagner",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/194220293",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     675,
     900
@@ -45417,6 +46773,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "ranunculus-sceleratus-c1",
+     "par": "Flavien Saboureau",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/396131818",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -45547,6 +46915,18 @@
     ]
    },
    "genre": "f",
+   "photos": [
+    {
+     "f": "scabiosa-columbaria-c1",
+     "par": "Nico Hernandez",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/230557385",
+     "cadre": [
+      900,
+      747
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -45678,6 +47058,18 @@
    },
    "genre": "m",
    "bout": "r",
+   "photos": [
+    {
+     "f": "galium-verum-c1",
+     "par": "Karim Haddad",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/131309893",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -45802,6 +47194,18 @@
    },
    "genre": "f",
    "bout": "t",
+   "photos": [
+    {
+     "f": "stachys-palustris-c1",
+     "par": "Thomas Koffel",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/4102923",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -53949,6 +55353,16 @@
       600,
       800
      ]
+    },
+    {
+     "f": "vinca-minor-c2",
+     "par": "thibautv",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/415315150",
+     "cadre": [
+      675,
+      900
+     ]
     }
    ],
    "sansphoto": true,
@@ -54087,6 +55501,16 @@
      "cadre": [
       800,
       652
+     ]
+    },
+    {
+     "f": "centaurea-nigra-c2",
+     "par": "Nico",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/90663104",
+     "cadre": [
+      600,
+      900
      ]
     }
    ],
@@ -54239,6 +55663,16 @@
       800,
       620
      ]
+    },
+    {
+     "f": "tragopogon-porrifolius-c2",
+     "par": "anasacuta",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/351274951",
+     "cadre": [
+      675,
+      900
+     ]
     }
    ],
    "seve": true,
@@ -54383,6 +55817,16 @@
      "cadre": [
       698,
       800
+     ]
+    },
+    {
+     "f": "tragopogon-dubius-c2",
+     "par": "Thierry Arbault",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/190777391",
+     "cadre": [
+      900,
+      856
      ]
     }
    ],
@@ -54532,6 +55976,16 @@
       800,
       533
      ]
+    },
+    {
+     "f": "cardamine-pratensis-c2",
+     "par": "Slaven Kljucanin",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/349053597",
+     "cadre": [
+      675,
+      900
+     ]
     }
    ],
    "lien": "https://cuisinesauvage.org/les-plantes/voir/fiche-63-stade-0-cardamine-des-pres/",
@@ -54666,6 +56120,16 @@
      "cadre": [
       607,
       800
+     ]
+    },
+    {
+     "f": "dianthus-armeria-c2",
+     "par": "EN57",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/50814535",
+     "cadre": [
+      438,
+      900
      ]
     }
    ],
@@ -54806,6 +56270,16 @@
       800,
       601
      ]
+    },
+    {
+     "f": "lychnis-flos-cuculi-c2",
+     "par": "Thomas Koffel",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/116739593",
+     "cadre": [
+      900,
+      675
+     ]
     }
    ],
    "sansphoto": true,
@@ -54942,6 +56416,16 @@
      "cadre": [
       800,
       800
+     ]
+    },
+    {
+     "f": "dianthus-carthusianorum-c2",
+     "par": "ragged-robin",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/217923571",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -55084,6 +56568,16 @@
       800,
       533
      ]
+    },
+    {
+     "f": "trifolium-arvense-c2",
+     "par": "Crap Fou",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/172495561",
+     "cadre": [
+      506,
+      900
+     ]
     }
    ],
    "sansphoto": true,
@@ -55218,6 +56712,16 @@
      "cadre": [
       628,
       800
+     ]
+    },
+    {
+     "f": "centaurium-erythraea-c2",
+     "par": "gerardbertrand",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/125619529",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -55355,6 +56859,16 @@
       800,
       800
      ]
+    },
+    {
+     "f": "linum-bienne-c2",
+     "par": "Jean Meunier",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/207256353",
+     "cadre": [
+      600,
+      900
+     ]
     }
    ],
    "sansphoto": true,
@@ -55491,6 +57005,16 @@
       426,
       800
      ]
+    },
+    {
+     "f": "nigella-damascena-c2",
+     "par": "Mike Musgrave",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/80085103",
+     "cadre": [
+      675,
+      900
+     ]
     }
    ],
    "sansphoto": true,
@@ -55623,6 +57147,16 @@
      "cadre": [
       358,
       800
+     ]
+    },
+    {
+     "f": "agrimonia-eupatoria-c2",
+     "par": "Jean-Silouane Rebours",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/91414892",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -56764,6 +58298,16 @@
       532,
       800
      ]
+    },
+    {
+     "f": "bidens-tripartita-c2",
+     "par": "Vincent Vignon",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/241329387",
+     "cadre": [
+      725,
+      900
+     ]
     }
    ],
    "sansphoto": true,
@@ -56915,6 +58459,16 @@
       600,
       800
      ]
+    },
+    {
+     "f": "onopordum-acanthium-c2",
+     "par": "Thomas Koffel",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/147762792",
+     "cadre": [
+      675,
+      900
+     ]
     }
    ],
    "pique": true,
@@ -57055,6 +58609,16 @@
      "cadre": [
       800,
       640
+     ]
+    },
+    {
+     "f": "crepis-setosa-c2",
+     "par": "Jean-Silouane Rebours",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/120937584",
+     "cadre": [
+      709,
+      900
      ]
     }
    ],
@@ -57197,6 +58761,16 @@
       800,
       600
      ]
+    },
+    {
+     "f": "lepidium-campestre-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/159494882",
+     "cadre": [
+      800,
+      533
+     ]
     }
    ],
    "sansphoto": true,
@@ -57338,6 +58912,16 @@
       600,
       800
      ]
+    },
+    {
+     "f": "medicago-minima-c2",
+     "par": "Louis Aureglia",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/287679892",
+     "cadre": [
+      900,
+      675
+     ]
     }
    ],
    "pique": true,
@@ -57470,6 +59054,16 @@
       597,
       800
      ]
+    },
+    {
+     "f": "trifolium-striatum-c2",
+     "par": "CorentinD",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/151291221",
+     "cadre": [
+      900,
+      600
+     ]
     }
    ],
    "sansphoto": true,
@@ -57599,6 +59193,16 @@
      "cadre": [
       800,
       600
+     ]
+    },
+    {
+     "f": "vicia-bithynica-c2",
+     "par": "Fabien Piednoir",
+     "lic": "CC BY-SA 4.0",
+     "src": "https://www.inaturalist.org/observations/5979122",
+     "cadre": [
+      600,
+      900
      ]
     }
    ],
@@ -57737,6 +59341,16 @@
      "cadre": [
       800,
       600
+     ]
+    },
+    {
+     "f": "hypericum-tetrapterum-c2",
+     "par": "Pto",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/237585055",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -57886,6 +59500,16 @@
       800,
       600
      ]
+    },
+    {
+     "f": "hypericum-humifusum-c2",
+     "par": "bogsuckers",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/286248143",
+     "cadre": [
+      900,
+      900
+     ]
     }
    ],
    "sansphoto": true,
@@ -58025,6 +59649,16 @@
       552,
       800
      ]
+    },
+    {
+     "f": "orobanche-minor-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/361197539",
+     "cadre": [
+      601,
+      900
+     ]
     }
    ],
    "sansphoto": true,
@@ -58142,6 +59776,16 @@
      "cadre": [
       800,
       600
+     ]
+    },
+    {
+     "f": "ranunculus-sardous-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/356742376",
+     "cadre": [
+      900,
+      507
      ]
     }
    ],
@@ -58286,6 +59930,16 @@
      "cadre": [
       587,
       800
+     ]
+    },
+    {
+     "f": "veronica-chamaedrys-c2",
+     "par": "Clément Maouche",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/156892801",
+     "cadre": [
+      900,
+      675
      ]
     }
    ],
@@ -58443,6 +60097,16 @@
      "cadre": [
       800,
       663
+     ]
+    },
+    {
+     "f": "viola-arvensis-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/366047967",
+     "cadre": [
+      600,
+      900
      ]
     }
    ],
@@ -58733,6 +60397,16 @@
       900,
       600
      ]
+    },
+    {
+     "f": "ophrys-sphegodes-c2",
+     "par": "Denis Bastianelli",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/69776283",
+     "cadre": [
+      663,
+      900
+     ]
     }
    ],
    "sansphoto": true,
@@ -58869,6 +60543,16 @@
       570,
       900
      ]
+    },
+    {
+     "f": "orchis-morio-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/159672670",
+     "cadre": [
+      532,
+      800
+     ]
     }
    ],
    "sansphoto": true,
@@ -59001,6 +60685,16 @@
      "cadre": [
       590,
       900
+     ]
+    },
+    {
+     "f": "gladiolus-segetum-c2",
+     "par": "Michael Berardozzi",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/142330281",
+     "cadre": [
+      900,
+      675
      ]
     }
    ],
@@ -59153,6 +60847,16 @@
       900,
       603
      ]
+    },
+    {
+     "f": "campanula-muralis-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/344720106",
+     "cadre": [
+      900,
+      507
+     ]
     }
    ],
    "sansphoto": true,
@@ -59293,6 +60997,16 @@
      "par": "Isidre blanc",
      "lic": "CC BY-SA 4.0",
      "src": "CAMPANULA RAPUNCULOIDES - LLANERA - IB-383 (Campaneta).JPG",
+     "cadre": [
+      675,
+      900
+     ]
+    },
+    {
+     "f": "campanula-rapunculoides-c2",
+     "par": "Carrie Seltzer",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/6829357",
      "cadre": [
       675,
       900
@@ -59618,6 +61332,16 @@
       896,
       900
      ]
+    },
+    {
+     "f": "galium-mollugo-c2",
+     "par": "Eliass Tāre",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/280466809",
+     "cadre": [
+      675,
+      900
+     ]
     }
    ],
    "sansphoto": true,
@@ -59762,6 +61486,16 @@
       900,
       675
      ]
+    },
+    {
+     "f": "rubia-peregrina-c2",
+     "par": "Thomas Dreux",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/98705654",
+     "cadre": [
+      675,
+      900
+     ]
     }
    ],
    "sansphoto": true,
@@ -59903,6 +61637,16 @@
       608,
       900
      ]
+    },
+    {
+     "f": "gaura-lindheimeri-c2",
+     "par": "Vincent Vignon",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/320886443",
+     "cadre": [
+      856,
+      900
+     ]
     }
    ],
    "sansphoto": true,
@@ -60038,6 +61782,16 @@
      "cadre": [
       900,
       675
+     ]
+    },
+    {
+     "f": "epilobium-parviflorum-c2",
+     "par": "Pto",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/231648100",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -60180,6 +61934,16 @@
       900,
       600
      ]
+    },
+    {
+     "f": "lithospermum-officinale-c2",
+     "par": "Donald Davesne",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/159487447",
+     "cadre": [
+      900,
+      675
+     ]
     }
    ],
    "sansphoto": true,
@@ -60318,6 +62082,16 @@
      "cadre": [
       788,
       572
+     ]
+    },
+    {
+     "f": "viola-alba-c2",
+     "par": "Olivier Argagnon",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/71249495",
+     "cadre": [
+      900,
+      600
      ]
     }
    ],
@@ -60620,6 +62394,16 @@
       900,
       675
      ]
+    },
+    {
+     "f": "pallenis-spinosa-c2",
+     "par": "Denis Bastianelli",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/372288944",
+     "cadre": [
+      678,
+      900
+     ]
     }
    ],
    "pique": true,
@@ -60764,6 +62548,16 @@
       510,
       680
      ]
+    },
+    {
+     "f": "dittrichia-viscosa-c2",
+     "par": "Thomas Dreux",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/91176219",
+     "cadre": [
+      675,
+      900
+     ]
     }
    ],
    "sansphoto": true,
@@ -60907,6 +62701,16 @@
      "cadre": [
       313,
       400
+     ]
+    },
+    {
+     "f": "carduus-tenuiflorus-c2",
+     "par": "Philippe Hornus",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/373592196",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -61054,6 +62858,16 @@
      "src": "Rapistrum rugosum subsp. rugosum sl5.jpg",
      "cadre": [
       675,
+      900
+     ]
+    },
+    {
+     "f": "rapistrum-rugosum-c2",
+     "par": "Noé Fleury Frouart",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/347568929",
+     "cadre": [
+      600,
       900
      ]
     }
@@ -61213,6 +63027,16 @@
       637,
       900
      ]
+    },
+    {
+     "f": "sisymbrium-officinale-c2",
+     "par": "Daniel Cahen",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/47149580",
+     "cadre": [
+      900,
+      675
+     ]
     }
    ],
    "sansphoto": true,
@@ -61358,6 +63182,16 @@
      "cadre": [
       900,
       675
+     ]
+    },
+    {
+     "f": "cheiranthus-cheiri-c2",
+     "par": "Bastien Le Mort",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/264635755",
+     "cadre": [
+      900,
+      609
      ]
     }
    ],
@@ -61515,6 +63349,16 @@
       675,
       900
      ]
+    },
+    {
+     "f": "lepidium-didymum-c2",
+     "par": "CorentinD",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/153668141",
+     "cadre": [
+      600,
+      900
+     ]
     }
    ],
    "sansphoto": true,
@@ -61659,6 +63503,16 @@
       900,
       675
      ]
+    },
+    {
+     "f": "trifolium-scabrum-c2",
+     "par": "Julien Renoult",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/12810914",
+     "cadre": [
+      900,
+      675
+     ]
     }
    ],
    "sansphoto": true,
@@ -61795,6 +63649,16 @@
      "cadre": [
       900,
       720
+     ]
+    },
+    {
+     "f": "melilotus-alba-c2",
+     "par": "Fabien Piednoir",
+     "lic": "CC BY-SA 4.0",
+     "src": "https://www.inaturalist.org/observations/149825446",
+     "cadre": [
+      900,
+      675
      ]
     }
    ],
@@ -61938,6 +63802,16 @@
       900,
       675
      ]
+    },
+    {
+     "f": "melilotus-indicus-c2",
+     "par": "Alain Le Magueresse",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/363667273",
+     "cadre": [
+      601,
+      900
+     ]
     }
    ],
    "sansphoto": true,
@@ -62071,6 +63945,16 @@
      "src": "(MHNT) Lotus angustissimus - plante Habit.jpg",
      "cadre": [
       567,
+      900
+     ]
+    },
+    {
+     "f": "lotus-angustissimus-c2",
+     "par": "Евгения",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/223313273",
+     "cadre": [
+      405,
       900
      ]
     }
@@ -62213,6 +64097,16 @@
       900,
       600
      ]
+    },
+    {
+     "f": "sedum-telephium-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/386621254",
+     "cadre": [
+      601,
+      900
+     ]
     }
    ],
    "sansphoto": true,
@@ -62350,6 +64244,16 @@
       900,
       598
      ]
+    },
+    {
+     "f": "elodea-nuttallii-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/181919367",
+     "cadre": [
+      800,
+      533
+     ]
     }
    ],
    "sansphoto": true,
@@ -62474,6 +64378,16 @@
      "cadre": [
       719,
       539
+     ]
+    },
+    {
+     "f": "potamogeton-crispus-c2",
+     "par": "DDutrey",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/221578293",
+     "cadre": [
+      900,
+      675
      ]
     }
    ],
@@ -62765,6 +64679,16 @@
       600,
       900
      ]
+    },
+    {
+     "f": "juncus-conglomeratus-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/287629857",
+     "cadre": [
+      900,
+      507
+     ]
     }
    ],
    "sansphoto": true,
@@ -62890,6 +64814,16 @@
      "cadre": [
       900,
       685
+     ]
+    },
+    {
+     "f": "juncus-articulatus-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/164447543",
+     "cadre": [
+      533,
+      800
      ]
     }
    ],
@@ -63027,6 +64961,16 @@
      "cadre": [
       594,
       900
+     ]
+    },
+    {
+     "f": "carex-riparia-c2",
+     "par": "Donald Davesne",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/77527885",
+     "cadre": [
+      900,
+      675
      ]
     }
    ],
@@ -63167,6 +65111,16 @@
       603,
       900
      ]
+    },
+    {
+     "f": "carex-elata-c2",
+     "par": "Alexis_lsu",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/111675549",
+     "cadre": [
+      675,
+      900
+     ]
     }
    ],
    "sansphoto": true,
@@ -63300,6 +65254,16 @@
      "cadre": [
       634,
       900
+     ]
+    },
+    {
+     "f": "carex-hirta-c2",
+     "par": "Thomas Koffel",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/173287880",
+     "cadre": [
+      900,
+      675
      ]
     }
    ],
@@ -63445,6 +65409,16 @@
      "cadre": [
       398,
       600
+     ]
+    },
+    {
+     "f": "agrostis-stolonifera-c2",
+     "par": "Augustin Soulard",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/228702192",
+     "cadre": [
+      900,
+      678
      ]
     }
    ],
@@ -63592,6 +65566,16 @@
       398,
       600
      ]
+    },
+    {
+     "f": "phalaris-arundinacea-c2",
+     "par": "Jean Meunier",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/284220640",
+     "cadre": [
+      675,
+      900
+     ]
     }
    ],
    "sansphoto": true,
@@ -63738,6 +65722,16 @@
       675,
       900
      ]
+    },
+    {
+     "f": "brachypodium-sylvaticum-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/168136201",
+     "cadre": [
+      800,
+      600
+     ]
     }
    ],
    "sansphoto": true,
@@ -63878,6 +65872,16 @@
      "cadre": [
       900,
       676
+     ]
+    },
+    {
+     "f": "phleum-pratense-c2",
+     "par": "Stanislav Murashkin",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/233701206",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -64020,6 +66024,16 @@
      "cadre": [
       800,
       600
+     ]
+    },
+    {
+     "f": "anthoxanthum-odoratum-c2",
+     "par": "Yves Bas",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/51212593",
+     "cadre": [
+      675,
+      900
      ]
     }
    ],
@@ -64171,6 +66185,16 @@
      "cadre": [
       640,
       480
+     ]
+    },
+    {
+     "f": "alopecurus-myosuroides-c2",
+     "par": "CorentinD",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/217449257",
+     "cadre": [
+      507,
+      900
      ]
     }
    ],
@@ -65048,6 +67072,16 @@
       900,
       675
      ]
+    },
+    {
+     "f": "atriplex-prostrata-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/404807357",
+     "cadre": [
+      601,
+      900
+     ]
     }
    ],
    "sansphoto": true,
@@ -65484,6 +67518,16 @@
      "cadre": [
       673,
       900
+     ]
+    },
+    {
+     "f": "chenopodium-polyspermum-c2",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/321063402",
+     "cadre": [
+      900,
+      507
      ]
     }
    ],
@@ -65973,6 +68017,18 @@
     ]
    },
    "bout": "b",
+   "photos": [
+    {
+     "f": "fallopia-aubertii-c1",
+     "par": "aroche",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/9483390",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -66108,6 +68164,18 @@
     ]
    },
    "wikiEn": true,
+   "photos": [
+    {
+     "f": "allium-longispathum-c1",
+     "par": "Denis Bastianelli",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/378489988",
+     "cadre": [
+      678,
+      900
+     ]
+    }
+   ],
    "cadre": [
     675,
     900
@@ -66240,6 +68308,18 @@
    },
    "wikiEn": true,
    "wiki": "Gamochaeta coarctata",
+   "photos": [
+    {
+     "f": "gnaphalium-coarctatum-c1",
+     "par": "fmunoz",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/347504424",
+     "cadre": [
+      678,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -66373,6 +68453,18 @@
      "p"
     ]
    },
+   "photos": [
+    {
+     "f": "panicum-virgatum-c1",
+     "par": "aroche",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/249374369",
+     "cadre": [
+      506,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -66506,6 +68598,18 @@
      "fe"
     ]
    },
+   "photos": [
+    {
+     "f": "aethusa-cynapium-c1",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/181223180",
+     "cadre": [
+      533,
+      800
+     ]
+    }
+   ],
    "cadre": [
     900,
     505
@@ -66651,6 +68755,18 @@
      "fe"
     ]
    },
+   "photos": [
+    {
+     "f": "heracleum-sphondylium-c1",
+     "par": "Kimberley H. Gibson",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/223087929",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -66787,6 +68903,18 @@
      "ar"
     ]
    },
+   "photos": [
+    {
+     "f": "angelica-sylvestris-c1",
+     "par": "Clément Maouche",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/395928287",
+     "cadre": [
+      900,
+      600
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -66917,6 +69045,18 @@
      "di"
     ]
    },
+   "photos": [
+    {
+     "f": "scandix-pecten-veneris-c1",
+     "par": "Daniel Cahen",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/13523549",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -67053,6 +69193,18 @@
     ]
    },
    "bout": "b",
+   "photos": [
+    {
+     "f": "nerium-oleander-c1",
+     "par": "Clément Maouche",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/296551453",
+     "cadre": [
+      900,
+      600
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -67188,6 +69340,18 @@
      "rh"
     ]
    },
+   "photos": [
+    {
+     "f": "asparagus-officinalis-c1",
+     "par": "carabus123",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/224644563",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -67334,6 +69498,18 @@
      "ar"
     ]
    },
+   "photos": [
+    {
+     "f": "calendula-officinalis-c1",
+     "par": "Christine Rampon",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/114244052",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -67470,6 +69646,18 @@
     ]
    },
    "bout": "t",
+   "photos": [
+    {
+     "f": "helianthus-tuberosus-c1",
+     "par": "Clément Maouche",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/187262137",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -67598,6 +69786,18 @@
      "ak"
     ]
    },
+   "photos": [
+    {
+     "f": "helianthus-annuus-c1",
+     "par": "Clément Maouche",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/171981155",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     598,
     900
@@ -67740,6 +69940,18 @@
     ]
    },
    "wiki": "Cynoglossum",
+   "photos": [
+    {
+     "f": "cynoglossum-creticum-c1",
+     "par": "Philippe Hornus",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/375772822",
+     "cadre": [
+      900,
+      722
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -67879,6 +70091,18 @@
      "si"
     ]
    },
+   "photos": [
+    {
+     "f": "barbarea-vulgaris-c1",
+     "par": "Jean Meunier",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/270482409",
+     "cadre": [
+      600,
+      900
+     ]
+    }
+   ],
    "cadre": [
     675,
     900
@@ -68023,6 +70247,18 @@
      "si"
     ]
    },
+   "photos": [
+    {
+     "f": "brassica-nigra-c1",
+     "par": "Clifton Ladd, C.W.B.",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/330569289",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -68149,6 +70385,18 @@
      "sl"
     ]
    },
+   "photos": [
+    {
+     "f": "isatis-tinctoria-c1",
+     "par": "Fabien Piednoir",
+     "lic": "CC BY-SA 4.0",
+     "src": "https://www.inaturalist.org/observations/109406462",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -68275,6 +70523,18 @@
      "cp"
     ]
    },
+   "photos": [
+    {
+     "f": "legousia-speculum-veneris-c1",
+     "par": "Antoine Thivolle",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/368060225",
+     "cadre": [
+      600,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -68409,6 +70669,18 @@
     ]
    },
    "bout": "b",
+   "photos": [
+    {
+     "f": "lonicera-japonica-c1",
+     "par": "Nefol",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/118158247",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -68544,6 +70816,18 @@
      "cp"
     ]
    },
+   "photos": [
+    {
+     "f": "lychnis-coronaria-c1",
+     "par": "Nico Hernandez",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/309048895",
+     "cadre": [
+      508,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -68681,6 +70965,18 @@
     ]
    },
    "bout": "b",
+   "photos": [
+    {
+     "f": "euphorbia-characias-c1",
+     "par": "Wouter Van Landuyt",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/153306857",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -68817,6 +71113,18 @@
     ]
    },
    "bout": "r",
+   "photos": [
+    {
+     "f": "euphorbia-cyparissias-c1",
+     "par": "Aleksandra Barczak",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/155142556",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -68947,6 +71255,18 @@
      "sp"
     ]
    },
+   "photos": [
+    {
+     "f": "ononis-spinosa-c1",
+     "par": "Skjold Søndergaard",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/179487044",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     675,
     900
@@ -69075,6 +71395,18 @@
      "sp"
     ]
    },
+   "photos": [
+    {
+     "f": "colutea-arborescens-c1",
+     "par": "Louis Aureglia",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/164045188",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -69210,6 +71542,18 @@
      "sp"
     ]
    },
+   "photos": [
+    {
+     "f": "securigera-varia-c1",
+     "par": "anasacuta",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/49407390",
+     "cadre": [
+      900,
+      872
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -69342,6 +71686,18 @@
      "vr"
     ]
    },
+   "photos": [
+    {
+     "f": "lathyrus-sylvestris-c1",
+     "par": "Taalke Janssen",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/380784449",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -69468,6 +71824,18 @@
      "go"
     ]
    },
+   "photos": [
+    {
+     "f": "anthyllis-vulneraria-c1",
+     "par": "CorentinD",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/164212600",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -69599,6 +71967,18 @@
      "sp"
     ]
    },
+   "photos": [
+    {
+     "f": "geranium-lucidum-c1",
+     "par": "petitcrabe",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/364114695",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -69741,6 +72121,18 @@
     ]
    },
    "bout": "r",
+   "photos": [
+    {
+     "f": "iris-germanica-c1",
+     "par": "Thomas Koffel",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/4158877",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -69879,6 +72271,18 @@
     ]
    },
    "bout": "r",
+   "photos": [
+    {
+     "f": "stachys-sylvatica-c1",
+     "par": "Adrien Nouailhane",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/218386400",
+     "cadre": [
+      600,
+      900
+     ]
+    }
+   ],
    "cadre": [
     675,
     900
@@ -70022,6 +72426,18 @@
     ]
    },
    "bout": "s",
+   "photos": [
+    {
+     "f": "mentha-pulegium-c1",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/402228593",
+     "cadre": [
+      900,
+      507
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -70157,6 +72573,18 @@
      "sp"
     ]
    },
+   "photos": [
+    {
+     "f": "althaea-cannabina-c1",
+     "par": "Philippe Hornus",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/350539218",
+     "cadre": [
+      900,
+      675
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -70289,6 +72717,18 @@
     ]
    },
    "bout": "r",
+   "photos": [
+    {
+     "f": "oenothera-speciosa-c1",
+     "par": "Julien Renoult",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/283417513",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -70423,6 +72863,18 @@
     ]
    },
    "wikiEn": true,
+   "photos": [
+    {
+     "f": "oenothera-rosea-c1",
+     "par": "fmunoz",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/365980710",
+     "cadre": [
+      678,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     602
@@ -70562,6 +73014,18 @@
     ]
    },
    "bout": "t",
+   "photos": [
+    {
+     "f": "oxalis-pes-caprae-c1",
+     "par": "OggioniAle",
+     "lic": "CC BY-SA 4.0",
+     "src": "https://www.inaturalist.org/observations/308534133",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -70704,6 +73168,18 @@
      "si"
     ]
    },
+   "photos": [
+    {
+     "f": "glaucium-flavum-c1",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/306050610",
+     "cadre": [
+      900,
+      507
+     ]
+    }
+   ],
    "cadre": [
     900,
     602
@@ -70842,6 +73318,18 @@
      "ar"
     ]
    },
+   "photos": [
+    {
+     "f": "plantago-media-c1",
+     "par": "Thomas Koffel",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/117744700",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     598
@@ -70974,6 +73462,18 @@
      "ta"
     ]
    },
+   "photos": [
+    {
+     "f": "cyclamen-hederifolium-c1",
+     "par": "anasacuta",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/418382426",
+     "cadre": [
+      675,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -71106,6 +73606,18 @@
      "cp"
     ]
    },
+   "photos": [
+    {
+     "f": "reseda-luteola-c1",
+     "par": "Patrick Le Mao",
+     "lic": "CC0",
+     "src": "https://www.inaturalist.org/observations/361447875",
+     "cadre": [
+      507,
+      900
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -71244,6 +73756,18 @@
      "rh"
     ]
    },
+   "photos": [
+    {
+     "f": "filipendula-ulmaria-c1",
+     "par": "Clément Maouche",
+     "lic": "CC BY 4.0",
+     "src": "https://www.inaturalist.org/observations/254126923",
+     "cadre": [
+      900,
+      600
+     ]
+    }
+   ],
    "cadre": [
     900,
     675
@@ -114011,6 +116535,17 @@
       900,
       545
      ]
+    },
+    {
+     "f": "triticum-compactum-c2",
+     "par": "Herbarium Dresdense (planche d’herbier recadrée)",
+     "lic": "CC BY-SA 4.0",
+     "src": "https://dr.jacq.org/DR062263",
+     "chez": "JACQ",
+     "cadre": [
+      520,
+      740
+     ]
     }
    ],
    "sansphoto": true,
@@ -116650,6 +119185,17 @@
      "src": "https://www.inaturalist.org/observations/12549065",
      "cadre": [
       675,
+      900
+     ]
+    },
+    {
+     "f": "aira-multiculmis-c2",
+     "par": "Naturalis Biodiversity Center (planche d’herbier recadrée)",
+     "lic": "CC0",
+     "src": "https://data.biodiversitydata.nl/naturalis/specimen/U.1486135",
+     "chez": "Naturalis",
+     "cadre": [
+      712,
       900
      ]
     }

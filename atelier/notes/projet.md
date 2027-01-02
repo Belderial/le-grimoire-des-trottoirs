@@ -83,7 +83,7 @@ La barre du bas a six onglets. Un petit chiffre signale ce qui attend.
 - Un usage pour le panier : des recettes ou des potions.
 - Des guides de terrain : véroniques, vesces et gesses, ombelles jaunes, chardons, graminées des trottoirs, géraniums.
 - Mini-jeux de sa liste, pas encore faits : memory, plante à construire, plante cachée à dévoiler, snake, mots croisés.
-- Une deuxième photo, de Commons, pour les cartes 298 à 307, et une deuxième source pour leurs six statuts « inconnu ».
+- Pour les cartes 298 à 307, une deuxième source pour leurs six statuts « inconnu ».
 - Des cartes d'avertissement pour les sosies dangereux.
 
 **À surveiller.** Elle joue depuis très peu de temps : l'équilibre des pièces repose sur une simulation. Lui demander ses vraies minutes et ses vraies pièces, affichées dans Mini-jeux, avant de toucher aux prix.
