@@ -81,7 +81,7 @@ La barre du bas a six onglets. Un petit chiffre signale ce qui attend.
 **Idées en réserve**, à lui proposer sans les coder d'office :
 
 - Un usage pour le panier : des recettes ou des potions.
-- Des guides de terrain : véroniques, vesces et gesses, ombelles jaunes, chardons, graminées des trottoirs, géraniums.
+- D'autres guides de comparaison : liste dans `guides.md`.
 - Mini-jeux de sa liste, pas encore faits : memory, plante à construire, plante cachée à dévoiler, snake, mots croisés.
 - Pour les cartes 298 à 307, une deuxième source pour leurs six statuts « inconnu ».
 - Des cartes d'avertissement pour les sosies dangereux.

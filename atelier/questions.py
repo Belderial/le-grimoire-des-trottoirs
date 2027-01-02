@@ -2,6 +2,46 @@
 Une cle ne change jamais et ne resert jamais : la memoire du quiz s'y rattache. Lancer ce fichier ecrit questions.json."""
 import json,os
 Q={
+'laitues':[
+('a',"Quelle partie d'une feuille faut-il retourner pour trier laitues et laiterons ?","La nervure du milieu, côté dos",["La pointe, côté soleil","Le bord gauche","La queue, près du sol"],"Une rangée d'épines y trahit certaines laitues sauvages."),
+('b',"Comment s'appelle une fleur de pissenlit, faite de dizaines de petites fleurs ?","Un capitule",["Une ombelle","Un chaton","Une grappe"],"Chaque languette jaune est une fleur entière."),
+('c',"Pourquoi certaines feuilles se placent-elles sur la tranche en plein soleil ?","Pour moins chauffer à midi",["Pour attirer les abeilles","Pour mieux boire la rosée","Pour cacher leurs graines"],"Elles prennent la lumière du matin et du soir."),
+('d',"Le lait blanc suffit-il à dire qu'une plante se mange ?","Non, jamais",["Oui, toujours","Oui, si la fleur est jaune","Oui, au printemps"],"Les euphorbes aussi ont un lait blanc, et elles sont toxiques.")],
+'renouees':[
+('a',"Que veut dire le mot « renouée » ?","Pleine de nœuds",["Pleine d'eau","Née deux fois","Sans racine"],"Ses tiges sont gonflées à chaque étage."),
+('b',"Où se trouve la petite gaine fine des renouées ?","Autour de la tige, à chaque nœud",["Sous chaque pétale","Au bout de la racine","Autour des graines"],"Son bord porte parfois de longs cils."),
+('c',"Pourquoi ne faut-il pas couper la renouée du Japon au hasard ?","Un petit morceau refait une plante",["Elle sent très mauvais","Elle attire la foudre","Elle pique comme une ortie"],"Un fragment de tige souterraine suffit."),
+('d',"De quelle plante vient la farine des galettes bretonnes ?","Le sarrasin",["Le seigle","Le maïs","L'avoine"],"Malgré son surnom de blé noir, ce n'est pas une céréale.")],
+'orchideesterrain':[
+('a',"Comment s'appelle le grand pétale du bas d'une orchidée ?","Le labelle",["L'étendard","Le calice","La ligule"],"Il sert souvent de piste d'atterrissage."),
+('b',"Que faut-il faire devant une orchidée sauvage ?","La photographier sans la cueillir",["La déterrer pour son jardin","Cueillir une seule fleur","Arroser son pied"],"Beaucoup sont fragiles, et certaines sont protégées."),
+('c',"De quoi une graine d'orchidée a-t-elle besoin pour germer ?","D'un champignon du sol",["D'une fourmi","D'un feu de forêt","D'une longue gelée"],"Elle n'a presque aucune réserve. Le champignon la nourrit."),
+('d',"Pourquoi certaines orchidées imitent-elles un insecte ?","Pour attirer un mâle qui portera le pollen",["Pour faire peur aux oiseaux","Pour capturer des mouches","Pour se cacher des chenilles"],"Il croit trouver une femelle.")],
+'silenes':[
+('a',"Comment s'appelle le sac vert sous les pétales ?","Le calice",["Le pistil","Le capitule","La corolle"],"Il est fait de sépales soudés."),
+('b',"Comment les feuilles sont-elles rangées dans la famille de l'œillet ?","Deux par deux, face à face",["Une par une","En couronne de huit","En spirale serrée"],"Le nœud est souvent gonflé à cet endroit."),
+('c',"D'où vient le nom de la saponaire ?","Du mot savon",["Du mot sapin","Du mot sable","Du mot saveur"],"Ses racines font mousser l'eau."),
+('d',"Quels visiteurs attirent les fleurs blanches ouvertes le soir ?","Les papillons de nuit",["Les fourmis","Les abeilles de midi","Les escargots"],"Le blanc et le parfum se repèrent dans l'ombre.")],
+'epilobes':[
+('a',"Où se forme le fruit des épilobes et des onagres ?","Sous les pétales, dans un long tube",["Au milieu des étamines","Sur les feuilles","Dans la terre"],"On dit que l'ovaire est infère."),
+('b',"Quand s'ouvrent les grandes onagres jaunes ?","Au coucher du soleil",["À midi pile","Au lever du jour","Seulement sous la pluie"],"Les papillons de nuit viennent les visiter."),
+('c',"Que contient le fruit mûr d'un épilobe ?","Des graines à plumet de coton",["Une seule grosse noix","Du jus sucré","Des graines à crochets"],"Le vent les emporte très loin."),
+('d',"Pourquoi ne pas arracher une jussie au bord d'un lac ?","Ses morceaux repartent plus loin",["Elle brûle la peau","Elle nourrit les cygnes","Elle est très rare"],"C'est une plante envahissante.")],
+'coquelicots':[
+('a',"Comment s'appelle le fruit sec d'un coquelicot ?","Une capsule",["Une gousse","Une baie","Une noix"],"Ses graines sortent par de petits trous, comme d'une salière."),
+('b',"Que fait le bouton d'un coquelicot juste avant de s'ouvrir ?","Il pend, puis se redresse",["Il change de tige","Il devient bleu","Il s'enfonce dans la terre"],"Ses deux pièces vertes tombent quand la fleur s'ouvre."),
+('c',"Pourquoi les pétales du coquelicot sont-ils fripés ?","Ils étaient pliés serrés dans le bouton",["Ils manquent d'eau","Un insecte les a mordus","Le soleil les brûle"],"Ils se déplient en quelques heures."),
+('d',"À quoi fait penser le nom « fumeterre » ?","À une fumée qui sort de terre",["À un feu de bois","À une terre noire","À un tuyau de pipe"],"Son feuillage gris et léger ressemble à un brouillard bas.")],
+'brosses':[
+('a',"Comment s'appelle le long poil raide au bout d'un grain d'herbe ?","Une arête",["Une vrille","Une étamine","Une écharde"],"C'est elle qui rend certains épis barbus."),
+('b',"Qui transporte le pollen des herbes ?","Le vent",["Les abeilles","Les oiseaux","Les fourmis"],"C'est pour cela que leurs étamines pendent dehors."),
+('c',"Quel danger les épis barbus font-ils courir aux chiens ?","Ils s'enfoncent dans la peau et les oreilles",["Ils donnent des puces","Ils collent les yeux","Ils font éternuer seulement"],"Regarde entre ses doigts après une promenade."),
+('d',"Comment s'appellent les petits paquets de fleurs des herbes ?","Des épillets",["Des capitules","Des corolles","Des folioles"],"Toute la famille en porte, serrés ou écartés.")],
+'herbesdoigts':[
+('a',"En quelle saison les herbes à doigts sont-elles les plus visibles ?","En été",["En plein hiver","Au tout début du printemps","Sous la neige"],"Elles aiment la chaleur du bitume."),
+('b',"Que photographier pour nommer une herbe à doigts ?","Le point d'où partent les doigts",["La racine","L'ombre de la touffe","Une feuille sèche"],"Doigts partis du même point ou décalés : c'est une bonne piste."),
+('c',"Comment s'appelle une tige couchée qui s'enracine en chemin ?","Un stolon",["Un tubercule","Un bulbe","Un pétiole"],"C'est ainsi que le chiendent forme ses tapis."),
+('d',"Pourquoi ces herbes supportent-elles si bien la chaleur ?","Elles perdent moins d'eau en se nourrissant",["Elles n'ont pas de racines","Elles dorment tout l'été","Elles boivent la nuit par les fleurs"],"On les appelle des plantes « en C4 ».")],
 'croixblanches':[
 ('a',"Où chercher les fruits d'une petite croix blanche encore fleurie ?","Juste sous les fleurs",["Dans les pétales","Au ras de la racine","Sur une autre plante"],"La tige fleurit de bas en haut : le bas est déjà en fruits."),
 ('b',"Comment s'appelle le fruit court et plat de la famille du chou ?","Une silicule",["Une samare","Une drupe","Une capsule"],"La version longue s'appelle une silique."),
