@@ -2,6 +2,46 @@
 Une cle ne change jamais et ne resert jamais : la memoire du quiz s'y rattache. Lancer ce fichier ecrit questions.json."""
 import json,os
 Q={
+'avoines':[
+('a',"Comment s'appelle le petit paquet de fleurs au bout d'un fil, chez les herbes ?","Un épillet",["Un capitule","Un bourgeon","Une foliole"],"Il contient une ou plusieurs fleurs minuscules."),
+('b',"Que fait l'arête coudée d'une avoine quand l'air devient humide ?","Elle tourne et enfonce la graine",["Elle change de couleur","Elle tombe en poussière","Elle attire les fourmis"],"La graine se visse toute seule dans le sol."),
+('c',"Comment savoir qu'une herbe est poilue sans loupe ?","En la frôlant du doigt",["En la sentant","En la pesant","En la mouillant"],"Certaines sont douces comme du velours."),
+('d',"Quelle partie de l'avoine mange-t-on en flocons ?","La graine aplatie",["La feuille séchée","La racine râpée","La tige coupée"],"Les flocons sont des grains passés entre deux rouleaux.")],
+'roseaux':[
+('a',"Que protège une roselière ?","Des oiseaux et la berge",["Des cactus","Les caves des maisons","Les routes du gel"],"Les oiseaux y nichent, et les racines tiennent la terre."),
+('b',"Avec quoi fabrique-t-on les anches de clarinette ?","De la canne de Provence",["De l'écorce de platane","Du bois de sapin","De la tige d'ortie"],"On taille sa tige en fines lamelles."),
+('c',"Que devient le cigare d'une massette en hiver ?","Un nuage de graines à duvet",["Une boule de glace","Un bourgeon","Une racine"],"Le vent emporte des milliers de graines."),
+('d',"Où se cache la ligule d'une herbe ?","Au pli entre la feuille et la tige",["Dans le plumeau","Sous la racine","Au bout de la feuille"],"Membrane ou ligne de poils, elle aide à nommer l'espèce.")],
+'joncs':[
+('a',"Combien d'angles compte la tige d'un souchet ?","Trois",["Deux","Cinq","Aucun"],"On le sent en la roulant entre deux doigts."),
+('b',"Qu'est-ce que la moelle d'un jonc ?","Le cœur blanc et léger de la tige",["Sa sève collante","La peau de ses fruits","Une graine tendre"],"On en faisait autrefois des mèches de lampe."),
+('c',"Où poussent la plupart des joncs et des souchets ?","Dans les lieux humides",["Sur les toits secs","Dans le sable brûlant","Sur les troncs d'arbres"],"Leur présence signale souvent de l'eau dans le sol."),
+('d',"Quel papier ancien venait d'une plante de la famille des souchets ?","Le papyrus",["Le parchemin","Le carton","Le papier de riz"],"Les Égyptiens utilisaient un grand souchet du Nil.")],
+'linaires':[
+('a',"À quoi sert l'éperon d'une fleur ?","À garder du nectar",["À piquer les ennemis","À boire la pluie","À porter les graines"],"Seuls certains insectes atteignent le fond."),
+('b',"Que fait la Ruine de Rome quand ses fruits mûrissent ?","Elle les pousse vers les trous du mur",["Elle les jette au vent","Elle les colle aux oiseaux","Elle les mange"],"Sa tige se détourne de la lumière et plante ses propres graines."),
+('c',"Qui peut ouvrir la gueule fermée d'un muflier ?","Un bourdon assez lourd",["Une fourmi","Une goutte de pluie","Un papillon posé"],"Son poids abaisse la lèvre du bas."),
+('d',"Comment vérifier qu'une plante n'est pas une euphorbe ?","Casser une tige avec un bâton et chercher du lait",["Goûter une feuille","Compter ses racines","Souffler sur ses fleurs"],"Pas de lait blanc : ce n'est pas une euphorbe.")],
+'myosotis':[
+('a',"Que veut dire le mot « myosotis » en grec ?","Oreille de souris",["Œil de chat","Queue de lézard","Patte d'oie"],"Ses petites feuilles sont douces et arrondies."),
+('b',"Combien de pétales a une fleur de myosotis ?","Cinq",["Trois","Quatre","Six"],"Ils sont soudés à la base."),
+('c',"Comment appelle-t-on une branche de fleurs qui se déroule comme une crosse ?","Une cyme scorpioïde",["Une ombelle double","Un épi couché","Un chaton"],"Le mot vient de la queue du scorpion."),
+('d',"Pourquoi le cœur jaune du myosotis change-t-il de couleur ?","Pour dire aux insectes que la fleur est vide",["Parce qu'il gèle","Parce qu'il mûrit en fruit sucré","Pour se cacher la nuit"],"Il pâlit quand la fleur n'a plus rien à offrir.")],
+'sauges':[
+('a',"Quelle forme a la tige dans la famille de la menthe ?","Carrée",["Triangulaire","Plate","Creuse et ronde"],"Roule-la entre deux doigts : tu sens quatre angles."),
+('b',"Que fait l'étamine d'une sauge quand une abeille entre ?","Elle bascule et poudre son dos",["Elle se ferme","Elle tombe","Elle la pique"],"C'est un petit levier, qui dépose le pollen."),
+('c',"Comment sont rangées les feuilles dans cette famille ?","Deux par deux, en croix",["Une par une","En rosette seulement","En couronne de sept"],"Chaque paire croise celle du dessous."),
+('d',"Toutes les plantes à tige carrée sont-elles bonnes à manger ?","Non, certaines sont toxiques",["Oui, sans exception","Oui, si elles sont bleues","Oui, si elles sont cuites"],"La famille compte aussi des plantes dangereuses pour le foie.")],
+'orobanches':[
+('a',"Pourquoi une orobanche n'est-elle pas verte ?","Elle n'a pas de chlorophylle",["Elle pousse la nuit","Elle est brûlée par le soleil","Elle est trop jeune"],"Elle n'en a pas besoin : elle vole la sève d'une autre."),
+('b',"Par où une orobanche se nourrit-elle ?","Par les racines de sa voisine",["Par les fleurs des arbres","Par la pluie","Par les insectes qu'elle piège"],"Elle s'y branche avec un suçoir."),
+('c',"Qu'est-ce qu'une plante à moitié parasite ?","Une plante verte qui vole aussi de la sève",["Une plante coupée en deux","Une plante qui vit un jour sur deux","Une plante sans fleur"],"Elle fabrique son sucre, mais prend de l'eau chez les autres."),
+('d',"Que faut-il photographier avec une orobanche ?","Les plantes qui l'entourent",["Le ciel","Ses graines ouvertes","Un tronc lointain"],"La victime aide à trouver le nom de la voleuse.")],
+'pompons':[
+('a',"Quel objet les crochets de la bardane ont-ils inspiré ?","La bande velcro",["Le parapluie","L'aiguille à coudre","Le ressort"],"Un ingénieur suisse les a regardés au microscope."),
+('b',"Comment s'appellent les écailles sous un pompon de centaurée ?","Des bractées",["Des pétales","Des épines","Des racines"],"Leur forme et leur bord donnent souvent le nom."),
+('c',"Pourquoi les fleurs du bord sont-elles parfois plus grandes ?","Pour mieux attirer les insectes",["Pour protéger de la pluie","Pour faire de l'ombre aux racines","Pour se détacher plus tôt"],"Chez certaines centaurées, elles ne font même pas de graine."),
+('d',"Combien de photos faut-il pour un pompon rose ?","Trois : face, côté, dessous",["Une seule, de loin","Deux, toutes de face","Aucune, l'odeur suffit"],"Le dessous est le plus utile.")],
 'laitues':[
 ('a',"Quelle partie d'une feuille faut-il retourner pour trier laitues et laiterons ?","La nervure du milieu, côté dos",["La pointe, côté soleil","Le bord gauche","La queue, près du sol"],"Une rangée d'épines y trahit certaines laitues sauvages."),
 ('b',"Comment s'appelle une fleur de pissenlit, faite de dizaines de petites fleurs ?","Un capitule",["Une ombelle","Un chaton","Une grappe"],"Chaque languette jaune est une fleur entière."),

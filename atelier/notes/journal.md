@@ -4,6 +4,7 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 
 ## Versions
 
+- Essai-74 du 2 janvier 2027. Huit duels de plus, 119 photos : avoines, roseaux, joncs, linaires, myosotis, sauges, orobanches, pompons. 545 plantes liées. Cinq drapeaux « toxique » remis d'accord avec les cartes dans les guides. Sauvegarde inchangée.
 - Essai-72 du 2 janvier 2027. Huit duels de plus, 136 photos : laitues, renouées, orchidées, silènes, épilobes, coquelicots, herbes à brosse et à doigts. 473 plantes liées. Sauvegarde inchangée.
 - Essai-71 du 2 janvier 2027. 234 photos ajoutées : au moins deux images par plante. Deux planches d’herbier (`aira-multiculmis`, `triticum-compactum`), champ `chez` pour leur crédit. Sauvegarde inchangée.
 - Essai-67 du 2 janvier 2027. Section « Où la chercher » retirée des fiches. Le champ `lieux` reste dans les données, sans affichage. Sauvegarde inchangée.

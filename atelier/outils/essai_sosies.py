@@ -15,6 +15,10 @@ for g in c['guides']:
             for i in [*b.get('c',[]),*[v[0] for v in b.get('vues',[])],*[x['id'] for x in b.get('g',[]) if 'id' in x],*([N[b['s'][0]]] if 's' in b and b['s'][0] in N else [])]:A[i].add(g['id'])
 assert {f[:-5] for f in os.listdir(R+'/img/guides')}==F,'photo de guide sans usage'
 for p in c['plantes']:assert p.get('guide') not in {g['id'] for g in c['guides'] if g.get('rayon')=='duels'} or p['guide'] in A[p['id']],('guide où la plante ne figure pas',p['id'])
+T={p['nom']:p['statut']=='toxique' for p in c['plantes']}
+for g in c['guides']:
+    for b in g['blocs']:
+        if isinstance(b,dict) and 's' in b and b['s'][0] in T:assert b['s'][1]==T[b['s'][0]],('toxique différent entre la carte et le guide',g['id'],b['s'][0])
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']);g=b.new_page();er=[];g.on('pageerror',lambda e:er.append(str(e)));g.goto('http://127.0.0.1:8167/');g.wait_for_selector('#menu a')
     L=g.evaluate("""()=>Object.fromEntries(C.plantes.map(p=>{const t=document.createElement('template');t.innerHTML=V.carte(p.id);const s=[...t.content.querySelectorAll('section')].find(x=>x.querySelector('h2')?.textContent==='Ses sosies');return[p.id,[...s.querySelectorAll('a[href^="#/guide/"]')].map(a=>a.getAttribute('href').slice(8))]}))""");b.close()
