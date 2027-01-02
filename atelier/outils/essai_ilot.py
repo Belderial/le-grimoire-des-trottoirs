@@ -20,7 +20,7 @@ with sync_playwright() as p:
         cdp.send('Input.dispatchTouchEvent',{'type':'touchEnd','touchPoints':[]});att(400)
     g.goto(B);g.wait_for_selector('.carte')
     g.wait_for_function('navigator.serviceWorker.controller',timeout=120000)
-    E("""async()=>{const n=Date.now();for(const id of['viola-odorata','bellis-perennis','urtica-dioica','arum-italicum','parietaria-judaica','hedera-helix','plantago-major','taraxacum-officinale']){const e={id,date:'2026-11-02',lieu:'Croix-Daurade',note:'',photo:null,maj:1};await tx('trouvailles','readwrite',s=>s.put(e));D.set(id,e)}
+    E("""async()=>{const n=Date.now();for(const id of['viola-odorata','bellis-perennis','urtica-dioica','arum-italicum','parietaria-judaica','hedera-helix','plantago-major','taraxacum-officinale']){const e={id,date:'2026-11-02',lieu:'Au bord du canal',note:'',photo:null,maj:1};await tx('trouvailles','readwrite',s=>s.put(e));D.set(id,e)}
       offrir();JA.pieces=1234;JA.gagnees=2000;const mk=(id,g)=>({id,seme:n,t:n,g,eau:n+30*HEURE,n:1,soif:0,puc:n+99*JOUR});
       JA.tuiles=[['trottoir','viola-odorata',.4],['pelouse','bellis-perennis',1],['trottoir','urtica-dioica',.7],['pelouse'],['sous-bois','arum-italicum',.5],['trottoir'],['mur','parietaria-judaica',.3],['haie','hedera-helix',.2],['eau'],['sous-bois'],['trottoir','plantago-major',.9],['trottoir'],['pelouse','taraxacum-officinale',.5],['mur']].map(([s,id,g])=>({s,p:id?mk(id,g):null}));JA.tuiles[3].r='ruche';await garderJ()}""")
     P_="JSON.stringify(JA.tuiles.filter(t=>t.p).map(t=>[t.s,t.p.id,+t.p.g.toFixed(2),Math.round(t.p.eau/6e4)]).sort())"
