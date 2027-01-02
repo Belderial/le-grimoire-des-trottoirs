@@ -76,6 +76,8 @@ La barre du bas a six onglets. Un petit chiffre signale ce qui attend.
 
 ## Ce qui reste à faire
 
+**Consolidation en cours** : voir `consolidation.md`.
+
 **Cartes.** Les plantes sont finies (815 cartes). Restent les champignons et les 36 arbres. Lui demander l'ordre du jour. Listes : `atelier/passation/cartes-restantes.md` et `cartes-faites.md`. Champignons et arbres n'ont ni liste, ni recettes, ni guides : pour les arbres, l'inventaire a des relevés, rangés à part sous « Arbres, plus tard » (`ARBRES` dans `reste.py`) ; pour les champignons, il faudra trouver une source toulousaine et redoubler de prudence.
 
 **Idées en réserve**, à lui proposer sans les coder d'office :
