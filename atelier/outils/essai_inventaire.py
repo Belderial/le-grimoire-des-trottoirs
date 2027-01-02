@@ -26,7 +26,7 @@ with sync_playwright() as p:
     subprocess.run(f'cd {R} && tar c --exclude=.git --exclude=atelier . | tar x -C {A}',shell=True,check=True)
     E("navigator.serviceWorker.getRegistration().then(r=>r.update())");g.wait_for_selector('#bandeau .bouton:visible',timeout=120000);g.click('#bandeau .bouton');att(3500);g.wait_for_selector('#menu a')
     # essai-64 : les deux machines deja payees rendent 1 900 pieces, une seule fois
-    x=json.loads(av);x[0]+=1900;assert json.loads(E(G))==x,(av,E(G));assert E("JA.v")==10 and E("JA.remise")==1900,E("[JA.v,JA.remise]")
+    x=json.loads(av);x[0]+=1900;assert json.loads(E(G))==x,(av,E(G));assert E("JA.v")==11 and E("JA.remise")==1900,E("[JA.v,JA.remise]")
     assert E("['broyeur','composteur'].every(k=>JA.reserve.filter(t=>t.s==='machine'&&t.r===k).length===1)")
     g.reload();g.wait_for_selector('#menu a');att(500);assert E("JA.reserve.filter(t=>t.s==='machine').length")==2 and E("JA.pieces")==x[0],E("[JA.pieces,JA.reserve.length]")
     va('#/marche');S('remise');g.click('[data-remisevue]');att(300);assert E("[JA.remise,JA.pieces]")==[0,x[0]] and g.locator('[data-remisevue]').count()==0,E("[JA.remise,JA.pieces]")
@@ -111,7 +111,7 @@ with sync_playwright() as p:
     # le sans-faute et la grille finie, à la fin, avant la difficulté
     E("jx('carre').las=0");pret('carre');a=E("JA.pieces");n=E("PJ.reste")
     for _ in range(n):E("caseC(PJ.cases.findIndex(c=>c.oui&&!c.e))")
-    g.wait_for_function("!PJ",timeout=9000);att(300);S('bilan-parfait');t=g.inner_text('.bilan').replace('\u00a0',' ');assert E("JA.pieces")-a==n+n//5+4 and 'sans-faute' in t and 'grille finie' in t and 'core' not in t,(t,n);print('parfait',n,E("BILAN.net"))
+    g.wait_for_function("!PJ",timeout=9000);att(300);S('bilan-parfait');t=g.inner_text('.bilan').replace('\u00a0',' ');assert E("JA.pieces")-a==3*(n+n//5+4) and 'sans-faute' in t and 'grille finie' in t and 'core' not in t,(t,n);print('parfait',n,E("BILAN.net"))
     va('#/jeux');assert 'score' not in g.inner_text('#vue').lower();va('#/jeu/echoppe');E("document.querySelector('.pz-regles').open=true");att(100);S('regles');assert 'score' not in g.inner_text('#vue').lower()
     # un bilan de la version précédente, gardé par le téléphone, s'affiche encore
     E("BILAN={id:'averse',avantR:3,gagne:true,parfait:true,prime:5,f:100,mult:1.5,net:18,lot:12,rec:true,brut:30,niv:2,av:2,L:[],vus:[]};location.hash='#/bilan'");att(300);assert '12 pièces' in g.inner_text('.j-calcul').replace('\u00a0',' ')

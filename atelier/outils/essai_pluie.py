@@ -60,7 +60,7 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     g.wait_for_selector('#bandeau .bouton:visible',timeout=90000)
     with g.expect_navigation(wait_until='load'): g.click('#bandeau .bouton')
     g.wait_for_selector('.carte')
-    assert E('JA.v===10 && JA.pieces===9825 && JA.ton.eau===900 && JA.jeux.averse.n===17 && JA.panier["bellis-perennis"][2]===1')
+    assert E('JA.v===11 && JA.pieces===9825 && JA.ton.eau===900 && JA.jeux.averse.n===17 && JA.panier["bellis-perennis"][2]===1')
     assert E("JA.tuiles[2].p.g===.6 && !JA.tuiles[2].p.comp && JA.reserve[0].p.g===.6 && JA.meill['bellis-perennis']===2")
     assert E("D.size===2 && photosMoi(D.get('hedera-helix')).length===1")
     assert E("async()=>{const j=(await tx('copies','readonly',s=>s.getAll())).at(-1).jeu[0];return j.v===4&&j.soins.compost===3&&j.ton.niv===3}")
@@ -114,17 +114,17 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     clic('[data-tuile="0"]');photo('fiche');g.keyboard.press('Escape')
     assert E("""()=>{
       const t=JA.tuiles[0],h=JA.tuiles[1],r=JA.tuiles[3],p=P[t.p.id],n=Date.now();
-      const ok=pollinisee(p,0)&&protegee(0);h.x=2;h.y=2;r.x=-2;r.y=-2;t.p.puc=n-1;avancer(t,n+10,0);
-      const coin=protegee(0)&&pollinisee(p,0)&&!t.p.inf;
-      h.x=3;r.y=-3;t.p.puc=n;avancer(t,n+100,0);
-      const loin=!protegee(0)&&!pollinisee(p,0)&&!!t.p.inf;
+      const ok=pollinisee(p,0)&&sousHotel(0);h.x=2;h.y=2;r.x=-2;r.y=-2;
+      const coin=sousHotel(0)&&pollinisee(p,0);
+      h.x=3;r.y=-3;t.p.inf=0;t.p.puc=n;avancer(t,n+100,0);
+      const loin=!sousHotel(0)&&!pollinisee(p,0)&&!!t.p.inf;
       h.x=1;h.y=0;r.x=1;r.y=1;majJardin();return ok&&coin&&loin
     }""")
     clic('[data-tuile="0"]');photo('pucerons');clic('[data-soin=coccinelle]')
     assert E('!JA.tuiles[0].p.inf && !JA.soins.coccinelle')
     print('Lierre sur muret, croissance, purin, vers, ruche et hôtel à deux cases OK')
     E("JA.ton.eau=0;JA.ton.t-=JOUR;remplir()")
-    assert E("!JA.ton.eau && capaciteJ()===280 && boitJ(JA.tuiles[0])===12")
+    assert E("!JA.ton.eau && capaciteJ()===280 && boitJ(JA.tuiles[0])===7.5")
     clic('[data-onglet=eau]')
     clic('[data-eau="25"]')
     assert E('JA.ton.eau===25')
@@ -178,7 +178,7 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
         assert E("JA.tuiles.every(t=>!t.p||humide(t)>.99)")
         return depart-E("JA.ton.eau")
     avec=arroser_tout()
-    assert abs(avec-(12*3+17.6*1.5)*.75)<.02
+    assert abs(avec-(7.5*3+11*1.5)*.75)<.02
     aller('sauvegarde')
     with g.expect_download() as dl: clic('[data-sauver]')
     fichier=D/'jardin.zip';dl.value.save_as(fichier)

@@ -3,15 +3,16 @@
    Une partie vit dans PJ ; quitter la page l'arrête toujours. */
 let TRIS=[],PJ=null,BILAN=null;const PREP={};
 try{BILAN=JSON.parse(sessionStorage.getItem('grimoire-bilan')||'null')}catch{}
+/* dif : ce que dit la fiche. mult : réglé à l'essai-76 pour que chaque jeu rapporte à peu près autant par minute, le long carré comme la rapide averse. */
 const JEUX={
-  averse:{nom:'L\'averse',texte:'Des cartes tombent du ciel. Envoie-les dans le bon panier.',mult:1.5,regle:['Touche la gauche ou la droite pour envoyer la carte dans ce panier.','Trois tris, huit cartes chacun au plus. Trois erreurs, et l\'averse s\'arrête.','La loupe montre le bon panier.']},
-  echoppe:{nom:'L\'échoppe',texte:'Des clients pressés à l\'étal. Sers-les avant qu\'ils partent.',mult:1.5,regle:['Le client entouré d\'or parle : touche la plante qu\'il demande.','Touche un autre client pour le servir avant.','Quand il parle de couleur, les images se cachent : il reste les noms.','La loupe garde trois plantes possibles.']},
-  carre:{nom:'Le carré secret',texte:'Aide-toi des chiffres pour retrouver toutes les plantes demandées.',mult:1,regle:['Un chiffre compte les plantes cherchées dans les huit cases autour de lui.','Touche une plante pour la cueillir. Avec « Écarter », tu notes celles que tu élimines.','La loupe révèle une case, sans pièce.']},
-  jumelles:{nom:'Les jumelles',texte:'Deux planches de plantes. Une seule est sur les deux.',mult:1.5,regle:['En haut, de vraies photos, qui changent d\'une fois à l\'autre. En bas, les cartes du grimoire.','Une seule plante est sur les deux planches : touche-la, en haut ou en bas.','La loupe écarte des plantes sur chaque planche.']},
-  faussaire:{nom:'Le faussaire',texte:'Il a glissé un mensonge dans chaque fiche d\'herbier. Démasque-le.',mult:2,regle:['Chaque fiche porte quatre étiquettes. Une seule est fausse : touche-la.','Dix fiches, et le temps file un peu.','La loupe valide deux étiquettes vraies.']},
-  verriere:{nom:'La verrière',texte:'Réunis trois plantes de la même famille pour faire éclater leurs bulles.',mult:1,regle:['Glisse le doigt pour viser, relâche pour tirer. Les murs font ricocher la bulle.','Trois bulles de la même famille qui se touchent éclatent. Celles qui ne tiennent plus au toit tombent avec.','Touche la bulle « Ensuite » pour l\'échanger avec celle du canon.','Le temps presse : à chaque fois que la jauge se vide, le toit descend. Une bulle sous la ligne rouge coûte un cœur.','La loupe fait briller la famille à viser.']},
-  cloche:{nom:'La cloche',texte:'Deux cartes se retournent. Même famille ? Frappe la cloche !',mult:1.5,regle:['Deux piles se retournent ensemble, à intervalles réguliers.','Si les deux plantes sont de la même famille, frappe la cloche avant les cartes suivantes. Sinon, ne touche à rien.','Une fausse alerte ou une paire manquée coûte un cœur.','La loupe écrit les deux familles.']}};
-/* Les bonus, choisis un par un avec elle (essai-60). SERIE, VITE, DURE et CHUTE s'ajoutent tout de suite au lot ; PARFAIT et GRILLE à la fin, avant la difficulté.
+  averse:{nom:'L\'averse',texte:'Des cartes tombent du ciel. Envoie-les dans le bon panier.',dif:'Facile',mult:1,regle:['Touche la gauche ou la droite pour envoyer la carte dans ce panier.','Trois tris, huit cartes chacun au plus. Trois erreurs, et l\'averse s\'arrête.','La loupe montre le bon panier.']},
+  echoppe:{nom:'L\'échoppe',texte:'Des clients pressés à l\'étal. Sers-les avant qu\'ils partent.',dif:'Facile',mult:1,regle:['Le client entouré d\'or parle : touche la plante qu\'il demande.','Touche un autre client pour le servir avant.','Quand il parle de couleur, les images se cachent : il reste les noms.','La loupe garde trois plantes possibles.']},
+  carre:{nom:'Le carré secret',texte:'Aide-toi des chiffres pour retrouver toutes les plantes demandées.',dif:'Difficile',mult:3,regle:['Un chiffre compte les plantes cherchées dans les huit cases autour de lui.','Touche une plante pour la cueillir. Avec « Écarter », tu notes celles que tu élimines.','La loupe révèle une case, sans pièce.']},
+  jumelles:{nom:'Les jumelles',texte:'Deux planches de plantes. Une seule est sur les deux.',dif:'Moyen',mult:1.5,regle:['En haut, de vraies photos, qui changent d\'une fois à l\'autre. En bas, les cartes du grimoire.','Une seule plante est sur les deux planches : touche-la, en haut ou en bas.','La loupe écarte des plantes sur chaque planche.']},
+  faussaire:{nom:'Le faussaire',texte:'Il a glissé un mensonge dans chaque fiche d\'herbier. Démasque-le.',dif:'Difficile',mult:2,regle:['Chaque fiche porte quatre étiquettes. Une seule est fausse : touche-la.','Dix fiches, et le temps file un peu.','La loupe valide deux étiquettes vraies.']},
+  verriere:{nom:'La verrière',texte:'Réunis trois plantes de la même famille pour faire éclater leurs bulles.',dif:'Moyen',mult:1.5,regle:['Glisse le doigt pour viser, relâche pour tirer. Les murs font ricocher la bulle.','Trois bulles de la même famille qui se touchent éclatent. Celles qui ne tiennent plus au toit tombent avec.','Touche la bulle « Ensuite » pour l\'échanger avec celle du canon.','Le temps presse : à chaque fois que la jauge se vide, le toit descend. Une bulle sous la ligne rouge coûte un cœur.','La loupe fait briller la famille à viser.']},
+  cloche:{nom:'La cloche',texte:'Deux cartes se retournent. Même famille ? Frappe la cloche !',dif:'Moyen',mult:2.5,regle:['Deux piles se retournent ensemble, à intervalles réguliers.','Si les deux plantes sont de la même famille, frappe la cloche avant les cartes suivantes. Sinon, ne touche à rien.','Une fausse alerte ou une paire manquée coûte un cœur.','La loupe écrit les deux familles.']}};
+/* Les bonus, choisis un par un avec elle (essai-60). SERIE, VITE, DURE et CHUTE s'ajoutent tout de suite au lot ; PARFAIT et GRILLE à la fin, avant le multiplicateur.
    Une réponse trouvée avec la loupe vaut sa pièce, mais aucun bonus. */
 const SERIE=1,VITE=.5,DURE=.5,CHUTE=.5,PARFAIT=2,GRILLE=2;
 const BONUS={averse:[],echoppe:['Client servi avant la moitié de sa patience : +0,5 pièce.','Demande à deux conditions à la fois : +0,5 pièce.'],carre:['Grille finie : +2 pièces, à la fin.'],jumelles:['Réponse rapide, dans le premier tiers du temps : +0,5 pièce.'],faussaire:['Réponse rapide, dans le premier tiers du temps : +0,5 pièce.'],verriere:['Un éclat qui fait tomber d\'autres bulles : +0,5 pièce.'],cloche:['Cloche frappée dans le premier tiers du temps : +0,5 pièce.']};
@@ -21,12 +22,12 @@ function jx(id){
   j.n??=0;j.niv??=1;j.las??=0;/* j.rec, l'ancien record, reste dans les sauvegardes sans servir */
   return j;
 }
-/* Pourcentage de la prochaine partie.
-   Seule une partie terminée, gagnée ou perdue, repose les autres jeux. */
+/* Pourcentage de la prochaine partie. Une partie fatigue son jeu d'un cran ; chaque partie terminée ailleurs, gagnée ou perdue, le repose d'un demi-cran.
+   Alterner deux jeux finit donc par les fatiguer tous les deux ; à trois jeux, le plein tarif tient sans fin. */
 const tarifs=[100,100,100,100,85,70,55,40,25,10];
-const taux_=id=>tarifs[jx(id).las]??0;
+const taux_=id=>tarifs[Math.floor(jx(id).las)]??0;
 const foisJeu=x=>'×'+String(x).replace('.',',');
-const difficulte=j=>({1:'Facile',1.5:'Moyen',2:'Difficile'})[j.mult]+' · '+foisJeu(j.mult);
+const difficulte=j=>`${j.dif} · ${foisJeu(j.mult)}`;
 /* Une pièce par bonne réponse, une demie en moins par mauvaise réponse, dans tous les jeux. bonus : [[nom, pièces]], ceux de cette réponse.
    PJ.serie compte les bonnes réponses d'affilée ; une erreur ou un cœur perdu la remet à zéro. aidee : trouvée avec la loupe, donc ni bonus ni série.
    Le lot peut passer sous zéro en cours de partie, pour que le compte reste exact ; on affiche et on paie zéro au minimum. */
@@ -44,7 +45,7 @@ function payer({id,lot},ms=0,terminee=true){
   const j=jx(id),f=taux_(id),mult=JEUX[id].mult,net=gainJeu(id,lot),d=aujourdhui();
   if(!terminee&&lot<=0)return{f,mult,net,lot:lotJ(lot)};
   j.las++;j.n++;
-  if(terminee)for(const k of Object.keys(JEUX))if(k!==id&&jx(k).las>0)jx(k).las--;
+  if(terminee)for(const k of Object.keys(JEUX))if(k!==id)jx(k).las=Math.max(0,jx(k).las-.5);
   JA.pieces+=net;JA.gagnees+=net;
   if(JA.jour?.d!==d)JA.jour={d,ms:0,p:0,n:0};JA.jour.ms+=ms;JA.jour.p+=net;JA.jour.n++;garderJ();return{f,mult,net,lot:lotJ(lot)};
 }
@@ -89,14 +90,14 @@ function manqueJ(id){
 }
 function vueJeux(){
   avancerTout();const l=Object.entries(JEUX).sort((a,b)=>a[1].mult-b[1].mult),ouverts=TRIS.filter(t=>lu(t.ch)).length;
-  return`<div class="barre"><a class="rond" href="#/jardin" data-retour aria-label="Retour">${I('retour')}</a><div class="jbourse"><span class="pilule">${I('piece')}<b>${JA.pieces}</b></span></div></div><h1 class="titre">Mini-jeux</h1><p class="intro">${typo('Dans tous les jeux, une bonne réponse donne 1 pièce et une mauvaise en retire une demie, sans toucher à ta bourse. Des bonus s’y ajoutent : ils sont écrits dans la règle de chaque jeu. Les jeux difficiles multiplient ce total à la fin. Les gains baissent dès la 5ᵉ partie du même jeu. Après la 10ᵉ, un jeu ne rapporte plus de pièces. Pour qu’un jeu redonne des pièces, il faut jouer à d’autres jeux.')}</p>
+  return`<div class="barre"><a class="rond" href="#/jardin" data-retour aria-label="Retour">${I('retour')}</a><div class="jbourse"><span class="pilule">${I('piece')}<b>${JA.pieces}</b></span></div></div><h1 class="titre">Mini-jeux</h1><p class="intro">${typo('Dans tous les jeux, une bonne réponse donne 1 pièce et une mauvaise en retire une demie, sans toucher à ta bourse. Des bonus s’y ajoutent : ils sont écrits dans la règle de chaque jeu. Les jeux longs ou difficiles multiplient ce total à la fin. Les gains baissent dès la 5ᵉ partie du même jeu. Après la 10ᵉ, un jeu ne rapporte plus de pièces. Deux parties terminées ailleurs le reposent d’un cran : en variant entre trois jeux, tu gardes le plein tarif.')}</p>
   ${l.map(([k,j])=>{const f=taux_(k),q=manqueJ(k);return`<a class="feuille affiche ${q?'j-ferme':''}" href="#/jeu/${k}"><img src="img/jardin/jeu-${k}.webp" alt=""><div class="aff"><div><h2>${typo(j.nom)}</h2><p>${typo(j.texte)}</p></div><p class="j-difficulte">${difficulte(j)}</p>${q?`<p class="petit">${typo(q)}</p>`:`<div class="terre"><div class="jauge ${f<100?'lasse':''}"><i style="width:${f}%"></i></div><span>${f===100?'Plein tarif':f?`${f} % des gains`:'0 pièce'}</span></div>`}</div></a>`}).join('')}
   <p class="intro">${typo(`Tes lectures comptent : ${pl(ouverts,'tri ouvert','tris ouverts')} sur ${TRIS.length} dans L'averse, et de nouvelles demandes à l'échoppe à chaque chapitre lu.`)}</p>`;
 }
 function vueJeu(id){
   const j=JEUX[id];if(!j)return vueJeux();stopJ();const f=taux_(id),e=jx(id),k=D.size,q=manqueJ(id),S=!q&&preparer(id);
   return`<div class="barre"><a class="rond" href="#/jeux" data-retour aria-label="Retour">${I('retour')}</a></div><section class="feuille seuil"><img src="img/jardin/affiche-${id}.webp" alt="" width="900" height="400"><h2>${typo(j.nom)}</h2>${q?`<p><b>${typo(q)}</b></p>`:''}<details class="pz-regles" ${e.n<2?'open':''}><summary>Règle du jeu</summary><ul>${j.regle.map(r=>`<li>${typo(r)}</li>`).join('')}</ul><h3>Les bonus</h3><ul>${bonusJ(id).map(r=>`<li>${typo(r)}</li>`).join('')}</ul></details><p class="petit">${typo(`${difficulte(j)}. Les pièces gagnées pendant la partie sont multipliées à la fin : 10 pièces deviennent ${j.mult*10}.`)}</p>
-  ${f<100?`<p>${typo(`${f?`Tu gagneras ${f} % des pièces.`:'Tu joues pour le plaisir, sans gagner de pièces.'} Pour retrouver le plein tarif, termine encore ${pl(e.las-3,'partie')} sur d’autres jeux.`)}</p>`:''}
+  ${f<100?`<p>${typo(`${f?`Tu gagneras ${f} % des pièces.`:'Tu joues pour le plaisir, sans gagner de pièces.'} Pour retrouver le plein tarif, termine encore ${pl(Math.ceil(2*e.las-7),'partie')} sur d’autres jeux.`)}</p>`:''}
   ${!q&&k<6?`<p class="petit">${typo(`Pour jouer avec six plantes, les mini-jeux te prêtent ${pl(6-k,'carte')}. Ton deck reste intact.`)}</p>`:''}</section>
   ${q?'<div class="compte"><a class="bouton" href="#/jeux">Autres jeux</a></div>':`<h2 class="groupe">Avant de jouer</h2>${ficheJ(id,S)}<div class="compte"><button class="bouton" data-jouer="${id}">Jouer</button></div>`}`;
 }
@@ -159,8 +160,8 @@ function perdreVie(){PJ.vies--;PJ.serie=0;majBarre();navigator.vibrate?.([18,50,
 function finir(gagne,titre){
   const S=PJ,id=S.id;if(S.fini)return;S.fini=true;cancelAnimationFrame(S.raf);const parfait=gagne&&!S.fautes.size,e=jx(id),prime=[gagne&&id==='carre'&&['grille finie',GRILLE],parfait&&['sans-faute',PARFAIT]].filter(Boolean),base=S.lot=lotJ(S.lot);for(const x of prime)S.lot+=x[1];const r=payer(S,dureeP(S),!titre),av=e.niv;
   /* Une partie arrêtée en route ne dit rien du niveau. */
-  if(titre);else if(gagne&&S.vies>=2)e.niv=Math.min(6,e.niv+1);else if(!gagne&&S.fait<.5)e.niv=Math.max(1,e.niv-1);garderJ();document.body.classList.remove('enjeu');
-  BILAN={id,gagne,titre,parfait,prime,base,...r,niv:e.niv,av,L:[...S.fautes.values()].slice(0,12),vus:[]};garderB();PJ=null;
+  if(titre);else if(gagne&&S.vies>=2)e.niv=Math.min(6,e.niv+1);else if(!gagne&&S.fait<.5)e.niv=Math.max(1,e.niv-1);if(parfait)(JA.stats.parfait??={})[id]=(JA.stats.parfait[id]||0)+1;garderJ();document.body.classList.remove('enjeu');
+  BILAN={id,gagne,titre,parfait,prime,base,...r,niv:e.niv,av,L:[...S.fautes.values()].slice(0,12),vus:[]};garderB();PJ=null;badges();
   /* Le bilan a sa propre adresse : on y revient après avoir lu une fiche. */
   history.replaceState(history.state,'','#/bilan');$('#vue').innerHTML=vueBilan();scrollTo(0,0);placer();
 }

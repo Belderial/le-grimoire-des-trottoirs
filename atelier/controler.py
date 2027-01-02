@@ -24,6 +24,7 @@ def controler():
         for k in('fleur','fruit','recolte','visible'):e(len(set(p[k]))==len(p[k]) and all(m in range(1,13) for m in p[k]),i,'mois :',k,p[k])
         for d in('cartes','feux','vignettes','pousses'):e(img(f'{d}/{i}'),i,'image manquante :',d)
         e(p.get('sansphoto') or img('photos/'+i),i,'photo du Museum manquante')
+        e(not p.get('mare') or 'eau' in p['milieux'],i,'mare sans le milieu eau');e('aq' not in p['car'].get('p',[]) or p.get('mare'),i,'aquatique, mais sans mare : atelier/mare.py')
         for x in p.get('photos',[]):e(img('photos/'+x['f']) and x.get('par') and x.get('lic') and x.get('src') and x.get('cadre'),i,'photo sans fichier ou sans credit :',x.get('f'))
     for f in F:e(f['groupe'] in gr and f['dessin'] in dessins and (not f.get('guide') or f['guide'] in gui) and any(p['famille']==f['nom'] for p in P),'famille mal reliee :',f['nom'])
     for x in GL:e(len(x)<3 or not x[2] or x[2] in gui,'glossaire, guide inconnu :',x[0])

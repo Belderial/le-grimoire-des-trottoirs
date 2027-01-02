@@ -5,8 +5,9 @@
 ## Le personnage
 
 - `perso.js`, `perso.css` (classes en `pz-`). Tout est dans JA, avec le jardin : `perso` (nom, voie, look, porte), `xp`, `pts`, `badges`, `objets`, `quiz`, `merle`. L'onglet RPG a trois volets : personnage (`#/perso`), jardin (`#/jardin`), quêtes (`#/quetes`).
-- Talents de l'essai-39, à sa demande, tous pour le jardin, pour ne plus aider à éviter d'apprendre dans les mini-jeux. Avantages faibles, par point : `main` Main verte (0,3 point de qualité), `sagesse` Négoce (1 % de pièces), `vigueur` Gigantisme (0,5 point de chances de géante), `ruse` Défense (1,5 % d'attaques évitées), `agilite` Sobriété (0,75 % d'eau). Les clés sont celles des anciens talents et ne changent pas.
-- Cinq talents, vingt au plus. Une récolte nourrit le talent de sa plante (`talentDe`), quinze crans au plus par cette voie. Une médaille donne 1, 2, 3 ou 5 points à placer. Le nom d'une quête sert de clé à sa médaille : ne jamais le changer.
+- Cinq talents, tous pour le jardin, pour ne jamais dispenser d'apprendre dans les mini-jeux. Depuis l'essai-76, à sa demande, ils comptent sur cent (`PMAX`), avec le même maximum qu'avant sur vingt. Par point : `main` Main verte 0,06 point de qualité, `sagesse` Négoce 0,2 % de pièces, `vigueur` Gigantisme 0,1 point de chances de géante, `ruse` Défense 0,3 % d'attaques évitées, `agilite` Sobriété 0,15 % d'eau. Les clés datent des premiers talents et ne changent pas.
+- Une récolte nourrit le talent de sa plante (`talentDe`), cinquante crans au plus (`XPMAX`). Une médaille donne 1, 2, 3 ou 5 points, placés par cinq (`lotP`). Les quêtes valent 250 points en tout, juste ce que les cinq talents peuvent recevoir au-delà des récoltes : **ne pas dépasser**. La voie vaut 10 points, les objets 5 à 15.
+- Migration v11 : chaque point déjà placé en vaut cinq, et la médaille « Talents sur cent » (`don`) équilibre le compte.
 - Niveaux et titres (« Graine », « Germe ») retirés à sa demande à l'essai-37. `partsP` dit d'où vient chaque point : les médailles les plus anciennes paient d'abord, rien n'est enregistré en plus. `navigation()` rafraîchit aussi les chiffres des volets, sauf la barre du grimoire (`.pg-volets`).
 - Un objet : une entrée dans `OBJETS`, avec son dessin dans le cadre commun de 200 x 290. Les effets spéciaux passent par `porte('id')`.
 - Essai-56 : la loupe de laiton (`verre`) est supprimée et remboursée (migration v8). Le chat noir baisse le prix des statues de 25 % (`prixStatue`) et ne touche plus aux pertes du quiz. La barre d'un talent montre l'expérience des récoltes vers le prochain point, pas son niveau : c'est écrit dessous.
@@ -15,9 +16,10 @@
 - Corrections : `corriger()` arrête le jeu jusqu'à « Continuer ». Bilan : adresse `#/bilan`, gardé le temps de la session.
 - Essai : `atelier/outils/essai_perso.py [commit]`.
 
-- Équilibre (essai-22, « assez long et coûteux ») : un cran de talent demande 40 points d'expérience puis 30 de plus à chaque fois, placer un point de médaille coûte `prixPoint` pièces, les objets valent le double de l'essai-20. `versPalier` traduit les anciens points sans perdre un cran. Toute nouvelle échelle doit passer par `migrer` de la même façon.
+- Équilibre : un cran de talent demande 6 points d'expérience, puis un de plus à chaque fois ; placer un point coûte `prixPoint` pièces, de 5 à 104. `versPalier` et `palierV` lisent les deux échelles d'avant. Toute nouvelle échelle passe par `migrer`.
 - Sauter le quiz du jour, ou ne lire aucune page nouvelle des guides, coûte des pièces (`verifierQuiz`, `JA.quiz`, `JA.lect`). Quand tout est lu, la lecture ne coûte plus rien. `lectureFaite` exige un chapitre lu aujourd'hui, encore coché, et qui ne l'était pas hier (`JA.lect.hier`).
 
+- **Quêtes** (`quetes.js`) : 99, quatre difficultés, quatre thèmes (`THEMES_Q`). Une ligne par quête, `trouve(niveau, nom, énoncé, test, but)` pour celles du deck : le test sert aussi à montrer les plantes qui comptent (`ouvrirQuete`). Cent cinquante quêtes au plus, c'est sa limite. Ajouter les siennes à chaque nouveauté (cartes, objet, mini-jeu), en gardant 250 points en tout : baisser ou retirer une ancienne si besoin. Une quête retirée laisse sa médaille et ses points. « Face à face » lit les sosies des cartes (`paires`).
 - Médailles (essai-38) : `revoirMedailles` reprend celles des quêtes « Trouve… » et « Réunis… » qui ne sont plus remplies, seulement après un retrait ou une correction de trouvaille, et une fois à la mise à jour (`JA.revu`). Une nouvelle quête sur le deck doit commencer par un de ces deux mots. Les points placés restent, les médailles suivantes les remboursent. Essai : `essai_medailles.py`, qui part toujours de l’essai-37 (`d8dc4ae`), la dernière version sans `JA.revu`.
 
 ## Trouvailles et récoltes

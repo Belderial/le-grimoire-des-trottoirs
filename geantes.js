@@ -33,7 +33,7 @@ function possiblesG(){
 /* --- les chances : l'entretien des quatre plantes, en moyenne, puis ce qui compte pour tout l'essai --- */
 function pointsG(L){
   const p=P[L[0].p.id],m=f=>L.reduce((s,t)=>s+f(t.p),0)/4;
-  return[[10,'Au départ'],[m(q=>q.soif?0:8),'Jamais eu soif'],[m(q=>q.inf?0:4),'Sans pucerons'],[m(q=>q.fert?4:0),'Purin d\'ortie'],[m(q=>q.vers?2:0),'Vers de terre'],[m(q=>Math.min(4,(q.quiz||0)*2/3)),'Quiz du jour'],[saison(p)?3:0,'De saison'],[6*(L[0].p.geant?.c||0),'Compost'],[.5*talent('vigueur'),TALENTS.vigueur?.nom]].filter(x=>x[0]);
+  return[[10,'Au départ'],[m(q=>q.soif?0:8),'Jamais eu soif'],[m(q=>q.inf?0:4),'Sans pucerons'],[m(q=>q.fert?4:0),'Purin d\'ortie'],[m(q=>q.vers?2:0),'Vers de terre'],[m(q=>Math.min(4,(q.quiz||0)*2/3)),'Quiz du jour'],[saison(p)?3:0,'De saison'],[6*(L[0].p.geant?.c||0),'Compost'],[.1*talent('vigueur'),TALENTS.vigueur?.nom]].filter(x=>x[0]);
 }
 const chanceG=L=>Math.min(1,pointsG(L).reduce((s,x)=>s+x[0],0)/100);
 const pourG=L=>`${Math.round(100*chanceG(L))} %`;

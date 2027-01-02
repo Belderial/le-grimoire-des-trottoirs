@@ -176,7 +176,7 @@ function bandeau(t,b,f){const x=$('#bandeau');x.innerHTML=`<span>${typo(t)}</spa
 /* --- gestes --- */
 document.addEventListener('click',e=>{const o=e.target.closest('#menu a');if(o&&o.getAttribute('href')===(location.hash||'#/')){e.preventDefault();return scrollTo({top:0,behavior:scrollY<4000?'smooth':'auto'})}
   const t=e.target.closest('button,[data-retour]');if(!t)return;const d=t.dataset;
-  if(gesteTest(d)||gesteProgres(d)||gesteJeux(d)||gesteJardin(d)||gesteQuiz(d)||gesteIdentifier(d)||gesteTrouvailles(d)||gestePerso(d)||gestePlan(d))return;
+  if(gesteTest(d)||gesteProgres(d)||gesteJeux(d)||gesteJardin(d)||gesteQuiz(d)||gesteIdentifier(d)||gesteTrouvailles(d)||gestePerso(d)||gesteQuetes(d)||gestePlan(d))return;
   if(d.lu)marquer(d.lu,!LU.has(d.lu));
   else if(d.quizguide||d.favori)choisirGuide(d.quizguide||d.favori,d.quizguide?'quiz':'favori');
   else if('trig' in d){const f=filtresG[G];f.favoris=!f.favoris;t.setAttribute('aria-pressed',String(f.favoris));actualiserGuides()}

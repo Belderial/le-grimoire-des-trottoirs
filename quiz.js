@@ -80,9 +80,21 @@ function reglerQuiz(n){
   }
   return true;
 }
+/* --- un chapitre au quiz pour trois pages lues ---
+   Un chapitre compte dès qu'une de ses questions a eu sa réponse. S'il en manque, une nouvelle page ne peut pas être marquée lue. */
+const commences=()=>new Set([...RV.keys()].filter(i=>i[0]==='b'&&actif_(i)).map(i=>i.split(':')[1])),auQuiz=()=>commences().size;
+const pagesLues=()=>GUIDES().filter(g=>LU.has(g.id)).length,fautQuiz=()=>Math.max(0,Math.floor(pagesLues()/3)-auQuiz());
+/* Les chapitres choisis, mais dont aucune question n'a encore eu de réponse. */
+const enAttenteQ=()=>{const c=commences();return[...CHOIXG.values()].filter(x=>x.quiz&&!c.has(x.id)&&questionsDe(x.id).length)};
+function texteFaut(){
+  const n=fautQuiz(),p=pagesLues(),a=auQuiz();if(!n)return'';
+  return`${p} pages lues demandent ${pl(Math.floor(p/3),'chapitre')} au quiz, et tu en as ${a||'aucun'}. ${enAttenteQ().length>=n?'Réponds à une question d\'un chapitre déjà choisi.':'Ajoute un chapitre au quiz, puis réponds à une de ses questions.'}`;
+}
 /* --- une séance --- */
 function etatPaquet(d){
-  const J=jourN(),I=paquet(d),deja=[...RV.values()].filter(e=>e.id[0]===PAQ[d].l&&e.p===J&&actif_(e.id)).length,vues=I.map(i=>RV.get(i.id)),dus=I.filter((_,k)=>vues[k]?.d<=J),neufs=I.filter((_,k)=>!vues[k]);
+  const J=jourN(),I=paquet(d),deja=[...RV.values()].filter(e=>e.id[0]===PAQ[d].l&&e.p===J&&actif_(e.id)).length,vues=I.map(i=>RV.get(i.id)),dus=I.filter((_,k)=>vues[k]?.d<=J);let neufs=I.filter((_,k)=>!vues[k]);
+  /* La première question des chapitres pas encore commencés passe devant : c'est elle qui débloque la lecture. */
+  if(d==='botanique'){const c=commences(),a=neufs.filter(i=>!c.has(i.p)&&c.add(i.p));neufs=[...a,...neufs.filter(i=>!a.includes(i))]}
   return{J,I,dus,neufs,deja,auj:neufs.slice(0,Math.max(0,parJour()-deja)),lunes:[0,1,2,3].map(k=>vues.filter(e=>lune(e)===k).length),suite:Math.min(...vues.filter(e=>e&&e.d>J).map(e=>e.d))-J};
 }
 function seance(d,plus){
@@ -130,7 +142,7 @@ function vueQuiz(d){
   if(!PAQ[d]){if(SE?.fin)SE=null;
     return `<h1 class="titre">Quiz</h1><p class="intro">Jusqu’à ${parJour()} nouvelles questions par jour et par paquet. Les révisions s’ajoutent quand elles sont dues. L’entraînement libre ne modifie ni tes progrès ni tes dates de révision.</p>${ligneQuiz()}
     ${Object.entries(PAQ).map(([k,q])=>{const e=etatPaquet(k),n=e.dus.length+e.auj.length,cours=SE&&SE.d===k&&!SE.fin&&SE.J===e.J;
-      return `<section class="feuille paquet"><div class="tete">${I(q.icone,'i gros')}<div><h2>${q.titre}</h2><p>${typo(q.texte)}</p></div></div>
+      return `<section class="feuille paquet"><div class="tete">${I(q.icone,'i gros')}<div><h2>${q.titre}</h2><p>${typo(q.texte)}</p></div></div>${k==='botanique'&&fautQuiz()?`<p class="petit">${typo(texteFaut())}</p>`:''}
       ${!e.I.length?`<p class="petit">${typo(q.vide)}</p><div><a class="bouton doux" href="${q.ou[0]}">${q.ou[1]}</a></div>`:`<ul class="lunes">${e.lunes.map((x,i)=>`<li>${LSVG(i)}<b>${x}</b><span>${LUNES[i]}${x>1&&i!==2?'s':''}</span></li>`).join('')}</ul>
       ${e.deja?`<p class="petit">${pl(e.deja,'nouvelle question découverte','nouvelles questions découvertes')} aujourd’hui</p>`:''}
       ${n||cours?`<div class="ligne"><a class="bouton" href="#/quiz/${k}">${cours?'Reprendre':'Commencer'}</a><p class="petit">${cours?`Encore ${pl(SE.file.length+1,'question')}`:[e.dus.length&&`${e.dus.length} à revoir`,e.auj.length&&pl(e.auj.length,'nouvelle')].filter(Boolean).join(', ')}</p></div>`:`<p>${typo(`Tout est à jour. ${isFinite(e.suite)?`Prochaine révision ${e.suite===1?'demain':`dans ${duree(e.suite)}`}.`:''}`)}</p>${e.neufs.length?`<div><button class="bouton doux" data-plus="${k}">${pl(Math.min(parJour(),e.neufs.length),'nouvelle')} de plus</button></div>`:''}`}`}
@@ -183,27 +195,35 @@ async function choisirGuide(id,cle){
   CHOIXG.set(id,x);
   try{await tx('choixGuides','readwrite',s=>s.put(x))}
   catch(err){if(CHOIXG.get(id)===x){if(e)CHOIXG.set(id,e);else CHOIXG.delete(id)}rate(err)}
-  if(cle==='quiz'){actualiserSeances();navigation()}
-  actualiserGuides()
+  if(cle==='quiz'){
+    actualiserSeances();
+    /* Une séance déjà ouverte reçoit la première question du chapitre ajouté. */
+    const q=x.quiz&&SE&&!SE.fin&&SE.d==='botanique'&&!commences().has(id)&&questionsDe(id)[0];if(q&&!RV.has(q.id)&&SE.it.id!==q.id&&!SE.file.some(i=>i.id===q.id)){SE.file.unshift(q);SE.total++}
+    navigation()
+  }
+  const f=$('#fin');if(f&&location.hash==='#/guide/'+id)f.outerHTML=pied_(id);actualiserGuides()
 }
 /* --- chapitres lus --- */
 let guet=null,delaiLu=0;const refus=new Set();
-const pied_=id=>{const l=LU.get(id);return `<p class="fin-lu" id="fin">${l?`<span>${I('coche')}Lu le ${jourDe(l.quand)}</span>`:''}<button class="puce" data-lu="${id}">${l?'Marquer comme non lu':'Marquer comme lu'}</button></p>`};
+const pied_=id=>{const l=LU.get(id);
+  if(!l&&fautQuiz()){const e=enAttenteQ().length,ici=!CHOIXG.get(id)?.quiz&&questionsDe(id).length;return`<div class="feuille bloque" id="fin"><p>${I('boule')}<span>${typo(texteFaut())}</span></p><div class="actions">${e<fautQuiz()&&ici?`<button class="bouton" data-quizguide="${id}">Mettre ce chapitre au quiz</button>`:''}<a class="bouton ${e<fautQuiz()&&ici?'doux':''}" href="#/quiz">Ouvrir le quiz</a></div></div>`}
+  return `<p class="fin-lu" id="fin">${l?`<span>${I('coche')}Lu le ${jourDe(l.quand)}</span>`:''}<button class="puce" data-lu="${id}">${l?'Marquer comme non lu':'Marquer comme lu'}</button></p>`};
 async function marquer(id,oui){
   verifierQuiz();
+  if(oui&&!LU.has(id)&&fautQuiz())return mot(`Avant une autre page, il te faut ${fautQuiz()>1?`${fautQuiz()} chapitres`:'un chapitre'} de plus au quiz.`);
   const x={id,quand:new Date().toISOString()},a=LU.get(id),avant=lectureFaite();
   try{await tx('lus','readwrite',s=>oui?s.put(x):s.delete(id))}
   catch(err){return rate(err)}
   if(oui){
     LU.set(id,x);refus.delete(id);
     compterLecture();
-    mot(`Page lue.${!avant&&lectureFaite()?' Lecture du jour faite.':''}`)
+    mot(`Page lue.${!avant&&lectureFaite()?' Lecture du jour faite.':''}`);badges();
   }else{LU.delete(id);refus.add(id);retenirHier(a);compterLecture();if(avant&&!lectureFaite())mot('Page non lue. La lecture du jour est à refaire.')}
   const f=$('#fin');if(f&&location.hash==='#/guide/'+id)f.outerHTML=pied_(id);actualiserGuides();navigation();
 }
 /* Un chapitre est lu quand sa fin reste un instant à l'écran. */
 function guetter(id){
-  guet?.disconnect();clearTimeout(delaiLu);const f=$('#fin');if(!id||!f||LU.has(id))return;
+  guet?.disconnect();clearTimeout(delaiLu);const f=$('#fin');if(!id||!f||LU.has(id)||fautQuiz())return;
   refus.delete(id);
   guet=new IntersectionObserver(l=>{clearTimeout(delaiLu);if(l.at(-1).isIntersecting)delaiLu=setTimeout(()=>{guet.disconnect();if(f.isConnected&&!LU.has(id)&&!refus.has(id))marquer(id,true)},fond()<80?8000:900)},{rootMargin:'0px 0px -66px 0px'});guet.observe(f);
 }

@@ -74,7 +74,7 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     assert E("async()=>{const c=(await tx('copies','readonly',s=>s.getAll())).at(-1);return c.revisions.length===13&&c.jeu[0].jour.p===117}")
     aller('jeux')
     assert E("!(/niveau|117|min de jeu/i.test(document.querySelector('#vue').innerText))")
-    assert E("['averse','carre','echoppe','jumelles','faussaire'].map(k=>gainJeu(k,10)).join()==='15,10,15,15,20'")
+    assert E("['averse','carre','echoppe','jumelles','faussaire'].map(k=>gainJeu(k,10)).join()==='10,30,10,15,20'")
     assert E("""()=>{
       for(const p of C.plantes){
         const j=questionsJ(p);

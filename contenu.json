@@ -1,7 +1,7 @@
 {
- "version": "essai-75",
+ "version": "essai-76",
  "date": "2027-01-02",
- "nouveautes": "Une révision du code : les messages se voient par-dessus les fenêtres, « Récolter » est bien plus rapide, et une dizaine de petits défauts sont corrigés.",
+ "nouveautes": "Les règles revues avec toi : quêtes refaites, talents comptés sur cent, mini-jeux payés plus justement, et un chapitre au quiz pour trois chapitres lus.",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -6359,6 +6359,7 @@
      ]
     }
    ],
+   "mare": true,
    "cadre": [
     900,
     598
@@ -10367,7 +10368,8 @@
    ],
    "guide": "promenades",
    "genre": "m",
-   "bout": "r"
+   "bout": "r",
+   "mare": true
   },
   {
    "id": "potentilla-reptans",
@@ -15643,7 +15645,8 @@
    ],
    "guide": "menthes",
    "genre": "f",
-   "bout": "s"
+   "bout": "s",
+   "mare": true
   },
   {
    "id": "origanum-vulgare",
@@ -16534,6 +16537,7 @@
    "guide": "grimpantes",
    "genre": "m",
    "bout": "r",
+   "mare": true,
    "cadre": [
     900,
     598
@@ -17447,7 +17451,8 @@
    ],
    "guide": "grimpantes",
    "genre": "f",
-   "bout": "b"
+   "bout": "b",
+   "mare": true
   },
   {
    "id": "mercurialis-annua",
@@ -18200,7 +18205,8 @@
    ],
    "guide": "boutons",
    "genre": "f",
-   "bout": "s"
+   "bout": "s",
+   "mare": true
   },
   {
    "id": "lactuca-virosa",
@@ -18489,7 +18495,8 @@
    ],
    "guide": "grimpantes",
    "genre": "m",
-   "bout": "r"
+   "bout": "r",
+   "mare": true
   },
   {
    "id": "solanum-pseudocapsicum",
@@ -21725,6 +21732,7 @@
    ],
    "genre": "f",
    "bout": "s",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -22043,7 +22051,8 @@
      ]
     }
    ],
-   "genre": "f"
+   "genre": "f",
+   "mare": true
   },
   {
    "id": "rumex-acetosella",
@@ -24719,7 +24728,8 @@
      ]
     }
    ],
-   "genre": "f"
+   "genre": "f",
+   "mare": true
   },
   {
    "id": "ajuga-reptans",
@@ -29933,6 +29943,7 @@
    ],
    "genre": "m",
    "bout": "r",
+   "mare": true,
    "cadre": [
     598,
     900
@@ -30225,6 +30236,7 @@
    ],
    "genre": "f",
    "bout": "r",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -30366,6 +30378,7 @@
     }
    ],
    "genre": "m",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -32194,6 +32207,7 @@
      ]
     }
    ],
+   "mare": true,
    "cadre": [
     900,
     675
@@ -33045,6 +33059,7 @@
    ],
    "genre": "m",
    "bout": "f",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -33174,7 +33189,8 @@
     }
    ],
    "genre": "m",
-   "bout": "f"
+   "bout": "f",
+   "mare": true
   },
   {
    "id": "sedum-brevifolium",
@@ -34299,7 +34315,8 @@
     }
    ],
    "genre": "m",
-   "bout": "f"
+   "bout": "f",
+   "mare": true
   },
   {
    "id": "egeria-densa",
@@ -34419,6 +34436,7 @@
      ]
     }
    ],
+   "mare": true,
    "cadre": [
     900,
     675
@@ -34557,7 +34575,8 @@
     }
    ],
    "genre": "f",
-   "bout": "f"
+   "bout": "f",
+   "mare": true
   },
   {
    "id": "vallisneria-spiralis",
@@ -34683,6 +34702,7 @@
    ],
    "genre": "f",
    "bout": "s",
+   "mare": true,
    "cadre": [
     900,
     598
@@ -34824,7 +34844,8 @@
     }
    ],
    "genre": "f",
-   "bout": "f"
+   "bout": "f",
+   "mare": true
   },
   {
    "id": "ludwigia-peploides",
@@ -34953,6 +34974,7 @@
      ]
     }
    ],
+   "mare": true,
    "cadre": [
     900,
     675
@@ -35113,7 +35135,8 @@
      ]
     }
    ],
-   "genre": "f"
+   "genre": "f",
+   "mare": true
   },
   {
    "id": "rumex-pulcher",
@@ -35410,7 +35433,8 @@
     }
    ],
    "genre": "m",
-   "bout": "t"
+   "bout": "t",
+   "mare": true
   },
   {
    "id": "ranunculus-parviflorus",
@@ -35690,7 +35714,8 @@
      ]
     }
    ],
-   "genre": "f"
+   "genre": "f",
+   "mare": true
   },
   {
    "id": "aphanes-arvensis",
@@ -38607,7 +38632,8 @@
      ]
     }
    ],
-   "genre": "m"
+   "genre": "m",
+   "mare": true
   },
   {
    "id": "juncus-glaucus",
@@ -38741,7 +38767,8 @@
      ]
     }
    ],
-   "genre": "m"
+   "genre": "m",
+   "mare": true
   },
   {
    "id": "rostraria-cristata",
@@ -39026,7 +39053,8 @@
      ]
     }
    ],
-   "genre": "f"
+   "genre": "f",
+   "mare": true
   },
   {
    "id": "carex-vulpina",
@@ -39165,7 +39193,8 @@
      ]
     }
    ],
-   "genre": "f"
+   "genre": "f",
+   "mare": true
   },
   {
    "id": "carex-flacca",
@@ -39899,6 +39928,7 @@
    ],
    "genre": "m",
    "bout": "r",
+   "mare": true,
    "cadre": [
     900,
     598
@@ -40343,6 +40373,7 @@
     }
    ],
    "genre": "m",
+   "mare": true,
    "cadre": [
     900,
     598
@@ -40493,7 +40524,8 @@
     }
    ],
    "genre": "m",
-   "bout": "r"
+   "bout": "r",
+   "mare": true
   },
   {
    "id": "anagallis-arvensis",
@@ -45725,6 +45757,7 @@
      ]
     }
    ],
+   "mare": true,
    "cadre": [
     900,
     675
@@ -45870,6 +45903,7 @@
      ]
     }
    ],
+   "mare": true,
    "cadre": [
     900,
     675
@@ -46456,6 +46490,7 @@
      ]
     }
    ],
+   "mare": true,
    "cadre": [
     900,
     675
@@ -47026,6 +47061,7 @@
      ]
     }
    ],
+   "mare": true,
    "cadre": [
     900,
     675
@@ -47463,6 +47499,7 @@
      ]
     }
    ],
+   "mare": true,
    "cadre": [
     900,
     675
@@ -48169,6 +48206,7 @@
     ]
    },
    "genre": "m",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -48309,6 +48347,7 @@
     ]
    },
    "genre": "f",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -48757,6 +48796,7 @@
    },
    "genre": "f",
    "bout": "r",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -49656,6 +49696,7 @@
     ]
    },
    "genre": "m",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -50208,6 +50249,7 @@
    },
    "genre": "f",
    "bout": "r",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -50764,6 +50806,7 @@
    },
    "genre": "f",
    "bout": "f",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -51061,6 +51104,7 @@
     ]
    },
    "genre": "f",
+   "mare": true,
    "cadre": [
     598,
     900
@@ -52195,6 +52239,7 @@
    },
    "genre": "f",
    "bout": "r",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -52759,6 +52804,7 @@
     ]
    },
    "genre": "f",
+   "mare": true,
    "cadre": [
     598,
     900
@@ -52917,6 +52963,7 @@
    },
    "genre": "f",
    "bout": "s",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -54099,6 +54146,7 @@
    },
    "genre": "m",
    "bout": "r",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -54237,6 +54285,7 @@
     ]
    },
    "genre": "m",
+   "mare": true,
    "cadre": [
     900,
     602
@@ -54391,6 +54440,7 @@
    },
    "genre": "m",
    "bout": "s",
+   "mare": true,
    "cadre": [
     900,
     598
@@ -54965,6 +55015,7 @@
     ]
    },
    "genre": "f",
+   "mare": true,
    "cadre": [
     900,
     598
@@ -56328,7 +56379,8 @@
     ]
    },
    "genre": "f",
-   "bout": "p"
+   "bout": "p",
+   "mare": true
   },
   {
    "id": "dianthus-armeria",
@@ -56625,7 +56677,8 @@
      "cp"
     ]
    },
-   "genre": "f"
+   "genre": "f",
+   "mare": true
   },
   {
    "id": "dianthus-carthusianorum",
@@ -57934,6 +57987,7 @@
     ]
    },
    "genre": "m",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -58366,6 +58420,7 @@
    },
    "genre": "f",
    "bout": "r",
+   "mare": true,
    "cadre": [
     599,
     900
@@ -58663,7 +58718,8 @@
      "cr"
     ]
    },
-   "genre": "m"
+   "genre": "m",
+   "mare": true
   },
   {
    "id": "onopordum-acanthium",
@@ -59716,7 +59772,8 @@
      "cp"
     ]
    },
-   "genre": "m"
+   "genre": "m",
+   "mare": true
   },
   {
    "id": "hypericum-humifusum",
@@ -60154,7 +60211,8 @@
      "ak"
     ]
    },
-   "genre": "f"
+   "genre": "f",
+   "mare": true
   },
   {
    "id": "veronica-chamaedrys",
@@ -62163,7 +62221,8 @@
      "ai"
     ]
    },
-   "genre": "m"
+   "genre": "m",
+   "mare": true
   },
   {
    "id": "lithospermum-officinale",
@@ -64632,7 +64691,8 @@
     ]
    },
    "genre": "f",
-   "bout": "f"
+   "bout": "f",
+   "mare": true
   },
   {
    "id": "potamogeton-crispus",
@@ -64773,7 +64833,8 @@
     ]
    },
    "genre": "m",
-   "bout": "f"
+   "bout": "f",
+   "mare": true
   },
   {
    "id": "persicaria-lapathifolia",
@@ -64927,7 +64988,8 @@
      "ta"
     ]
    },
-   "genre": "f"
+   "genre": "f",
+   "mare": true
   },
   {
    "id": "juncus-conglomeratus",
@@ -65066,7 +65128,8 @@
      "cp"
     ]
    },
-   "genre": "m"
+   "genre": "m",
+   "mare": true
   },
   {
    "id": "juncus-articulatus",
@@ -65217,7 +65280,8 @@
      "rh"
     ]
    },
-   "genre": "m"
+   "genre": "m",
+   "mare": true
   },
   {
    "id": "carex-riparia",
@@ -65363,7 +65427,8 @@
     ]
    },
    "genre": "f",
-   "bout": "r"
+   "bout": "r",
+   "mare": true
   },
   {
    "id": "carex-elata",
@@ -65507,7 +65572,8 @@
      "ak"
     ]
    },
-   "genre": "f"
+   "genre": "f",
+   "mare": true
   },
   {
    "id": "carex-hirta",
@@ -65817,7 +65883,8 @@
     ]
    },
    "genre": "f",
-   "bout": "s"
+   "bout": "s",
+   "mare": true
   },
   {
    "id": "phalaris-arundinacea",
@@ -65972,7 +66039,8 @@
     ]
    },
    "genre": "f",
-   "bout": "r"
+   "bout": "r",
+   "mare": true
   },
   {
    "id": "brachypodium-sylvaticum",
@@ -69290,6 +69358,7 @@
      ]
     }
    ],
+   "mare": true,
    "cadre": [
     900,
     675
@@ -72830,6 +72899,7 @@
      ]
     }
    ],
+   "mare": true,
    "cadre": [
     900,
     675
@@ -74165,6 +74235,7 @@
      ]
     }
    ],
+   "mare": true,
    "cadre": [
     900,
     675
@@ -74318,6 +74389,7 @@
     ]
    },
    "bout": "r",
+   "mare": true,
    "cadre": [
     599,
     900
@@ -74481,7 +74553,8 @@
      "rh"
     ]
    },
-   "bout": "r"
+   "bout": "r",
+   "mare": true
   },
   {
    "id": "impatiens-balfourii",
@@ -74781,7 +74854,8 @@
     "x": [
      "ep"
     ]
-   }
+   },
+   "mare": true
   },
   {
    "id": "mahonia-aquifolium",
@@ -75991,7 +76065,8 @@
     "x": [
      "oc"
     ]
-   }
+   },
+   "mare": true
   },
   {
    "id": "anagallis-arvensis-ssp-foemina",
@@ -76912,7 +76987,8 @@
      "st"
     ]
    },
-   "bout": "s"
+   "bout": "s",
+   "mare": true
   },
   {
    "id": "oxalis-debilis",
@@ -78435,7 +78511,8 @@
      "ar"
     ]
    },
-   "bout": "s"
+   "bout": "s",
+   "mare": true
   },
   {
    "id": "malva-moschata",
@@ -79946,6 +80023,7 @@
     ]
    },
    "bout": "s",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -83852,6 +83930,7 @@
      "cp"
     ]
    },
+   "mare": true,
    "cadre": [
     900,
     598
@@ -86284,6 +86363,7 @@
     ]
    },
    "bout": "f",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -89600,7 +89680,8 @@
     "o": [
      "ar"
     ]
-   }
+   },
+   "mare": true
   },
   {
    "id": "tribulus-terrestris",
@@ -89902,6 +89983,7 @@
     ]
    },
    "bout": "r",
+   "mare": true,
    "cadre": [
     900,
     598
@@ -93698,7 +93780,8 @@
      "rh"
     ]
    },
-   "bout": "r"
+   "bout": "r",
+   "mare": true
   },
   {
    "id": "potentilla-recta",
@@ -95220,7 +95303,8 @@
     ]
    },
    "wiki": "Pontederia cordata",
-   "bout": "r"
+   "bout": "r",
+   "mare": true
   },
   {
    "id": "tristagma-uniflorum",
@@ -101205,7 +101289,8 @@
     "f": [
      "cp"
     ]
-   }
+   },
+   "mare": true
   },
   {
    "id": "osyris-alba",
@@ -101524,7 +101609,8 @@
     "f": [
      "cp"
     ]
-   }
+   },
+   "mare": true
   },
   {
    "id": "caucalis-platycarpos",
@@ -103496,7 +103582,8 @@
      "rh"
     ]
    },
-   "bout": "r"
+   "bout": "r",
+   "mare": true
   },
   {
    "id": "cotula-australis",
@@ -105025,7 +105112,8 @@
      "cp"
     ]
    },
-   "bout": "s"
+   "bout": "s",
+   "mare": true
   },
   {
    "id": "chamaesyce-peplis",
@@ -106925,7 +107013,8 @@
      "oc",
      "rh"
     ]
-   }
+   },
+   "mare": true
   },
   {
    "id": "persicaria-mitis",
@@ -107078,7 +107167,8 @@
     "x": [
      "oc"
     ]
-   }
+   },
+   "mare": true
   },
   {
    "id": "galium-debile",
@@ -107224,7 +107314,8 @@
     "f": [
      "di"
     ]
-   }
+   },
+   "mare": true
   },
   {
    "id": "galium-palustre",
@@ -107375,7 +107466,8 @@
     "x": [
      "rh"
     ]
-   }
+   },
+   "mare": true
   },
   {
    "id": "linaria-arvensis",
@@ -108670,7 +108762,8 @@
      "sp"
     ]
    },
-   "bout": "f"
+   "bout": "f",
+   "mare": true
   },
   {
    "id": "asparagus-densiflorus",
@@ -108968,7 +109061,8 @@
      "rh"
     ]
    },
-   "bout": "f"
+   "bout": "f",
+   "mare": true
   },
   {
    "id": "bupleurum-fruticosum",
@@ -109262,7 +109356,8 @@
     "f": [
      "di"
     ]
-   }
+   },
+   "mare": true
   },
   {
    "id": "tanacetum-corymbosum",
@@ -110430,6 +110525,7 @@
     ]
    },
    "bout": "f",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -112632,6 +112728,7 @@
      "rh"
     ]
    },
+   "mare": true,
    "cadre": [
     900,
     675
@@ -112780,6 +112877,7 @@
     ]
    },
    "bout": "r",
+   "mare": true,
    "cadre": [
     599,
     900
@@ -112926,6 +113024,7 @@
     ]
    },
    "bout": "t",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -113485,7 +113584,8 @@
      "ak"
     ]
    },
-   "sansphoto": true
+   "sansphoto": true,
+   "mare": true
   },
   {
    "id": "polypogon-monspeliensis",
@@ -113620,6 +113720,7 @@
      "m"
     ]
    },
+   "mare": true,
    "cadre": [
     900,
     598
@@ -113764,6 +113865,7 @@
     ]
    },
    "bout": "b",
+   "mare": true,
    "cadre": [
     900,
     675
@@ -114966,7 +115068,8 @@
     "l": [
      "m"
     ]
-   }
+   },
+   "mare": true
   },
   {
    "id": "bromus-madritensis",
@@ -115405,7 +115508,8 @@
     "f": [
      "ak"
     ]
-   }
+   },
+   "mare": true
   },
   {
    "id": "carex-otrubae",
@@ -115549,7 +115653,8 @@
     "f": [
      "ak"
     ]
-   }
+   },
+   "mare": true
   },
   {
    "id": "carex-sylvatica",
@@ -117752,7 +117857,8 @@
      "rh"
     ]
    },
-   "bout": "r"
+   "bout": "r",
+   "mare": true
   },
   {
    "id": "carex-cuprina",
@@ -117892,7 +117998,8 @@
     "f": [
      "ak"
     ]
-   }
+   },
+   "mare": true
   },
   {
    "id": "carex-muricata",
@@ -119971,7 +120078,8 @@
     "f": [
      "ak"
     ]
-   }
+   },
+   "mare": true
   },
   {
    "id": "setaria-parviflora",
@@ -120259,7 +120367,8 @@
     "f": [
      "ak"
     ]
-   }
+   },
+   "mare": true
   },
   {
    "id": "alopecurus-geniculatus",
@@ -120413,7 +120522,8 @@
      "m"
     ]
    },
-   "bout": "s"
+   "bout": "s",
+   "mare": true
   },
   {
    "id": "cotoneaster-spp",
@@ -121465,7 +121575,8 @@
      "m"
     ]
    },
-   "bout": "s"
+   "bout": "s",
+   "mare": true
   },
   {
    "id": "festuca-ovina",

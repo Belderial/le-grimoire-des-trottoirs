@@ -59,7 +59,7 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     g.wait_for_selector('#bandeau .bouton:visible',timeout=120000)
     with g.expect_navigation(wait_until='load'): g.click('#bandeau .bouton')
     g.wait_for_selector('.carte')
-    assert E("JA.v===10&&D.size===2&&JA.pieces===400&&parJour()===20&&JA.tuiles[0].p.n===2")
+    assert E("JA.v===11&&D.size===2&&JA.pieces===400&&parJour()===20&&JA.tuiles[0].p.n===2")
     assert E("async()=>{const c=(await tx('copies','readonly',s=>s.getAll())).at(-1);return c.neuves===20&&c.jeu[0].jeux.averse.las===15}")
     g.context.set_offline(True)
     g.reload();g.wait_for_selector('.carte')
@@ -74,9 +74,9 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     print('Mise à jour, copie automatique, records et prêts communs à tous les jeux OK')
     assert E("""()=>{
       const gains=Object.keys(JEUX).map(k=>gainJeu(k,10));
-      return gains.join()==='15,15,10,15,20,10,15'
+      return gains.join()==='10,10,30,15,20,15,25'
     }""")
-    assert E("Array.from({length:11},()=>payer({id:'averse',lot:100}).net)")==[150,150,150,150,128,105,83,60,38,15,0]
+    assert E("Array.from({length:11},()=>payer({id:'averse',lot:100}).net)")==[100,100,100,100,85,70,55,40,25,10,0]
     assert E("""()=>{
       const x=JA.pieces;
       if(payer({id:'averse',lot:125}).net||JA.pieces!==x)return false;
@@ -84,7 +84,7 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
       payer({id:'echoppe',lot:1.5},500,false);
       if(jx('averse').las!==12)return false;
       payer({id:'echoppe',lot:7.5});
-      return jx('averse').las===11&&taux_('averse')===0
+      return jx('averse').las===11.5&&taux_('averse')===0
     }""")
     aller('jeu/averse')
     clic('[data-jouer]')
@@ -126,8 +126,8 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     h.evaluate("location.hash='#/sauvegarde'")
     with h.expect_file_chooser() as fc: h.click('[data-restaurer]')
     fc.value.set_files(z)
-    h.wait_for_function("parJour()===20&&D.size>=10&&RV.size===1&&JA.v===10")
-    assert h.evaluate("JA.jeux.averse.las===11&&JA.tuiles[0].p.vers===1")
+    h.wait_for_function("parJour()===20&&D.size>=10&&RV.size===1&&JA.v===11")
+    assert h.evaluate("JA.jeux.averse.las===11.5&&JA.tuiles[0].p.vers===1")
     print('Séance de 10 à 20 en cours, erreur conservée, restauration du ZIP dans un profil vierge OK')
     assert not erreurs,erreurs
     b.close()

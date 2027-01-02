@@ -26,7 +26,7 @@ with sync_playwright() as p:
     g.click('#menu a:last-child');att(500);S('creer');bord();E("scrollTo(0,520)");att(200);S('creer2');E("scrollTo(0,1150)");att(200);S('creer3')
     g.click('[data-naitre]');att(300);g.fill('#pznom','Mélisse');g.click('[data-allure=coupe][data-v=nattes]');g.click('[data-allure=visage][data-v=lunettes]');assert g.input_value('#pznom')=='Mélisse'
     g.click('[data-naitre]');att(300);g.click('[data-voie=ruse]');g.click('[data-naitre]');att(700);print('ne',E("[location.hash,JA.perso.nom,JA.perso.look.coupe,libresP(),JA.badges.map(b=>b.t).join()]"));S('perso');bord()
-    n=E("libresP()");g.click('[data-talent=main]');att(200);assert E("libresP()")==n-1 and E("talent('main')")>=1
+    n=E("libresP()");k=E("lotP('main')");g.click('[data-talent=main]');att(200);assert k>0 and E("libresP()")==n-k and E("talent('main')")>=1
     E("scrollTo(0,760)");att(300);S('perso2');g.click('[data-place=tete]');att(300);S('objets');av_=E('JA.pieces');g.click('[data-objet=foulard]');att(300);assert E("porte('foulard')&&JA.pieces")==av_-120
     # le merle : soixante jours, une graine par jour, toujours dans la liste du marche
     m=E("""()=>{const o=structuredClone(JA),s={};JA.objets.push('merle');JA.perso.porte={...JA.perso.porte,ami:'merle'};if(!porte('merle'))return 'pas porte';JA.graines={};
@@ -75,5 +75,5 @@ with sync_playwright() as p:
     d.value.save_as(T+'/p.zip');av=E("JSON.stringify([JA.perso,JA.objets,JA.badges,JA.pts,JA.xp])");E("(async()=>{await tx('jeu','readwrite',x=>x.clear())})()");g.reload();g.wait_for_selector('#menu a');att(600);assert E("!JA.perso");va('#/sauvegarde')
     with g.expect_file_chooser() as f:g.click('[data-restaurer]')
     f.value.set_files(T+'/p.zip');att(1200);print('restaure',E("JSON.stringify([JA.perso,JA.objets,JA.badges,JA.pts,JA.xp])")==av,E("JA.quiz.vu===jourN()"))
-    print('effets',E("(()=>{JA.pts={vigueur:20,ruse:20,agilite:20,main:20,sagesse:20};const a=Object.keys(TALENTS).map(talent);return[a,perteJour(1000)]})()"));b.close()
+    print('effets',E("(()=>{JA.pts={vigueur:100,ruse:100,agilite:100,main:100,sagesse:100};const a=Object.keys(TALENTS).map(talent);return[a,perteJour(1000)]})()"));b.close()
 print('erreurs',err)

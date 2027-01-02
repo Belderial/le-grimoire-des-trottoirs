@@ -4,6 +4,7 @@ Rien à lire ici avant une tâche. Ajouter trois lignes au plus par version, en 
 
 ## Versions
 
+- Essai-76 du 2 janvier 2027. Mécaniques choisies par elle une par une : Mare réservée (`mare`), vent corrigé, soif à 10, rares mieux payées, mini-jeux équilibrés, repos par demi-cran, hôtel à 75 %, talents sur cent (JA version 11), lecture liée au quiz, 99 quêtes avec thèmes et listes de plantes. Essai `essai_regles.py`.
 - Essai-75 du 2 janvier 2027. Relecture de tout le code. `app.js` découpé en six fichiers. Messages visibles par-dessus les fenêtres, récolte groupée, échoppe sans client perdu, floraisons accordées (`quandF`), restauration qui dit pourquoi elle échoue et lit un .zip recompressé. Nouveaux : `controler.py`, `essai_details.py`, `essai_hasard.py`. Format du jardin inchangé.
 - Essai-74 du 2 janvier 2027. Huit duels de plus, 119 photos : avoines, roseaux, joncs, linaires, myosotis, sauges, orobanches, pompons. 545 plantes liées. Cinq drapeaux « toxique » remis d'accord avec les cartes dans les guides. Sauvegarde inchangée.
 - Essai-72 du 2 janvier 2027. Huit duels de plus, 136 photos : laitues, renouées, orchidées, silènes, épilobes, coquelicots, herbes à brosse et à doigts. 473 plantes liées. Sauvegarde inchangée.

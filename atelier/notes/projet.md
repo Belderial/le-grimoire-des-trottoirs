@@ -40,7 +40,7 @@ La barre du bas a six onglets. Un petit chiffre signale ce qui attend.
 | **Quiz** | `#/quiz` | Deux paquets : chapitres lus, plantes trouvées. Répétition espacée FSRS. |
 | **RPG** | `#/perso` | Avatar, cinq talents, objets, voie. |
 | ↳ Jardin | `#/jardin` | L'îlot. `#/jardin/construire` pour déplacer les tuiles. |
-| ↳ Quêtes | `#/quetes` | 42 médailles, quatre difficultés, chacune donne des points de talent. |
+| ↳ Quêtes | `#/quetes` | 99 médailles, quatre difficultés, quatre thèmes ; une quête touchée montre les plantes qui comptent. |
 | ↳ Mini-jeux | `#/jeux` | `#/jeu/<id>` : préparation puis partie. `#/bilan` : résultat. |
 | ↳ Marché | `#/marche` | Graines, tuiles, eau, soins, statues. |
 | ↳ Inventaire | `#/inventaire` | Tout ce qu'elle possède, par type, avec recherche et filtres. |
@@ -52,9 +52,9 @@ La barre du bas a six onglets. Un petit chiffre signale ce qui attend.
 
 **Statut.** Comestible, toxique ou inconnu, avec un avertissement quand un sosie dangereux existe.
 
-**Guides et quiz.** Une page lue jusqu'au bout est marquée lue. Ses questions n'entrent dans le quiz que si elle choisit le chapitre (essai-35). Ne pas faire le quiz du jour, ou ne lire aucune page nouvelle, fait perdre des pièces à minuit (12 %, entre 20 et 100, trois jours au plus). C'est son idée.
+**Guides et quiz.** Une page lue jusqu'au bout est marquée lue. Ses questions n'entrent dans le quiz que si elle choisit le chapitre (essai-35). Trois pages lues demandent un chapitre au quiz, sinon la suite attend. Ne pas faire le quiz du jour, ou ne lire aucune page nouvelle, fait perdre des pièces à minuit (12 %, entre 20 et 100, trois jours au plus). C'est son idée.
 
-**Jardin.** Une plante trouvée dehors offre son premier sachet. Elle pousse en plusieurs jours réels, boit, attrape des pucerons, peut mourir. Six sols : trottoir, pré, muret, haie, sous-bois, mare. Chaque plante n'accepte que ses milieux. Règles de placement : une tuile touche l'îlot par un côté ; quatre murets ne forment jamais un carré ; un trottoir a un muret dans les huit cases autour ; un sous-bois ne touche ni muret ni trottoir. Quarante tuiles au plus, sans compter les statues.
+**Jardin.** Une plante trouvée dehors offre son premier sachet. Elle pousse en plusieurs jours réels, boit, attrape des pucerons, peut mourir. Six sols : trottoir, pré, muret, haie, sous-bois, mare (111 plantes qui aiment avoir les pieds dans l'eau). Chaque plante n'accepte que ses milieux. Règles de placement : une tuile touche l'îlot par un côté ; quatre murets ne forment jamais un carré ; un trottoir a un muret dans les huit cases autour ; un sous-bois ne touche ni muret ni trottoir. Pas de limite de tuiles.
 
 **Récoltes.** Quatre qualités : faible, normale, haute, extrême. Le hasard et une liste de bonus (`pointsQ`) décident. Une récolte extrême demande d'avoir trouvé la plante trois fois dehors, deux si elle est rare. Le panier garde tout, pour de futures recettes à imaginer avec elle.
 

@@ -18,12 +18,13 @@ with sync_playwright() as p:
       for(const id of['viola-odorata','taraxacum-officinale','urtica-dioica']){const x={id,date:'2026-11-0'+(id.length%9+1),lieu:'Rue A',note:'n',photo:await im(id==='taraxacum-officinale'?'bellis-perennis':id),maj:Date.now()-5*864e5};await tx('trouvailles','readwrite',s=>s.put(x));D.set(id,x)}
       for(const[i,l]of[['a1',['bellis-perennis','hedera-helix']],['a2',['viola-odorata']]]){const e={id:i,photos:await Promise.all(l.map(im)),date:'2026-12-20',lieu:'Canal',note:'au pied du mur',nom:'',maj:1};await tx('album','readwrite',s=>s.put(e));AL.set(i,e)}
       offrir();Object.assign(JA,{pieces:900,recoltes:{'viola-odorata':4,'urtica-dioica':3},xp:{main:100,sagesse:20},xpInit:1,perso:{nom:'Test',voie:'ruse',look:NEUF(),porte:{tete:'foulard'},cree:1},objets:['foulard'],pts:{ruse:2}});JA.jeux.averse={las:0,t:Date.now(),n:3,niv:2,rec:41};await garderJ()}""")
-    av=E("[palier(100).n,palier(20).n,talent('main'),talent('sagesse'),talent('ruse')]");g.wait_for_function("navigator.serviceWorker.controller",timeout=60000);att(6000)
+    av=E("[palier(100).n,palier(20).n,talent('main'),talent('sagesse'),talent('ruse')]");k=5 if E('JA.v')<11 else 1 # avant la version 11, les talents comptaient sur vingt
+    g.wait_for_function("navigator.serviceWorker.controller",timeout=60000);att(6000)
     for x in os.listdir(A):
         q=A+'/'+x;shutil.rmtree(q) if os.path.isdir(q) else os.remove(q)
     subprocess.run(f'cd {R} && tar c --exclude=.git --exclude=atelier . | tar x -C {A}',shell=True,check=True)
     E("navigator.serviceWorker.getRegistration().then(r=>r.update())");g.wait_for_selector('#bandeau .bouton:visible',timeout=120000);g.click('#bandeau .bouton');att(3500);g.wait_for_selector('#menu a')
-    print('apres mise a jour',E("[C.version,D.size,AL.size,JA.v,JA.pieces,JSON.stringify(JA.panier),JSON.stringify(JA.meill),JSON.stringify(JA.objets),JA.jeux.averse.rec]"));ap=E("[palier(JA.xp.main).n,palier(JA.xp.sagesse).n,talent('main'),talent('sagesse'),talent('ruse')]");print('talents gardes',av,ap);assert av==ap
+    print('apres mise a jour',E("[C.version,D.size,AL.size,JA.v,JA.pieces,JSON.stringify(JA.panier),JSON.stringify(JA.meill),JSON.stringify(JA.objets),JA.jeux.averse.rec]"));ap=E("[palier(JA.xp.main).n,palier(JA.xp.sagesse).n,talent('main'),talent('sagesse'),talent('ruse')]");print('talents gardes',av,ap);assert ap[2:]==av[2:] if k==1 else all(y>=k*x for x,y in zip(av,ap))
     # album -> carte neuve, toutes les photos d'un coup
     va('#/album/a1');S('album');g.click('[data-reconnue]');att(300);g.fill('#choix input','paquer');att(200);S('choisir');g.click('[data-pour=bellis-perennis]');g.wait_for_selector('#boite[open]');att(600);S('forme');print('reprise',E("[document.querySelectorAll('.tr-photos .apercu').length,document.querySelector('[name=lieu]').value,document.querySelector('[name=date]').value]"));g.click('[value=ok]');att(3000);print('neuve',E("[nFois('bellis-perennis'),photosMoi(D.get('bellis-perennis')).length,AL.size,JA.graines['bellis-perennis']]"));S('carte',full_page=False)
     # carte -> photo de l'album, plante deja trouvee

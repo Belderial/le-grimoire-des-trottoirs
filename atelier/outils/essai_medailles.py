@@ -22,7 +22,7 @@ with sync_playwright() as p:
     E("navigator.serviceWorker.getRegistration().then(r=>r.update())");g.wait_for_selector('#bandeau .bouton:visible',timeout=120000);g.click('#bandeau .bouton');att(3500);g.wait_for_selector('#menu a')
     M="JA.badges.map(b=>b.t)";m=E(M);print('apres mise a jour',m)
     assert 'Arc-en-ciel' not in m and all(x in m for x in('Premier sortilège','Première page','Bonne mémoire','Belle récolte','x')),m
-    assert E("[JA.pieces<=321,JA.pts.ruse,JA.revu,D.size]")==[True,4,1,3]
+    assert E("[JA.pieces<=321,JA.pts.ruse,JA.revu,D.size]")==[True,20,1,3]
     assert E("JA.badges.find(b=>b.t==='Premier sortilège').q")==1
     # deux plantes de plus : gagnee pour de vrai, puis l'erreur est retiree a la main
     E("""async()=>{const L=finds(D.get('hedera-helix'));for(const id of['viola-odorata','papaver-rhoeas'])await garderT(id,L.map(f=>({...f,k:id})));badges()}""")
@@ -33,7 +33,7 @@ with sync_playwright() as p:
     assert 'Arc-en-ciel' not in E(M) and E("D.size")==3;g.reload();g.wait_for_selector('#menu a');att(800);assert 'Arc-en-ciel' not in E(M)
     g.goto(B+'#/quetes');att(500);t=g.locator('.quete',has_text='Arc-en-ciel').inner_text();print(t.replace('\n',' | '));assert '3 sur 5' in t;g.locator('.quete',has_text='Arc-en-ciel').scroll_into_view_if_needed();g.screenshot(path=T+'/quetes.png')
     # points deja places au-dela des medailles restantes : expliques, pas repris
-    E("JA.pts={ruse:20};garderJ()");g.goto(B+'#/perso');att(500);E("ouvrirPoints()");att(300);d=E("document.querySelector('dialog[open]').innerText");assert 'les remboursent' in d,d;assert E("JA.pts.ruse")==20
+    E("JA.pts={ruse:60};garderJ()");g.goto(B+'#/perso');att(500);E("ouvrirPoints()");att(300);d=E("document.querySelector('dialog[open]').innerText");assert 'les remboursent' in d,d;assert E("JA.pts.ruse")==60
     g.screenshot(path=T+'/points.png');b.close()
 assert not err,err
 print('erreurs []')
