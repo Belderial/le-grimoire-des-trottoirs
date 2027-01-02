@@ -31,7 +31,7 @@ La barre du bas a six onglets. Un petit chiffre signale ce qui attend.
 |---|---|---|
 | **Grimoire** | `#/` | Toutes les cartes. Recherche (nom, famille), filtre toutes, trouvées, à trouver, tri (rareté, famille, saison, date, nom), « visibles ce mois-ci ». |
 | ↳ Progression | `#/progression` | Trouvailles par semaine ou par mois, comparaison avec la période d'avant, plantes de chaque barre. |
-| ↳ une carte | `#/carte/<id>` | Carte à retourner, « Trouvée ! », photos, signes, sosies, usage, calendrier, lieux, anecdote, famille, liens, sources. |
+| ↳ une carte | `#/carte/<id>` | Carte à retourner, « Trouvée ! », photos, signes, sosies, usage, calendrier, anecdote, famille, liens, sources. |
 | ↳ sauvegarde | `#/sauvegarde` | Fichier .zip à garder ou à restaurer, mode testeur, mise à jour, crédits. Bouton coffre en haut du Grimoire. |
 | **Identifier** | `#/identifier` | Recherche simple (couleur, feuille, lieu) et avancée (termes de botanique illustrés). |
 | ↳ Album | `#/album` | Photos à identifier plus tard, partage vers Pl@ntNet, transfert vers une carte. |
