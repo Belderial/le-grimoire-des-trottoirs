@@ -1,5 +1,5 @@
 """Photos libres, recadrées en carré, pour les comparaisons d'un guide (bloc « g », voir notes/guides.md).
-  python3 atelier/outils/photos_guides.py voir liste.txt     « id ; nom latin » par ligne : une planche par six plantes, /tmp/grimoire/g/planche-N.jpg
+  python3 atelier/outils/photos_guides.py voir liste.txt     « id ; nom latin » par ligne, et « ; fruit » ou « ; fleur » au besoin : une planche par six plantes, /tmp/grimoire/g/planche-N.jpg
                                                              photos 0 à 9 : iNaturalist ; E0, E1… : celles de la carte
   python3 atelier/outils/photos_guides.py profond liste.txt  trente-trois vues de détail par plante (tige, dessous, fruit), deux plantes par planche, rangées sous « id+ »
   python3 atelier/outils/photos_guides.py commons cle "mots" cherche sur Wikimedia Commons, mêmes numéros
@@ -18,12 +18,13 @@ def lire(u):
         except Exception as e:
             if n==6 or getattr(e,'code',0) in(400,401,403,404):raise
             time.sleep(4*(n+1))
-def inat(nom,lim=10):
+def inat(nom,lim=10,quoi=''):
+    filtre={'':'','fruit':'&term_id=12&term_value_id=14','fleur':'&term_id=12&term_value_id=13'}[quoi]
     t=json.loads(lire(A+'taxa?per_page=8&q='+quote(nom)))['results'];t=next((x for x in t if x['name'].lower()==nom.lower()),None) or next((x for x in t if (x.get('matched_term')or'').lower()==nom.lower()),None)
     if not t:print('inconnu',nom);return []
     L=[];vu=set()
     for lieu in('&place_id=97391',''):
-        for o in json.loads(lire(A+f"observations?taxon_id={t['id']}&quality_grade=research&photo_license=cc-by,cc0,cc-by-sa&order_by=votes&per_page=40{lieu}"))['results']:
+        for o in json.loads(lire(A+f"observations?taxon_id={t['id']}&quality_grade=research&photo_license=cc-by,cc0,cc-by-sa&order_by=votes&per_page=40{lieu}{filtre}"))['results']:
             if o['id'] in vu:continue
             vu.add(o['id']);q=(o['user'].get('name') or o['user']['login']).strip()
             for p in o['photos'][:2]:
@@ -67,8 +68,8 @@ if __name__=='__main__':
         P_=cartes();N=[[y.strip() for y in l.split(';')] for l in open(sys.argv[2]) if l.strip()]
         for s in range(0,len(N),6):
             P=Image.new('RGB',(180*11,216*6),'white');d=ImageDraw.Draw(P)
-            for r,(i,nom) in enumerate(N[s:s+6]):
-                E=existantes(P_[i])[:3] if i in P_ else [];L=inat(nom,11-len(E));json.dump(L+E,open(f'{T}/{i}.json','w'));rang(P,d,r,i,L+E);time.sleep(.6)
+            for r,(i,nom,*q) in enumerate(N[s:s+6]):
+                E=existantes(P_[i])[:3] if i in P_ else [];L=inat(nom,11-len(E),*q);json.dump(L+E,open(f'{T}/{i}.json','w'));rang(P,d,r,i,L+E);time.sleep(.6)
             P.save(f'{T}/planche-{s//6}.jpg',quality=80)
     elif m=='profond':
         N=[[y.strip() for y in l.split(';')] for l in open(sys.argv[2]) if l.strip()]

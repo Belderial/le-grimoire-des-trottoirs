@@ -2,6 +2,31 @@
 Une cle ne change jamais et ne resert jamais : la memoire du quiz s'y rattache. Lancer ce fichier ecrit questions.json."""
 import json,os
 Q={
+'violettes':[
+('a',"Comment s'appelle le petit sac à l'arrière d'une fleur de violette ?","L'éperon",["Le calice","La carène","Le stigmate"],"Il contient le nectar : l'insecte doit plonger sa langue jusqu'au fond."),
+('b',"Combien de pétales porte une violette ?","Cinq",["Quatre","Trois","Six"],"Deux en haut et trois en bas chez la violette."),
+('c',"Qu'est-ce qu'un rejet rampant, chez une violette ?","Une tige couchée qui fait un nouveau pied",["Une fleur fanée tombée au sol","Une racine qui cherche l'eau","Une feuille mangée par une chenille"],"On dit aussi un stolon, comme chez le fraisier."),
+('d',"Sous quel angle photographier l'éperon ?","De côté",["De face","D'en haut","De très loin"],"De face, il est caché derrière les pétales.")],
+'patiences':[
+('a',"À quel moment les patiences sont-elles les plus faciles à nommer ?","Quand leurs fruits sont mûrs",["Quand les feuilles sortent","En plein hiver","Juste avant la floraison"],"Le bord du fruit se regarde à la loupe."),
+('b',"Comment s'appelle la petite gaine fine autour de la tige, chez les oseilles ?","L'ochréa",["La ligule","La spathe","La bractée"],"Toute la famille en porte une, à chaque feuille."),
+('c',"Quelle substance donne leur goût acide aux oseilles ?","L'acide oxalique",["La vitamine A","Le vinaigre","La chlorophylle"],"En grande quantité, elle est mauvaise pour les reins."),
+('d',"Que porte une graine de patience autour d'elle ?","Trois petites ailes",["Un long plumet","Une coque épineuse","Une chair sucrée"],"Le vent et l'eau les emportent facilement.")],
+'plantains':[
+('a',"Comment sont les nervures d'une feuille de plantain ?","Presque parallèles",["En étoile","En filet serré","Invisibles"],"C'est rare pour une plante de ce grand groupe."),
+('b',"Que forment les étamines autour de l'épi du plantain ?","Une couronne",["Une spirale","Un plumet au sommet","Un tube fermé"],"La floraison monte peu à peu, de bas en haut."),
+('c',"Qui transporte surtout le pollen du plantain ?","Le vent",["Les fourmis","Les papillons","La pluie"],"Pas de pétales colorés : il n'a personne à attirer."),
+('d',"Qu'est-ce qu'une rosette ?","Des feuilles en cercle au ras du sol",["Une petite fleur rose","Un fruit rond et plat","Une touffe de racines"],"Elle résiste bien aux pas et à la tondeuse.")],
+'orpins':[
+('a',"Pourquoi les feuilles des orpins sont-elles épaisses ?","Elles gardent de l'eau",["Elles contiennent des graines","Elles sont pleines d'air","Elles cachent des épines"],"Un mur en plein soleil est presque un désert."),
+('b',"Quelle forme a une fleur d'orpin ?","Une étoile",["Une cloche","Un entonnoir","Une boule"],"Cinq branches le plus souvent, parfois six ou sept."),
+('c',"Pourquoi ne pas goûter une petite plante grasse pour la reconnaître ?","Certaines brûlent la bouche",["Elles n'ont aucun goût","Elles collent aux dents","Elles sont trop salées"],"On regarde, on touche, on ne goûte pas."),
+('d',"Quand une plante grasse ouvre-t-elle surtout ses stomates ?","La nuit",["À midi","En plein après-midi","Jamais"],"Elle perd ainsi bien moins d'eau.")],
+'croix':[
+('a',"Combien d'étamines porte une fleur de la famille du chou ?","Six",["Trois","Dix","Vingt"],"Quatre longues et deux courtes."),
+('b',"Comment s'appelle le long fruit de cette famille ?","Une silique",["Une gousse","Une drupe","Un akène"],"Une cloison fine la partage en deux, sur toute sa longueur."),
+('c',"Où trouver un fruit mûr sur une plante encore en fleurs ?","Plus bas sur la tige",["Au milieu des pétales","Tout en haut","Sous la terre"],"Les fleurs s'ouvrent de bas en haut. Les premières sont déjà des fruits."),
+('d',"Que signale un jus orange dans une tige cassée ?","La chélidoine",["Le colza","Une plante malade","Un manque d'eau"],"Elle est toxique, et ce n'est pas une plante de la famille du chou.",'c')],
 'veroniques':[
 ('a',"Combien d'étamines compte une fleur de véronique ?","Deux",["Quatre","Cinq","Dix"],"Elles dépassent de chaque côté, comme deux petites antennes."),
 ('b',"Combien de pétales voit-on sur une fleur de véronique ?","Quatre",["Trois","Cinq","Six"],"Celui du bas est souvent plus petit que les autres."),

@@ -1,7 +1,7 @@
 {
- "version": "essai-68",
+ "version": "essai-69",
  "date": "2027-01-02",
- "nouveautes": "Cinq guides illustrés de photos, cinq nouveaux (véroniques, géraniums, chardons, vesces, euphorbes). « Ses sosies » renvoie aux bons guides.",
+ "nouveautes": "Cinq guides illustrés de plus (ails, grandes feuilles, flèches, grimpantes, baies) et cinq nouveaux : violettes, patiences, plantains, orpins, quatre pétales jaunes.",
  "familles": [
   {
    "nom": "Équisétacées",
@@ -126169,6 +126169,116 @@
      ]
     },
     {
+     "h": "Les feuilles, côte à côte"
+    },
+    {
+     "g": [
+      {
+       "f": "fleches-oseille",
+       "id": "rumex-acetosa",
+       "t": "Les deux pointes vont vers la queue. Une nervure droite au milieu.",
+       "par": "Oleksandr Shynder",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/231944895"
+      },
+      {
+       "f": "fleches-petite",
+       "id": "rumex-acetosella",
+       "t": "Toute petite, à deux oreilles écartées.",
+       "par": "Mirko Ubović",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/422299487"
+      },
+      {
+       "f": "fleches-arum",
+       "id": "arum-italicum",
+       "t": "Nervures blanches en filet. Ne pas goûter.",
+       "par": "petitcrabe",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/267557544"
+      },
+      {
+       "f": "fleches-arum2",
+       "id": "arum-italicum",
+       "t": "Parfois sans blanc, mais toujours luisante.",
+       "par": "Crap Fou",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/15554505"
+      },
+      {
+       "f": "fleches-gouet",
+       "id": "arum-maculatum",
+       "t": "L'autre arum : large, brillant, aussi dangereux.",
+       "par": "Wendy Herniman",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/107407034"
+      },
+      {
+       "f": "fleches-champs",
+       "id": "convolvulus-arvensis",
+       "t": "Petites flèches, sur une tige qui court au sol.",
+       "par": "Sylvain Gérard",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/164388185"
+      },
+      {
+       "f": "fleches-haies",
+       "id": "calystegia-sepium",
+       "t": "Grandes feuilles en cœur pointu.",
+       "par": "André Karwath",
+       "lic": "CC BY-SA 2.5",
+       "src": "Calystegia sepium sepium (aka).jpg"
+      },
+      {
+       "f": "fleches-vrillee",
+       "id": "fallopia-convolvulus",
+       "t": "Flèche mate et petites fleurs vertes.",
+       "par": "zebedeugalinha",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/256880483"
+      }
+     ]
+    },
+    {
+     "h": "Et avec les fleurs"
+    },
+    {
+     "g": [
+      {
+       "f": "fleches-petite-fleur",
+       "id": "rumex-acetosella",
+       "t": "Épi fin et rouge.",
+       "par": "publiée par Alterego(fin)",
+       "lic": "CC BY-SA 3.0",
+       "src": "Ahosuolaheinä (Rumex acetosella).jpg"
+      },
+      {
+       "f": "fleches-vrillee2",
+       "id": "fallopia-convolvulus",
+       "t": "Petits grains verts en grappe, sans trompette.",
+       "par": "Stefan.lefnaer",
+       "lic": "CC BY-SA 4.0",
+       "src": "Fallopia convolvulus sl3.jpg"
+      },
+      {
+       "f": "fleches-champs-fleur",
+       "id": "convolvulus-arvensis",
+       "t": "Petit entonnoir blanc rosé.",
+       "par": "Javier Sánchez Álvarez",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/121582970"
+      },
+      {
+       "f": "fleches-haies-fleur",
+       "id": "calystegia-sepium",
+       "t": "Grande trompette blanche, tenue par deux coques vertes.",
+       "par": "Stephen James McWilliam",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/304065634"
+      }
+     ]
+    },
+    {
      "h": "Trois gestes"
     },
     {
@@ -126208,6 +126318,9 @@
       "convolvulus-arvensis",
       "calystegia-sepium"
      ]
+    },
+    {
+     "n": "Photos recadrées pour montrer le détail. Leur auteur et leur licence sont sous chaque image."
     },
     {
      "tel": 1
@@ -126814,6 +126927,132 @@
      ]
     },
     {
+     "h": "Houblon ou bryone ?"
+    },
+    {
+     "g": [
+      {
+       "f": "grimpantes-houblon",
+       "id": "humulus-lupulus",
+       "t": "Feuilles à grosses dents pointues.",
+       "par": "Leah",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/387154367"
+      },
+      {
+       "f": "grimpantes-bryone-feuille",
+       "id": "bryonia-dioica",
+       "t": "Cinq lobes, à bord presque sans dents. Très toxique.",
+       "par": "Francesco Cecere",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/3081425"
+      },
+      {
+       "f": "grimpantes-houblon-tige",
+       "id": "humulus-lupulus",
+       "t": "Il s'enroule. Aucune vrille.",
+       "par": "Christoph Harwood",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/305462128"
+      },
+      {
+       "f": "grimpantes-bryone",
+       "id": "bryonia-dioica",
+       "t": "Une vrille, à chaque feuille.",
+       "par": "Francesco Cecere",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/3081425"
+      },
+      {
+       "f": "grimpantes-houblon-cone",
+       "id": "humulus-lupulus",
+       "t": "Des cônes verts, en fin d'été.",
+       "par": "Andreas Rockstein",
+       "lic": "CC BY-SA 4.0",
+       "src": "https://www.inaturalist.org/observations/17312505"
+      },
+      {
+       "f": "grimpantes-bryone-fleur",
+       "id": "bryonia-dioica",
+       "t": "Fleurs blanc-vert à cinq pétales.",
+       "par": "Fraser Higgins",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/291720799"
+      }
+     ]
+    },
+    {
+     "h": "Les autres"
+    },
+    {
+     "g": [
+      {
+       "f": "grimpantes-clematite",
+       "id": "clematis-vitalba",
+       "t": "Nuage de fleurs crème, en été.",
+       "par": "Alexis Tinker-Tsavalas",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/128677796"
+      },
+      {
+       "f": "grimpantes-clematite-fruit",
+       "id": "clematis-vitalba",
+       "t": "Plumets blancs, tout l'hiver.",
+       "par": "Michael Gasperl (Migas)",
+       "lic": "CC BY-SA 3.0",
+       "src": "Clematis-vitalba-Waldrebe(Samenstand).jpg"
+      },
+      {
+       "f": "grimpantes-douce",
+       "id": "solanum-dulcamara",
+       "t": "Étoile violette, à cône jaune.",
+       "par": "Jose Gutierrez Higa",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/369431012"
+      },
+      {
+       "f": "grimpantes-lierre",
+       "id": "hedera-helix",
+       "t": "Collé au tronc par ses racines.",
+       "par": "kallerna",
+       "lic": "CC BY-SA 4.0",
+       "src": "Hedera helix Dover.jpg"
+      },
+      {
+       "f": "grimpantes-vigne",
+       "id": "parthenocissus-quinquefolia",
+       "t": "Cinq folioles en étoile.",
+       "par": "Markus Krieger",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/132529047"
+      },
+      {
+       "f": "grimpantes-vigne-ventouse",
+       "id": "parthenocissus-quinquefolia",
+       "t": "Ses ventouses, au bout des vrilles.",
+       "par": "Aljaž",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/231668056"
+      },
+      {
+       "f": "grimpantes-chevre",
+       "id": "lonicera-periclymenum",
+       "t": "Fleurs en couronne, au bout des rameaux.",
+       "par": "publiée par Nordelch",
+       "lic": "CC BY-SA 3.0",
+       "src": "European honeysuckle 800.jpg"
+      },
+      {
+       "f": "grimpantes-japon",
+       "id": "lonicera-japonica",
+       "t": "Fleurs blanches et jaunes, tout le long.",
+       "par": "Pedro Pires",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/101007290"
+      }
+     ]
+    },
+    {
      "h": "La règle du houblon"
     },
     {
@@ -126901,6 +127140,9 @@
       "parthenocissus-quinquefolia",
       "lonicera-periclymenum"
      ]
+    },
+    {
+     "n": "Photos recadrées pour montrer le détail. Leur auteur et leur licence sont sous chaque image."
     },
     {
      "tel": 1
@@ -127138,6 +127380,69 @@
      ]
     },
     {
+     "h": "Les feuilles, côte à côte"
+    },
+    {
+     "g": [
+      {
+       "f": "rugueuses-digitale",
+       "nom": "Digitale pourpre",
+       "t": "Mortelle. Rosette grise et douce, avant les fleurs.",
+       "par": "zebedeugalinha",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/408453121"
+      },
+      {
+       "f": "rugueuses-digitale-feuille",
+       "nom": "Digitale pourpre",
+       "t": "Petites dents rondes, nervures en filet.",
+       "par": "Jose Castro",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/80737814"
+      },
+      {
+       "f": "rugueuses-consoude",
+       "nom": "Consoude",
+       "t": "La feuille se prolonge le long de la tige.",
+       "par": "Stuart",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/162203621"
+      },
+      {
+       "f": "rugueuses-bourrache-feuille",
+       "id": "borrago-officinalis",
+       "t": "Gaufrée, à poils raides.",
+       "par": "Gianni Del Bufalo bygdb",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/250450757"
+      },
+      {
+       "f": "rugueuses-viperine-feuille",
+       "id": "echium-vulgare",
+       "t": "Longue et étroite, toute en poils.",
+       "par": "Thomas Dreux",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/84418701"
+      },
+      {
+       "f": "rugueuses-molene",
+       "id": "verbascum-thapsus",
+       "t": "Feutre épais et pâle, des deux côtés.",
+       "par": "sergleb",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/83144570"
+      },
+      {
+       "f": "rugueuses-pulmonaire",
+       "id": "pulmonaria-affinis",
+       "t": "Mouchetée de blanc.",
+       "par": "gerardbertrand",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/421457189"
+      }
+     ]
+    },
+    {
      "h": "Le test"
     },
     {
@@ -127155,6 +127460,73 @@
       "Grands doigts de gant roses, tachés dedans : digitale.",
       "Clochettes pendantes en crosse : consoude.",
       "Petites trompettes bleues, étamines rouges qui dépassent : vipérine."
+     ]
+    },
+    {
+     "g": [
+      {
+       "f": "rugueuses-digitale-fleur",
+       "nom": "Digitale pourpre",
+       "t": "Doigt de gant, tacheté dedans.",
+       "par": "Ingimar",
+       "lic": "CC BY-SA 4.0",
+       "src": "https://www.inaturalist.org/observations/6930672"
+      },
+      {
+       "f": "rugueuses-consoude-fleur",
+       "nom": "Consoude",
+       "t": "Clochettes pendantes, en crosse.",
+       "par": "Stuart",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/162203621"
+      },
+      {
+       "f": "rugueuses-bourrache",
+       "id": "borrago-officinalis",
+       "t": "Étoile à cinq branches, cœur sombre.",
+       "par": "Gianni Del Bufalo bygdb",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/250450757"
+      },
+      {
+       "f": "rugueuses-bourrache-poils",
+       "id": "borrago-officinalis",
+       "t": "Boutons hérissés de longs poils.",
+       "par": "Gianni Del Bufalo bygdb",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/250450757"
+      },
+      {
+       "f": "rugueuses-viperine",
+       "id": "echium-vulgare",
+       "t": "Étamines roses, comme une langue de serpent.",
+       "par": "Daniel Cahen",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/53883501"
+      },
+      {
+       "f": "rugueuses-buglosse",
+       "id": "anchusa-arvensis",
+       "t": "Petites fleurs bleues, feuilles à bord ondulé.",
+       "par": "Boris Presseq",
+       "lic": "Muséum de Toulouse"
+      },
+      {
+       "f": "rugueuses-cynoglosse",
+       "id": "cynoglossum-creticum",
+       "t": "Bleu pâle, à fines veines.",
+       "par": "Denis Bastianelli",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/156444964"
+      },
+      {
+       "f": "rugueuses-molene-fleur",
+       "id": "verbascum-thapsus",
+       "t": "Fleurs jaunes sur un gros épi laineux.",
+       "par": "William Stephens",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/223534017"
+      }
      ]
     },
     "Pour la bourrache, attends l'étoile bleue. C'est la seule règle sûre quand on débute.",
@@ -127240,6 +127612,9 @@
      ]
     },
     {
+     "n": "Photos recadrées pour montrer le détail. Leur auteur et leur licence sont sous chaque image."
+    },
+    {
      "tel": 1
     },
     {
@@ -127283,6 +127658,58 @@
       "Ail des ours",
       false,
       "Une feuille par queue, large et souple, à l'ombre humide. Rare à Toulouse."
+     ]
+    },
+    {
+     "g": [
+      {
+       "f": "ails-ours",
+       "nom": "Ail des ours",
+       "t": "Une seule feuille au bout de chaque queue.",
+       "par": "relet",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/44471966"
+      },
+      {
+       "f": "ails-ours-fleur",
+       "nom": "Ail des ours",
+       "t": "Boule d'étoiles blanches, en avril.",
+       "par": "Dave",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/161286443"
+      },
+      {
+       "f": "ails-poireau",
+       "id": "allium-ampeloprasum",
+       "t": "Une grosse boule serrée, en été.",
+       "par": "zebedeugalinha",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/385800900"
+      },
+      {
+       "f": "ails-naples",
+       "id": "allium-neapolitanum",
+       "t": "Étoiles blanches en bouquet.",
+       "par": "Jean Tosti",
+       "lic": "CC BY-SA 3.0",
+       "src": "Ailblanc.jpg"
+      },
+      {
+       "f": "ails-angles",
+       "id": "allium-triquetrum",
+       "t": "Clochettes penchées, rayées d'un trait vert.",
+       "par": "Flavien Saboureau",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/340610824"
+      },
+      {
+       "f": "ails-vignes",
+       "id": "allium-vineale",
+       "t": "Des bulbilles brunes, qui germent parfois sur place.",
+       "par": "zebedeugalinha",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/371637565"
+      }
      ]
     },
     {
@@ -127343,6 +127770,104 @@
       false,
       "Bulbe sans odeur d'ail. On le reconnaît seulement en fleurs."
      ]
+    },
+    {
+     "h": "Les dangereux, en photos"
+    },
+    {
+     "g": [
+      {
+       "f": "ails-colchique",
+       "nom": "Colchique",
+       "t": "Mortel. Les feuilles partent ensemble du sol, sans queue.",
+       "par": "David Sandler",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/209791695"
+      },
+      {
+       "f": "ails-colchique-fruit",
+       "nom": "Colchique",
+       "t": "Au printemps, un fruit vert au milieu des feuilles.",
+       "par": "Stefan Haag",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/49349033"
+      },
+      {
+       "f": "ails-colchique-fleur",
+       "nom": "Colchique",
+       "t": "En automne, la fleur sort seule, sans une feuille.",
+       "par": "Markus Krieger",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/63026448"
+      },
+      {
+       "f": "ails-muguet",
+       "nom": "Muguet",
+       "t": "Clochettes d'un seul côté de la tige. Toxique.",
+       "par": "Alexis Tinker-Tsavalas",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/45485611"
+      },
+      {
+       "f": "ails-muguet-feuilles",
+       "nom": "Muguet",
+       "t": "Deux feuilles emboîtées, sur la même tige.",
+       "par": "Анна Митрошенкова",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/78232500"
+      },
+      {
+       "f": "ails-jonquille",
+       "id": "narcissus-pseudonarcissus",
+       "t": "Feuilles gris-bleu, en rubans. Trompette jaune.",
+       "par": "Roland Godon",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/284075823"
+      },
+      {
+       "f": "ails-perceneige",
+       "id": "galanthus-nivalis",
+       "t": "Goutte blanche, tachée de vert.",
+       "par": "Patrick Hacker",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/103014085"
+      },
+      {
+       "f": "ails-ornithogale",
+       "id": "ornithogalum-umbellatum",
+       "t": "Étoiles à six branches, sans aucune odeur d'ail.",
+       "par": "Meneerke bloem",
+       "lic": "CC BY-SA 3.0",
+       "src": "Ornithogalum umbellatum close-up2.jpg"
+      },
+      {
+       "f": "ails-iris",
+       "id": "iris-pseudacorus",
+       "t": "Feuilles plates, rangées en éventail.",
+       "par": "Eleftherios Katsillis",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/66379213"
+      },
+      {
+       "f": "ails-muscari",
+       "id": "muscari-comosum",
+       "t": "Un toupet violet, puis des grelots bruns.",
+       "par": "Noa",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/296542623"
+      },
+      {
+       "f": "ails-arum",
+       "id": "arum-italicum",
+       "t": "Flèche luisante, souvent mêlée à l'ail.",
+       "par": "Crap Fou",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/15554505"
+      }
+     ]
+    },
+    {
+     "n": "Ces photos servent à comparer, pas à décider. Le nez reste le meilleur test, feuille par feuille."
     },
     {
      "h": "Au jardin aussi"
@@ -127450,6 +127975,9 @@
      ]
     },
     {
+     "n": "Photos recadrées pour montrer le détail. Leur auteur et leur licence sont sous chaque image."
+    },
+    {
      "tel": 1
     },
     {
@@ -127527,6 +128055,82 @@
      ]
     },
     {
+     "g": [
+      {
+       "f": "baies-mure",
+       "id": "rubus-fruticosus",
+       "t": "Un bouquet de petits grains.",
+       "par": "Sven Teschke",
+       "lic": "CC BY-SA 3.0 de",
+       "src": "Brombeere 0815-23.jpg"
+      },
+      {
+       "f": "baies-sureau",
+       "id": "sambucus-nigra",
+       "t": "Grappe qui pend, à queues rouges.",
+       "par": "livius",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/394997092"
+      },
+      {
+       "f": "baies-hieble",
+       "id": "sambucus-ebulus",
+       "t": "Grappes dressées, sur une herbe. Toxique.",
+       "par": "Pavel Kacl",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/131571329"
+      },
+      {
+       "f": "baies-morelle",
+       "id": "solanum-nigrum",
+       "t": "Quelques billes noires, sur une petite herbe. Toxique.",
+       "par": "Brenda Black",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/124742816"
+      },
+      {
+       "f": "baies-lierre",
+       "id": "hedera-helix",
+       "t": "Boule de billes, avec un rond au bout. Toxique.",
+       "par": "Gianni Del Bufalo bygdb",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/147424311"
+      },
+      {
+       "f": "baies-tin",
+       "id": "viburnum-tinus",
+       "t": "Bleu métallique. Toxique.",
+       "par": "Gianni Del Bufalo bygdb",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/246186841"
+      },
+      {
+       "f": "baies-raisin",
+       "id": "phytolacca-americana",
+       "t": "Tige rose vif. Toxique.",
+       "par": "Michael Grundner",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/243114927"
+      },
+      {
+       "f": "baies-prunelle",
+       "id": "prunus-spinosa",
+       "t": "Une bille bleue et poudrée, seule.",
+       "par": "Gianni Del Bufalo bygdb",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/379325704"
+      },
+      {
+       "f": "baies-troene",
+       "id": "ligustrum-vulgare",
+       "t": "Grappe serrée, noire et luisante. Toxique.",
+       "par": "Karim Haddad",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/137836359"
+      }
+     ]
+    },
+    {
      "h": "Rouges"
     },
     {
@@ -127593,6 +128197,82 @@
      ]
     },
     {
+     "g": [
+      {
+       "f": "baies-aubepine",
+       "id": "crataegus-monogyna",
+       "t": "Rouge, avec une petite couronne. Feuille à lobes.",
+       "par": "Gianni Del Bufalo bygdb",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/250451972"
+      },
+      {
+       "f": "baies-eglantier",
+       "id": "rosa-canina",
+       "t": "Ovale et lisse, feuille en plume.",
+       "par": "Samuele Papeschi",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/240413463"
+      },
+      {
+       "f": "baies-fragon",
+       "id": "ruscus-aculeatus",
+       "t": "Posée sur une fausse feuille piquante. Toxique.",
+       "par": "SteveM4560",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/260792917"
+      },
+      {
+       "f": "baies-bryone",
+       "id": "bryonia-dioica",
+       "t": "Petites billes sur une liane à vrilles. Très toxique.",
+       "par": "Ilkka Tuunainen",
+       "lic": "CC BY-SA 4.0",
+       "src": "https://www.inaturalist.org/observations/186082905"
+      },
+      {
+       "f": "baies-douce",
+       "id": "solanum-dulcamara",
+       "t": "Petits œufs brillants, en grappe. Toxique.",
+       "par": "KAnatoliy",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/98265812"
+      },
+      {
+       "f": "baies-chevre",
+       "id": "lonicera-periclymenum",
+       "t": "Petite tête serrée. Toxique.",
+       "par": "MJDapifer",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/135779343"
+      },
+      {
+       "f": "baies-arum",
+       "id": "arum-italicum",
+       "t": "Un épi sur une tige nue, au sol. Toxique.",
+       "par": "Tim Johnson",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/201574084"
+      },
+      {
+       "f": "baies-pommier",
+       "id": "solanum-pseudocapsicum",
+       "t": "Boule orange, comme une tomate cerise. Toxique.",
+       "par": "jamie-aa",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/258495023"
+      },
+      {
+       "f": "baies-buisson",
+       "id": "pyracantha-coccinea",
+       "t": "Gros paquets orange. Toxique.",
+       "par": "Sascha Nunheim",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/198587583"
+      }
+     ]
+    },
+    {
      "h": "Roses et blanches"
     },
     {
@@ -127607,6 +128287,26 @@
       "Gui",
       true,
       "Perles blanches et collantes, dans les arbres."
+     ]
+    },
+    {
+     "g": [
+      {
+       "f": "baies-fusain",
+       "id": "euonymus-europaeus",
+       "t": "Bonnet rose, graine orange. Toxique.",
+       "par": "George Chernilevsky",
+       "lic": "CC BY 4.0",
+       "src": "Euonymus europaeus 2024 G2.jpg"
+      },
+      {
+       "f": "baies-gui",
+       "id": "viscum-album",
+       "t": "Perle blanche et collante. Toxique.",
+       "par": "Patrick Hacker",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/38650725"
+      }
      ]
     },
     {
@@ -127699,6 +128399,9 @@
       "viscum-album",
       "pyracantha-coccinea"
      ]
+    },
+    {
+     "n": "Photos recadrées pour montrer le détail. Leur auteur et leur licence sont sous chaque image."
     },
     {
      "tel": 1
@@ -129775,6 +130478,1328 @@
       "euphorbia-sylvatica",
       "euphorbia-cyparissias",
       "euphorbia-flavicoma"
+     ]
+    },
+    {
+     "n": "Photos recadrées pour montrer le détail. Leur auteur et leur licence sont sous chaque image."
+    },
+    {
+     "n": "Critères : Flora Helvetica 2018, sur InfoFlora, et les fiches du grimoire."
+    },
+    {
+     "tel": 1
+    }
+   ]
+  },
+  {
+   "id": "violettes",
+   "titre": "Violettes et pensées",
+   "resume": "Violet, blanc ou jaune : la couleur trompe. Regarde le pied, puis l'éperon.",
+   "partie": "terrain",
+   "niveau": 2,
+   "rayon": "duels",
+   "dessin": "violette",
+   "blocs": [
+    "Cinq pétales et un petit sac derrière la fleur : c'est l'éperon, et c'est une violette. Sept espèces vivent à Toulouse. Ne te fie pas à la couleur, car plusieurs fleurissent en violet et en blanc.",
+    {
+     "h": "Violette ou pensée ?"
+    },
+    {
+     "l": [
+      "Deux pétales vers le haut, trois vers le bas : une violette.",
+      "Quatre pétales vers le haut ou sur les côtés, un seul vers le bas : une pensée."
+     ]
+    },
+    {
+     "h": "Les violettes sans tige"
+    },
+    "Ici, chaque feuille et chaque fleur part directement du sol.",
+    {
+     "s": [
+      "Violette odorante",
+      false,
+      "Parfum sucré. Feuilles rondes. De longs rejets rampent au sol. Les poils de la queue des feuilles sont couchés vers le bas."
+     ]
+    },
+    {
+     "s": [
+      "Violette blanche",
+      false,
+      "Souvent blanche, parfois violette, et parfumée aussi. Les poils de la queue sont longs et dressés. Les rejets fleurissent la même année."
+     ]
+    },
+    {
+     "s": [
+      "Violette suave",
+      false,
+      "Bleu-mauve, à cœur blanc bien net. Feuilles plus allongées, vert clair."
+     ]
+    },
+    {
+     "g": [
+      {
+       "f": "violettes-odorante",
+       "id": "viola-odorata",
+       "t": "Violet foncé, deux pétales dressés.",
+       "par": "tetyanakuchma",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/73642958"
+      },
+      {
+       "f": "violettes-odorante-pied",
+       "id": "viola-odorata",
+       "t": "Tout part du même point, au ras du sol.",
+       "par": "Ane Hos",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/72953358"
+      },
+      {
+       "f": "violettes-odorante-feuille",
+       "id": "viola-odorata",
+       "t": "Feuille en cœur très arrondi.",
+       "par": "Katerina Kalogerini",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/40021186"
+      },
+      {
+       "f": "violettes-blanche",
+       "id": "viola-alba",
+       "t": "La forme blanche, la plus facile.",
+       "par": "Bourrel (Wikipédia en français)",
+       "lic": "CC BY-SA 3.0",
+       "src": "Viola alba (Guy Bourrel).jpg"
+      },
+      {
+       "f": "violettes-blanche-bleue",
+       "id": "viola-alba",
+       "t": "La même espèce, en violet.",
+       "par": "SteveM4560",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/265461106"
+      },
+      {
+       "f": "violettes-suave",
+       "id": "viola-suavis",
+       "t": "Bleu clair, avec un cœur blanc.",
+       "par": "Petr Harant",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/108253483"
+      }
+     ]
+    },
+    {
+     "h": "Les violettes à tige"
+    },
+    "Elles portent des feuilles le long d'une vraie tige. Elles n'ont pas de parfum. Regarde l'éperon de côté.",
+    {
+     "s": [
+      "Violette de Reichenbach",
+      false,
+      "Éperon mince, du même violet que la fleur. Feuilles plus longues que larges."
+     ]
+    },
+    {
+     "s": [
+      "Violette de Rivinus",
+      false,
+      "Éperon épais, nettement plus pâle que la fleur, souvent creusé au bout. Pétales plus larges."
+     ]
+    },
+    {
+     "g": [
+      {
+       "f": "violettes-bois",
+       "id": "viola-reichenbachiana",
+       "t": "De côté : un éperon aussi violet que le reste.",
+       "par": "Munster Mad",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/266769354"
+      },
+      {
+       "f": "violettes-bois-port",
+       "id": "viola-reichenbachiana",
+       "t": "Des feuilles le long de la tige.",
+       "par": "Jose Gutierrez Higa",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/345793541"
+      },
+      {
+       "f": "violettes-rivinus",
+       "id": "viola-riviniana",
+       "t": "Des pétales larges, qui se touchent presque.",
+       "par": "Ulrika from Västergötland, Sweden",
+       "lic": "CC BY 2.0",
+       "src": "Ulrika - Skogsviol, Viola riviniana (by).jpg"
+      },
+      {
+       "f": "violettes-rivinus-port",
+       "id": "viola-riviniana",
+       "t": "Feuilles presque aussi larges que longues.",
+       "par": "zebedeugalinha",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/292656059"
+      }
+     ]
+    },
+    {
+     "h": "Les pensées sauvages"
+    },
+    {
+     "s": [
+      "Pensée tricolore",
+      false,
+      "Grande fleur, qui dépasse bien les pointes vertes."
+     ]
+    },
+    {
+     "s": [
+      "Pensée des champs",
+      false,
+      "Petite fleur crème à gorge jaune. Les pointes vertes sont aussi longues que les pétales."
+     ]
+    },
+    {
+     "g": [
+      {
+       "f": "violettes-tricolore",
+       "id": "viola-tricolor",
+       "t": "Trois couleurs, des traits sombres.",
+       "par": "GuidoB",
+       "lic": "CC BY-SA 3.0",
+       "src": "Viola Tricolor.jpg"
+      },
+      {
+       "f": "violettes-tricolore2",
+       "id": "viola-tricolor",
+       "t": "Parfois presque toute violette.",
+       "par": "Kostas Zontanos",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/8694269"
+      },
+      {
+       "f": "violettes-champs",
+       "id": "viola-arvensis",
+       "t": "Les pointes vertes dépassent entre les pétales.",
+       "par": "Didier Descouens",
+       "lic": "CC BY-SA 4.0",
+       "src": "(MHNT) Viola arvensis - flower.jpg"
+      },
+      {
+       "f": "violettes-champs2",
+       "id": "viola-arvensis",
+       "t": "Crème et jaune, presque sans violet.",
+       "par": "Ondřej Křivan",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/360069754"
+      }
+     ]
+    },
+    {
+     "h": "Le piège des feuilles"
+    },
+    {
+     "s": [
+      "Ficaire",
+      true,
+      "Ses feuilles sont en cœur elles aussi, mais brillantes et sans poils. Elles sortent au même moment. Attends la fleur avant toute cueillette."
+     ]
+    },
+    {
+     "e": "Photographie une fleur de face, puis de côté pour l'éperon, puis le pied de la plante. Ces trois photos suffisent souvent."
+    },
+    {
+     "r": [
+      "Parfum et feuilles au sol : odorante, blanche ou suave.",
+      "Tige feuillée, pas de parfum : regarde l'éperon.",
+      "Quatre pétales en haut : une pensée.",
+      "Les violettes se croisent entre elles. Un doute est normal."
+     ]
+    },
+    {
+     "c": [
+      "viola-odorata",
+      "viola-alba",
+      "viola-suavis",
+      "viola-reichenbachiana",
+      "viola-riviniana",
+      "viola-tricolor",
+      "viola-arvensis",
+      "ranunculus-ficaria"
+     ]
+    },
+    {
+     "n": "Photos recadrées pour montrer le détail. Leur auteur et leur licence sont sous chaque image."
+    },
+    {
+     "n": "Critères : Flora Helvetica 2018, sur InfoFlora, et les fiches du grimoire."
+    }
+   ]
+  },
+  {
+   "id": "patiences",
+   "titre": "Oseilles et patiences",
+   "resume": "Les grands épis rouille des terrains vagues : tout est dans le fruit.",
+   "partie": "terrain",
+   "niveau": 3,
+   "rayon": "duels",
+   "dessin": "epi",
+   "blocs": [
+    "De grandes feuilles, puis de hauts épis verts qui rouillent en été : ce sont les patiences, cousines de l'oseille. Sans les fruits, elles se ressemblent beaucoup. Avec eux et une loupe, c'est un jeu.",
+    {
+     "h": "Oseille ou patience ?"
+    },
+    {
+     "l": [
+      "Feuille en flèche, à deux pointes : une oseille.",
+      "Grande feuille ronde, en cœur ou étroite à la base : une patience.",
+      "Dans les deux cas, une petite gaine fine entoure la tige à chaque feuille."
+     ]
+    },
+    {
+     "s": [
+      "Grande oseille",
+      false,
+      "Les deux pointes de la feuille vont vers la queue."
+     ]
+    },
+    {
+     "s": [
+      "Petite oseille",
+      false,
+      "Petite, à deux oreilles écartées."
+     ]
+    },
+    "Les photos des deux oseilles sont dans [Des feuilles en flèche](#/guide/fleches), avec l'arum, leur sosie dangereux.",
+    {
+     "h": "Les feuilles des patiences"
+    },
+    {
+     "s": [
+      "Oseille crépue",
+      false,
+      "Longue et étroite, au bord ondulé comme une vague."
+     ]
+    },
+    {
+     "s": [
+      "Patience à feuilles obtuses",
+      false,
+      "Large, en cœur à la base."
+     ]
+    },
+    {
+     "s": [
+      "Patience élégante",
+      false,
+      "En forme de violon, pincée au milieu. Petite rosette à plat."
+     ]
+    },
+    {
+     "s": [
+      "Patience agglomérée",
+      false,
+      "Ovale à bord plat. Elle aime les lieux humides."
+     ]
+    },
+    {
+     "s": [
+      "Patience d’eau",
+      false,
+      "Géante, de trente à quatre-vingts centimètres, dressée au bord de l'eau."
+     ]
+    },
+    {
+     "g": [
+      {
+       "f": "patiences-crepue",
+       "id": "rumex-crispus",
+       "t": "Bord frisé, feuille étroite.",
+       "par": "Георгий Виноградов (Georgy Vinogradov)",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/64427527"
+      },
+      {
+       "f": "patiences-obtuse",
+       "id": "rumex-obtusifolius",
+       "t": "Large et un peu gaufrée.",
+       "par": "Duarte Frade",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/331691353"
+      },
+      {
+       "f": "patiences-elegante",
+       "id": "rumex-pulcher",
+       "t": "Rosette à plat. Certaines feuilles sont pincées.",
+       "par": "Piermario Maculan",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/70696930"
+      },
+      {
+       "f": "patiences-eau",
+       "id": "rumex-hydrolapathum",
+       "t": "Longues lames dressées, pieds dans l'eau.",
+       "par": "Vincent Vignon",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/229740414"
+      },
+      {
+       "f": "patiences-eau2",
+       "id": "rumex-hydrolapathum",
+       "t": "Une touffe énorme, sur la berge.",
+       "par": "Steven Cross",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/76879780"
+      }
+     ]
+    },
+    {
+     "h": "Le fruit, à la loupe"
+    },
+    "Trois petites ailes entourent chaque graine. Regarde leur bord, puis les bosses au milieu.",
+    {
+     "l": [
+      "Bord sans dents, en forme de cœur : oseille crépue.",
+      "Bord sans dents, trois bosses allongées : patience agglomérée.",
+      "Longues dents pointues : patience à feuilles obtuses, ou patience élégante si les branches partent à angle droit."
+     ]
+    },
+    {
+     "g": [
+      {
+       "f": "patiences-crepue-fruit2",
+       "id": "rumex-crispus",
+       "t": "Ailes en cœur, sans dents.",
+       "par": "Daniel Atha",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/258402841"
+      },
+      {
+       "f": "patiences-obtuse-fruit",
+       "id": "rumex-obtusifolius",
+       "t": "Ailes bordées de dents pointues.",
+       "par": "olrett",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/118545545"
+      },
+      {
+       "f": "patiences-elegante-fruit",
+       "id": "rumex-pulcher",
+       "t": "Des dents raides, comme un peigne.",
+       "par": "Marcello Manara",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/222813368"
+      },
+      {
+       "f": "patiences-agglo",
+       "id": "rumex-conglomeratus",
+       "t": "De grosses bosses lisses, presque aucune aile.",
+       "par": "Piermario Maculan",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/346389776"
+      }
+     ]
+    },
+    {
+     "h": "La silhouette"
+    },
+    {
+     "g": [
+      {
+       "f": "patiences-crepue-fruit",
+       "id": "rumex-crispus",
+       "t": "Des paquets serrés, couleur rouille.",
+       "par": "Daniel Cahen",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/241695863"
+      },
+      {
+       "f": "patiences-agglo-tige",
+       "id": "rumex-conglomeratus",
+       "t": "De petits paquets bien espacés.",
+       "par": "Robert H. Wardell",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/245575258"
+      },
+      {
+       "f": "patiences-elegante-port",
+       "id": "rumex-pulcher",
+       "t": "Des branches emmêlées, dans tous les sens.",
+       "par": "Noa",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/130281891"
+      }
+     ]
+    },
+    {
+     "n": "Les oseilles et les patiences contiennent de l'acide oxalique. On n'en mange jamais beaucoup, et pas du tout en cas de problème aux reins."
+    },
+    {
+     "e": "En juillet, pose un fruit sec sur une feuille blanche et photographie-le de très près. Compte les dents."
+    },
+    {
+     "r": [
+      "Flèche : oseille. Autre forme : patience.",
+      "Bord frisé et fruits sans dents : crépue.",
+      "Larges feuilles et fruits à dents : obtuse.",
+      "Branches à angle droit : élégante.",
+      "Les patiences se croisent souvent. Reste à « patience » si tu hésites."
+     ]
+    },
+    {
+     "c": [
+      "rumex-crispus",
+      "rumex-obtusifolius",
+      "rumex-pulcher",
+      "rumex-conglomeratus",
+      "rumex-hydrolapathum",
+      "rumex-acetosa",
+      "rumex-acetosella"
+     ]
+    },
+    {
+     "n": "Photos recadrées pour montrer le détail. Leur auteur et leur licence sont sous chaque image."
+    },
+    {
+     "n": "Critères : Flora Helvetica 2018, sur InfoFlora, et les fiches du grimoire."
+    }
+   ]
+  },
+  {
+   "id": "plantains",
+   "titre": "Les six plantains",
+   "resume": "Rosettes, épis et étamines en couronne : compte, mesure et compare.",
+   "partie": "terrain",
+   "niveau": 1,
+   "rayon": "duels",
+   "dessin": "rosette",
+   "blocs": [
+    "Un épi sans pétales au bout d'une tige nue, et des feuilles aux nervures bien parallèles : c'est un plantain. Celui des trottoirs et celui des prés sont partout. Les quatre autres se méritent.",
+    {
+     "h": "Les feuilles d'abord"
+    },
+    {
+     "s": [
+      "Plantain lancéolé",
+      false,
+      "Longues et étroites, dressées."
+     ]
+    },
+    {
+     "s": [
+      "Grand plantain",
+      false,
+      "Larges et ovales, sans poils, avec une vraie queue."
+     ]
+    },
+    {
+     "s": [
+      "Plantain moyen",
+      false,
+      "Larges aussi, mais duveteuses, et presque sans queue."
+     ]
+    },
+    {
+     "s": [
+      "Plantain corne de cerf",
+      false,
+      "Étroites, avec des pointes sur les côtés, comme des bois de cerf."
+     ]
+    },
+    {
+     "s": [
+      "Plantain serpentin",
+      false,
+      "Des lanières très étroites et raides, en touffe bleutée."
+     ]
+    },
+    {
+     "s": [
+      "Plantain des sables",
+      false,
+      "Le seul à vraie tige ramifiée, avec des feuilles face à face."
+     ]
+    },
+    {
+     "g": [
+      {
+       "f": "plantains-lanceole",
+       "id": "plantago-lanceolata",
+       "t": "Rosette de longues lames.",
+       "par": "zebedeugalinha",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/403084522"
+      },
+      {
+       "f": "plantains-lanceole-feuille",
+       "id": "plantago-lanceolata",
+       "t": "Des nervures d'un bout à l'autre.",
+       "par": "Augustin Soulard",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/244576494"
+      },
+      {
+       "f": "plantains-grand",
+       "id": "plantago-major",
+       "t": "Feuilles larges, plaquées au sol.",
+       "par": "Peter Eriksen",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/48637837"
+      },
+      {
+       "f": "plantains-moyen-feuille",
+       "id": "plantago-media",
+       "t": "Large, mais mate et duveteuse.",
+       "par": "Benni",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/358268335"
+      },
+      {
+       "f": "plantains-corne",
+       "id": "plantago-coronopus",
+       "t": "De petites cornes sur les bords.",
+       "par": "zebedeugalinha",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/404286449"
+      },
+      {
+       "f": "plantains-corne2",
+       "id": "plantago-coronopus",
+       "t": "En étoile, entre les pavés.",
+       "par": "zebedeugalinha",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/400619199"
+      },
+      {
+       "f": "plantains-serpentin",
+       "id": "plantago-maritima-ssp-serpentina",
+       "t": "On dirait une touffe d'herbe.",
+       "par": "Tim Johnson",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/91430761"
+      }
+     ]
+    },
+    {
+     "h": "Puis les épis"
+    },
+    {
+     "g": [
+      {
+       "f": "plantains-lanceole-epi",
+       "id": "plantago-lanceolata",
+       "t": "Court et brun, avec une couronne d'étamines.",
+       "par": "Hans Hillewaert",
+       "lic": "CC BY-SA 3.0",
+       "src": "Plantago lanceolata (inflorescense).jpg"
+      },
+      {
+       "f": "plantains-grand-epi",
+       "id": "plantago-major",
+       "t": "Long et vert, en queue de rat.",
+       "par": "Rasbak",
+       "lic": "CC BY-SA 3.0",
+       "src": "Grote weegbree bloeiwijze Plantago major subsp. major.jpg"
+      },
+      {
+       "f": "plantains-moyen",
+       "id": "plantago-media",
+       "t": "Un goupillon tout léger, blanc ou rosé.",
+       "par": "Thomas Koffel",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/117744700"
+      },
+      {
+       "f": "plantains-serpentin-epi",
+       "id": "plantago-maritima-ssp-serpentina",
+       "t": "Mince, à étamines jaunes.",
+       "par": "Tim Johnson",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/91430761"
+      },
+      {
+       "f": "plantains-sables",
+       "id": "plantago-arenaria",
+       "t": "Plusieurs têtes sur la même plante.",
+       "par": "Pto",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/178033294"
+      },
+      {
+       "f": "plantains-sables-tete",
+       "id": "plantago-arenaria",
+       "t": "Une tête ovale, sur une collerette de feuilles.",
+       "par": "Thomas Gyselinck",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/187947348"
+      }
+     ]
+    },
+    {
+     "h": "Le sosie mortel"
+    },
+    {
+     "s": [
+      "Digitale pourpre",
+      true,
+      "Sans fleurs, sa rosette fait parfois penser au plantain. Ses feuilles sont douces, grises dessous, et leurs nervures forment un filet."
+     ]
+    },
+    "Le test : déchire une feuille en travers, doucement. Chez le plantain, les nervures pendent comme des fils. La page [Grandes feuilles poilues](#/guide/rugueuses) montre la digitale en photos.",
+    {
+     "e": "Trouve un grand plantain et un plantain lancéolé à moins de dix pas l'un de l'autre. Photographie leurs deux feuilles côte à côte."
+    },
+    {
+     "r": [
+      "Étroit : lancéolé. Large et lisse : grand. Large et doux : moyen.",
+      "Des cornes : corne de cerf.",
+      "Une tige à branches : plantain des sables."
+     ]
+    },
+    {
+     "c": [
+      "plantago-lanceolata",
+      "plantago-major",
+      "plantago-media",
+      "plantago-coronopus",
+      "plantago-arenaria",
+      "plantago-maritima-ssp-serpentina"
+     ]
+    },
+    {
+     "n": "Photos recadrées pour montrer le détail. Leur auteur et leur licence sont sous chaque image."
+    },
+    {
+     "n": "Critères : Flora Helvetica 2018, sur InfoFlora, et les fiches du grimoire."
+    },
+    {
+     "tel": 1
+    }
+   ]
+  },
+  {
+   "id": "orpins",
+   "titre": "Les petites grasses des murs",
+   "resume": "Orpins et joubarbes : des feuilles pleines d'eau, et neuf façons de les ranger.",
+   "partie": "terrain",
+   "niveau": 2,
+   "rayon": "duels",
+   "dessin": "cinq",
+   "blocs": [
+    "Sur un toit ou un vieux mur, des feuilles épaisses comme des grains de riz : ce sont les orpins. Ils gardent l'eau pour l'été. Regarde la forme de la feuille, puis la couleur des étoiles.",
+    {
+     "h": "Les minuscules, en tapis"
+    },
+    {
+     "s": [
+      "Poivre des murailles",
+      false,
+      "Feuilles en petits œufs, serrées comme des écailles, longues de quatre millimètres au plus. Étoiles jaune vif."
+     ]
+    },
+    {
+     "s": [
+      "Orpin blanc",
+      false,
+      "Feuilles en boudins, longues jusqu'à un centimètre et demi, souvent rouges. Étoiles blanches ou rosées."
+     ]
+    },
+    {
+     "s": [
+      "Orpin à feuilles courtes",
+      false,
+      "Feuilles en perles bleutées. Étoiles blanches."
+     ]
+    },
+    {
+     "s": [
+      "Orpin rougeâtre",
+      false,
+      "Une petite plante toute rougie, qui ne vit qu'un an. Le haut de la tige est collant."
+     ]
+    },
+    {
+     "g": [
+      {
+       "f": "orpins-acre",
+       "id": "sedum-acre",
+       "t": "De petites écailles vertes, bien serrées.",
+       "par": "Andreas Rockstein",
+       "lic": "CC BY-SA 4.0",
+       "src": "https://www.inaturalist.org/observations/3903947"
+      },
+      {
+       "f": "orpins-acre-fleur",
+       "id": "sedum-acre",
+       "t": "Étoile jaune à cinq branches.",
+       "par": "Ivar Leidus",
+       "lic": "CC BY-SA 4.0",
+       "src": "Sedum acre single - Niitvälja.jpg"
+      },
+      {
+       "f": "orpins-blanc",
+       "id": "sedum-album",
+       "t": "De petits boudins, rouges au soleil.",
+       "par": "Kostas Zontanos",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/8269292"
+      },
+      {
+       "f": "orpins-blanc-fleur",
+       "id": "sedum-album",
+       "t": "Étoiles à points sombres : ce sont les étamines.",
+       "par": "Kostas Zontanos",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/8269292"
+      },
+      {
+       "f": "orpins-court",
+       "id": "sedum-brevifolium",
+       "t": "Des perles, pas des boudins.",
+       "par": "zebedeugalinha",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/334144849"
+      },
+      {
+       "f": "orpins-court-fleur",
+       "id": "sedum-brevifolium",
+       "t": "Étoiles blanches, à trait rosé.",
+       "par": "Joan Simon",
+       "lic": "CC BY-SA 2.0",
+       "src": "Sedum brevifolium (15906400635).jpg"
+      },
+      {
+       "f": "orpins-rouge",
+       "id": "sedum-rubens",
+       "t": "Toute rouge, dans les graviers.",
+       "par": "Krzysztof Ziarnek, Kenraiz",
+       "lic": "CC BY-SA 4.0",
+       "src": "Sedum rubens kz3.JPG"
+      }
+     ]
+    },
+    {
+     "h": "Les moyens, à feuilles pointues"
+    },
+    {
+     "s": [
+      "Orpin des rochers",
+      false,
+      "Feuilles fines et pointues, en écouvillon. Fleurs jaune vif."
+     ]
+    },
+    {
+     "s": [
+      "Orpin élevé",
+      false,
+      "Plus grand et plus trapu, jusqu'à soixante centimètres. Fleurs crème ou jaune très pâle."
+     ]
+    },
+    {
+     "g": [
+      {
+       "f": "orpins-rocher",
+       "id": "sedum-rupestre",
+       "t": "Fines, pointues, gris-bleu.",
+       "par": "Jindřich Soukup",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/199654134"
+      },
+      {
+       "f": "orpins-rocher-fleur",
+       "id": "sedum-rupestre",
+       "t": "Jaune vif.",
+       "par": "Ben Costamagna",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/88305311"
+      },
+      {
+       "f": "orpins-eleve",
+       "id": "sedum-sediforme",
+       "t": "Plus larges, en rosette serrée.",
+       "par": "zebedeugalinha",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/339308194"
+      },
+      {
+       "f": "orpins-eleve-fleur",
+       "id": "sedum-sediforme",
+       "t": "Crème, presque vert.",
+       "par": "Boris Presseq",
+       "lic": "Muséum de Toulouse"
+      }
+     ]
+    },
+    {
+     "h": "Les larges"
+    },
+    {
+     "s": [
+      "Orpin de Palmer",
+      false,
+      "Rosettes plates gris-vert, au bout de tiges qui pendent. Fleurs jaune orangé, très tôt au printemps."
+     ]
+    },
+    {
+     "s": [
+      "Orpin reprise",
+      false,
+      "Une vraie touffe dressée, à grandes feuilles plates et dentées. Fleurs roses en fin d'été."
+     ]
+    },
+    {
+     "s": [
+      "Joubarbe des toits",
+      false,
+      "La joubarbe : une rosette ronde comme un artichaut. Une douzaine de pétales roses."
+     ]
+    },
+    {
+     "g": [
+      {
+       "f": "orpins-palmer",
+       "id": "sedum-palmeri",
+       "t": "Des rosettes souples, qui débordent du mur.",
+       "par": "Pavel Kacl",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/95844087"
+      },
+      {
+       "f": "orpins-palmer-fleur",
+       "id": "sedum-palmeri",
+       "t": "Étoiles jaune orangé.",
+       "par": "Flora_DUMO",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/264692948"
+      },
+      {
+       "f": "orpins-reprise-feuille",
+       "id": "sedum-telephium",
+       "t": "Grandes feuilles plates.",
+       "par": "Robert H. Wardell",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/22158458"
+      },
+      {
+       "f": "orpins-reprise",
+       "id": "sedum-telephium",
+       "t": "Plateaux de fleurs roses.",
+       "par": "Jean Jacques Godon",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/181951320"
+      },
+      {
+       "f": "orpins-joubarbe",
+       "id": "sempervivum-tectorum",
+       "t": "Des artichauts serrés les uns contre les autres.",
+       "par": "fmunoz",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/306199429"
+      },
+      {
+       "f": "orpins-joubarbe-fleur",
+       "id": "sempervivum-tectorum",
+       "t": "Compte les pétales : une douzaine.",
+       "par": "Ben Costamagna",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/90977323"
+      }
+     ]
+    },
+    {
+     "n": "Ne goûte aucune petite plante grasse pour la reconnaître. Le poivre des murailles brûle la bouche."
+    },
+    {
+     "e": "Lève les yeux vers un vieux mur ou un toit bas. Photographie une feuille à côté de ton ongle, puis reviens en juin pour les fleurs."
+    },
+    {
+     "r": [
+      "Écailles et fleurs jaunes : poivre des murailles.",
+      "Boudins et fleurs blanches : orpin blanc.",
+      "Artichaut : joubarbe.",
+      "Cinq ou sept pétales : orpin. Une douzaine : joubarbe."
+     ]
+    },
+    {
+     "c": [
+      "sedum-acre",
+      "sedum-album",
+      "sedum-brevifolium",
+      "sedum-rubens",
+      "sedum-rupestre",
+      "sedum-sediforme",
+      "sedum-palmeri",
+      "sedum-telephium",
+      "sempervivum-tectorum"
+     ]
+    },
+    {
+     "n": "Photos recadrées pour montrer le détail. Leur auteur et leur licence sont sous chaque image."
+    },
+    {
+     "n": "Critères : Flora Helvetica 2018, sur InfoFlora, et les fiches du grimoire."
+    }
+   ]
+  },
+  {
+   "id": "croix",
+   "titre": "Quatre pétales jaunes",
+   "resume": "Moutardes, sisymbres, colza : la fleur ne dit rien, le fruit dit tout.",
+   "partie": "terrain",
+   "niveau": 3,
+   "rayon": "duels",
+   "dessin": "croix",
+   "blocs": [
+    "Quatre pétales jaunes en croix : c'est la famille du chou. À Toulouse, elles sont plus d'une douzaine, et leurs fleurs sont presque identiques. Descends le long de la tige : en bas, il y a déjà des fruits. C'est eux qu'il faut regarder.",
+    {
+     "h": "Avant tout, un sosie toxique"
+    },
+    {
+     "s": [
+      "Chélidoine",
+      true,
+      "Quatre pétales jaunes aussi, mais beaucoup d'étamines. Casse une tige : un jus orange coule. Aucune plante de la famille du chou ne fait ça."
+     ]
+    },
+    {
+     "g": [
+      {
+       "f": "croix-chelidoine",
+       "id": "chelidonium-majus",
+       "t": "Une touffe d'étamines au milieu. Toxique.",
+       "par": "Bff",
+       "lic": "CC BY-SA 3.0",
+       "src": "Chelidonium majus20100511 10.jpg"
+      },
+      {
+       "f": "croix-champs",
+       "id": "sinapis-arvensis",
+       "t": "Six étamines seulement : famille du chou.",
+       "par": "Anthony O'Leary",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/49936191"
+      }
+     ]
+    },
+    {
+     "h": "Fruits plaqués contre la tige"
+    },
+    {
+     "s": [
+      "Moutarde noire",
+      false,
+      "Petits fruits lisses, d'un à deux centimètres et demi. Grande plante, jusqu'à plus d'un mètre."
+     ]
+    },
+    {
+     "s": [
+      "Sisymbre officinal",
+      false,
+      "Fruits pointus et collés, sur des branches raides à angle droit. Fleurs minuscules."
+     ]
+    },
+    {
+     "s": [
+      "Rapistre rugueux",
+      false,
+      "Fruit en petite boule ridée, avec une pointe."
+     ]
+    },
+    {
+     "g": [
+      {
+       "f": "croix-noire",
+       "id": "brassica-nigra",
+       "t": "Les fruits suivent la tige, comme un fil épais.",
+       "par": "Bob",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/88886293"
+      },
+      {
+       "f": "croix-officinal",
+       "id": "sisymbrium-officinale",
+       "t": "De longues branches fines, avec trois fleurs au bout.",
+       "par": "Konrad Lackerbeck",
+       "lic": "CC0",
+       "src": "Weg-Rauke Passau.JPG"
+      },
+      {
+       "f": "croix-rapistre",
+       "id": "rapistrum-rugosum",
+       "t": "De petites boules, une par une.",
+       "par": "zebedeugalinha",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/367726032"
+      },
+      {
+       "f": "croix-rapistre-fleur",
+       "id": "rapistrum-rugosum",
+       "t": "Sa fleur : comme toutes les autres.",
+       "par": "Stefan.lefnaer",
+       "lic": "CC BY-SA 4.0",
+       "src": "Rapistrum rugosum subsp. rugosum sl5.jpg"
+      }
+     ]
+    },
+    {
+     "h": "Fruits écartés, longs et fins"
+    },
+    {
+     "s": [
+      "Vélaret",
+      false,
+      "Les jeunes fruits dépassent les fleurs. Ils ont un millimètre de large."
+     ]
+    },
+    {
+     "s": [
+      "Sisymbre d’Orient",
+      false,
+      "Fruits de quatre à dix centimètres, raides, écartés de la tige."
+     ]
+    },
+    {
+     "g": [
+      {
+       "f": "croix-velaret",
+       "id": "sisymbrium-irio",
+       "t": "Des aiguilles, plus hautes que les fleurs.",
+       "par": "Piermario Maculan",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/102316170"
+      },
+      {
+       "f": "croix-orient",
+       "id": "sisymbrium-orientale",
+       "t": "Très longs, et raides comme du fil de fer.",
+       "par": "Daniel Cahen",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/231910636"
+      }
+     ]
+    },
+    {
+     "h": "Fruits à gros bec"
+    },
+    {
+     "s": [
+      "Moutarde des champs",
+      false,
+      "Fruit lisse le plus souvent, à bec conique plus court que lui."
+     ]
+    },
+    {
+     "s": [
+      "Moutarde blanche",
+      false,
+      "Fruit hérissé de poils blancs, à long bec plat."
+     ]
+    },
+    {
+     "s": [
+      "Ravenelle",
+      false,
+      "Fruit étranglé, comme un collier de perles. Fleurs blanches ou jaune pâle, à veines violettes."
+     ]
+    },
+    {
+     "s": [
+      "Colza",
+      true,
+      "Le colza échappé des champs. Feuilles bleutées, longs fruits de quatre à neuf centimètres."
+     ]
+    },
+    {
+     "g": [
+      {
+       "f": "croix-champs-fruit",
+       "id": "sinapis-arvensis",
+       "t": "Lisse, fini par un cône.",
+       "par": "Татьяна Горбушина",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/138013681"
+      },
+      {
+       "f": "croix-blanche",
+       "id": "sinapis-alba",
+       "t": "Poilu, avec un long bec plat.",
+       "par": "Gianni Del Bufalo bygdb",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/25432584"
+      },
+      {
+       "f": "croix-ravenelle-fruit",
+       "id": "raphanus-raphanistrum",
+       "t": "Des perles enfilées.",
+       "par": "Joss Carr",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/416620055"
+      },
+      {
+       "f": "croix-ravenelle",
+       "id": "raphanus-raphanistrum",
+       "t": "Sa fleur est souvent blanche.",
+       "par": "Boris Presseq",
+       "lic": "Muséum de Toulouse"
+      },
+      {
+       "f": "croix-colza",
+       "id": "brassica-napus",
+       "t": "Les boutons dépassent les fleurs ouvertes.",
+       "par": "Thomas Ebner",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/42400956"
+      }
+     ]
+    },
+    {
+     "h": "Fruits bizarres"
+    },
+    {
+     "s": [
+      "Bunias fausse roquette",
+      false,
+      "Un fruit bossu, à petites ailes dentées."
+     ]
+    },
+    {
+     "s": [
+      "Pastel des teinturiers",
+      false,
+      "Le pastel. Fruits plats et noirs, qui pendent comme des larmes."
+     ]
+    },
+    {
+     "s": [
+      "Rorippe des marais",
+      false,
+      "Fruits courts et dodus, pas plus longs que leur queue. Fleurs minuscules."
+     ]
+    },
+    {
+     "s": [
+      "Rorippe amphibie",
+      false,
+      "Les pieds dans l'eau. Pétales deux fois plus longs que les pointes vertes."
+     ]
+    },
+    {
+     "g": [
+      {
+       "f": "croix-bunias",
+       "id": "bunias-erucago",
+       "t": "Une petite massue à crêtes.",
+       "par": "Benoit NABHOLZ",
+       "lic": "CC BY-SA 4.0",
+       "src": "https://www.inaturalist.org/observations/159202606"
+      },
+      {
+       "f": "croix-pastel-fruit",
+       "id": "isatis-tinctoria",
+       "t": "De petites larmes noires.",
+       "par": "tylototriton",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/74173955"
+      },
+      {
+       "f": "croix-pastel",
+       "id": "isatis-tinctoria",
+       "t": "Nuage de toutes petites fleurs.",
+       "par": "Robert H. Wardell",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/43081508"
+      },
+      {
+       "f": "croix-rorippe",
+       "id": "rorippa-palustris",
+       "t": "De petits boudins courts.",
+       "par": "Daniel Cahen",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/289098631"
+      },
+      {
+       "f": "croix-amphibie",
+       "id": "rorripa-amphibia",
+       "t": "Des bouquets, au bord de l'eau.",
+       "par": "skysvetlana",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/52151334"
+      }
+     ]
+    },
+    {
+     "h": "Deux autres, faciles"
+    },
+    {
+     "s": [
+      "Barbarée commune",
+      false,
+      "Feuilles vert foncé et brillantes, sans un poil, qui entourent la tige."
+     ]
+    },
+    {
+     "s": [
+      "Roquette",
+      false,
+      "La roquette. Pétales crème, veinés de violet."
+     ]
+    },
+    {
+     "g": [
+      {
+       "f": "croix-barbaree",
+       "id": "barbarea-vulgaris",
+       "t": "Feuille vernie, collée à la tige.",
+       "par": "Jonathan Hughes",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/114319872"
+      },
+      {
+       "f": "croix-barbaree-fleur",
+       "id": "barbarea-vulgaris",
+       "t": "Bouquets serrés, jaune vif.",
+       "par": "Jens Ullenius",
+       "lic": "CC0",
+       "src": "https://www.inaturalist.org/observations/78473273"
+      },
+      {
+       "f": "croix-roquette",
+       "id": "eruca-vesicaria-ssp-sativa",
+       "t": "De fines veines violettes.",
+       "par": "thulahn",
+       "lic": "CC BY 4.0",
+       "src": "https://www.inaturalist.org/observations/144907627"
+      }
+     ]
+    },
+    {
+     "e": "Choisis une fleur jaune en croix. Descends du bout du doigt jusqu'au premier fruit mûr, et photographie-le à côté de ton ongle."
+    },
+    {
+     "r": [
+      "Jus orange : chélidoine, on n'y touche pas.",
+      "Fruits collés : moutarde noire, sisymbre officinal ou rapistre.",
+      "Perles : ravenelle. Poils blancs : moutarde blanche.",
+      "Pas encore de fruit ? Note l'endroit et reviens dans trois semaines."
+     ]
+    },
+    {
+     "c": [
+      "sinapis-arvensis",
+      "sinapis-alba",
+      "raphanus-raphanistrum",
+      "brassica-nigra",
+      "brassica-napus",
+      "rapistrum-rugosum",
+      "sisymbrium-irio",
+      "sisymbrium-officinale",
+      "sisymbrium-orientale",
+      "barbarea-vulgaris",
+      "bunias-erucago",
+      "isatis-tinctoria",
+      "eruca-vesicaria-ssp-sativa",
+      "rorippa-palustris",
+      "rorripa-amphibia",
+      "chelidonium-majus"
      ]
     },
     {
