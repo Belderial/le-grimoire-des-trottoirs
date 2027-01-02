@@ -42,7 +42,7 @@ const parPlace=(a,b)=>a.y-b.y||a.x-b.x;
 const possede=()=>[...JA.tuiles,...(JA.reserve||[])];
 /* --- le dessin --- */
 const RACCORD={mur:1,eau:1};let E_={x0:0,y0:0,t:80,h:62};
-function fondSol(s,m,k){if(s==='tonneau')s='statue';return RACCORD[s]?`background:url(img/jardin/sol-${s}.webp) ${(m%4)/3*100}% ${(m>>2)/3*100}%/400% 400%`:`background:url(img/jardin/sol-${s}.webp) ${k*50}% 0/300% 100%`}
+function fondSol(s,m,k){if(s==='tonneau'||s==='machine')s='statue';return RACCORD[s]?`background:url(img/jardin/sol-${s}.webp) ${(m%4)/3*100}% ${(m>>2)/3*100}%/400% 400%`:`background:url(img/jardin/sol-${s}.webp) ${k*50}% 0/300% 100%`}
 const solSeul=(s,cl='')=>`<i class="sol ${cl}" style="${fondSol(s,s==='mur'?10:0,1)}"></i>`;
 const masque=(G,t)=>COTES.reduce((a,[i,j],n)=>a+(G.get(cle(t.x+i,t.y+j))?.s===t.s?1<<n:0),0);
 const place=(x,y)=>`left:${(x-E_.x0)*E_.t}px;top:${(y-E_.y0)*E_.h}px`;
@@ -108,7 +108,7 @@ const nomT=t=>t.p?P[t.p.id].nom:t.st?`Statue des ${t.st}`:t.r?nomEquipement(t.r)
 function outilsC(){
   const F=fautes(CH.T),h=CH.pris,G=new Map();for(const t of CH.R){const k=t.p||t.r||t.st?t:t.s;G.set(k,[...(G.get(k)||[]),t])}
   const L=[...G.values()].sort((a,b)=>(a[0].st?9:Object.keys(SOLS).indexOf(a[0].s))-(b[0].st?9:Object.keys(SOLS).indexOf(b[0].s)));
-  const m=h?`${h.p||h.r&&h.s!=='tonneau'?`${SOLS[h.s].nom}, ${nomT(h)}`:nomT(h)} : touche une case verte${tenue()?', ou une autre tuile pour les échanger':''}.${REGLE[h.s]?' '+REGLE[h.s]:''}${h.p?.geant?' La bouger annule son essai de récolte géante.':''}`:F.length?`${F.length>1?`${F.length} tuiles à régler. `:''}${SOLS[F[0][0].s].nom} : ${F[0][1][0].toLowerCase()+F[0][1].slice(1)}`:'Touche une tuile, puis sa nouvelle place.';
+  const m=h?`${h.p||h.r&&h.s!=='tonneau'&&h.s!=='machine'?`${SOLS[h.s].nom}, ${nomT(h)}`:nomT(h)} : touche une case verte${tenue()?', ou une autre tuile pour les échanger':''}.${REGLE[h.s]?' '+REGLE[h.s]:''}${h.p?.geant?' La bouger annule son essai de récolte géante.':''}`:F.length?`${F.length>1?`${F.length} tuiles à régler. `:''}${SOLS[F[0][0].s].nom} : ${F[0][1][0].toLowerCase()+F[0][1].slice(1)}`:'Touche une tuile, puis sa nouvelle place.';
   return`<p class="${F.length&&!h?'alerte-c':''}">${typo(m)}</p><div class="il-reserve" aria-label="Réserve">${L.map(l=>{const t=l[0];return`<button data-reserve="${CH.R.indexOf(t)}" class="${l.includes(h)?'il-tenue':''}" aria-label="${esc(nomT(t))}, ${l.length} en réserve">${solSeul(t.s)}${t.st?statueH(t.st):t.r?dessinEquipement(t.r):t.p?`<img src="img/vignettes/${t.p.id}.webp" alt="">`:''}<small>${esc(nomT(t))}</small>${l.length>1?`<i class="nb">${l.length}</i>`:''}</button>`}).join('')}<button data-onglet="tuiles" class="il-achat"><b>+</b><small>Acheter</small></button></div>
   <button class="bouton doux" data-defaire ${CH.hist.length?'':'disabled'}>Retour arrière</button><button class="bouton doux" data-ranger ${tenue()&&CH.T.length>1?'':'disabled'}>Récupérer</button><button class="bouton" data-fini>Terminer</button>`;
 }
@@ -135,7 +135,7 @@ function toucherC(i){
 }
 function gesteIlot(d){
   if('construire' in d){if(JA.voile)mot('Le jardin dort. Réveille-le d\'abord.');else{ouvrirC();location.hash='#/jardin/construire'}}
-  else if(d.placer){if(JA.voile)return true;if(!CH)ouvrirC();CH.pris=CH.R.find(t=>t.st&&'statue:'+t.st===d.placer||t.s==='tonneau'&&'tonneau:'+t.r===d.placer)||CH.R.find(t=>t.s===d.placer&&!t.p&&!t.r)||CH.R.find(t=>t.s===d.placer)||null;location.hash='#/jardin/construire'}
+  else if(d.placer){if(JA.voile)return true;if(!CH)ouvrirC();CH.pris=CH.R.find(t=>t.st&&'statue:'+t.st===d.placer||['tonneau','machine'].includes(t.s)&&t.s+':'+t.r===d.placer)||CH.R.find(t=>t.s===d.placer&&!t.p&&!t.r)||CH.R.find(t=>t.s===d.placer)||null;location.hash='#/jardin/construire'}
   else if('zoom' in d){reglage('vue-ile',loin()?'':'loin');redessiner();centrer();const b=$('[data-zoom]');b.setAttribute('aria-label',loin()?'Voir de près':'Voir tout l\'îlot');b.firstChild.textContent=loin()?'+':'−'}
   else if(!CH)return false;
   else if(d.case){const[x,y]=d.case.split(',').map(Number);poserC(x,y)}

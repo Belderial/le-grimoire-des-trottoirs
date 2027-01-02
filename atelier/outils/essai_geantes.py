@@ -34,9 +34,9 @@ with sync_playwright() as p:
     assert E("document.querySelectorAll('.gj-essai').length")==2 and E("document.querySelectorAll('.gj-devant').length")==5,E("document.querySelectorAll('.gj-devant').length")
     i="JA.tuiles.findIndex(t=>t.x===0&&t.y===2)";base=E(f"chanceG(essaiG(JA.tuiles[{i}]))")
     # composteur : une ortie et un dechet, la moins belle d'abord, trois composts au plus
-    va('#/marche');g.click('[data-rayon=soins]');att(200);assert g.locator('[data-composter]').count()==0;S('marche');g.click('[data-composteur]');att(200);assert E("JA.pieces")==3500;g.click('[data-composter]');att(200);assert E("JSON.stringify([JA.panier['urtica-dioica'],JA.dechets,JA.compost,JA.meill['urtica-dioica'],JA.recoltes['urtica-dioica']])")=='[[0,2,0,0],2,1,1,3]'
-    for _ in range(2):g.click('[data-composter]');att(150)
-    assert g.locator('[data-composter]').is_disabled();E("JA.compost=5;garderJ()");va('#/jardin');g.click('[data-essaig] >> nth=1');att(300)
+    va('#/marche');g.click('[data-rayon=soins]');att(200);S('marche');g.click('[data-machine=composteur]');att(200);assert E("JA.pieces")==3500 and g.locator('[data-mcomposter]').count()==0;g.click('[data-placer="machine:composteur"]');att(500);E("document.querySelector('.il-permis').click()");att(200);g.click('[data-fini]');att(500);g.click('[data-tuile="%s"]'%E("JA.tuiles.findIndex(t=>t.r==='composteur')"));att(300);S('composteur');g.click('[data-mcomposter]');att(200);assert E("JSON.stringify([JA.panier['urtica-dioica'],JA.dechets,JA.compost,JA.meill['urtica-dioica'],JA.recoltes['urtica-dioica']])")=='[[0,2,0,0],2,1,1,3]'
+    for _ in range(2):g.click('[data-mcomposter]');att(150)
+    assert g.locator('[data-mcomposter]').is_disabled();g.keyboard.press('Escape');E("JA.compost=5;garderJ()");va('#/jardin');g.click('[data-essaig] >> nth=1');att(300)
     for k in range(3):g.click('[data-compostg]');att(250)
     assert g.locator('[data-compostg]').is_disabled();S('essai');ch=E(f"chanceG(essaiG(JA.tuiles[{i}]))");assert abs(ch-base-.18)<1e-9 and E("JA.compost")==2;print('chances',base,ch)
     # l'entretien compte : soif, pucerons, soins, talent

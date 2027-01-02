@@ -121,15 +121,15 @@ function vrEclater(k,chute){
 }
 function vrPoser(v){
   const S=PJ,f=v.p.famille;S.G.set(v.but,v.p);
-  const g=vrGroupe(v.but,p=>p.famille===f),pts=S.aide?.5:1;let dit;
+  const g=vrGroupe(v.but,p=>p.famille===f),aidee=S.aide;let dit;
   if(g.size>=3){
     const noms=[...new Set([...g].map(k=>S.G.get(k).nom))];for(const k of g)vrEclater(k);
     const tenues=new Set();for(const k of[...S.G.keys()])if(k.startsWith('0,')&&!tenues.has(k))for(const x of vrGroupe(k,()=>true))tenues.add(x);
     const tombe=[...S.G.keys()].filter(k=>!tenues.has(k));tombe.forEach(k=>vrEclater(k,true));
-    creditJeu(Math.max(1,Math.floor(g.size*pts))+tombe.length*2);navigator.vibrate?.(tombe.length?[12,40,24]:12);
+    creditJeu([tombe.length&&['Chute',CHUTE]],aidee);navigator.vibrate?.(tombe.length?[12,40,24]:12);
     dit=`${f} : ${noms.join(', ')}.${tombe.length?` ${pl(tombe.length,'bulle tombe','bulles tombent')} avec !`:''}`;
   }else{
-    navigator.vibrate?.(6);const b=vrVoisins(...vrCle(v.but)).map(x=>S.G.get(x.join())).find(Boolean);
+    S.serie=0;navigator.vibrate?.(6);const b=vrVoisins(...vrCle(v.but)).map(x=>S.G.get(x.join())).find(Boolean);
     dit=g.size===2?`Deux ${f} ensemble. Encore une et elles éclatent.`:b?`${b.nom} est de la famille des ${b.famille}. Cherche des ${f}.`:`Cherche des ${f}.`;
   }
   S.aide=false;S.fait=Math.max(0,1-S.G.size/S.total);
@@ -217,11 +217,11 @@ const clFamilles=()=>document.querySelectorAll('.cl-pile small').forEach((s,i)=>
 function jugerCl(frappe){
   const S=PJ,[a,b]=S.c,meme=a.famille===b.famille,ims=[[vignette(a),`${a.nom} · ${a.famille}`],[vignette(b),`${b.nom} · ${b.famille}`]],signe=p=>C.familles.find(f=>f.nom===p.famille).signe;
   if(frappe){if(S.bloc||S.pause||S.r===undefined)return;const c=$('.cl-cloche');c.classList.remove('cl-sonne');void c.offsetWidth;c.classList.add('cl-sonne')}
-  const g=S.aide?1:prime();S.r=undefined;S.bloc=true;
+  const rapide=viteJ(),aidee=S.aide;S.r=undefined;S.bloc=true;
   clFamilles();
   /* Rien à frapper : on montre quand même les deux familles, pour la prochaine fois. */
   if(!meme&&!frappe){$('.cl-dit').textContent='Deux familles différentes';return plusTard(()=>tourSuivant(tourCl),1500)}
-  if(meme&&frappe){creditJeu(g);navigator.vibrate?.([14,50,10]);const d=$('.cl-dit');d.textContent=a.famille;d.classList.add('cl-bon');majBarre();return plusTard(()=>tourSuivant(tourCl),1300)}
+  if(meme&&frappe){creditJeu([rapide],aidee);navigator.vibrate?.([14,50,10]);const d=$('.cl-dit');d.textContent=a.famille;d.classList.add('cl-bon');majBarre();return plusTard(()=>tourSuivant(tourCl),1300)}
   if(frappe){
     erreurJeu();faute(a.nom,`est de la famille des ${a.famille}.`,'#/carte/'+a.id);faute(b.nom,`est de la famille des ${b.famille}.`,'#/carte/'+b.id);perdreVie();
     return plusTard(()=>corriger({titre:'Deux familles différentes',textes:[`${a.famille} : ${signe(a)}`,`${b.famille} : ${signe(b)}`],ims},()=>tourSuivant(tourCl)),500);

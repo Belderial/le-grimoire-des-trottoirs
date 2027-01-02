@@ -60,7 +60,7 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     g.wait_for_selector('#bandeau .bouton:visible',timeout=90000)
     with g.expect_navigation(wait_until='load'): g.click('#bandeau .bouton')
     g.wait_for_selector('.carte')
-    assert E('JA.v===8 && JA.pieces===9825 && JA.ton.eau===900 && JA.jeux.averse.n===17 && JA.panier["bellis-perennis"][2]===1')
+    assert E('JA.v===9 && JA.pieces===9825 && JA.ton.eau===900 && JA.jeux.averse.n===17 && JA.panier["bellis-perennis"][2]===1')
     assert E("JA.tuiles[2].p.g===.6 && !JA.tuiles[2].p.comp && JA.reserve[0].p.g===.6 && JA.meill['bellis-perennis']===2")
     assert E("D.size===2 && photosMoi(D.get('hedera-helix')).length===1")
     assert E("async()=>{const j=(await tx('copies','readonly',s=>s.getAll())).at(-1).jeu[0];return j.v===4&&j.soins.compost===3&&j.ton.niv===3}")
@@ -154,16 +154,20 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
         clic('[data-recolter]')
     assert E("JA.dechets===5&&JA.recoltes['hedera-helix']===5&&!JA.tuiles.find(t=>t.p?.id==='hedera-helix').p.vers")
     aller('recoltes/panier');photo('panier');clic('[data-onglet=eau]')
-    clic('[data-broyeur]');clic('[data-broyer]')
+    clic('[data-machine=broyeur]');assert E("JA.reserve.some(t=>t.r==='broyeur')") and not g.locator('[data-mbroyer]').count()
+    clic('[data-placer="machine:broyeur"]');clic('.il-permis');clic('[data-fini]')
+    def toucher():
+        g.keyboard.press('Escape');aller('jardin');clic('[data-tuile="%s"]'%E("JA.tuiles.findIndex(t=>t.r==='broyeur')"))
+    toucher();photo('machine');clic('[data-mbroyer]')
     assert E("JA.broyeur&&JA.dechets===3&&JA.paillis===1")
-    E("JA.dechets=1;garderJ();montrer(true)")
-    assert g.locator('[data-broyer]').is_disabled()
+    E("JA.dechets=1;garderJ()");toucher()
+    assert g.locator('[data-mbroyer]').is_disabled()
     eau="JA.tuiles.filter(t=>t.p).map(t=>boitJ(t))"
     a=E(eau)
-    clic('[data-pailler]')
+    clic('[data-mpailler]')
     assert E(eau)==[v*.75 for v in a]
     assert E("JA.paillis===0 && pailleJ() && JA.pailleFin-Date.now()<=JOUR && JA.pailleFin-Date.now()>JOUR-10000")
-    photo('paillis')
+    photo('paillis');g.keyboard.press('Escape')
     aller('jardin')
     # Deux sols différents, chacun à sec. Mesurer ce qui sort effectivement de la réserve.
     def arroser_tout():

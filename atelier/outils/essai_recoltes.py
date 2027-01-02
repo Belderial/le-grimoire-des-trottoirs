@@ -52,7 +52,7 @@ with sync_playwright() as p:
       for(const k of['fleur','fruit'])await marquer(k,false);LU.clear();for(const[k,x]of l)LU.set(k,x);JA.lect=s;garderJ();
       if(r.join()!=='true,false,true,false,false,true')throw Error('lecture du jour '+r);return r}"""))
     E("(async()=>{for(const x of GUIDES())LU.set(x.id,{id:x.id,quand:new Date().toISOString()});JA.pieces=1000;JA.quiz.vu=jourN();JA.lect.vu=jourN()-3;JA.lect.fait=0;verifierQuiz()})()");print('tout lu',E("JA.pieces"))
-    va('#/jeux');S('jeux');va('#/jeu/averse');E("document.querySelector('.pz-regles').open=false");S('seuil');E("document.querySelector('[data-jouer]').click()");att(500);E("PJ.brut=50;majBarre()");att(100);S('enjeu');E("finir(true)");att(400);S('bilan');print('bilan',g.inner_text('.bilan .rc-rec'));va('#/quetes');print('medailles',E("JA.badges.map(b=>b.t).join()"))
+    va('#/jeux');S('jeux');va('#/jeu/averse');E("document.querySelector('.pz-regles').open=false");S('seuil');E("document.querySelector('[data-jouer]').click()");att(500);E("PJ.lot=12.5;majBarre()");att(100);S('enjeu');E("finir(true)");att(400);S('bilan');print('bilan',g.inner_text('.bilan .gain'));va('#/quetes');print('medailles',E("JA.badges.map(b=>b.t).join()"))
     # sauvegarde, puis reunion avec un telephone vide et avec un telephone plus avance
     va('#/sauvegarde')
     with g.expect_download() as d:g.click('[data-sauver]')

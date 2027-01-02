@@ -22,7 +22,7 @@ with sync_playwright() as p:
         q=A+'/'+x;shutil.rmtree(q) if os.path.isdir(q) else os.remove(q)
     subprocess.run(f'cd {R} && tar c --exclude=.git --exclude=atelier . | tar x -C {A}',shell=True,check=True)
     E("navigator.serviceWorker.getRegistration().then(r=>r.update())");g.wait_for_selector('#bandeau .bouton:visible',timeout=120000);g.click('#bandeau .bouton');att(3500);g.wait_for_selector('#menu a')
-    assert E("[JA.v,JA.pieces,JA.objets.join(),JA.perso.porte.main,JA.perso.porte.ami]")==[8,1480,'chat',None,'chat']
+    assert E("[JA.v,JA.pieces,JA.objets.join(),JA.perso.porte.main,JA.perso.porte.ami]")==[9,1480,'chat',None,'chat']
     PROPRE="![...JA.tuiles,...JA.reserve].some(t=>t.p?.id==='viola-odorata')&&!JA.graines['viola-odorata']&&!JA.offerts.includes('viola-odorata')"
     assert E(PROPRE) and E("JA.tuiles[2].p.id==='bellis-perennis'&&JA.graines['hedera-helix']===1&&JA.reserve.length===1&&D.size===3")
     g.reload();g.wait_for_selector('#menu a');att(500);assert E("JA.pieces")==1480 and E(PROPRE)
@@ -43,7 +43,7 @@ with sync_playwright() as p:
             E("y=>scrollTo(0,y)",y);att(150);e=E("$('#menu').getBoundingClientRect().top-$('.joutils').getBoundingClientRect().bottom");assert -1.5<=e<=0,(w,h,y,e);g.screenshot(path=f'{T}/barre-{h}-{y}.png')
     assert not g.locator('[data-semer]').count();g.set_viewport_size({'width':390,'height':844})
     # mini-jeu : le lot seul pendant la partie, multiplie a la fin
-    va('#/jeu/faussaire');g.click('[data-jouer]');att(300);E("JA.pieces=0;PJ.brut=20;PJ.lot=10;majBarre()");assert g.inner_text('.jbar .lot').strip()=='10';g.screenshot(path=T+'/partie.png')
+    va('#/jeu/faussaire');g.click('[data-jouer]');att(300);E("JA.pieces=0;PJ.lot=10;majBarre()");assert g.inner_text('.jbar .lot').strip()=='10';g.screenshot(path=T+'/partie.png')
     E("PJ.fautes.set('x',{nom:'x',texte:'x',href:'#/carte/hedera-helix'});finir(true)");att(300);t=g.inner_text('.bilan');assert '10 pièces ×2 = 20' in t.replace('\u00a0',' ') and '+20' in t and E("JA.pieces")==20,t;g.screenshot(path=T+'/bilan.png')
     # la liste des raretes : sans figer la page, et elle se ferme comme les autres
     va('#/');E("scrollTo(0,9000)");att(600);y=E("scrollY");OUV="(()=>{[...document.querySelectorAll('.colle button')].filter(e=>e.getBoundingClientRect().bottom>0)[0].click();return $('#choix').open&&!$('#choix').matches(':modal')&&getComputedStyle(document.documentElement).overflowY!=='hidden'})()"

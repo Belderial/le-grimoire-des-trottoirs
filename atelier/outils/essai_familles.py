@@ -64,7 +64,7 @@ with sync_playwright() as p:
                 E(f"vrTirer({m['a']})");tirs+=1
                 if niv==3 and tirs in(4,7):att(330);S(f'eclat{tirs}')
             att(40)
-        att(300);print('verriere niveau',niv,E("[BILAN.gagne,BILAN.brut,BILAN.net]"),'tirs',tirs);assert E("BILAN.id==='verriere'&&BILAN.gagne"),niv
+        att(300);print('verriere niveau',niv,E("[BILAN.gagne,BILAN.net]"),'tirs',tirs);assert E("BILAN.id==='verriere'&&BILAN.gagne"),niv
     # la cloche : sans faute, puis fausse alerte, paire manquee, geste trop tot, pause
     for niv in(1,6):
         lance('cloche',niv)
@@ -77,7 +77,7 @@ with sync_playwright() as p:
                 g.click('[data-frapper]');pris+=1
                 if pris==1:att(200);S('sonne')
             att(40)
-        print('cloche niveau',niv,E("[BILAN.gagne,BILAN.parfait,BILAN.brut,BILAN.net]"),'frappes',pris)
+        print('cloche niveau',niv,E("[BILAN.gagne,BILAN.parfait,BILAN.net]"),'frappes',pris)
         assert E("BILAN.id==='cloche'&&BILAN.gagne&&BILAN.parfait") and pris==11
     lance('cloche',2);E("PJ.r=60;PJ.L=PJ.L.map(()=>PJ.L.find(([a,b])=>a.famille!==b.famille));PJ.c=PJ.L[0]");g.click('[data-loupe]');att(60);assert E("PJ.aide&&[...document.querySelectorAll('.cl-pile small')].every(s=>s.textContent)")
     g.click('[data-frapper]');att(80);assert E("PJ.vies")==2;E("jugerCl(true)");assert E("PJ.vies")==2;g.wait_for_selector('[data-suite]');att(450);S('fausse');g.click('[data-suite]');att(100);E("jugerCl(true)");assert E("PJ.vies")==2
@@ -91,8 +91,8 @@ with sync_playwright() as p:
             lance(k);att(150);S(f'{k}-{w}');z=E("[...document.querySelectorAll('.vr-pied,.cl-cloche b,.cl-pile,.vr-toile')].map(e=>{const r=e.getBoundingClientRect();return[r.top,r.bottom,r.left,r.right].map(Math.round)})")
             assert all(t>=0 and bb<=h+1 and l>=0 and d<=w+1 and bb>t for t,bb,l,d in z),(k,w,h,z)
             if k=='verriere':assert E("PJ.d*7<=PJ.W+1&&PJ.ligne<PJ.cy-PJ.d*.4"),(w,h)
-            E("PJ.brut=PJ.lot=0;stopJ()")
+            E("PJ.lot=0;stopJ()")
     g.set_viewport_size({'width':360,'height':740});E("C.plantes.forEach(p=>D.set(p.id,{id:p.id}))");
-    lance('verriere',6);S('verriere-n6');E("PJ.brut=PJ.lot=0;stopJ()");lance('cloche',6);S('cloche-n6');E("PJ.brut=PJ.lot=0;stopJ()")
+    lance('verriere',6);S('verriere-n6');E("PJ.lot=0;stopJ()");lance('cloche',6);S('cloche-n6');E("PJ.lot=0;stopJ()")
     b.close()
 print('erreurs',err)

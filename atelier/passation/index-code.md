@@ -102,101 +102,113 @@ seche : heures avant d'avoir soif. boit : appétit en eau, comparé au trottoir.
 
 La pluie vient uniquement des tonneaux posés. La réserve d'eau est commune à l'îlot. (ligne 15)
 
-`GOUTTE`, `FUTS`, `BROYEUR`, `SOINS`, `ortieTrouvee`
+`GOUTTE`, `FUTS`, `BROYEUR`
 
-Menthe, origan, ail : au potager, on les plante pour éloigner les pucerons des voisines. (ligne 32)
+Les deux machines. JA.broyeur et JA.composteur disent qu'on les a ; leur tuile gratuite est {s:'machine', r:'broyeur' ou 'composteur'}. (ligne 24)
+
+`MACHINES`, `tuileMachine`, `SOINS`, `ortieTrouvee`
+
+Menthe, origan, ail : au potager, on les plante pour éloigner les pucerons des voisines. (ligne 39)
 
 `GARDIENNE`, `NEUFS`, `neufJ`
 
-Les anciens jardins passent aux nouveaux prix, avec un petit cadeau. (ligne 36)
+Les anciens jardins passent aux nouveaux prix, avec un petit cadeau. (ligne 43)
 
 `migrer(j)`
 
-Version 3 : les talents coûtent plus cher à faire monter, sans perdre un seul cran, et les récoltes d'avant entrent au panier en qualité normale. (ligne 39)
+Version 3 : les talents coûtent plus cher à faire monter, sans perdre un seul cran, et les récoltes d'avant entrent au panier en qualité normale. (ligne 46)
 
-Version 4 : le jardin devient un îlot. Chaque tuile garde sa plante et reçoit une place permise ; les murets qui manquent sont offerts. (ligne 41)
+Version 4 : le jardin devient un îlot. Chaque tuile garde sa plante et reçoit une place permise ; les murets qui manquent sont offerts. (ligne 48)
 
-Version 5 : rembourser les achats retirés une seule fois. Ne jamais écrêter l'eau déjà gagnée. (ligne 43)
+Version 5 : rembourser les achats retirés une seule fois. Ne jamais écrêter l'eau déjà gagnée. (ligne 50)
 
-Les longs délais de l'ancien tirage repartent au nouveau rythme. (ligne 52)
+Les longs délais de l'ancien tirage repartent au nouveau rythme. (ligne 59)
 
-Les anciennes heures de repos n'ont plus cours. Les niveaux, (ligne 61)
+Les anciennes heures de repos n'ont plus cours. Les niveaux, (ligne 68)
 
-Version 8 : la loupe de laiton n'existe plus. Celle qu'on possédait est remboursée, une seule fois. (ligne 67)
+Version 8 : la loupe de laiton n'existe plus. Celle qu'on possédait est remboursée, une seule fois. (ligne 74)
+
+Version 9 : les machines se posent au jardin. Celles déjà achetées reçoivent leur tuile, en réserve. (ligne 80)
 
 `garderJ`
 
-les règles (ligne 76)
+les règles (ligne 89)
 
 `saison`, `dureeJ`, `pousseMs`, `repart`, `autour`, `parVent`, `pollinisee`, `sousHotel`, `protegee`, `valeur`, `prixTuile`, `prixGraine`, `ruches`, `prixSoin`, `vivantes`, `futsPoses`, `pluieJ`, `capaciteJ`, `placeEau`, `pailleJ`, `boitJ`, `manque`, `pucerons`, `avancer(t,now=Date.now()`, `remplir(now=Date.now()`, `humide`, `etat(t)`
 
-Sous le voile, les heures notées glissent avec le temps : le jardin se réveille comme il s'est endormi. (ligne 118)
+Sous le voile, les heures notées glissent avec le temps : le jardin se réveille comme il s'est endormi. (ligne 131)
 
 `glisserT`, `glisserJ(j,d)`, `avancerTout()`
 
-Chaque plante trouvée dans la vraie vie offre un sachet, une seule fois. (ligne 122)
+Chaque plante trouvée dans la vraie vie offre un sachet, une seule fois. (ligne 135)
 
 `offrir()`
 
-Rien au jardin sans sa carte : une plante retirée du deck emporte ses graines et ses pieds. La retrouver offrira un nouveau sachet. (ligne 124)
+Rien au jardin sans sa carte : une plante retirée du deck emporte ses graines et ses pieds. La retrouver offrira un nouveau sachet. (ligne 137)
 
 `retirerIntrus()`, `aFaire`
 
-petits mots (ligne 131)
+petits mots (ligne 144)
 
 `temps`, `enJours`, `sous`, `SOLEIL`, `jauges`
 
-La moitié droite de chaque dessin contient la plante adulte. Seule son échelle varie. (ligne 137)
+La moitié droite de chaque dessin contient la plante adulte. Seule son échelle varie. (ligne 150)
 
 `plante(t)`
 
-Dans le jardin, seule la plante se déplace. Construire garde la tuile entière. (ligne 142)
+Dans le jardin, seule la plante se déplace. Construire garde la tuile entière. (ligne 155)
 
 `repiquage`, `peutRecevoir`, `tuile`, `choisirSol(t)`, `replanter(t)`
 
-L'heure du ciel suit à peu près le soleil de Toulouse. (ligne 164)
+L'heure du ciel suit à peu près le soleil de Toulouse. (ligne 177)
 
 `ciel()`, `pilulePiece`, `bourse`, `outils()`
 
-la page du jardin (ligne 175)
+la page du jardin (ligne 188)
 
 `tempsPaillis`, `etatPaillis`, `conseil`, `vueJardin(a)`, `majJardin()`, `boiteJ`
 
-Une pièce qui s'envole, des gouttes qui tombent. (ligne 198)
+Une pièce qui s'envole, des gouttes qui tombent. (ligne 211)
 
 `envol(i,t,cl='')`, `gouttes(i)`, `assoiffees`
 
-L'eau va d'abord aux plus assoiffées. On ne paie que ce qui manque : arroser tôt ne gaspille rien. (ligne 202)
+L'eau va d'abord aux plus assoiffées. On ne paie que ce qui manque : arroser tôt ne gaspille rien. (ligne 215)
 
 `arroser(L)`
 
-Recalculer la place après la pluie, même si le marché est resté ouvert. (ligne 209)
+Recalculer la place après la pluie, même si le marché est resté ouvert. (ligne 222)
 
 `acheterEau(n)`, `recolter(i,seul=true,fois=1)`
 
-Une graine arrive dans une terre à peine humide : il faut l'arroser. (ligne 225)
+Une graine arrive dans une terre à peine humide : il faut l'arroser. (ligne 238)
 
 `semer(i,id)`
 
-Un soin sort de la réserve, ou s'achète sur-le-champ. (ligne 230)
+Un soin sort de la réserve, ou s'achète sur-le-champ. (ligne 243)
 
-`soin(k,i)`, `ligneGraine`, `iconeSoin`, `accessibleSoin`, `boutonSoin`, `nomEquipement`, `dessinEquipement`, `ouvrirEquipement(i)`, `ouvrirTuile(i)`, `deplacer`, `changer(i)`
+`soin(k,i)`, `ligneGraine`, `iconeSoin`, `accessibleSoin`, `boutonSoin`, `nomEquipement`, `dessinEquipement`, `ouvrirEquipement(i)`
 
-Une autre nature de sol doit convenir aux voisines, et ne pas priver un trottoir de son muret. (ligne 290)
+La fiche d'une machine posée : le seul endroit où l'on s'en sert. Elle se redessine après chaque geste. (ligne 275)
 
-le marché (ligne 293)
+`ouvrirMachine(t)`, `ouvrirTuile(i)`, `deplacer`, `changer(i)`
 
-`marchePaillis()`, `marcheEau(n)`, `marcheSoins(n)`, `listeGraines()`, `vueMarche()`, `aideJ`
+Une autre nature de sol doit convenir aux voisines, et ne pas priver un trottoir de son muret. (ligne 319)
 
-Les gestes du jardin ; renvoie vrai si le geste était pour lui. (ligne 352)
+le marché (ligne 322)
+
+Le marché vend les machines avec leur tuile, et dit où s'en servir. (ligne 323)
+
+`marcheMachine(k)`, `marcheEau(n)`, `marcheSoins(n)`, `listeGraines()`, `vueMarche()`, `aideJ`
+
+Les gestes du jardin ; renvoie vrai si le geste était pour lui. (ligne 379)
 
 `gesteJardin(d)`
 
-ouverture, sauvegarde (ligne 388)
+ouverture, sauvegarde (ligne 406)
 
 `ouvrirJ()`
 
-Un jardin restauré reprend là où il en était : le temps passé dans le fichier ne compte pas. (ligne 390)
+Un jardin restauré reprend là où il en était : le temps passé dans le fichier ne compte pas. (ligne 408)
 
 `rendreJ(l,quand)`
 
@@ -262,7 +274,7 @@ Sur une tuile posée : on échange les deux. Depuis la réserve, la tuile rempla
 
 Les récoltes géantes (classes gj-). Quatre fois la même plante, en carré ou sur quatre murets qui se suivent : on peut tenter le coup. (ligne 2)
 
-`COMPOSTEUR`, `membresG`
+`FOISG`, `membresG`
 
 Les quatre tuiles de l'essai auquel t appartient, ou null s'il ne tient plus. (ligne 7)
 
@@ -312,7 +324,7 @@ le composteur (ligne 97)
 
 La moins belle ortie part la première. L'arbre des récoltes ne change pas. (ligne 100)
 
-`prendreOrtie()`, `marcheComposteur()`, `gesteGeantes(d)`
+`prendreOrtie()`, `gesteGeantes(d)`
 
 
 ## statues.js
@@ -349,115 +361,123 @@ Toutes les plantes de l'espèce, au jardin, profitent des réponses du jour. (li
 
 Les mini-jeux de Petit Jardin. Ils puisent dans les plantes trouvées et dans les chapitres lus, et paient en pièces. (ligne 2)
 
-`TRIS`, `JEUX`, `jx(id)`
+`TRIS`, `JEUX`
 
-Pourcentage de la prochaine partie. Le score reste en points. (ligne 20)
+Les bonus, choisis un par un avec elle (essai-60). SERIE, VITE, DURE et CHUTE s'ajoutent tout de suite au lot ; PARFAIT et GRILLE à la fin, avant la difficulté. (ligne 14)
+
+`SERIE`, `BONUS`, `bonusJ`, `jx(id)`
+
+Pourcentage de la prochaine partie. (ligne 24)
 
 `tarifs`, `taux_`, `foisJeu`, `difficulte`
 
-Deux comptes séparés. Les points gardent leur échelle, pour les records, avec les bonus de vitesse et de série. (ligne 26)
+Une pièce par bonne réponse, une demie en moins par mauvaise réponse, dans tous les jeux. bonus : [[nom, pièces]], ceux de cette réponse. (ligne 30)
 
-`creditJeu(points,pieces=1)`, `erreurJeu()`
+`creditJeu(bonus=[],aidee=false)`, `erreurJeu()`, `montrerBonus(l)`
 
-Pendant la partie, on montre le lot seul. Le multiplicateur et la série s'appliquent à la fin, et calculJ les écrit. (ligne 34)
+Pendant la partie, on montre le lot seul. Le multiplicateur et la série s'appliquent à la fin, et calculJ les écrit. (ligne 39)
 
-`lotJ`, `gainJeu`, `calculJ`, `payer({id,brut,lot},ms=0,terminee=true)`
+`lotJ`, `gainJeu`, `calculJ`, `payer({id,lot},ms=0,terminee=true)`
 
-les plantes d'une partie : celles du deck, complétées par les prochaines à trouver (ligne 46)
+les plantes d'une partie : celles du deck, complétées par les prochaines à trouver (ligne 51)
 
 `bassin()`, `lu`, `groupeDe`, `ENTIERE`
 
-Des critères vrais ou faux pour une plante. ch : le chapitre qui ouvre le critère. (ligne 55)
+Des critères vrais ou faux pour une plante. ch : le chapitre qui ouvre le critère. (ligne 60)
 
 `DE`, `criteres()`
 
-le cadre commun (ligne 70)
+le cadre commun (ligne 75)
 
 `barreJ`, `majBarre`
 
-Ce qui manque pour ouvrir un jeu, ou rien. Le carré montre chaque plante une seule fois : il en faut au moins la moitié de ses 36 cases. (ligne 73)
+Ce qui manque pour ouvrir un jeu, ou rien. Le carré montre chaque plante une seule fois : il en faut au moins la moitié de ses 36 cases. (ligne 78)
 
 `MIN_J`, `manqueJ(id)`, `vueJeux()`, `vueJeu(id)`
 
-La préparation : la partie est tirée au sort avant le départ, et sa fiche dit ce qu'il faut savoir. (ligne 93)
+La préparation : la partie est tirée au sort avant le départ, et sa fiche dit ce qu'il faut savoir. (ligne 98)
 
 `nomJeu`, `preparer(id)`, `cartesP`
 
-Ce qui distingue un panier de l'autre. (ligne 113)
+Ce qui distingue un panier de l'autre. (ligne 118)
 
 `motTri(t,k)`, `ficheJ(id,S)`, `stopJ()`, `dureeP`, `plusTard`, `jouer(id)`
 
-Une boucle qui s'arrête quand l'appli passe derrière. dt en secondes, jamais plus d'un dixième. (ligne 137)
+Une boucle qui s'arrête quand l'appli passe derrière. dt en secondes, jamais plus d'un dixième. (ligne 142)
 
 `boucle(f)`, `faute`
 
-La correction reste à l'écran jusqu'à ce qu'on ait lu. Le chrono attend. (ligne 141)
+La correction reste à l'écran jusqu'à ce qu'on ait lu. Le chrono attend. (ligne 146)
 
 `corriger(o,suite)`, `vignette`, `perdreVie()`
 
-parfait et gagne changent le niveau : le jeu suit la joueuse, dans les deux sens. (ligne 148)
+parfait et gagne changent le niveau : le jeu suit la joueuse, dans les deux sens. (ligne 153)
 
 `finir(gagne,titre)`
 
-Le bilan a sa propre adresse : on y revient après avoir lu une fiche. (ligne 153)
+Le bilan a sa propre adresse : on y revient après avoir lu une fiche. (ligne 158)
 
 `garderB`, `vueBilan()`, `mini`
 
-L'averse (ligne 164)
+L'averse (ligne 169)
 
 `FEM`, `lesTris(B=bassin()`
 
-Un petit deck peut ne fournir aucune des paires habituelles. (ligne 175)
+Un petit deck peut ne fournir aucune des paires habituelles. (ligne 180)
 
-Au moins un tri de plantes par partie ; les chapitres prennent le reste. (ligne 186)
+Au moins un tri de plantes par partie ; les chapitres prennent le reste. (ligne 191)
 
 `averse()`, `manche()`, `tomber()`, `envoyer(k)`
 
-L'échoppe (ligne 219)
+L'échoppe (ligne 224)
 
 `echoppe()`, `etaler`
 
-Une demande a toujours au moins une réponse à l'étal, et jamais plus de cinq. (ligne 229)
+Une demande a toujours au moins une réponse à l'étal, et jamais plus de cinq. (ligne 234)
 
 `demande()`, `arrivee()`, `fileJ()`, `trier`, `partir(c,content)`
 
-Pourquoi cette plante ne convient pas, en deux mots. (ligne 246)
+Pourquoi cette plante ne convient pas, en deux mots. (ligne 251)
 
 `refusE`, `servir(i)`
 
-Le carré secret (ligne 256)
+Le carré secret (ligne 260)
 
 `voisinsC(i,w,h)`
 
-Compte les solutions, deux au plus : une grille juste n'en a qu'une. (ligne 258)
+Compte les solutions, deux au plus : une grille juste n'en a qu'une. (ligne 262)
 
 `solutions(w,h,nb,total)`, `themeC(n,B)`
 
-Six colonnes, six rangs, sept aux derniers niveaux si l'écran et le deck suivent. Le reste des cases porte un chiffre. (ligne 266)
+Six colonnes, six rangs, sept aux derniers niveaux si l'écran et le deck suivent. Le reste des cases porte un chiffre. (ligne 270)
 
-`carre()`, `dessineC()`, `caseC(i)`, `raisonC`, `prendre(c,g)`
+`carre()`, `dessineC()`, `caseC(i)`, `raisonC`
 
-Les jumelles et le faussaire : dix manches contre la montre (ligne 300)
+montree : la case révélée par la loupe ne rapporte rien. (ligne 303)
 
-`MONTRE`, `chrono(rate)`, `prime`, `tourSuivant(f)`, `genre_`
+`prendre(c,montree)`
 
-Les photos où la plante se voit bien : on en tire une au hasard à chaque manche. (ligne 306)
+Les jumelles et le faussaire : dix manches contre la montre (ligne 305)
+
+`MONTRE`, `chrono(rate)`, `viteJ`, `tourSuivant(f)`, `genre_`
+
+Les photos où la plante se voit bien : on en tire une au hasard à chaque manche. (ligne 311)
 
 `nettes`, `photosJeu(p)`, `jumelles()`
 
-Deux planches de même taille, une seule espèce en commun. Éviter les sosies si le choix le permet. (ligne 317)
+Deux planches de même taille, une seule espèce en commun. Éviter les sosies si le choix le permet. (ligne 322)
 
 `tourJ()`, `jugerJ(id)`
 
-Les étiquettes d'une plante : la vraie, et une fausse quand elle est sans ambiguïté. (ligne 344)
+Les étiquettes d'une plante : la vraie, et une fausse quand elle est sans ambiguïté. (ligne 349)
 
 `FEUILLE`, `etiquettes(p)`, `faussaire()`, `RUSES`, `tourF()`, `jugerF(i)`
 
-les indices (ligne 376)
+les indices (ligne 381)
 
 `loupe()`
 
-Les gestes des mini-jeux ; renvoie vrai si le geste était pour eux. (ligne 387)
+Les gestes des mini-jeux ; renvoie vrai si le geste était pour eux. (ligne 392)
 
 `gesteJeux(d)`
 
@@ -767,7 +787,7 @@ L'ancienne adresse du panier mène à l'inventaire, rayon des récoltes. (ligne 
 
 ## inventaire.js
 
-L'inventaire : tout ce qu'elle possède, rangé par type, avec une recherche, des filtres et un tri. Classes en iv-. (ligne 2)
+L'inventaire : tout ce qu'elle possède, rangé par type, avec une recherche et des filtres, toujours de A à Z. Classes en iv-. (ligne 2)
 
 `IV`, `IV_RAYONS`, `IV_TITRE`, `ivSomme`, `ivImage`, `ivOu`
 
@@ -775,11 +795,11 @@ Une ligne : nom, sous-titre, nombre, image, geste. p : sa plante, pour la recher
 
 `ivLignes(k)`
 
-Les filtres propres à un rayon. Ceux des récoltes sont leurs qualités. (ligne 32)
+Les filtres propres à un rayon. Ceux des récoltes sont leurs qualités. (ligne 33)
 
 `ivFiltres`, `ivFiltre(k,l)`
 
-Les mots cherchés : pour une plante, comme dans le grimoire (autres noms, latin, famille). (ligne 35)
+Les mots cherchés : pour une plante, comme dans le grimoire (autres noms, latin, famille). (ligne 36)
 
 `ivCherche(k,l)`, `ivLigne`, `IV_VIDE`, `ivListe()`, `vueInventaire()`
 

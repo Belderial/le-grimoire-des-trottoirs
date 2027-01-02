@@ -1,7 +1,7 @@
 {
- "version": "essai-59",
+ "version": "essai-60",
  "date": "2027-01-02",
- "nouveautes": "Un inventaire au jardin, avec recherche et filtres. Mini-jeux : 1 pièce par bonne réponse, une demie en moins par erreur. Le prix des tuiles ne monte plus.",
+ "nouveautes": "Le composteur et la machine à paillis se posent au jardin et s’utilisent en les touchant. Si tu les avais, ils t’attendent dans « Construire ». Mini-jeux : plus de score, des bonus en pièces.",
  "familles": [
   {
    "nom": "Équisétacées",

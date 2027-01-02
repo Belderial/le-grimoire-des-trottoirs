@@ -59,13 +59,13 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     g.wait_for_selector('#bandeau .bouton:visible',timeout=120000)
     with g.expect_navigation(wait_until='load'): g.click('#bandeau .bouton')
     g.wait_for_selector('.carte')
-    assert E("JA.v===8&&D.size===2&&JA.pieces===400&&parJour()===20&&JA.tuiles[0].p.n===2")
+    assert E("JA.v===9&&D.size===2&&JA.pieces===400&&parJour()===20&&JA.tuiles[0].p.n===2")
     assert E("async()=>{const c=(await tx('copies','readonly',s=>s.getAll())).at(-1);return c.neuves===20&&c.jeu[0].jeux.averse.las===15}")
     g.context.set_offline(True)
     g.reload();g.wait_for_selector('.carte')
     aller('jeux')
     photo('jeux')
-    assert E("jx('averse').las===0&&jx('averse').rec===42&&jx('averse').niv===3&&jx('averse').n===17&&jx('carre').rec===0")
+    assert E("jx('averse').las===0&&jx('averse').rec===42&&jx('averse').niv===3&&jx('averse').n===17")
     assert E("""()=>{
       const l=bassin();return l.length===6&&Object.keys(JEUX).every(k=>{
         const a=preparer(k).B;return a.length===6&&a.every((p,i)=>p===l[i])
@@ -76,14 +76,14 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
       const gains=Object.keys(JEUX).map(k=>gainJeu(k,10));
       return gains.join()==='15,15,10,15,20,10,15'
     }""")
-    assert E("Array.from({length:11},()=>payer({id:'averse',brut:200,lot:100}).net)")==[150,150,150,150,128,105,83,60,38,15,0]
+    assert E("Array.from({length:11},()=>payer({id:'averse',lot:100}).net)")==[150,150,150,150,128,105,83,60,38,15,0]
     assert E("""()=>{
       const x=JA.pieces;
-      if(payer({id:'averse',brut:250,lot:125}).net||JA.pieces!==x||jx('averse').rec!==250)return false;
+      if(payer({id:'averse',lot:125}).net||JA.pieces!==x)return false;
       jx('averse').t-=24*HEURE;
-      payer({id:'echoppe',brut:3,lot:1.5},500,false);
+      payer({id:'echoppe',lot:1.5},500,false);
       if(jx('averse').las!==12)return false;
-      payer({id:'echoppe',brut:15,lot:7.5});
+      payer({id:'echoppe',lot:7.5});
       return jx('averse').las===11&&taux_('averse')===0
     }""")
     aller('jeu/averse')
@@ -121,12 +121,12 @@ with tempfile.TemporaryDirectory() as w, sync_playwright() as pw:
     with g.expect_download() as dl: clic('[data-sauver]')
     z=D/'partie.zip';dl.value.save_as(z)
     with zipfile.ZipFile(z) as f: j=json.loads(f.read('grimoire.json'))
-    assert j['neuves']==20 and len(j['revisions'])==1 and j['jeu'][0]['jeux']['averse']['rec']==250
+    assert j['neuves']==20 and len(j['revisions'])==1 and j['jeu'][0]['jeux']['averse']['rec']==42
     h=ouvrir()
     h.evaluate("location.hash='#/sauvegarde'")
     with h.expect_file_chooser() as fc: h.click('[data-restaurer]')
     fc.value.set_files(z)
-    h.wait_for_function("parJour()===20&&D.size>=10&&RV.size===1&&jx('averse').rec===250&&JA.v===8")
+    h.wait_for_function("parJour()===20&&D.size>=10&&RV.size===1&&JA.v===9")
     assert h.evaluate("JA.jeux.averse.las===11&&JA.tuiles[0].p.vers===1")
     print('Séance de 10 à 20 en cours, erreur conservée, restauration du ZIP dans un profil vierge OK')
     assert not erreurs,erreurs

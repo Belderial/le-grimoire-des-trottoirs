@@ -2,7 +2,7 @@
 /* Les récoltes géantes (classes gj-). Quatre fois la même plante, en carré ou sur quatre murets qui se suivent : on peut tenter le coup.
    L'essai vit dans chaque plante, q.geant = {id, x, y, c} : son numéro, la place de la tuile au départ, les composts reçus.
    Rien d'autre n'est noté. Une plante partie, morte ou déplacée rend donc l'essai faux, et verifierG l'efface. */
-const COMPOSTEUR=1500,FOISG=3,COMPMAX=3;
+const FOISG=3,COMPMAX=3;
 const membresG=(id,T=JA.tuiles)=>T.filter(t=>t.p?.geant?.id===id);
 /* Les quatre tuiles de l'essai auquel t appartient, ou null s'il ne tient plus. */
 function essaiG(t,T=JA.tuiles){
@@ -67,7 +67,7 @@ function ouvrirG(L){
   ${g?`<div class="mesure"><span>Mûres</span><div class="jauge"><i style="width:${25*L.reduce((s,t)=>s+t.p.g,0)}%"></i></div><b>${reste?temps(reste):'toutes'}</b></div>`:''}
   <ul class="rc-plus gj-liste">${pointsG(L).map(([x,t])=>`<li>${typo(t)}<b>+${signeQ(x)}</b></li>`).join('')}</ul>
   <p class="petit">${typo(`Les soins des quatre plantes et le compost font monter les chances.${g?'':' Retirer une plante ou bouger une tuile annule l\'essai.'}`)}</p>
-  ${g?`<div class="deux"><button class="bouton" data-verseg ${soif.length?'':'disabled'}>${I('goutte')}${soif.length?`Arroser ${cout}`:'Bien arrosées'}</button><button class="bouton doux gj-compost" data-compostg ${c>=COMPMAX||!JA.compost?'disabled':''}>${plein}</button></div><div class="deux">${JA.compost||c>=COMPMAX?'<button class="bouton doux" data-fermer>Fermer</button>':'<button class="bouton doux" data-onglet="soins">Composteur</button>'}<button class="bouton doux" data-abandon>Abandonner</button></div>`:'<div class="deux"><button class="bouton doux" data-fermer>Pas maintenant</button><button class="bouton" data-cloture>Poser la clôture</button></div>'}`,(d,b)=>{
+  ${g?`<div class="deux"><button class="bouton" data-verseg ${soif.length?'':'disabled'}>${I('goutte')}${soif.length?`Arroser ${cout}`:'Bien arrosées'}</button><button class="bouton doux gj-compost" data-compostg ${c>=COMPMAX||!JA.compost?'disabled':''}>${plein}</button></div><div class="deux">${JA.compost||c>=COMPMAX?'<button class="bouton doux" data-fermer>Fermer</button>':JA.composteur?'<button class="bouton doux" data-fermer>Fermer</button>':'<button class="bouton doux" data-onglet="soins">Acheter un composteur</button>'}<button class="bouton doux" data-abandon>Abandonner</button></div>`:'<div class="deux"><button class="bouton doux" data-fermer>Pas maintenant</button><button class="bouton" data-cloture>Poser la clôture</button></div>'}`,(d,b)=>{
     if('cloture' in d){b.close();if(!possiblesG().some(l=>cleG(l)===cleG(L)))return majJardin();const id=Date.now();for(const t of L)t.p.geant={id,x:t.x,y:t.y,c:0};garderJ();majJardin();navigator.vibrate?.(14);mot('La clôture est posée. Soigne bien tes quatre plantes.')}
     else if('verseg' in d){b.close();arroser(soif.map(t=>JA.tuiles.indexOf(t)))}
     else if('compostg' in d){if(!essaiG(L[0])||!JA.compost||c>=COMPMAX)return;JA.compost--;for(const t of L)t.p.geant.c=c+1;garderJ();majJardin();navigator.vibrate?.(12);b.close();ouvrirG(L)}
@@ -99,16 +99,8 @@ const ortiesP=()=>Object.entries(JA.panier).filter(([id])=>id.startsWith('urtica
 const nbOrties=()=>ortiesP().reduce((s,[,x])=>s+x.reduce((a,b)=>a+b,0),0);
 /* La moins belle ortie part la première. L'arbre des récoltes ne change pas. */
 function prendreOrtie(){for(let k=0;k<4;k++)for(const[,x]of ortiesP())if(x[k]){x[k]--;return true}return false}
-function marcheComposteur(){
-  const n=nbOrties();
-  return`<section class="feuille j-machine"><div class="j-machine-titre">${iconeSoin('composteur')}<div><h2>Composteur</h2><p class="petit">${typo(`${pl(JA.dechets,'déchet')} · ${pl(n,'ortie récoltée','orties récoltées')} · ${JA.compost} compost en réserve`)}</p></div></div>
-  <p>${typo(`Il transforme un déchet et une ortie récoltée en un compost. Le compost sert seulement aux essais de récolte géante : chacun ajoute 6 points de chances, ${COMPMAX} au plus par essai. La moins belle ortie part la première.`)}</p>
-  ${JA.composteur?`<button class="bouton" data-composter ${JA.dechets&&n?'':'disabled'}>${!n?'Il faut une ortie récoltée':!JA.dechets?'Il faut un déchet':'Faire un compost'}</button>`:`<button class="bouton" data-composteur ${JA.pieces<COMPOSTEUR?'disabled':''}>Acheter ${sous(COMPOSTEUR)}</button>`}</section>`;
-}
 function gesteGeantes(d){
   if(d.essaig){const L=essaiG(membresG(+d.essaig)[0]);if(!L)majJardin();else if(pretG(L))recolter(JA.tuiles.indexOf(L[0]));else ouvrirG(L)}
   else if(d.tenter){const L=possiblesG().find(l=>cleG(l)===d.tenter);if(L)ouvrirG(L);else majJardin()}
-  else if('composteur' in d){if(JA.composteur||JA.pieces<COMPOSTEUR)return true;JA.pieces-=COMPOSTEUR;JA.composteur=true;garderJ();montrer(true);mot('Ton composteur est prêt.')}
-  else if('composter' in d){if(!JA.composteur||!JA.dechets||!prendreOrtie())return true;JA.dechets--;JA.compost++;garderJ();montrer(true);mot('Un compost de plus en réserve.')}
   else return false;return true;
 }
